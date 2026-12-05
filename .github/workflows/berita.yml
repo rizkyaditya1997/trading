@@ -77,22 +77,37 @@ jobs:
               tm = re.search(r"<title>(.*?)</title>", page, re.S)
               DBG["cryptocraft_html"] = {"panjang": len(page), "judul": (tm.group(1).strip()[:120] if tm else ""), "ada_state": "calendarComponentStates" in page,
                                          "cuplikan_state": page[page.find("calendarComponentStates"):][:600] if "calendarComponentStates" in page else ""}
-              for m in re.finditer(r"calendarComponentStates\[\d+\]\s*=\s*(\{.*?\});\s*\n", page, re.S):
-                  raw = m.group(1)
-                  st = None
-                  for cand in (raw, re.sub(r'([{,]\s*)([A-Za-z_]\w*)\s*:', r'\1"\2":', raw)):
-                      try:
-                          st = json.loads(cand)
-                          break
-                      except Exception:
-                          pass
-                  if not st:
+              def arr_at(txt, k):
+                  # ambil array JSON mulai dari '[' di posisi k dengan mencocokkan kurung (abaikan isi string)
+                  depth, ins, esc_ = 0, False, False
+                  for q in range(k, len(txt)):
+                      ch = txt[q]
+                      if ins:
+                          if esc_: esc_ = False
+                          elif ch == "\\": esc_ = True
+                          elif ch == '"': ins = False
+                          continue
+                      if ch == '"': ins = True
+                      elif ch in "[{": depth += 1
+                      elif ch in "]}":
+                          depth -= 1
+                          if depth == 0: return txt[k:q + 1]
+                  return None
+              for m in re.finditer(r'calendarComponentStates\[\d+\]\s*=\s*\{\s*"?days"?\s*:\s*\[', page):
+                  raw = arr_at(page, m.end() - 1)
+                  try:
+                      days_ = json.loads(raw) if raw else []
+                  except Exception as ex:
+                      DBG.setdefault("cc_parse_error", []).append(str(ex)[:200])
                       continue
-                  for day in st.get("days", []):
+                  for day in days_:
                       for ev in day.get("events", []):
+                          if "contoh_event_cc" not in DBG:
+                              DBG["contoh_event_cc"] = {k2: ev.get(k2) for k2 in list(ev)[:40] if not isinstance(ev.get(k2), (dict, list))}
                           ts = ev.get("dateline")
-                          out.append({"name": ev.get("name") or ev.get("title") or "", "cur": ev.get("currency") or ev.get("country") or "",
-                                      "ts": int(ts) if str(ts).isdigit() else None, "actual": clean(ev.get("actual"))})
+                          out.append({"name": ev.get("name") or ev.get("prefixedName") or ev.get("title") or "",
+                                      "cur": ev.get("currency") or ev.get("country") or "",
+                                      "ts": int(ts) if str(ts).lstrip("-").isdigit() else None, "actual": clean(ev.get("actual"))})
               print("cryptocraft html:", len(out), "event")
               return out
 
@@ -133,14 +148,19 @@ jobs:
           def sim(a, b):
               a, b = norm(a), norm(b)
               ta, tb = set(a.split()), set(b.split())
-              pen = 0.35 if ({"mom", "yoy", "qoq"} & ta) and ({"mom", "yoy", "qoq"} & tb) and not ({"mom", "yoy", "qoq"} & ta & tb) else 0
+              pen = 0.0
+              for w in ("non", "core", "services", "prelim", "final", "flash", "ex", "excluding", "continuing", "initial", "adp", "revised", "average", "change"):
+                  if (w in ta) != (w in tb):
+                      pen += 0.3
+              pen += 0.35 if ({"mom", "yoy", "qoq"} & ta) and ({"mom", "yoy", "qoq"} & tb) and not ({"mom", "yoy", "qoq"} & ta & tb) else 0
               jac = len(ta & tb) / max(1, len(ta | tb))
               return max(difflib.SequenceMatcher(None, a, b).ratio(), jac) - pen
 
           now = dt.datetime.now(dt.timezone.utc)
           past = [e for e in cal if utc(e) <= now]
           src_cc = from_cc_html() if past else []
-          days = sorted({d for e in past if e.get("impact") in ("High", "Medium") for d in (utc(e).strftime("%Y-%m-%d"), utc(e).astimezone(ET).strftime("%Y-%m-%d"))})
+          etd = lambda e, k=0: (utc(e).astimezone(ET) + dt.timedelta(days=k)).strftime("%Y-%m-%d")
+          days = sorted({d for e in past if e.get("impact") in ("High", "Medium") for d in (etd(e), etd(e, 1))})
           _nq = []
           def src_nq_get():
               if not _nq and days and not getattr(src_nq_get, "done", False):
@@ -170,11 +190,11 @@ jobs:
                   if s > bs:
                       best, bs = x, s
               src = "Crypto Craft"
-              if not best or bs < 0.6:
+              if not best or bs < 0.7:
                   best, bs, src = None, 0.0, "Nasdaq"
                   hm = utc(e).strftime("%H:%M")
                   for x in src_nq_get():
-                      if not x["actual"] or x["day"] not in (utc(e).strftime("%Y-%m-%d"), utc(e).astimezone(ET).strftime("%Y-%m-%d")):
+                      if not x["actual"] or x["day"] not in (etd(e), etd(e, 1)):
                           continue
                       if x["country"].lower() not in CUR.get(e.get("country"), []):
                           continue
@@ -184,17 +204,17 @@ jobs:
                           if mt.group(3):
                               h1 = h1 % 12 + (12 if mt.group(3).lower() == "pm" else 0)
                           mins = h1 * 60 + m1
-                          eu, ee = utc(e), utc(e).astimezone(ET)
-                          if min(abs(mins - (eu.hour * 60 + eu.minute)), abs(mins - (ee.hour * 60 + ee.minute))) > 10:
+                          ee = utc(e).astimezone(ET)
+                          if abs(mins - (ee.hour * 60 + ee.minute)) > 10:
                               continue
                       s = sim(e["title"], x["name"])
                       if s > bs:
                           best, bs = x, s
-              if not (best and bs >= 0.6) and e.get("impact") in ("High", "Medium"):
+              if not (best and bs >= 0.7) and e.get("impact") in ("High", "Medium"):
                   cands = sorted(((sim(e["title"], x["name"]), x) for x in src_nq_get() if x["country"].lower() in CUR.get(e.get("country"), [])), key=lambda z: -z[0])[:3]
                   DBG.setdefault("tidak_cocok", []).append({"event": e["title"], "negara": e.get("country"), "utc": utc(e).isoformat(), "et": utc(e).astimezone(ET).isoformat(),
                                                              "kandidat": [{"skor": round(sc, 2), **x} for sc, x in cands]})
-              if best and bs >= 0.6:
+              if best and bs >= 0.7:
                   e["actual"], e["actual_src"] = best["actual"], src
                   found += 1
                   print(f"  {e['title']} ({e['country']}) = {best['actual']}  [{src}: {best['name']} | skor {bs:.2f}]")
