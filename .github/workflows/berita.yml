@@ -1,0 +1,43 @@
+name: Update berita
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # tiap jam (menit ke-17, UTC)
+  workflow_dispatch:        # bisa dijalankan manual dari tab Actions
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ambil kalender Crypto Craft & headline
+        run: |
+          mkdir -p data
+          UA="Mozilla/5.0 (compatible; jurnal-futures-pro)"
+          if curl -fsSL -A "$UA" https://nfs.faireconomy.media/cc_calendar_thisweek.json -o data/cc.tmp \
+             && python3 -c "import json,sys; d=json.load(open('data/cc.tmp')); sys.exit(0 if isinstance(d,list) and d else 1)"; then
+            mv data/cc.tmp data/cc.json
+          else
+            echo "Kalender gagal diambil, file lama dipertahankan"; rm -f data/cc.tmp
+          fi
+          for f in "cointelegraph|https://cointelegraph.com/rss" \
+                   "coindesk|https://www.coindesk.com/arc/outboundfeeds/rss/" \
+                   "decrypt|https://decrypt.co/feed"; do
+            n="${f%%|*}"; u="${f#*|}"
+            if curl -fsSL -A "$UA" "$u" -o "data/$n.tmp" && grep -q "<item" "data/$n.tmp"; then
+              mv "data/$n.tmp" "data/$n.xml"
+            else
+              echo "$n gagal"; rm -f "data/$n.tmp"
+            fi
+          done
+
+      - name: Simpan ke repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "Update berita otomatis" && git push)
