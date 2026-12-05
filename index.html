@@ -250,6 +250,7 @@ details.how summary{cursor:pointer;font-weight:600}
 <section class="view" id="v-dashboard">
  <div class="vhead"><div><h1 id="dTitle">Dashboard</h1><p id="dSub"></p></div>
   <div class="acts"><select id="dRange" aria-label="Periode"><option value="all">Semua waktu</option><option value="7">7 hari</option><option value="30">30 hari</option><option value="90">90 hari</option><option value="ytd">Tahun ini</option></select></div></div>
+ <div id="dLiq"></div>
  <div class="balbar" id="dBal"></div>
  <div class="kpis" id="dKpis"></div>
  <div class="cols">
@@ -489,7 +490,7 @@ const isOpen=t=>/RUNNING|OPEN/i.test(t.status||'')||(!t.status&&!isN(num(t.exit)
 const isMaker=o=>/Maker|Manual Close \(Limit\)/.test(o||'');
 /* likuidasi: rumus Binance one-way. collateral = margin (isolated) atau wallet balance (cross) */
 function liqPx(dir,qty,ep,coll,mmr,tmm=0){if(!(qty>0)||!(ep>0)||!isN(coll))return null;const lp=(coll-tmm-dir*qty*ep)/(qty*mmr-dir*qty);return lp>0&&isFinite(lp)?lp:null}
-function quickNet(t){const lev=num(t.lev),mg=num(t.margin),en=num(t.entry),ex=num(t.exit),dir=t.side==='SHORT'?-1:1;let g=num(t.gross);if(!isN(g)){if(isN(lev)&&isN(mg)&&en>0&&isN(ex))g=lev*mg/en*(ex-en)*dir;else return null}return g-(num(t.fee)||0)-(num(t.funding)||0)}
+function quickNet(t){const lev=num(t.lev),mg=num(t.margin),en=num(t.entry),ex=num(t.exit),dir=t.side==='SHORT'?-1:1;let g=num(t.gross);if(!isN(g)){if(isN(lev)&&isN(mg)&&en>0&&isN(ex))g=lev*mg/en*(ex-en)*dir;else return null}return g-(num(t.fee)||0)-(num(t.liqfee)||0)-(num(t.funding)||0)}
 function walletEq(){let s=num(DB.settings.initial)||0;for(const t of DB.trades){if(isOpen(t))continue;const n=quickNet(t);if(isN(n))s+=n}return s}
 const isCross=t=>/^(cross|silang)/i.test(t.marginMode||'');
 function isoLocked(exceptId){return sum(DB.trades.filter(x=>x.id!==exceptId&&isOpen(x)&&!isCross(x)).map(x=>num(x.margin)||0))}
@@ -504,7 +505,7 @@ function calc(t){
  const rr=isN(en)&&isN(sl)&&isN(tp)&&en!==sl?Math.abs(tp-en)/Math.abs(en-sl):null;
  const grossAuto=isN(qty)&&isN(ex)?qty*(ex-en)*dir:null;
  const gross=isN(num(t.gross))?num(t.gross):grossAuto;
- const fee=num(t.fee)||0,fund=num(t.funding)||0;
+ const fee=(num(t.fee)||0)+(num(t.liqfee)||0),fund=num(t.funding)||0;
  const net=isN(gross)?gross-fee-fund:null;
  const roe=isN(net)&&mg>0?net/mg:null, growth=isN(net)&&bal>0?net/bal:null;
  const R=isN(net)&&risk>0?net/risk:null;
@@ -533,7 +534,7 @@ function stats(list){
  const sdR=Rs.length>1?Math.sqrt(sum(Rs.map(r=>(r-mR)**2))/(Rs.length-1)):null;
  const holdW=w.map(t=>C(t).hold).filter(isN),holdL=l.map(t=>C(t).hold).filter(isN);
  return{n:cl.length,open:list.filter(t=>C(t).open).length,wins:w.length,losses:l.length,be:cl.length-w.length-l.length,
-  wr:(w.length+l.length)?w.length/(w.length+l.length):null,net:sum(nets),gross:sum(cl.map(t=>C(t).gross||0)),fee:sum(cl.map(t=>num(t.fee)||0)),fund:sum(cl.map(t=>num(t.funding)||0)),
+  wr:(w.length+l.length)?w.length/(w.length+l.length):null,net:sum(nets),gross:sum(cl.map(t=>C(t).gross||0)),fee:sum(cl.map(t=>(num(t.fee)||0)+(num(t.liqfee)||0))),fund:sum(cl.map(t=>num(t.funding)||0)),
   pf:neg?pos/Math.abs(neg):(pos>0?Infinity:null),exp:cl.length?sum(nets)/cl.length:null,avgW:winsN.length?sum(winsN)/winsN.length:null,avgL:lossN.length?sum(lossN)/lossN.length:null,
   best:nets.length?Math.max(...nets):null,worst:nets.length?Math.min(...nets):null,mR,sdR,sqn:sdR?Math.sqrt(Rs.length)*mR/sdR:null,Rs,
   mdd,mddPct,curve,init,eq,cur,maxW,maxL:-maxL,avgRoe:cl.length?sum(cl.map(t=>C(t).roe||0))/cl.length:null,
@@ -559,6 +560,19 @@ function chart(id,cfg){const cv=document.getElementById(id);if(!cv)return;charts
 function inRange(t,r){if(r==='all')return true;const d=closeDate(t);if(!d)return false;const now=new Date();if(r==='ytd')return d.getFullYear()===now.getFullYear();return (now-d)/864e5<=+r}
 
 /* ========== DASHBOARD ========== */
+function autoLiqFee(x){const c=calc({...x,liqfee:0,id:x.id||'__new'});if(!isN(c.net))return null;
+ if(isCross(x)){if(DB.trades.some(t=>t.id!==x.id&&isOpen(t)&&isCross(t)))return{fee:null,why:'Masih ada posisi Cross lain yang OPEN — biaya likuidasi tidak bisa dihitung otomatis. Isi manual dari Binance (Liquidation Details).'};
+  const cx=closeDate(x);if(cx&&DB.trades.some(t=>t.id!==x.id&&!isOpen(t)&&closeDate(t)&&closeDate(t)>cx))return{fee:null,why:'Sudah ada trade lain yang ditutup setelah likuidasi ini — isi biaya likuidasi manual.'};
+  let w=num(DB.settings.initial)||0;for(const t of DB.trades){if(t.id===x.id||isOpen(t))continue;const n=quickNet(t);if(isN(n))w+=n}
+  const lock=isoLocked(x.id),rest=w+c.net-lock,fee=Math.max(0,+rest.toFixed(4)),nt=isN(c.notional)?c.notional:0,mmr=(num(DB.settings.mmr)??.5)/100,est=+(nt*mmr*1.3).toFixed(2),plaus=fee<=Math.max(est*4,nt*.03,1);
+  return{fee,est,plaus,why:plaus?`Cross: setelah kerugian, sisa ${money(fee,false)} diambil Binance sebagai clearance fee — wallet menjadi ${money(lock,false)}${lock?' (margin posisi Isolated lain yang masih terbuka)':''}.`:`Sisa wallet di jurnal setelah kerugian masih ${money(fee,false)} — jauh di atas perkiraan clearance fee (~${money(est,false)}). Posisi Cross baru terlikuidasi bila kerugian hampir menghabiskan wallet, jadi kemungkinan saldo jurnal belum sama dengan Binance.`}}
+ const m=num(x.margin);if(!(m>0))return null;const rest=m+c.net;return{plaus:true,fee:Math.max(0,+rest.toFixed(4)),why:`Isolated: seluruh margin ${money(m,false)} hilang; sisa ${money(Math.max(0,rest),false)} setelah PnL & fee dicatat sebagai clearance fee.`}}
+function renderLiqBanner(){const el=$('#dLiq');if(!el)return;const cand=DB.trades.filter(t=>t.status==='LIQUIDATED'&&(t.liqfee===undefined||t.liqfee==='')).sort((a,b)=>(closeDate(b)||0)-(closeDate(a)||0));
+ for(const x of cand){const a=autoLiqFee(x);if(a&&a.fee>0.005&&!a.plaus){el.innerHTML=`<div class="card" style="margin-bottom:14px;background:var(--warnbg);border-color:transparent"><b>${esc(x.pair)} terlikuidasi (${fDate(x.exitAt)}) — biaya likuidasi belum dicatat.</b><p class="small" style="margin:4px 0 10px">${a.why}</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="pri" id="liqZero">Wallet saya memang 0 — catat ${money(a.fee,false)}</button><button id="liqEst">Pakai perkiraan ${money(a.est,false)}</button><button class="ghost" id="btnBal2">Atur saldo dulu</button><button class="ghost" id="liqSkip">Abaikan</button></div></div>`;
+   $('#liqZero').onclick=()=>{x.liqfee=a.fee;CACHE.delete(x.id);commit();toast('Biaya likuidasi dicatat — wallet $0')};$('#liqEst').onclick=()=>{x.liqfee=a.est;CACHE.delete(x.id);commit();toast(`Biaya likuidasi ${money(a.est,false)} dicatat`)};$('#btnBal2').onclick=editBal;$('#liqSkip').onclick=()=>{x.liqfee=0;commit()};return}
+  if(a&&a.fee>0.005){el.innerHTML=`<div class="card" style="margin-bottom:14px;background:var(--warnbg);border-color:transparent;display:flex;gap:12px;flex-wrap:wrap;align-items:center"><div style="flex:1;min-width:240px"><b>${esc(x.pair)} terlikuidasi (${fDate(x.exitAt)}) belum mencatat biaya likuidasi.</b><br><span class="small">${a.why} Biaya: <b class="dn">${money(-a.fee)}</b>.</span></div><button class="pri" id="liqApply">Terapkan ${money(a.fee,false)}</button><button class="ghost" id="liqSkip">Abaikan</button></div>`;
+  $('#liqApply').onclick=()=>{x.liqfee=a.fee;CACHE.delete(x.id);commit();toast(`Biaya likuidasi ${money(a.fee,false)} dicatat — wallet ${money(stats(DB.trades).eq,false)}`)};$('#liqSkip').onclick=()=>{x.liqfee=0;commit()};return}}
+ el.innerHTML=''}
 function livePx(pair){const r=typeof MK!=='undefined'&&MK.rows.get(pair);return r?(isN(r.m)&&r.m>0?r.m:isN(r.c)?r.c:null):null}
 function uPnl(t){const c=C(t),px=livePx(t.pair),en=num(t.entry);return isN(px)&&isN(c.qty)&&isN(en)?c.qty*(px-en)*c.dir:null}
 function renderBal(){const el=$('#dBal');if(!el)return;const a=stats(DB.trades),open=DB.trades.filter(t=>C(t).open),used=sum(open.map(t=>num(t.margin)||0)),wb=a.eq;
@@ -583,7 +597,7 @@ async function editBal(){const a=stats(DB.trades);
  else if(isN(now))DB.settings.initial=+(now-a.net).toFixed(2);else return;
  commit();toast(`Saldo diperbarui: ${money(stats(DB.trades).eq,false)}`)}
 function renderDash(){
- if(needLive())mkStart();renderBal();
+ if(needLive())mkStart();renderLiqBanner();renderBal();
  const r=$('#dRange').value, list=DB.trades.filter(t=>inRange(t,r)||C(t).open), s=stats(list);
  const all=stats(DB.trades);
  $('#dTitle').textContent=s.n?`${money(s.net)} bersih dari ${s.n} trade${isN(s.pf)?' · PF '+pfTxt(s.pf):''}`:'Belum ada trade tertutup';
@@ -686,7 +700,7 @@ const FIELDS=[
  ['Kontrak Binance',[['pair','Pair / simbol','pair'],['side','Arah posisi','sel'],['lev','Leverage (x)','n'],['contract','Tipe kontrak','sel'],['marginAsset','Aset margin','sel'],['marginMode','Margin mode','sel'],['posMode','Position mode','sel']]],
  ['Eksekusi, strategi & makro',[['orderIn','Tipe order entry','sel'],['orderOut','Tipe order exit','sel'],['tf','Timeframe','sel'],['strategy','Strategi / setup','sel'],['htf','HTF market bias','sel'],['grade','Grade setup (pre-trade)','sel'],['macro','Event makro / FOMC','sel'],['tone','Tone sentimen','sel']]],
  ['Modal & level harga',[['balance','Saldo akun awal','n'],['margin','Margin dipakai (USDT)','n'],['entry','Harga entry','n'],['sl','Stop loss','n'],['tp','Take profit','n'],['exit','Harga exit','n']]],
- ['PnL, fee & funding',[['gross','Gross PnL (kosong = otomatis)','n'],['fee','Trading fee','fee'],['funding','Funding fee (+ bayar / − terima)','n']]],
+ ['PnL, fee & funding',[['gross','Gross PnL (kosong = otomatis)','n'],['fee','Trading fee','fee'],['funding','Funding fee (+ bayar / − terima)','n'],['liqfee','Biaya likuidasi (clearance)','liqfee']]],
  ['Hasil & psikologi',[['status','Status hasil','sel'],['psych','Psikologi & kepatuhan','sel'],['tags','Tag (pisahkan koma)','t'],['link','Link chart / screenshot','t'],['notes','Catatan & evaluasi','ta']]]
 ];
 let editing=null;
@@ -702,6 +716,7 @@ function openTrade(t,dup,opts={}){
   if(ty==='sel'){const opts=[...new Set([...(L(k)),...(d[k]?[d[k]]:[])])];return `<label class="f"><span>${l}</span><select name="${k}"><option value=""></option>${opts.map(o=>`<option ${o===d[k]?'selected':''}>${esc(o)}</option>`).join('')}</select></label>`}
   if(ty==='pair')return `<label class="f"><span>${l}<a href="#" class="small" id="tfLive" title="Isi harga entry dari Binance">harga live</a></span><input name="pair" list="dlPair" value="${v}" autocomplete="off" style="text-transform:uppercase"><datalist id="dlPair">${L('pair').map(o=>`<option value="${esc(o)}">`).join('')}</datalist></label>`;
   if(ty==='dt')return `<label class="f"><span>${l}${k==='exitAt'?'<a href="#" class="small" id="tfNow">sekarang</a>':''}</span><input type="datetime-local" name="${k}" value="${v}"></label>`;
+  if(ty==='liqfee')return `<label class="f"><span>${l}<a href="#" class="small" id="tfLiq">hitung otomatis</a></span><input name="liqfee" type="number" step="any" value="${v}" placeholder="hanya bila terlikuidasi"></label>`;
   if(ty==='fee')return `<label class="f"><span>${l}<a href="#" class="small" id="tfFee">estimasi</a></span><input name="fee" type="number" step="any" value="${v}"></label>`;
   if(ty==='ta')return `<label class="f" style="grid-column:1/-1"><span>${l}</span><textarea name="${k}">${v}</textarea></label>`;
   return `<label class="f"><span>${l}</span><input name="${k}" ${ty==='n'?'type="number" step="any"':''} value="${v}"></label>`}).join('')}</div></fieldset>`).join('');
@@ -714,12 +729,14 @@ function openTrade(t,dup,opts={}){
   if(e.target.name==='exit'&&f.status.value==='RUNNING / OPEN'&&e.target.value){const c=calc(readForm());if(isN(c.net))f.status.value=c.net>0.0001?'WIN':c.net<-0.0001?'LOSS':'BREAKEVEN (BE)';if(!f.exitAt.value)f.exitAt.value=localStr(new Date())}
   upd()};
  $('#tfNow').onclick=e=>{e.preventDefault();f.exitAt.value=localStr(new Date());upd()};
+ $('#tfLiq').onclick=e=>{e.preventDefault();const t=readForm();if(t.status!=='LIQUIDATED'){toast('Ubah status ke LIQUIDATED dulu');return}const a=autoLiqFee({...(editing?DB.trades.find(x=>x.id===editing):{}),...t,id:editing||'__new'});if(a&&a.fee!=null){f.liqfee.value=a.fee;upd();toast(a.why)}else toast(a?a.why:'Isi margin, entry, exit dulu')};
  $('#tfFee').onclick=e=>{e.preventDefault();const c=calc(readForm());if(isN(c.feeEst)){f.fee.value=c.feeEst.toFixed(4);upd()}else toast('Isi leverage, margin, dan entry dulu')};
  $('#tfLive').onclick=async e=>{e.preventDefault();const p=await live(f.pair.value);if(p){f.entry.value=p.price;upd();toast(`${f.pair.value.toUpperCase()} ${price(p.price)} · funding ${pct(p.fr,4)}`)}};
  upd();shotUI(editing,opts.note);$('#dlgTrade').showModal();
 }
-function readForm(){const f=$('#tradeForm'),o={};for(const[,fs]of FIELDS)for(const[k,,ty]of fs){const v=f.elements[k]?.value??'';o[k]=ty==='n'||ty==='fee'?(v===''?'':+v):(k==='pair'?v.toUpperCase().trim():v)}return o}
+function readForm(){const f=$('#tradeForm'),o={};for(const[,fs]of FIELDS)for(const[k,,ty]of fs){const v=f.elements[k]?.value??'';o[k]=ty==='n'||ty==='fee'||ty==='liqfee'?(v===''?'':+v):(k==='pair'?v.toUpperCase().trim():v)}return o}
 $('#tradeForm').addEventListener('submit',e=>{e.preventDefault();const o=readForm();if(!o.pair){toast('Pair wajib diisi');return}
+ if(o.status==='LIQUIDATED'&&o.liqfee===''){const prev=editing?DB.trades.find(t=>t.id===editing):{};const a=autoLiqFee({...prev,...o,id:editing||'__new'});if(a&&a.fee!=null&&!a.plaus){setTimeout(()=>toast('Biaya likuidasi belum diisi — saldo jurnal tampak tidak sesuai Binance, cek Dashboard'),300)}else if(a&&a.fee!=null){o.liqfee=a.fee;if(a.fee>0)setTimeout(()=>toast(`Biaya likuidasi ${money(a.fee,false)} dihitung otomatis`),300)}else if(a&&a.why)setTimeout(()=>toast(a.why),300)}
  const id=editing||uid();if(SHOT.pending==='remove'){o.shot=false;IDB.del(id).catch(()=>{})}else if(SHOT.pending){o.shot=true;IDB.put(id,SHOT.pending).catch(()=>toast('Screenshot gagal disimpan'))}
  if(editing){const i=DB.trades.findIndex(t=>t.id===editing);DB.trades[i]={...DB.trades[i],...o}}else DB.trades.push({...o,id});
  SHOT.saved=true;const cb=SHOT.onSaved;SHOT.onSaved=null;SHOT.onCancel=null;
@@ -1007,7 +1024,7 @@ async function importXlsx(file){
  catch(err){ask('Gagal import',esc(err.message||'File tidak bisa dibaca. Pastikan ini file Jurnal Binance Futures Pro (.xlsx).'),['OK','pri'],null)}}
 $('#btnImportX').onclick=$('#sImportX').onclick=()=>$('#fileX').click();
 $('#fileX').onchange=e=>{const f=e.target.files[0];e.target.value='';if(f)importXlsx(f)};
-$('#btnCsv').onclick=()=>{const keys=['entryAt','exitAt','session','contract','marginAsset','pair','marginMode','posMode','side','lev','orderIn','orderOut','tf','strategy','htf','macro','tone','grade','balance','margin','entry','sl','tp','exit','fee','funding','status','psych','tags','link','notes'];
+$('#btnCsv').onclick=()=>{const keys=['entryAt','exitAt','session','contract','marginAsset','pair','marginMode','posMode','side','lev','orderIn','orderOut','tf','strategy','htf','macro','tone','grade','balance','margin','entry','sl','tp','exit','fee','funding','liqfee','status','psych','tags','link','notes'];
  const ex=['notional','qty','liq','risk','rr','gross','net','roe','growth','R','hold'];const q=v=>{v=v??'';v=isN(v)?+v.toFixed(8):v;v=String(v);return /[",\n;]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
  const csv=[[...keys,...ex].join(','),...DB.trades.map(t=>{const c=C(t);return [...keys.map(k=>q(t[k])),...ex.map(k=>q(c[k]))].join(',')})].join('\n');offerFile(`jurnal-futures-${dayKey(new Date())}.csv`,csv,'text/csv')};
 
@@ -1374,6 +1391,7 @@ function closeWith(i,k,id){const it=SQ[i],t=it.trades[k],x=DB.trades.find(y=>y.i
  x.exitAt=t.exitAt||localStr(new Date());if(t.gross!=='')x.gross=t.gross;else x.gross='';x.fee=+(((num(x.fee)||0)+(num(t.fee)||0)).toFixed(8));
  CACHE.delete(x.id);const n=calc(x).net;x.status=t._liqd||t.status==='LIQUIDATED'?'LIQUIDATED':isN(n)?(n>0.0001?'WIN':n<-0.0001?'LOSS':'BREAKEVEN (BE)'):'WIN';
  if(t._liqd&&!x.psych)x.psych=L('psych').find(p=>/likuid|liquid|gamble|tanpa sl|no sl/i.test(p))||'';
+ if(x.status==='LIQUIDATED'&&(x.liqfee===undefined||x.liqfee==='')){const a=autoLiqFee(x);if(a&&a.fee!=null&&!a.plaus)note+=' · biaya likuidasi belum diisi — cek banner di Dashboard';else if(a&&a.fee!=null){x.liqfee=a.fee;note+=a.fee>0?` · biaya likuidasi ${money(a.fee,false)} dihitung otomatis (${a.why})`:''}else if(a&&a.why)note+=' · '+a.why}
  x.notes=((x.notes||'')+` · ditutup dari screenshot ${t._liqd?'LIKUIDASI':'penutupan'} (${scanEngine==='ai'?'AI':'OCR'})${note}`).replace(/^ · /,'');if(it.shot&&!x.shot){x.shot=true;IDB.put(x.id,it.shot).catch(()=>{})}
  t.saved=true;CACHE.delete(x.id);commit();renderScan();toast(`${x.pair} ${x.status==='LIQUIDATED'?'tercatat TERLIKUIDASI':'ditutup'} · net ${money(calc(x).net)}`);
  if(SCM.target===id){SCM.target=null;$('#dlgScan').close();openTrade(x,false,{note:`<b>Trade ditutup dari screenshot${t._liqd?' likuidasi':''}.</b> Cek harga exit, PnL, dan fee — ubah bila ada yang berbeda dengan Binance.${note}`})}}
@@ -1845,7 +1863,7 @@ setInterval(()=>{const now=Date.now(),gap=now-NET.beat;NET.beat=now;if(gap>15000
  if(v==='chart'&&CH.ws&&CH.lastMsg&&now-CH.lastMsg>90000)chWS()},1000);
 function netHelp(){return `<div class="small netcd" style="margin-top:8px"></div><button class="sm" data-netdiag style="margin-top:10px">Cek koneksi</button>`}
 async function netDiag(){const d=$('#dlgMsg');$('#mTitle').textContent='Cek koneksi ke Binance';
- const rows=[['Lokasi halaman','…'],['Internet perangkat','…'],['API Binance Futures (fapi.binance.com)','…'],['WebSocket live (fstream.binance.com)','…']],res=[];
+ const rows=[['Lokasi halaman','…'],['Internet perangkat','…'],['API Binance Futures (fapi.binance.com)','…'],['WebSocket live (fstream.binance.com)','…'],['Server Binance terjangkau? (tes tanpa CORS)','…']],res=[];
  const paint=concl=>{$('#mBody').innerHTML=`<ul class="checks">${rows.map((r,i)=>`<li class="${res[i]===false?'x':res[i]==='w'?'w':res[i]?'':'w'}"><span><b>${esc(r[0])}</b><br><span class="small">${r[1]}</span></span></li>`).join('')}</ul>${concl?`<div class="card" style="margin-top:12px">${concl}</div>`:''}`};
  $('#mFoot').innerHTML='<span style="flex:1"></span><button id="ndRe">Sambung ulang sekarang</button><button class="pri" data-close>Tutup</button>';$('#ndRe').onclick=()=>{d.close();netOk();netRecover('manual');toast('Menyambung ulang…')};
  paint();if(!d.open)d.showModal();
@@ -1856,7 +1874,9 @@ async function netDiag(){const d=$('#dlgMsg');$('#mTitle').textContent='Cek kone
  catch(e){rows[2][1]=`Gagal: ${esc(e.name==='AbortError'?'timeout 8 detik':e.message)}`;res[2]=false}paint();
  res[3]=await new Promise(ok=>{let done=false;const fin=(v,txt)=>{if(done)return;done=true;rows[3][1]=txt;try{ws.close()}catch(_){}ok(v)};let ws;try{ws=new WebSocket(FWS+'?streams=btcusdt@markPrice@1s')}catch(e){return fin(false,'Gagal membuka WebSocket')}
   const to=setTimeout(()=>fin(false,'Tidak ada data dalam 8 detik (diblokir / timeout)'),8000);ws.onmessage=()=>{clearTimeout(to);fin(true,'Data live masuk')};ws.onerror=()=>{clearTimeout(to);fin(false,'Koneksi ditolak / diblokir')}});
- let c;if(res[2]&&res[3])c='<b class="up">Semua aman.</b> Klik <b>Sambung ulang sekarang</b> — data akan langsung jalan.';
+ if(!res[2]){try{const ac=new AbortController(),to=setTimeout(()=>ac.abort(),8000);await fetch(FAPI.replace('/fapi/v1/','/fapi/v1/ping')+'?nc='+Date.now(),{mode:'no-cors',signal:ac.signal,cache:'no-store'});clearTimeout(to);rows[4][1]='Ya — server menjawab, tapi browser menolak memberikan datanya ke halaman ini';res[4]='w'}catch(e){rows[4][1]='Tidak — koneksi ke server Binance putus di jaringan';res[4]=false}}else{rows[4][1]='Tidak perlu dites';res[4]=true}paint();
+ let c;if(!res[2]&&res[4]==='w')c='<b class="warn">Server Binance terjangkau, tapi diblokir di dalam browser.</b> Penyebab paling umum: ekstensi pemblokir (uBlock Origin, AdGuard, Privacy Badger, Ghostery, NoScript) atau Firefox <i>Enhanced Tracking Protection</i> mode <b>Strict</b>. Coba: klik ikon perisai di address bar → matikan perlindungan untuk situs ini, atau nonaktifkan ekstensi pemblokir untuk <b>'+esc(location.hostname)+'</b>, lalu klik Sambung ulang. Bisa juga coba buka di Chrome/Edge untuk memastikan.';
+ else if(res[2]&&res[3])c='<b class="up">Semua aman.</b> Klik <b>Sambung ulang sekarang</b> — data akan langsung jalan.';
  else if(res[0]==='w')c='<b>Halaman ini adalah preview.</b> Buka versi GitHub Pages Anda (https://username.github.io/nama-repo/) untuk data live.';
  else if(!res[1])c='<b class="dn">Perangkat sedang offline.</b> Web akan menyambung sendiri begitu internet kembali.';
  else if(!res[2]&&!res[3])c='<b class="dn">Jaringan ini memblokir Binance.</b> Biasanya karena DNS/ISP atau VPN yang mati setelah restart. Coba: nyalakan lagi VPN / Cloudflare WARP, ganti DNS ke 1.1.1.1 atau 8.8.8.8, atau pakai jaringan lain. Cek manual: buka <a href="https://fapi.binance.com/fapi/v1/ping" target="_blank" rel="noopener">fapi.binance.com/fapi/v1/ping</a> — harus tampil <code>{}</code>.';
