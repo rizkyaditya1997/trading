@@ -24,6 +24,9 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, re, os, time, difflib, html as H, urllib.request, datetime as dt
+          from zoneinfo import ZoneInfo
+          ET = ZoneInfo("America/New_York")
+          DBG = {}
 
           UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
           os.makedirs("data", exist_ok=True)
@@ -71,6 +74,9 @@ jobs:
               except Exception as e:
                   print("cryptocraft html gagal:", e)
                   return out
+              tm = re.search(r"<title>(.*?)</title>", page, re.S)
+              DBG["cryptocraft_html"] = {"panjang": len(page), "judul": (tm.group(1).strip()[:120] if tm else ""), "ada_state": "calendarComponentStates" in page,
+                                         "cuplikan_state": page[page.find("calendarComponentStates"):][:600] if "calendarComponentStates" in page else ""}
               for m in re.finditer(r"calendarComponentStates\[\d+\]\s*=\s*(\{.*?\});\s*\n", page, re.S):
                   raw = m.group(1)
                   st = None
@@ -104,6 +110,8 @@ jobs:
                       out.append({"day": day, "gmt": clean(r.get("gmt")), "country": clean(r.get("country")), "name": clean(r.get("eventName")), "actual": clean(r.get("actual"))})
                   time.sleep(1)
               print("nasdaq:", len(out), "baris")
+              DBG["nasdaq_contoh"] = [r for r in out if "united states" in r["country"].lower()][:40] or out[:40]
+              DBG["nasdaq_negara"] = sorted({r["country"] for r in out})
               return out
 
           CUR = {"USD": ["united states"], "EUR": ["euro zone", "eurozone", "euro area", "germany", "france", "italy", "spain", "european union"], "GBP": ["united kingdom"],
@@ -132,7 +140,7 @@ jobs:
           now = dt.datetime.now(dt.timezone.utc)
           past = [e for e in cal if utc(e) <= now]
           src_cc = from_cc_html() if past else []
-          days = sorted({utc(e).strftime("%Y-%m-%d") for e in past if e.get("impact") in ("High", "Medium")})
+          days = sorted({d for e in past if e.get("impact") in ("High", "Medium") for d in (utc(e).strftime("%Y-%m-%d"), utc(e).astimezone(ET).strftime("%Y-%m-%d"))})
           _nq = []
           def src_nq_get():
               if not _nq and days and not getattr(src_nq_get, "done", False):
@@ -166,22 +174,33 @@ jobs:
                   best, bs, src = None, 0.0, "Nasdaq"
                   hm = utc(e).strftime("%H:%M")
                   for x in src_nq_get():
-                      if not x["actual"] or x["day"] != utc(e).strftime("%Y-%m-%d"):
+                      if not x["actual"] or x["day"] not in (utc(e).strftime("%Y-%m-%d"), utc(e).astimezone(ET).strftime("%Y-%m-%d")):
                           continue
                       if x["country"].lower() not in CUR.get(e.get("country"), []):
                           continue
-                      if x["gmt"] and re.match(r"\d\d:\d\d", x["gmt"]):
-                          h1, m1 = map(int, x["gmt"][:5].split(":"))
-                          if abs((h1 * 60 + m1) - (utc(e).hour * 60 + utc(e).minute)) > 10:
+                      mt = re.match(r"(\d{1,2}):(\d\d)\s*([AaPp][Mm])?", x["gmt"] or "")
+                      if mt:
+                          h1, m1 = int(mt.group(1)), int(mt.group(2))
+                          if mt.group(3):
+                              h1 = h1 % 12 + (12 if mt.group(3).lower() == "pm" else 0)
+                          mins = h1 * 60 + m1
+                          eu, ee = utc(e), utc(e).astimezone(ET)
+                          if min(abs(mins - (eu.hour * 60 + eu.minute)), abs(mins - (ee.hour * 60 + ee.minute))) > 10:
                               continue
                       s = sim(e["title"], x["name"])
                       if s > bs:
                           best, bs = x, s
+              if not (best and bs >= 0.6) and e.get("impact") in ("High", "Medium"):
+                  cands = sorted(((sim(e["title"], x["name"]), x) for x in src_nq_get() if x["country"].lower() in CUR.get(e.get("country"), [])), key=lambda z: -z[0])[:3]
+                  DBG.setdefault("tidak_cocok", []).append({"event": e["title"], "negara": e.get("country"), "utc": utc(e).isoformat(), "et": utc(e).astimezone(ET).isoformat(),
+                                                             "kandidat": [{"skor": round(sc, 2), **x} for sc, x in cands]})
               if best and bs >= 0.6:
                   e["actual"], e["actual_src"] = best["actual"], src
                   found += 1
                   print(f"  {e['title']} ({e['country']}) = {best['actual']}  [{src}: {best['name']} | skor {bs:.2f}]")
 
+          DBG["waktu"] = now.isoformat()
+          json.dump(DBG, open("data/debug_actual.json", "w"), ensure_ascii=False, indent=1)
           print("aktual ditemukan:", found, "dari", len(past), "event yang sudah rilis")
           if cal:
               json.dump(cal, open("data/cc.json", "w"), ensure_ascii=False)
