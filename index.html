@@ -169,12 +169,15 @@ button.sm{min-height:32px;padding:0 10px;font-size:13px}
 .shotbar{display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap;margin-bottom:14px}
 .shotthumb img{display:block;max-height:180px;max-width:220px;border-radius:10px;border:1px solid var(--line)}
 /* modal */
-dialog{border:0;padding:0;border-radius:16px;background:var(--bg);color:var(--ink);width:min(980px,96vw);max-height:92vh;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+dialog{border:0;padding:0;border-radius:16px;background:var(--bg);color:var(--ink);width:min(980px,96vw);max-height:92vh;max-height:92dvh;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+dialog[open]{display:flex;flex-direction:column}
+dialog>form{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;margin:0}
+.mhead,.mfoot{flex:none}
 dialog::backdrop{background:rgba(5,12,9,.55)}
 dialog.sm{width:min(560px,94vw)}
 .mhead{position:sticky;top:0;z-index:2;background:var(--bg);display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line)}
 .mhead h2{flex:1}
-.mbody{padding:16px 18px;overflow:auto;max-height:calc(92vh - 130px)}
+.mbody{padding:16px 18px;overflow-y:auto;overflow-x:hidden;flex:1 1 auto;min-height:0;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y}
 .mfoot{position:sticky;bottom:0;background:var(--bg);display:flex;gap:8px;flex-wrap:wrap;padding:12px 18px;border-top:1px solid var(--line)}
 .mfoot .sp{flex:1}
 .calc{background:var(--bg2);border-radius:12px;padding:12px 14px;display:grid;gap:4px 18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));margin-bottom:14px}
@@ -909,36 +912,56 @@ $('#btnCsv').onclick=()=>{const keys=['entryAt','exitAt','session','contract','m
  const csv=[[...keys,...ex].join(','),...DB.trades.map(t=>{const c=C(t);return [...keys.map(k=>q(t[k])),...ex.map(k=>q(c[k]))].join(',')})].join('\n');offerFile(`jurnal-futures-${dayKey(new Date())}.csv`,csv,'text/csv')};
 
 /* ========== PASAR (harga live Binance Futures) ========== */
-const MK={rows:new Map(),order:[],ws:null,poll:null,tick:null,state:'idle',last:0,limit:100,sort:'q',dir:-1,dirty:false};
-const FAPI='https://fapi.binance.com/fapi/v1/';
+const MK={rows:new Map(),order:[],ws:null,ws2:null,subs:new Set(),poll:null,tick:null,state:'idle',last:0,limit:100,sort:'q',dir:-1,dirty:false,live:new Set(),raf:0,sumAt:0,ticks:0,tps:0,rt:false,sid:1};
+const FAPI='https://fapi.binance.com/fapi/v1/',FWS='wss://fstream.binance.com/market/stream';
 if(!Array.isArray(DB.settings.favs))DB.settings.favs=['BTCUSDT','ETHUSDT','SOLUSDT'];
 const isFav=s=>DB.settings.favs.includes(s);
 const compact=v=>!isN(v)?'—':v>=1e9?'$'+(v/1e9).toFixed(2)+'B':v>=1e6?'$'+(v/1e6).toFixed(1)+'M':v>=1e3?'$'+(v/1e3).toFixed(0)+'K':'$'+v.toFixed(0);
 const cd=ms=>{if(!isN(ms)||ms<0)return '—';const s=Math.floor(ms/1000);return `${pad(Math.floor(s/3600))}:${pad(Math.floor(s%3600/60))}:${pad(s%60)}`};
 function mkUpsert(s,o){const r=MK.rows.get(s)||{s};Object.assign(r,o);MK.rows.set(s,r);return r}
+function mkPrice(s,c,t){const r=MK.rows.get(s);if(!r||!isN(c))return;if(r.lt&&t&&t<r.lt)return;r.c=c;if(t)r.lt=t;if(r.o>0)r.P=(c-r.o)/r.o*100;if(isN(r.h)&&c>r.h)r.h=c;if(isN(r.l)&&c<r.l)r.l=c;MK.live.add(s);MK.last=Date.now();mkKick()}
 async function mkLoad(){
  const [t,p]=await Promise.all([fetch(FAPI+'ticker/24hr').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch(FAPI+'premiumIndex').then(r=>r.ok?r.json():[]).catch(()=>[])]);
  const fresh=Date.now()-36e5*2;
- for(const x of t){if(+x.closeTime<fresh||!+x.count)continue;mkUpsert(x.symbol,{c:+x.lastPrice,P:+x.priceChangePercent,h:+x.highPrice,l:+x.lowPrice,q:+x.quoteVolume})}
+ for(const x of t){if(+x.closeTime<fresh||!+x.count)continue;const r=MK.rows.get(x.symbol);const o={P:+x.priceChangePercent,...(+x.openPrice>0?{o:+x.openPrice}:{}),h:+x.highPrice,l:+x.lowPrice,q:+x.quoteVolume};if(!r||!r.lt||+x.closeTime>=r.lt){o.c=+x.lastPrice;o.lt=+x.closeTime}mkUpsert(x.symbol,o)}
  for(const x of p)if(MK.rows.has(x.symbol))mkUpsert(x.symbol,{m:+x.markPrice,r:+x.lastFundingRate,T:+x.nextFundingTime});
  MK.last=Date.now()}
 function mkWS(){
- try{const ws=new WebSocket('wss://fstream.binance.com/stream?streams=!ticker@arr/!markPrice@arr@1s');MK.ws=ws;let opened=false;
-  ws.onopen=()=>{opened=true;MK.state='live';mkStatus()};
+ try{const ws=new WebSocket(FWS+'?streams=!ticker@arr/!markPrice@arr@1s');MK.ws=ws;let opened=false;
+  ws.onopen=()=>{opened=true;MK.state='live';clearInterval(MK.poll);MK.poll=null;mkStatus();mkRT()};
   ws.onmessage=e=>{const j=JSON.parse(e.data),d=j.data;if(!Array.isArray(d))return;
-   if(j.stream.startsWith('!ticker'))for(const x of d)mkUpsert(x.s,{c:+x.c,P:+x.P,h:+x.h,l:+x.l,q:+x.q});
+   if(j.stream.startsWith('!ticker'))for(const x of d){const r=MK.rows.get(x.s)||mkUpsert(x.s,{});const E=x.E||Date.now();if(+x.o>0)r.o=+x.o;Object.assign(r,{h:Math.max(+x.h||0,r.h||0),l:+x.l||r.l,q:+x.q||r.q});if(!r.lt||E>=r.lt){r.c=+x.c;r.lt=E;r.P=r.o>0?(r.c-r.o)/r.o*100:+x.P}MK.live.add(x.s)}
    else for(const x of d)if(MK.rows.has(x.s))mkUpsert(x.s,{m:+x.p,r:+x.r,T:+x.T});
-   MK.last=Date.now();MK.dirty=true};
-  ws.onclose=()=>{if(MK.ws!==ws)return;MK.ws=null;if(!opened||MK.state==='live')mkPoll()};
+   MK.last=Date.now();MK.dirty=true;mkKick()};
+  ws.onclose=()=>{if(MK.ws!==ws)return;MK.ws=null;if(MK.state==='live'||!opened){mkPoll();setTimeout(()=>{if(MK.state==='poll'&&!MK.ws)mkWS()},opened?3000:15000)}};
   ws.onerror=()=>{try{ws.close()}catch(_){}}}catch(e){mkPoll()}}
-function mkPoll(){if(MK.poll)return;MK.state='poll';mkStatus();MK.poll=setInterval(async()=>{try{await mkLoad();MK.dirty=true}catch(e){}},10000)}
+// real-time per-trade prices for what is on screen
+function mkWatch(){const w=new Set(['BTCUSDT','ETHUSDT','SOLUSDT']);for(const t of DB.trades)if(C(t).open&&t.pair)w.add(t.pair);for(const tr of $$('#mkTable tr[data-s]'))w.add(tr.dataset.s);
+ return new Set([...w].filter(s=>MK.rows.has(s)).slice(0,180).map(s=>s.toLowerCase()+'@aggTrade'))}
+function mkRT(){
+ if(MK.ws2)return;let ws;try{const init=[...mkWatch()];ws=new WebSocket(FWS+'?streams='+init.join('/'));MK.ws2=ws;MK.subs=new Set(init)}catch(e){return}
+ ws.onopen=()=>{MK.rt=true;mkStatus()};
+ ws.onmessage=e=>{const j=JSON.parse(e.data);const d=j.data;if(!d||d.e!=='aggTrade')return;MK.ticks++;mkPrice(d.s,+d.p,d.T)};
+ ws.onclose=()=>{if(MK.ws2!==ws)return;MK.ws2=null;MK.rt=false;MK.subs.clear();mkStatus();if(MK.state==='live')setTimeout(()=>{if(MK.state==='live')mkRT()},2000)};
+ ws.onerror=()=>{try{ws.close()}catch(_){}}}
+let syncT=0;
+function mkSync(){clearTimeout(syncT);syncT=setTimeout(()=>{const ws=MK.ws2;if(!ws||ws.readyState!==1)return;const want=mkWatch(),add=[...want].filter(x=>!MK.subs.has(x)),del=[...MK.subs].filter(x=>!want.has(x));
+ if(del.length)ws.send(JSON.stringify({method:'UNSUBSCRIBE',params:del,id:MK.sid++}));if(add.length)ws.send(JSON.stringify({method:'SUBSCRIBE',params:add,id:MK.sid++}));MK.subs=want},400)}
+function mkKick(){if(!MK.raf)MK.raf=requestAnimationFrame(mkFlush)}
+function mkFlush(){MK.raf=0;if(!$('#mkTable'))return;
+ for(const s of MK.live){const tr=document.querySelector(`#mkTable tr[data-s="${s}"]`);if(!tr)continue;const r=MK.rows.get(s);
+  const c=tr.querySelector('[data-k=c]'),old=+c.dataset.v;if(old&&r.c!==old){c.classList.remove('fu','fd');void c.offsetWidth;c.classList.add(r.c>old?'fu':'fd')}c.dataset.v=r.c;c.textContent=price(r.c);
+  const p=tr.querySelector('[data-k=P]');p.textContent=isN(r.P)?(r.P>0?'+':'')+r.P.toFixed(2)+'%':'—';p.className='r '+cls(r.P);
+  tr.querySelector('[data-k=h]').textContent=price(r.h);tr.querySelector('[data-k=l]').textContent=price(r.l)}
+ MK.live.clear();const now=performance.now();if(now-MK.sumAt>250){MK.sumAt=now;mkSummary();mkPositions()}}
+function mkPoll(){if(MK.poll)return;MK.state='poll';mkStatus();MK.poll=setInterval(async()=>{try{await mkLoad();for(const k of MK.rows.keys())MK.live.add(k);MK.dirty=true;mkKick()}catch(e){}},3000)}
 async function mkStart(){
  if(MK.state==='live'||MK.state==='poll'||MK.state==='loading'){mkRender();return}
  MK.state='loading';mkStatus();mkRender();
  try{await mkLoad();if(MK.state!=='loading')return;MK.state='rest';mkSortRows();mkRender();mkWS()}catch(e){MK.state='off';mkStatus();mkRender();return}
- clearInterval(MK.tick);MK.tick=setInterval(()=>{if(MK.dirty){MK.dirty=false;mkTick()}mkCountdown()},1000)}
-function mkStop(){if(MK.state==='idle'||MK.state==='off'){MK.state='idle';return}MK.state='stopped';const w=MK.ws;MK.ws=null;try{w?.close()}catch(_){}clearInterval(MK.poll);MK.poll=null;clearInterval(MK.tick);MK.state='idle'}
-function mkStatus(){const e=$('#mkStatus');if(!e)return;const m={loading:['open','Memuat…'],rest:['open','Menyambung live…'],live:['win','● Live'],poll:['open','Update tiap 10 detik'],off:['loss','Offline'],idle:['','—'],stopped:['','—']}[MK.state]||['',''];e.className='pill '+m[0];e.textContent=m[1]}
+ clearInterval(MK.tick);MK.tick=setInterval(()=>{if(MK.dirty){MK.dirty=false;mkTick()}mkCountdown();MK.tps=MK.ticks;MK.ticks=0;mkStatus()},1000)}
+function mkStop(){if(MK.state==='idle'||MK.state==='off'){MK.state='idle';return}MK.state='stopped';const w=MK.ws,w2=MK.ws2;MK.ws=null;MK.ws2=null;MK.rt=false;MK.subs.clear();try{w?.close()}catch(_){}try{w2?.close()}catch(_){}clearInterval(MK.poll);MK.poll=null;clearInterval(MK.tick);cancelAnimationFrame(MK.raf);MK.raf=0;MK.state='idle'}
+function mkStatus(){const e=$('#mkStatus');if(!e)return;const m={loading:['open','Memuat…'],rest:['open','Menyambung live…'],live:MK.rt?['win',`● Real-time · ${MK.tps} tick/dtk`]:['win','● Live · tiap 1 detik'],poll:['open','Cadangan · update tiap 3 detik'],off:['loss','Offline'],idle:['','—'],stopped:['','—']}[MK.state]||['',''];e.className='pill '+m[0];e.textContent=m[1]}
 function mkFiltered(){
  const q=$('#mkQ').value.trim().toUpperCase(),quote=$('#mkQuote').value,view=$('#mkView').value;
  return MK.order.filter(s=>{if(q&&!s.includes(q))return false;if(quote&&!s.endsWith(quote))return false;if(view==='fav'&&!isFav(s))return false;if(view==='pos'&&!DB.trades.some(t=>C(t).open&&t.pair===s))return false;return true})}
@@ -955,15 +978,13 @@ function mkRender(){
   ${rows.length>show.length?`<div style="padding:12px;text-align:center"><button id="mkMore">Tampilkan semua (${rows.length})</button></div>`:''}${!rows.length?'<div class="empty" style="margin:16px">Tidak ada pair yang cocok.</div>':''}`;
  const more=$('#mkMore');if(more)more.onclick=()=>{MK.limit=1e9;mkRender()};
  $('#mkCount').textContent=`${rows.length} dari ${MK.rows.size} kontrak`;
- mkSummary();mkPositions()}
+ mkSummary();mkPositions();mkSync()}
 function mkTick(){
  for(const tr of $$('#mkTable tr[data-s]')){const r=MK.rows.get(tr.dataset.s);if(!r)continue;
-  const c=tr.querySelector('[data-k=c]'),old=+c.dataset.v;if(old&&r.c!==old){c.classList.remove('fu','fd');void c.offsetWidth;c.classList.add(r.c>old?'fu':'fd')}c.dataset.v=r.c;c.textContent=price(r.c);
-  const p=tr.querySelector('[data-k=P]');p.textContent=isN(r.P)?(r.P>0?'+':'')+r.P.toFixed(2)+'%':'—';p.className='r '+cls(r.P);
-  tr.querySelector('[data-k=h]').textContent=price(r.h);tr.querySelector('[data-k=l]').textContent=price(r.l);tr.querySelector('[data-k=q]').textContent=compact(r.q);
-  const f=tr.querySelector('[data-k=r]');f.textContent=isN(r.r)?(r.r*100).toFixed(4)+'%':'—';f.className='r '+(r.r>0?'':'up')}
- mkSummary();mkPositions()}
-function mkCountdown(){const now=Date.now();for(const e of $$('#mkTable [data-k=T]')){const r=MK.rows.get(e.closest('tr').dataset.s);if(r)e.textContent=cd(r.T-now)}const u=$('#mkUpd');if(u&&MK.last)u.textContent='Update '+new Date(MK.last).toLocaleTimeString('id-ID')}
+  tr.querySelector('[data-k=q]').textContent=compact(r.q);
+  const f=tr.querySelector('[data-k=r]');f.textContent=isN(r.r)?(r.r*100).toFixed(4)+'%':'—';f.className='r '+(r.r>0?'':'up');MK.live.add(tr.dataset.s)}
+ mkKick()}
+function mkCountdown(){const now=Date.now();for(const e of $$('#mkTable [data-k=T]')){const r=MK.rows.get(e.closest('tr').dataset.s);if(r)e.textContent=cd(r.T-now)}const u=$('#mkUpd');if(u&&MK.last){const d=new Date(MK.last);u.textContent='Update '+d.toLocaleTimeString('id-ID')+'.'+String(d.getMilliseconds()).padStart(3,'0')}}
 function mkSummary(){
  const el=$('#mkKpis');if(!el)return;const all=[...MK.rows.values()].filter(r=>r.s.endsWith('USDT'));
  if(!all.length){el.innerHTML='';$('#mkTitle').textContent='Harga pasar futures';return}
@@ -997,6 +1018,7 @@ document.addEventListener('click',e=>{
  const tb=e.target.closest('[data-trade]');if(tb){const s=tb.dataset.trade,r=MK.rows.get(s)||{};openTrade(null);const fm=$('#tradeForm');fm.pair.value=s;if(isN(r.c))fm.entry.value=r.c;fm.dispatchEvent(new Event('input',{bubbles:true}));return}
 });
 document.addEventListener('visibilitychange',()=>{if(location.hash.slice(1)!=='pasar')return;if(document.hidden)mkStop();else mkStart()});
+
 
 /* ========== SCAN: parser screenshot Binance (layout-aware) ========== */
 const SCAN=(()=>{
