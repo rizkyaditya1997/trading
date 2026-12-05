@@ -2,8 +2,8 @@ name: Update berita
 
 on:
   schedule:
-    - cron: "17 * * * *"   # tiap jam (menit ke-17, UTC)
-  workflow_dispatch:        # bisa dijalankan manual dari tab Actions
+    - cron: "7,37 * * * *"   # tiap 30 menit (UTC)
+  workflow_dispatch:          # bisa dijalankan manual dari tab Actions
 
 permissions:
   contents: write
@@ -14,26 +14,183 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Ambil kalender Crypto Craft & headline
+      - name: Ambil kalender Crypto Craft (+ angka aktual) & headline
         run: |
-          mkdir -p data
-          UA="Mozilla/5.0 (compatible; jurnal-futures-pro)"
-          if curl -fsSL -A "$UA" https://nfs.faireconomy.media/cc_calendar_thisweek.json -o data/cc.tmp \
-             && python3 -c "import json,sys; d=json.load(open('data/cc.tmp')); sys.exit(0 if isinstance(d,list) and d else 1)"; then
-            mv data/cc.tmp data/cc.json
-          else
-            echo "Kalender gagal diambil, file lama dipertahankan"; rm -f data/cc.tmp
-          fi
-          for f in "cointelegraph|https://cointelegraph.com/rss" \
-                   "coindesk|https://www.coindesk.com/arc/outboundfeeds/rss/" \
-                   "decrypt|https://decrypt.co/feed"; do
-            n="${f%%|*}"; u="${f#*|}"
-            if curl -fsSL -A "$UA" "$u" -o "data/$n.tmp" && grep -q "<item" "data/$n.tmp"; then
-              mv "data/$n.tmp" "data/$n.xml"
-            else
-              echo "$n gagal"; rm -f "data/$n.tmp"
-            fi
-          done
+          python3 - <<'PY'
+          import json, re, os, time, difflib, html as H, urllib.request, datetime as dt
+
+          UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          os.makedirs("data", exist_ok=True)
+
+          def get(url, headers=None, timeout=25):
+              h = {"User-Agent": UA, "Accept": "*/*", "Accept-Language": "en-US,en;q=0.9"}
+              h.update(headers or {})
+              with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=timeout) as r:
+                  return r.read().decode("utf-8", "replace")
+
+          def clean(v):
+              v = H.unescape(re.sub(r"<[^>]+>", "", str(v or ""))).replace("\xa0", " ").strip()
+              return "" if v in ("-", "--", "N/A") else v
+
+          # ---------- 1) kalender Crypto Craft (feed resmi) ----------
+          cal = None
+          try:
+              t = get("https://nfs.faireconomy.media/cc_calendar_thisweek.json")
+              d = json.loads(t)
+              if isinstance(d, list) and d:
+                  cal = d
+          except Exception as e:
+              print("kalender gagal:", e)
+          old = []
+          try:
+              old = json.load(open("data/cc.json"))
+          except Exception:
+              pass
+          if cal is None:
+              cal = old
+          if not cal:
+              print("tidak ada data kalender (feed & file lama kosong)")
+              cal = []
+          key = lambda e: (e.get("title"), e.get("date"))
+          prev = {key(e): e for e in old if e.get("actual")}
+
+          def utc(e):
+              return dt.datetime.fromisoformat(e["date"]).astimezone(dt.timezone.utc)
+
+          # ---------- 2) angka aktual: halaman Crypto Craft ----------
+          def from_cc_html():
+              out = []
+              try:
+                  page = get("https://www.cryptocraft.com/calendar?week=this", {"Accept": "text/html,application/xhtml+xml"})
+              except Exception as e:
+                  print("cryptocraft html gagal:", e)
+                  return out
+              for m in re.finditer(r"calendarComponentStates\[\d+\]\s*=\s*(\{.*?\});\s*\n", page, re.S):
+                  raw = m.group(1)
+                  st = None
+                  for cand in (raw, re.sub(r'([{,]\s*)([A-Za-z_]\w*)\s*:', r'\1"\2":', raw)):
+                      try:
+                          st = json.loads(cand)
+                          break
+                      except Exception:
+                          pass
+                  if not st:
+                      continue
+                  for day in st.get("days", []):
+                      for ev in day.get("events", []):
+                          ts = ev.get("dateline")
+                          out.append({"name": ev.get("name") or ev.get("title") or "", "cur": ev.get("currency") or ev.get("country") or "",
+                                      "ts": int(ts) if str(ts).isdigit() else None, "actual": clean(ev.get("actual"))})
+              print("cryptocraft html:", len(out), "event")
+              return out
+
+          # ---------- 3) angka aktual: Nasdaq (cadangan) ----------
+          def from_nasdaq(days):
+              out = []
+              for day in days:
+                  try:
+                      j = json.loads(get(f"https://api.nasdaq.com/api/calendar/economicevents?date={day}",
+                                         {"Accept": "application/json, text/plain, */*", "Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"}))
+                  except Exception as e:
+                      print("nasdaq", day, "gagal:", e)
+                      continue
+                  for r in ((j.get("data") or {}).get("rows") or []):
+                      out.append({"day": day, "gmt": clean(r.get("gmt")), "country": clean(r.get("country")), "name": clean(r.get("eventName")), "actual": clean(r.get("actual"))})
+                  time.sleep(1)
+              print("nasdaq:", len(out), "baris")
+              return out
+
+          CUR = {"USD": ["united states"], "EUR": ["euro zone", "eurozone", "euro area", "germany", "france", "italy", "spain", "european union"], "GBP": ["united kingdom"],
+                 "JPY": ["japan"], "CNY": ["china"], "CAD": ["canada"], "AUD": ["australia"], "NZD": ["new zealand"], "CHF": ["switzerland"]}
+          SYN = [("non-farm employment change", "nonfarm payrolls"), ("unemployment claims", "initial jobless claims"), ("prelim uom consumer sentiment", "michigan consumer sentiment prelim"),
+                 ("prelim uom inflation expectations", "michigan inflation expectations prelim"), ("federal funds rate", "fed interest rate decision"), ("jolts job openings", "jolts job openings"),
+                 ("ism manufacturing pmi", "ism manufacturing pmi"), ("ism services pmi", "ism non-manufacturing pmi"), ("flash manufacturing pmi", "manufacturing pmi"),
+                 ("adp non-farm employment change", "adp nonfarm employment change"), ("advance gdp q/q", "gdp qoq")]
+
+          def norm(s):
+              s = s.lower()
+              for a, b in SYN:
+                  s = s.replace(a, b)
+              s = re.sub(r"\((jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\w*\)", "", s)
+              s = s.replace("m/m", " mom ").replace("y/y", " yoy ").replace("q/q", " qoq ")
+              s = re.sub(r"[^a-z0-9 ]", " ", s)
+              return " ".join(s.split())
+
+          def sim(a, b):
+              a, b = norm(a), norm(b)
+              ta, tb = set(a.split()), set(b.split())
+              pen = 0.35 if ({"mom", "yoy", "qoq"} & ta) and ({"mom", "yoy", "qoq"} & tb) and not ({"mom", "yoy", "qoq"} & ta & tb) else 0
+              jac = len(ta & tb) / max(1, len(ta | tb))
+              return max(difflib.SequenceMatcher(None, a, b).ratio(), jac) - pen
+
+          now = dt.datetime.now(dt.timezone.utc)
+          past = [e for e in cal if utc(e) <= now]
+          src_cc = from_cc_html() if past else []
+          days = sorted({utc(e).strftime("%Y-%m-%d") for e in past if e.get("impact") in ("High", "Medium")})
+          _nq = []
+          def src_nq_get():
+              if not _nq and days and not getattr(src_nq_get, "done", False):
+                  src_nq_get.done = True
+                  _nq.extend(from_nasdaq(days))
+              return _nq
+
+          found = 0
+          for e in cal:
+              k = key(e)
+              if e.get("actual"):
+                  continue
+              if k in prev:
+                  e["actual"], e["actual_src"] = prev[k]["actual"], prev[k].get("actual_src", "")
+                  found += 1
+                  continue
+              if utc(e) > now:
+                  continue
+              ts = int(utc(e).timestamp())
+              best, bs = None, 0.0
+              for x in src_cc:
+                  if not x["actual"] or x["cur"] != e.get("country"):
+                      continue
+                  if x["ts"] and abs(x["ts"] - ts) > 600:
+                      continue
+                  s = sim(e["title"], x["name"])
+                  if s > bs:
+                      best, bs = x, s
+              src = "Crypto Craft"
+              if not best or bs < 0.6:
+                  best, bs, src = None, 0.0, "Nasdaq"
+                  hm = utc(e).strftime("%H:%M")
+                  for x in src_nq_get():
+                      if not x["actual"] or x["day"] != utc(e).strftime("%Y-%m-%d"):
+                          continue
+                      if x["country"].lower() not in CUR.get(e.get("country"), []):
+                          continue
+                      if x["gmt"] and re.match(r"\d\d:\d\d", x["gmt"]):
+                          h1, m1 = map(int, x["gmt"][:5].split(":"))
+                          if abs((h1 * 60 + m1) - (utc(e).hour * 60 + utc(e).minute)) > 10:
+                              continue
+                      s = sim(e["title"], x["name"])
+                      if s > bs:
+                          best, bs = x, s
+              if best and bs >= 0.6:
+                  e["actual"], e["actual_src"] = best["actual"], src
+                  found += 1
+                  print(f"  {e['title']} ({e['country']}) = {best['actual']}  [{src}: {best['name']} | skor {bs:.2f}]")
+
+          print("aktual ditemukan:", found, "dari", len(past), "event yang sudah rilis")
+          if cal:
+              json.dump(cal, open("data/cc.json", "w"), ensure_ascii=False)
+
+          # ---------- 4) headline ----------
+          for n, u in [("cointelegraph", "https://cointelegraph.com/rss"), ("coindesk", "https://www.coindesk.com/arc/outboundfeeds/rss/"), ("decrypt", "https://decrypt.co/feed")]:
+              try:
+                  t = get(u)
+                  if "<item" in t:
+                      open(f"data/{n}.xml", "w").write(t)
+                  else:
+                      print(n, "format aneh")
+              except Exception as e:
+                  print(n, "gagal:", e)
+          PY
 
       - name: Simpan ke repo
         run: |
