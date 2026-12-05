@@ -44,6 +44,8 @@ Browser tidak boleh mengambil feed Crypto Craft langsung dari situs lain (CORS),
 2. Buka tab **Actions** → pilih **Update berita** → **Run workflow** (sekali saja untuk mengisi data pertama).
 3. Setelah selesai (±30 detik), muncul folder `data/` di repo. Tab Berita membaca dari sana (tertulis "via GitHub Action"); selanjutnya diperbarui otomatis tiap jam.
 
+Action juga mengisi **angka aktual** setiap event yang sudah rilis: pertama dari halaman kalender Crypto Craft, lalu dari kalender ekonomi Nasdaq sebagai cadangan (dicocokkan lewat mata uang, jam rilis, dan nama event). Angka muncul di kolom **Aktual** ≤30 menit setelah rilis (▲ di atas / ▼ di bawah perkiraan, warna = arah crypto menurut teori). Jika kedua sumber gagal, isi manual di panel **Analisa** event. Log Action (tab Actions → run terakhir) menampilkan berapa angka aktual yang ditemukan.
+
 Tanpa Action, web tetap mencoba rss2json dan beberapa proxy publik secara bersamaan.
 
 ## Kalau data live tidak muncul
