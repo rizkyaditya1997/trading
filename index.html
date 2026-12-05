@@ -1038,7 +1038,7 @@ const cd=ms=>{if(!isN(ms)||ms<0)return '—';const s=Math.floor(ms/1000);return 
 function mkUpsert(s,o){const r=MK.rows.get(s)||{s};Object.assign(r,o);MK.rows.set(s,r);return r}
 function mkPrice(s,c,t){const r=MK.rows.get(s);if(!r||!isN(c))return;if(r.lt&&t&&t<r.lt)return;r.c=c;if(t)r.lt=t;if(r.o>0)r.P=(c-r.o)/r.o*100;if(isN(r.h)&&c>r.h)r.h=c;if(isN(r.l)&&c<r.l)r.l=c;MK.live.add(s);MK.last=Date.now();mkKick()}
 async function mkLoad(){
- const [t,p]=await Promise.all([fetch(FAPI+'ticker/24hr').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch(FAPI+'premiumIndex').then(r=>r.ok?r.json():[]).catch(()=>[])]);
+ const [t,p]=await Promise.all([fetch(FAPI+'ticker/24hr').then(r=>{if(r.status===418||r.status===429){NET.ban=Date.now()+((+r.headers.get('Retry-After'))||120)*1000;throw new Error('Dibatasi Binance (HTTP '+r.status+')')}if(!r.ok)throw 0;return r.json()}),fetch(FAPI+'premiumIndex').then(r=>r.ok?r.json():[]).catch(()=>[])]);
  const fresh=Date.now()-36e5*2;
  for(const x of t){if(+x.closeTime<fresh||!+x.count)continue;const r=MK.rows.get(x.symbol);const o={P:+x.priceChangePercent,...(+x.openPrice>0?{o:+x.openPrice}:{}),h:+x.highPrice,l:+x.lowPrice,q:+x.quoteVolume};if(!r||!r.lt||+x.closeTime>=r.lt){o.c=+x.lastPrice;o.lt=+x.closeTime}mkUpsert(x.symbol,o)}
  for(const x of p)if(MK.rows.has(x.symbol))mkUpsert(x.symbol,{m:+x.markPrice,r:+x.lastFundingRate,T:+x.nextFundingTime});
@@ -1071,14 +1071,14 @@ function mkFlush(){MK.raf=0;if(!$('#mkTable'))return;
   const p=tr.querySelector('[data-k=P]');p.textContent=isN(r.P)?(r.P>0?'+':'')+r.P.toFixed(2)+'%':'—';p.className='r '+cls(r.P);
   tr.querySelector('[data-k=h]').textContent=price(r.h);tr.querySelector('[data-k=l]').textContent=price(r.l)}
  MK.live.clear();const now=performance.now();if(now-MK.sumAt>250){MK.sumAt=now;mkSummary();mkPositions();const hv=location.hash.slice(1)||'dashboard';if(hv==='dashboard')renderBal();else if(hv==='jurnal')updUpnl()}}
-function mkPoll(){if(MK.poll)return;MK.state='poll';mkStatus();MK.poll=setInterval(async()=>{try{await mkLoad();for(const k of MK.rows.keys())MK.live.add(k);MK.dirty=true;mkKick()}catch(e){}},3000)}
+function mkPoll(){if(MK.poll)return;MK.state='poll';mkStatus();let fails=0;const step=async()=>{if(MK.state!=='poll'){MK.poll=null;return}try{if(!(NET.ban>Date.now())){await mkLoad();fails=0;for(const k of MK.rows.keys())MK.live.add(k);MK.dirty=true;mkKick()}}catch(e){fails++}MK.poll=setTimeout(step,Math.max(NET.ban>Date.now()?NET.ban-Date.now():0,fails?Math.min(60000,5000*2**fails):5000))};MK.poll=setTimeout(step,5000)}
 async function mkStart(){
  if(MK.state==='live'||MK.state==='poll'||MK.state==='loading'){mkRender();return}
  MK.state='loading';mkStatus();mkRender();
  try{await mkLoad();if(MK.state!=='loading')return;netOk();MK.state='rest';mkSortRows();mkRender();mkWS()}catch(e){if(MK.state!=='loading')return;MK.state='off';netSchedule();mkStatus();mkRender();return}
  clearInterval(MK.tick);MK.tick=setInterval(()=>{if(MK.dirty){MK.dirty=false;mkTick()}mkCountdown();MK.tps=MK.ticks;MK.ticks=0;mkStatus()},1000)}
 function mkStop(){if(MK.state==='idle'||MK.state==='off'){MK.state='idle';return}MK.state='stopped';const w=MK.ws,w2=MK.ws2;MK.ws=null;MK.ws2=null;MK.rt=false;MK.subs.clear();try{w?.close()}catch(_){}try{w2?.close()}catch(_){}clearInterval(MK.poll);MK.poll=null;clearInterval(MK.tick);cancelAnimationFrame(MK.raf);MK.raf=0;MK.state='idle'}
-function mkStatus(){const e=$('#mkStatus');if(!e)return;const m={loading:['open','Memuat…'],rest:['open','Menyambung live…'],live:MK.rt?['win',`● Real-time · ${MK.tps} tick/dtk`]:['win','● Live · tiap 1 detik'],poll:['open','Cadangan · update tiap 3 detik'],off:['loss','Offline'],idle:['','—'],stopped:['','—']}[MK.state]||['',''];e.className='pill '+m[0];e.textContent=m[1]}
+function mkStatus(){const e=$('#mkStatus');if(!e)return;const m={loading:['open','Memuat…'],rest:['open','Menyambung live…'],live:MK.rt?['win',`● Real-time · ${MK.tps} tick/dtk`]:['win','● Live · tiap 1 detik'],poll:['open','Cadangan · update tiap 5 detik'],off:['loss','Offline'],idle:['','—'],stopped:['','—']}[MK.state]||['',''];e.className='pill '+m[0];e.textContent=m[1]}
 function mkFiltered(){
  const q=$('#mkQ').value.trim().toUpperCase(),quote=$('#mkQuote').value,view=$('#mkView').value;
  return MK.order.filter(s=>{if(q&&!s.includes(q))return false;if(quote&&!s.endsWith(quote))return false;if(view==='fav'&&!isFav(s))return false;if(view==='pos'&&!DB.trades.some(t=>C(t).open&&t.pair===s))return false;return true})}
@@ -1842,10 +1842,10 @@ $('#chTV').onclick=()=>{const box=$('#tvBox'),on=box.hidden;box.hidden=!on;$('#c
 document.addEventListener('click',e=>{const xf=e.target.closest('[data-xf]');if(xf){const it=CH.xitems[+xf.dataset.xf];if(it){const f=explain(it).focus;if(f)chFocus(f)}return}const c=e.target.closest('[data-chart]');if(c){e.preventDefault();openChart(c.dataset.chart)}});
 
 /* ========== NET: auto-reconnect & diagnosis ========== */
-const NET={fails:0,timer:null,next:0,beat:Date.now()};
+const NET={fails:0,timer:null,next:0,beat:Date.now(),ban:0};
 const netView=()=>location.hash.slice(1)||'dashboard';
 function netOk(){NET.fails=0;NET.next=0;clearTimeout(NET.timer)}
-function netSchedule(){NET.fails++;const d=Math.min(30,5*2**(NET.fails-1));NET.next=Date.now()+d*1000;clearTimeout(NET.timer);NET.timer=setTimeout(()=>netRecover('retry'),d*1000)}
+function netSchedule(){NET.fails++;const d=Math.max(Math.min(60,5*2**(NET.fails-1)),NET.ban>Date.now()?Math.ceil((NET.ban-Date.now())/1000):0);NET.next=Date.now()+d*1000;clearTimeout(NET.timer);NET.timer=setTimeout(()=>netRecover('retry'),d*1000)}
 function mkRestart(){mkStop();MK.state='idle';mkStart()}
 function netRecover(why){const v=netView();
  if(v==='pasar'||v==='advisor'){if(MK.state==='off'||MK.state==='idle'){MK.state='idle';mkStart()}else if((MK.state==='live'||MK.state==='poll')&&Date.now()-MK.last>20000)mkRestart()}
@@ -1875,12 +1875,12 @@ async function netDiag(){const d=$('#dlgMsg');$('#mTitle').textContent='Cek kone
  res[3]=await new Promise(ok=>{let done=false;const fin=(v,txt)=>{if(done)return;done=true;rows[3][1]=txt;try{ws.close()}catch(_){}ok(v)};let ws;try{ws=new WebSocket(FWS+'?streams=btcusdt@markPrice@1s')}catch(e){return fin(false,'Gagal membuka WebSocket')}
   const to=setTimeout(()=>fin(false,'Tidak ada data dalam 8 detik (diblokir / timeout)'),8000);ws.onmessage=()=>{clearTimeout(to);fin(true,'Data live masuk')};ws.onerror=()=>{clearTimeout(to);fin(false,'Koneksi ditolak / diblokir')}});
  if(!res[2]){try{const ac=new AbortController(),to=setTimeout(()=>ac.abort(),8000);await fetch(FAPI.replace('/fapi/v1/','/fapi/v1/ping')+'?nc='+Date.now(),{mode:'no-cors',signal:ac.signal,cache:'no-store'});clearTimeout(to);rows[4][1]='Ya — server menjawab, tapi browser menolak memberikan datanya ke halaman ini';res[4]='w'}catch(e){rows[4][1]='Tidak — koneksi ke server Binance putus di jaringan';res[4]=false}}else{rows[4][1]='Tidak perlu dites';res[4]=true}paint();
- let c;if(!res[2]&&res[4]==='w')c='<b class="warn">Server Binance terjangkau, tapi diblokir di dalam browser.</b> Penyebab paling umum: ekstensi pemblokir (uBlock Origin, AdGuard, Privacy Badger, Ghostery, NoScript) atau Firefox <i>Enhanced Tracking Protection</i> mode <b>Strict</b>. Coba: klik ikon perisai di address bar → matikan perlindungan untuk situs ini, atau nonaktifkan ekstensi pemblokir untuk <b>'+esc(location.hostname)+'</b>, lalu klik Sambung ulang. Bisa juga coba buka di Chrome/Edge untuk memastikan.';
+ let c;if(!res[2]&&res[4]==='w')c='<b class="warn">Server Binance terjangkau, tapi datanya tidak sampai ke halaman ini.</b> Dua kemungkinan: <b>(1) IP Anda sedang dibatasi sementara oleh Binance</b> karena terlalu banyak request (mis. beberapa tab web ini terbuka bersamaan) — buka <a href="https://fapi.binance.com/fapi/v1/ping" target="_blank" rel="noopener">link ping</a>: bila muncul <code>-1003</code> / <i>banned until</i>, tunggu sampai jam itu (2 menit s/d 3 hari) dan tutup tab lain; <b>(2) diblokir di dalam browser</b>. Penyebab paling umum untuk (2): ekstensi pemblokir (uBlock Origin, AdGuard, Privacy Badger, Ghostery, NoScript) atau Firefox <i>Enhanced Tracking Protection</i> mode <b>Strict</b>. Coba: klik ikon perisai di address bar → matikan perlindungan untuk situs ini, atau nonaktifkan ekstensi pemblokir untuk <b>'+esc(location.hostname)+'</b>, lalu klik Sambung ulang. Bisa juga coba buka di Chrome/Edge untuk memastikan.';
  else if(res[2]&&res[3])c='<b class="up">Semua aman.</b> Klik <b>Sambung ulang sekarang</b> — data akan langsung jalan.';
  else if(res[0]==='w')c='<b>Halaman ini adalah preview.</b> Buka versi GitHub Pages Anda (https://username.github.io/nama-repo/) untuk data live.';
  else if(!res[1])c='<b class="dn">Perangkat sedang offline.</b> Web akan menyambung sendiri begitu internet kembali.';
  else if(!res[2]&&!res[3])c='<b class="dn">Jaringan ini memblokir Binance.</b> Biasanya karena DNS/ISP atau VPN yang mati setelah restart. Coba: nyalakan lagi VPN / Cloudflare WARP, ganti DNS ke 1.1.1.1 atau 8.8.8.8, atau pakai jaringan lain. Cek manual: buka <a href="https://fapi.binance.com/fapi/v1/ping" target="_blank" rel="noopener">fapi.binance.com/fapi/v1/ping</a> — harus tampil <code>{}</code>.';
- else if(res[2]&&!res[3])c='<b class="warn">API bisa, WebSocket diblokir.</b> Harga tetap jalan lewat mode cadangan (update tiap 3 detik). Untuk real-time, coba VPN / jaringan lain.';
+ else if(res[2]&&!res[3])c='<b class="warn">API bisa, WebSocket diblokir.</b> Harga tetap jalan lewat mode cadangan (update tiap 5 detik). Untuk real-time, coba VPN / jaringan lain.';
  else c='<b class="warn">WebSocket bisa, tapi API diblokir.</b> Coba ganti DNS atau VPN.';
  paint(c)}
 document.addEventListener('click',e=>{if(e.target.closest('[data-netdiag]')){e.preventDefault();netDiag()}});
