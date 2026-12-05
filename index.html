@@ -1169,20 +1169,27 @@ const SCAN=(()=>{
    // values inside chunk (numbers/dates not part of label words)
    const ws=c.t;for(let i=0;i<ws.length;i++){const w=ws[i].t;
     if(DATE.test(w)){const tm=ws[i+1]&&TIME.test(ws[i+1].t)?ws[i+1].t:'';const d=date(w+(tm?' '+tm:''));if(d)vals.push({type:'date',v:d,x0:ws[i].x0,x1:(tm?ws[i+1]:ws[i]).x1,y0:ws[i].y0,y1:ws[i].y1,yc:(ws[i].y0+ws[i].y1)/2,c});if(tm)i++;continue}
-    const n=num(w);if(n!=null&&!/^\d{1,3}[xX×]$/.test(w)&&!(PAIR.test(w))){const nxt=(ws[i+1]?.t||'').toUpperCase();
+    const sl=w.match(/^([+\-−]?[\d.,]+)\/[+\-−]?[\d.,]+$/);const n=num(sl?sl[1]:w);if(n!=null&&!/^\d{1,3}[xX×]$/.test(w)&&!(PAIR.test(w))){const nxt=(ws[i+1]?.t||'').toUpperCase();
      vals.push({type:'num',v:n,pct:/%/.test(w)||nxt==='%',unit:/^[A-Z]{2,6}$/.test(nxt)?nxt:(w.match(/[A-Z]{2,6}$/)||[''])[0],raw:w,x0:ws[i].x0,x1:ws[i].x1,y0:ws[i].y0,y1:ws[i].y1,yc:(ws[i].y0+ws[i].y1)/2,c})}}}
   // labels inside same chunk with a value right after: prefer it
   const pairs=[];
   for(const l of labels){const want=l.k==='opened'||l.k==='closed'||l.k==='filledAt'?'date':'num';
    for(const v of vals){if(v.type!==want)continue;let d=null;
     if(Math.abs(v.yc-l.yc)<H*.6&&v.x0>=l.x0-2)d=(v.c===l.c?0:Math.max(0,v.x0-l.x1))+1;
-    else if(v.yc>l.yc&&v.y0-l.y1<H*3.2){const gap=Math.max(0,Math.max(l.x0,v.x0)-Math.min(l.x1,v.x1));d=(v.y0-l.y1)+gap*3+H*.5}
+    else if(v.yc>l.yc&&v.y0-l.y1<H*3.2){const gap=Math.max(0,Math.max(l.x0,v.x0)-Math.min(l.x1,v.x1));if(gap<H*4)d=(v.y0-l.y1)+gap*3+H*.5}
     if(d!=null)pairs.push({l,v,d})}}
-  pairs.sort((a,b)=>a.d-b.d);const f={},usedV=new Set(),usedL=new Set();
-  for(const p of pairs){if(usedV.has(p.v)||usedL.has(p.l)||f[p.l.k]!=null)continue;
+  pairs.sort((a,b)=>a.d-b.d);const f={},usedV=new Set(),usedL=new Set(),asg=[];
+  for(const p of pairs){if(usedV.has(p.v)||usedL.has(p.l))continue;
    if(p.l.k==='roi'&&!p.v.pct&&Math.abs(p.v.v)>1000)continue;
-   if(p.l.k!=='roi'&&p.v.pct)continue;
-   f[p.l.k]=p.v.v;if(p.l.k==='size')f.sizeUnit=p.v.unit||p.l.unit;if(p.l.k==='margin'||p.l.k==='pnl')f[p.l.k+'Unit']=p.v.unit;usedV.add(p.v);usedL.add(p.l)}
+   if(p.l.k!=='roi'&&p.v.pct)continue;asg.push(p);usedV.add(p.v);usedL.add(p.l)}
+  const tdC=C.find(c=>/trade\s*details|detail\s*(perdagangan|transaksi)|rincian\s*(perdagangan|transaksi)/i.test(c.s)),tdY=tdC?tdC.yc:Infinity,byK={};
+  for(const p of asg)(byK[p.l.k]=byK[p.l.k]||[]).push(p);
+  for(const k in byK){const arr=byK[k].sort((a,b)=>a.l.yc-b.l.yc),top=arr.filter(p=>p.l.yc<tdY),pick=(top.length?top:arr)[0];
+   if(!top.length&&tdY<Infinity&&(k==='size'||k==='pnl'||k==='fee')){f[k]=arr.reduce((s,p)=>s+p.v.v,0);f.fills=arr.length}else f[k]=pick.v.v;
+   if(k==='size')f.sizeUnit=pick.v.unit||pick.l.unit;if(k==='margin'||k==='pnl')f[k+'Unit']=pick.v.unit}
+  if(tdY<Infinity){const below=k=>(byK[k]||[]).filter(p=>p.l.yc>tdY),topHas=k=>(byK[k]||[]).some(p=>p.l.yc<tdY),sm=a=>a.reduce((s,p)=>s+p.v.v,0);
+   if(!topHas('size')&&below('size').length){const sF=sm(below('size')),pF=sm(below('pnl'));if(topHas('pnl')&&pF&&f.pnl/pF>=1){f.size=sF*(f.pnl/pF);f.warn='Amount tidak terbaca — ukuran posisi diperkirakan dari perbandingan Realized PNL total vs rincian'}else f.warn='Amount tidak terbaca — ukuran posisi hanya dari rincian yang terlihat'}
+   if(!topHas('pnl')&&below('pnl').length)f.warn=(f.warn?f.warn+'; ':'')+'Realized PNL total tidak terbaca — dipakai jumlah rincian yang terlihat (bisa kurang)'}
   const text=C.map(c=>c.s).join('\n');
   if(f.roi==null){const r=vals.find(v=>v.pct&&!usedV.has(v));if(r&&/roi|roe/i.test(text)){f.roi=r.v;usedV.add(r)}}
   const ds=vals.filter(v=>v.type==='date'&&!usedV.has(v)).map(v=>v.v).sort();
@@ -1210,7 +1217,7 @@ const SCAN=(()=>{
   const pnl=f.pnl??null,closing=(pnl!=null&&Math.abs(pnl)>1e-9)||!!f.closing||!!f.liqd,buy=f.orderSide!=='SELL';
   const side=closing?(buy?'SHORT':'LONG'):(buy?'LONG':'SHORT'),dir=side==='SHORT'?-1:1,time=f.filledAt||f.closed||f.opened||'';
   const mk=/market/i.test(f.orderKind||'')||f.role==='taker',kindIn=mk?'Market (Taker)':/post/i.test(f.orderKind||'')?'Post Only (Maker)':'Limit (Maker)';
-  const t={pair:f.pair||'',side,lev:f.lev||'',marginMode:f.marginMode||'',fee:f.fee!=null||f.liqfee!=null?r(Math.abs(f.fee||0)+Math.abs(f.liqfee||0)):'',funding:'',_order:closing?'close':'open',_notional:notional,_mark:null,_liq:null,_liqd:!!f.liqd};
+  const t={_warn:f.warn||'',pair:f.pair||'',side,lev:f.lev||'',marginMode:f.marginMode||'',fee:f.fee!=null||f.liqfee!=null?r(Math.abs(f.fee||0)+Math.abs(f.liqfee||0)):'',funding:'',_order:closing?'close':'open',_notional:notional,_mark:null,_liq:null,_liqd:!!f.liqd};
   if(!closing){Object.assign(t,{entry:r(p),exit:'',gross:'',entryAt:time,exitAt:'',status:'RUNNING / OPEN',orderIn:kindIn,_open:true})}
   else{const en=qty&&p?p-pnl/(qty*dir):null;Object.assign(t,{entry:r(en),exit:r(p),gross:r(pnl),entryAt:'',exitAt:time,status:f.liqd?'LIQUIDATED':pnl>0?'WIN':pnl<0?'LOSS':'BREAKEVEN (BE)',orderOut:mk||f.liqd?'Manual Close (Market)':'Manual Close (Limit)',_open:false})}
   if(f.lev&&notional)t.margin=r(+(notional/f.lev).toFixed(4));else t.margin='';
@@ -1350,7 +1357,7 @@ function renderScan(){
   ${(it.trades||[]).map((t,k)=>t._frag?`<p class="small mute" style="margin:6px 0">Ini lanjutan rincian <b>Trade Details</b> (pecahan pengisian order) — diabaikan. Cukup upload screenshot <b>bagian atas</b> detail order: Realized PNL di sana sudah total.</p>`:`<div class="scrow"><div style="min-width:0"><b>${esc(t.pair||'Pair ?')}</b> <span class="pill ${String(t.side).toLowerCase()}">${esc(t.side||'?')} ${t.lev?esc(t.lev)+'x':''}</span> ${t._open?'<span class="pill open">OPEN</span>':''}
    <div class="small mono">${price(num(t.entry))} → ${t._open?'(terbuka)':price(num(t.exit))} · ${t.gross!==''?`<b class="${cls(num(t.gross))}">${money(num(t.gross))}</b>`:'PnL ?'}</div>
    <div class="small mute">${t._found}/${t._of} kolom terbaca${t._found<t._of?' — lengkapi saat review':''}${t._order?` · order ${t._order==='open'?'pembuka':'penutup'}`:''}${!t.lev&&t._notional?' · leverage tidak tampil, akan diisi dari trade terakhir':''}</div>
-   ${t._liqd?'<span class="pill loss" style="margin-top:6px">TERLIKUIDASI</span> ':''}${!t._open&&!t.saved?(SCM.target?`<button class="sm go" style="margin-top:6px" data-cl="${i}:${k}:${esc(SCM.target)}">Terapkan ke trade ini</button>`:openMatch(t).map(o=>`<button class="sm go" style="margin-top:6px" data-cl="${i}:${k}:${esc(o.id)}">Tutup posisi OPEN ${esc(o.pair)} ${esc(o.side)} · entry ${price(num(o.entry))} · ${fDate(o.entryAt)}</button>`).join(' ')):''}${t._open&&SCM.mode==='close'&&!t.saved?'<p class="warn small" style="margin:6px 0 0">Terbaca sebagai posisi yang masih terbuka. Untuk penutupan, upload Position History / order penutup / riwayat likuidasi.</p>':''}</div>
+   ${t._warn?`<p class="warn small" style="margin:6px 0"><b>Perlu dicek:</b> ${esc(t._warn)}.</p>`:''}${t._order==='close'&&!t._warn?'<p class="small mute" style="margin:4px 0">Entry di atas dihitung balik dari Realized PNL. Untuk posisi yang sudah ada di jurnal, pakai tombol hijau <b>Tutup posisi OPEN</b> — entry & margin Anda tetap.</p>':''}${t._liqd?'<span class="pill loss" style="margin-top:6px">TERLIKUIDASI</span> ':''}${!t._open&&!t.saved?(SCM.target?`<button class="sm go" style="margin-top:6px" data-cl="${i}:${k}:${esc(SCM.target)}">Terapkan ke trade ini</button>`:openMatch(t).map(o=>`<button class="sm go" style="margin-top:6px" data-cl="${i}:${k}:${esc(o.id)}">Tutup posisi OPEN ${esc(o.pair)} ${esc(o.side)} · entry ${price(num(o.entry))} · ${fDate(o.entryAt)}</button>`).join(' ')):''}${t._open&&SCM.mode==='close'&&!t.saved?'<p class="warn small" style="margin:6px 0 0">Terbaca sebagai posisi yang masih terbuka. Untuk penutupan, upload Position History / order penutup / riwayat likuidasi.</p>':''}</div>
    <div style="display:flex;gap:6px;flex-wrap:wrap">${t._dup?'<span class="pill">Sudah ada di jurnal</span>':t.saved?'<span class="pill win">Tersimpan</span>':`<button class="sm" data-rv="${i}:${k}">Review</button><button class="sm ${SCM.target||(!t._open&&openMatch(t).length)?'':'pri'}" data-sv="${i}:${k}">${SCM.target||(!t._open&&openMatch(t).length)?'Simpan sbg trade baru':'Simpan'}</button>`}</div></div>`).join('')}</div></div>`).join(''):'';
  const ready=SQ.flatMap(it=>(it.trades||[]).filter(t=>!t.saved&&t.pair&&num(t.entry)));
  $('#scAll').hidden=ready.length<2;$('#scAll').textContent=`Simpan semua (${ready.length})`}
@@ -1371,7 +1378,7 @@ function closeWith(i,k,id){const it=SQ[i],t=it.trades[k],x=DB.trades.find(y=>y.i
  t.saved=true;CACHE.delete(x.id);commit();renderScan();toast(`${x.pair} ${x.status==='LIQUIDATED'?'tercatat TERLIKUIDASI':'ditutup'} · net ${money(calc(x).net)}`);
  if(SCM.target===id){SCM.target=null;$('#dlgScan').close();openTrade(x,false,{note:`<b>Trade ditutup dari screenshot${t._liqd?' likuidasi':''}.</b> Cek harga exit, PnL, dan fee — ubah bila ada yang berbeda dengan Binance.${note}`})}}
 function saveScanTrade(i,k,review){const it=SQ[i],t=it.trades[k],tr=scanDefaults(t);
- if(review){$('#dlgScan').close();openTrade(tr,false,{shot:it.shot,notional:t._notional,note:`<b>Hasil baca screenshot — cek ulang semua angka.</b> ${t._found}/${t._of} kolom terisi otomatis.${t._levGuess?` Leverage tidak ada di screenshot, diisi <b>${t._levGuess}x</b> dari trade terakhir — ubah jika berbeda, margin ikut menyesuaikan (notional ${money(t._notional,false)}).`:''}${t._order==='close'?' Ini order penutup: harga entry dihitung balik dari Realized PNL.':''}${t._order?'':' Bila PnL di Binance sudah termasuk fee, kosongkan kolom fee.'}`,onSaved:()=>{t.saved=true;openScan()},onCancel:()=>openScan()});return}
+ if(review){$('#dlgScan').close();openTrade(tr,false,{shot:it.shot,notional:t._notional,note:`<b>Hasil baca screenshot — cek ulang semua angka.</b> ${t._found}/${t._of} kolom terisi otomatis.${t._levGuess?` Leverage tidak ada di screenshot, diisi <b>${t._levGuess}x</b> dari trade terakhir — ubah jika berbeda, margin ikut menyesuaikan (notional ${money(t._notional,false)}).`:''}${t._order==='close'?' Ini order penutup: harga entry dihitung balik dari Realized PNL.':''}${t._warn?` <b class="warn">Perlu dicek: ${esc(t._warn)}.</b>`:''}${t._order?'':' Bila PnL di Binance sudah termasuk fee, kosongkan kolom fee.'}`,onSaved:()=>{t.saved=true;openScan()},onCancel:()=>openScan()});return}
  if(!tr.pair||!num(tr.entry)){toast('Pair/entry belum terbaca — pakai Review');return}
  const id=uid();DB.trades.push({...tr,id,shot:!!it.shot});if(it.shot)IDB.put(id,it.shot).catch(()=>{});t.saved=true;commit();renderScan();toast(`${tr.pair} disimpan ke jurnal`)}
 $('#scList').addEventListener('click',e=>{const cl=e.target.closest('[data-cl]');if(cl){const[i,k,id]=cl.dataset.cl.split(':');closeWith(+i,+k,id);return}const r=e.target.closest('[data-rv]'),s=e.target.closest('[data-sv]');if(r){const[i,k]=r.dataset.rv.split(':').map(Number);saveScanTrade(i,k,true)}if(s){const[i,k]=s.dataset.sv.split(':').map(Number);saveScanTrade(i,k,false)}});
