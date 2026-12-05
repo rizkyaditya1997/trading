@@ -171,6 +171,7 @@ button.sm{min-height:32px;padding:0 10px;font-size:13px}
 .nwlist{display:flex;flex-direction:column;max-height:900px;overflow:auto}.nwitem{display:flex;flex-direction:column;gap:3px;padding:10px 4px;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}.nwitem:hover b{text-decoration:underline}.nwday td{background:color-mix(in srgb,var(--ink) 6%,transparent);font-size:13px}
 .whfeed{max-height:460px;overflow:auto;border:1px solid var(--line);border-radius:10px}.whrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:7px 10px;border-bottom:1px solid var(--line)}.whrow a{color:inherit;text-decoration:none}.whrow .pill{font-size:11px}.whnew{animation:whfl 1.6s ease-out}@keyframes whfl{from{background:color-mix(in srgb,var(--ink) 12%,transparent)}to{background:transparent}}
 .nwitem>a{color:inherit;text-decoration:none}.nwitem>div>button{margin-top:4px}.nibox{background:color-mix(in srgb,var(--ink) 5%,transparent);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:6px;white-space:normal}.nilist{margin:8px 0 0;padding-left:18px}.nilist li{margin:4px 0;line-height:1.45}.niact{margin-top:10px;padding:8px 10px;border-left:3px solid var(--ink);background:color-mix(in srgb,var(--ink) 4%,transparent);border-radius:6px;line-height:1.5}.nidet>td{padding:6px 0 12px!important}.aiout p{margin:6px 0}
+.rp{display:block;font-style:normal;font-size:12px;color:var(--mute);line-height:1.3;white-space:nowrap}dd .rp,.kpi .rp{display:block}.rpi{font-size:11.5px;color:var(--mute)}
 .avgrid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
 .pick{display:flex;flex-direction:column;gap:10px}
 .xk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0 6px;padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -211,7 +212,7 @@ body.disg{overflow:hidden}
 .xl-grid{flex:1;overflow:auto;background:#fff}.xl-grid table{border-collapse:collapse;font-variant-numeric:normal;width:auto}.xl-grid th,.xl-grid td{border:1px solid #e1e1e1;padding:2px 8px;height:21px;min-width:96px;font-size:13px;text-align:left;position:static;background:#fff;color:#222;white-space:nowrap}
 .xl-grid th{background:#f3f3f3;color:#555;text-align:center;font-weight:400}.xl-grid td.rn{background:#f3f3f3;color:#555;text-align:center;min-width:36px}.xl-grid td.h{font-weight:700}.xl-grid tr td:nth-child(2){min-width:190px}
 .xl-tabs{display:flex;gap:2px;background:#f3f3f3;border-top:1px solid #d4d4d4;padding:0 10px;color:#444}.xl-tabs span{padding:5px 14px;cursor:default}.xl-tabs span.on{background:#fff;color:#217346;border-bottom:2px solid #217346}
-body.blurnum .num,body.blurnum .mono,body.blurnum .kpi b,body.blurnum td.r,body.blurnum .balbar b,body.blurnum canvas,body.blurnum .calc b,body.blurnum dd,body.blurnum h1{filter:blur(7px);transition:filter .15s}
+body.blurnum .rp,body.blurnum .rpi,body.blurnum .num,body.blurnum .mono,body.blurnum .kpi b,body.blurnum td.r,body.blurnum .balbar b,body.blurnum canvas,body.blurnum .calc b,body.blurnum dd,body.blurnum h1{filter:blur(7px);transition:filter .15s}
 body.blurnum .num:hover,body.blurnum .mono:hover,body.blurnum td.r:hover,body.blurnum dd:hover{filter:none}
 .aik{background:var(--bg2);border-radius:10px;padding:10px 12px;margin-top:8px}
 @media(max-width:1520px) and (min-width:761px){.brand .bt{display:none}}
@@ -452,7 +453,7 @@ details.how summary{cursor:pointer;font-weight:600}
    </div>
    <p class="hint" id="sInfo"></p>
   </div>
-  <div class="stackgap"><div class="card" id="sAI"></div><div class="card stackgap"><h2>Privasi & tampilan</h2><label class="small" style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="sBlur"> Blur semua angka (arahkan kursor untuk melihat)</label><p class="hint" style="margin:0">Layar samaran: tekan tombol <b>`</b> (di bawah Esc) atau ikon mata-coret di kanan atas. Untuk kembali: tekan <b>`</b> lagi, atau klik tab <b>Data</b> di bawah spreadsheet.</p></div>
+  <div class="stackgap"><div class="card" id="sAI"></div><div class="card" id="sIDR"></div><div class="card stackgap"><h2>Privasi & tampilan</h2><label class="small" style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="sBlur"> Blur semua angka (arahkan kursor untuk melihat)</label><p class="hint" style="margin:0">Layar samaran: tekan tombol <b>`</b> (di bawah Esc) atau ikon mata-coret di kanan atas. Untuk kembali: tekan <b>`</b> lagi, atau klik tab <b>Data</b> di bawah spreadsheet.</p></div>
   <div class="card stackgap">
    <h2>Daftar dropdown</h2><p class="hint">Satu pilihan per baris. Sama seperti sheet Referensi_Dropdown — bebas ditambah/diubah.</p>
    <label class="f"><span>Pilih daftar</span><select id="sList"></select></label>
@@ -626,11 +627,11 @@ function renderBal(){const el=$('#dBal');if(!el)return;const a=stats(DB.trades),
  const ups=open.map(uPnl),priced=ups.filter(isN).length,up=sum(ups.filter(isN)),mb=wb+up,free=mb-used;
  const today=dayKey(new Date()),rToday=sum(DB.trades.filter(t=>!C(t).open&&closeDate(t)&&dayKey(closeDate(t))===today).map(t=>C(t).net||0));
  const live=open.length?(priced===open.length?'<span class="pill win" style="font-size:11px">● live</span>':priced?`<span class="pill open" style="font-size:11px">${priced}/${open.length} live</span>`:'<span class="pill open" style="font-size:11px">menunggu harga</span>'):'';
- el.innerHTML=`<div><span>Wallet balance</span><b class="num">${money(wb,false)}</b><small>PnL terealisasi hari ini <b class="${cls(rToday)}">${money(rToday)}</b></small></div>
-  <div><span>Unrealized PnL ${live}</span><b class="num ${cls(up)}">${open.length?money(up):'—'}</b><small>${open.length} posisi OPEN · mark price</small></div>
-  <div><span>Margin balance</span><b class="num">${money(mb,false)}</b><small>wallet + unrealized</small></div>
-  <div><span>Margin terpakai</span><b class="num">${money(used,false)}</b><small>${mb>0?pct(used/mb,1)+' dari margin balance':''}</small></div>
-  <div><span>Saldo tersedia</span><b class="num ${free<0?'dn':''}">${money(free,false)}</b><small>${free<0?'Margin melebihi saldo':'perkiraan untuk posisi baru'}</small></div>
+ el.innerHTML=`<div><span>Wallet balance</span><b class="num">${money(wb,false)}</b>${rp(wb)}<small>PnL terealisasi hari ini <b class="${cls(rToday)}">${money(rToday)}</b>${idrOn()&&rToday?' <span class="rpi">'+rpFmt(rToday)+'</span>':''}</small></div>
+  <div><span>Unrealized PnL ${live}</span><b class="num ${cls(up)}">${open.length?money(up):'—'}</b>${priced?rp(up):''}<small>${open.length} posisi OPEN · mark price</small></div>
+  <div><span>Margin balance</span><b class="num">${money(mb,false)}</b>${rp(mb)}<small>wallet + unrealized</small></div>
+  <div><span>Margin terpakai</span><b class="num">${money(used,false)}</b>${rp(used)}<small>${mb>0?pct(used/mb,1)+' dari margin balance':''}</small></div>
+  <div><span>Saldo tersedia</span><b class="num ${free<0?'dn':''}">${money(free,false)}</b>${rp(free)}<small>${free<0?'Margin melebihi saldo':'perkiraan untuk posisi baru'}</small></div>
   <div class="bb"><button class="pri" id="btnBal">Atur saldo</button></div>`;
  $('#btnBal').onclick=editBal}
 function updUpnl(){for(const e of $$('[data-upnl]')){const t=DB.trades.find(x=>x.id===e.dataset.upnl);if(!t)continue;const u=uPnl(t),m=num(t.margin);e.className='r '+cls(u);e.innerHTML=isN(u)?`<b>${money(u)}</b><br><span class="small mute">live${m>0?' · '+pct(u/m,1,true):''}</span>`:'<span class="small mute">OPEN</span>'}}
@@ -647,13 +648,13 @@ function renderDash(){
  if(needLive())mkStart();renderLiqBanner();renderBal();
  const r=$('#dRange').value, list=DB.trades.filter(t=>inRange(t,r)||C(t).open), s=stats(list);
  const all=stats(DB.trades);
- $('#dTitle').textContent=s.n?`${money(s.net)} bersih dari ${s.n} trade${isN(s.pf)?' · PF '+pfTxt(s.pf):''}`:'Belum ada trade tertutup';
+ $('#dTitle').textContent=s.n?`${money(s.net)}${rpT(s.net)} bersih dari ${s.n} trade${isN(s.pf)?' · PF '+pfTxt(s.pf):''}`:'Belum ada trade tertutup';
  $('#dSub').textContent=s.n?`Win rate ${pct(s.wr)} · ekuitas ${money(all.eq,false)} dari modal ${money(all.init,false)} (${pct(all.init?(all.eq-all.init)/all.init:0,1,true)}) · ${s.open} posisi masih terbuka`:'Tambah trade pertama Anda, import Excel v10, atau muat data demo dari Pengaturan.';
  const k=[
-  ['Net PnL',money(s.net),cls(s.net),`Gross ${money(s.gross)}`],
+  ['Net PnL',money(s.net),cls(s.net),`${idrOn()?'≈ '+rpFmt(s.net)+' · ':''}Gross ${money(s.gross)}`],
   ['Win rate',pct(s.wr),'',`${s.wins}W · ${s.losses}L · ${s.be} BE`],
   ['Profit factor',pfTxt(s.pf),s.pf>=1?'up':s.pf!=null?'dn':'',`Payoff ${isN(s.avgW)&&isN(s.avgL)?nf(s.avgW/Math.abs(s.avgL),2):'—'}`],
-  ['Expectancy / trade',money(s.exp),cls(s.exp),`Rata-rata ${rfmt(s.mR)}`],
+  ['Expectancy / trade',money(s.exp),cls(s.exp),`${idrOn()?'≈ '+rpFmt(s.exp)+' · ':''}Rata-rata ${rfmt(s.mR)}`],
   ['Max drawdown',pct(s.mddPct),s.mdd<0?'dn':'',money(s.mdd)],
   ['Fee + funding',money(-(s.fee+s.fund)),'dn',s.gross>0?pct((s.fee+s.fund)/Math.max(1e-9,sum(s.cl.map(t=>Math.max(0,C(t).gross||0)))))+' dari profit kotor':''],
   ['SQN',isN(s.sqn)?nf(s.sqn,2):'—','',isN(s.sqn)?(s.sqn>=2.5?'Sistem sangat baik':s.sqn>=1.6?'Sistem layak':s.sqn>0?'Lemah — perlu sampel lebih':'Negatif'):'Butuh ≥2 trade']
@@ -891,12 +892,12 @@ function renderPlanner(){
   <ul class="checks" style="margin-top:8px">${r.parts.map(([a,b,c])=>`<li class="${b===c?'':b?'w':'x'}"><span style="display:flex;justify-content:space-between;gap:8px"><span>${esc(a)}</span><b class="num">${b}/${c}</b></span></li>`).join('')}</ul></div>
  <div class="card"><h2>Tangga harga</h2><div class="ladder" id="pLadder"></div></div>
  <div class="card"><h2>Ukuran posisi & PnL</h2><dl class="kv" style="margin-top:10px">
-  <dt>Saldo dipakai</dt><dd>${money(r.bal,false)}</dd><dt>Initial margin</dt><dd><b>${money(r.margin,false)}</b> (${pct(r.margin/r.bal)})</dd><dt>Notional</dt><dd>${money(r.notional,false)}</dd>
+  <dt>Saldo dipakai</dt><dd>${money(r.bal,false)}${rp(r.bal)}</dd><dt>Initial margin</dt><dd><b>${money(r.margin,false)}</b>${rp(r.margin)} (${pct(r.margin/r.bal)})</dd><dt>Notional</dt><dd>${money(r.notional,false)}</dd>
   <dt>Qty total${r.w1<1?' (E1 | E2)':''}</dt><dd class="mono">${nf(q,q<1?5:3)}${r.w1<1?` (${nf(q*r.w1,q<1?5:3)} | ${nf(q*(1-r.w1),q<1?5:3)})`:''}</dd>
   <dt>Avg entry</dt><dd class="mono">${price(r.avg)}</dd><dt>Jarak SL</dt><dd>${pct(r.slDist,2)}</dd><dt>Est. likuidasi${r.crossP?' (cross, wallet '+money(r.bal,false)+')':''}</dt><dd class="mono">${isN(r.liq)?price(r.liq)+' ('+pct(Math.abs(r.avg-r.liq)/r.avg)+')':'Aman — saldo cukup'}</dd>
-  <dt>Rugi SL murni</dt><dd class="dn">${money(-r.slLoss)} · ${pct(r.slLoss/r.bal,2)} saldo</dd><dt>Plafon risiko mode</dt><dd>${money(r.maxRisk,false)}</dd>
+  <dt>Rugi SL murni</dt><dd class="dn">${money(-r.slLoss)}${rp(-r.slLoss)} · ${pct(r.slLoss/r.bal,2)} saldo</dd><dt>Plafon risiko mode</dt><dd>${money(r.maxRisk,false)}</dd>
   <dt>Fee entry+exit / funding</dt><dd>${money(-r.fees)} / ${money(-r.fund)}</dd>
-  <dt>Net profit (semua TP)</dt><dd class="up"><b>${money(r.net)}</b></dd><dt>Net loss jika SL</dt><dd class="dn"><b>${money(r.netLoss)}</b></dd>
+  <dt>Net profit (semua TP)</dt><dd class="up"><b>${money(r.net)}</b>${rp(r.net)}</dd><dt>Net loss jika SL</dt><dd class="dn"><b>${money(r.netLoss)}</b>${rp(r.netLoss)}</dd>
   <dt>R:R gross → net</dt><dd>${nf(r.grossRR,2)}R → <b>${nf(r.netRR,2)}R</b></dd><dt>Net ROE</dt><dd class="up">${pct(r.roe,1,true)}</dd>
   <dt>Sisa kuota daily loss</dt><dd class="${r.dailyLeft<r.slLoss?'dn':''}">${money(r.dailyLeft,false)} (rugi hari ini ${money(r.lossToday,false)})</dd></dl>
   <div class="scroll" style="margin-top:12px"><table><thead><tr><th>Target</th><th class="r">Harga</th><th class="r">Porsi</th><th class="r">Qty</th><th class="r">Gross</th></tr></thead><tbody>${tpRows}</tbody></table></div>
@@ -1018,7 +1019,7 @@ $('#mcRun').onclick=runMC;$('#mcSynth').onchange=()=>{$('#mcSynthBox').style.dis
 /* ========== SETTINGS ========== */
 const SF=[['initial','Modal awal (USDT)','n'],['style','Mode gaya trading default','sel'],['maxTrades','Maks. trade per hari','n'],['dailyCustom','Daily loss custom (%) — kosong = ikut mode','n'],['maker','Maker fee (%)','n'],['taker','Taker fee (%)','n'],['mmr','Maintenance margin rate (%)','n'],['bnb','Diskon fee BNB 10%','chk']];
 function renderSettings(){
- const s=DB.settings;renderAISet();$('#sBlur').checked=!!s.blurNum;$('#sBlur').onchange=e=>{s.blurNum=e.target.checked;save();applyPrivacy()};
+ const s=DB.settings;renderAISet();renderIDRSet();$('#sBlur').checked=!!s.blurNum;$('#sBlur').onchange=e=>{s.blurNum=e.target.checked;save();applyPrivacy()};
  $('#sAcc').innerHTML=SF.map(([k,l,t])=>t==='sel'?`<label class="f" style="grid-column:1/-1"><span>${l}</span><select data-s="${k}">${L('style').map(o=>`<option ${o===s[k]?'selected':''}>${esc(o)}</option>`).join('')}</select></label>`:t==='chk'?`<label class="small" style="display:flex;gap:8px;align-items:center"><input type="checkbox" data-s="${k}" ${s[k]?'checked':''}> ${l}</label>`:`<label class="f"><span>${l}</span><input type="number" step="any" data-s="${k}" value="${s[k]??''}"></label>`).join('');
  $('#sAcc').onchange=e=>{const k=e.target.dataset.s;if(!k)return;s[k]=e.target.type==='checkbox'?e.target.checked:e.target.type==='number'?(e.target.value===''?'':+e.target.value):e.target.value;commit();toast('Pengaturan disimpan')};
  const sl=$('#sList');if(!sl.options.length)sl.innerHTML=Object.entries(LIST_MAP).map(([k,l])=>`<option value="${k}">${esc(l)}</option>`).join('');
@@ -1566,7 +1567,7 @@ function renderAdvisor(){
  $('#avRegime').innerHTML=S?`<h2>Kondisi pasar</h2><div class="verdict ${S.regime[2]==='b'?'no':S.regime[2]==='w'?'mid':''}" style="margin-top:10px"><b>${S.regime[0]}</b><p>${esc(S.regime[1])}</p></div>
   <dl class="kv" style="margin-top:12px"><dt>BTC tren 4 jam / 1 jam</dt><dd>${['Turun','Netral','Naik'][S.bt+1]} / ${['Turun','Netral','Naik'][S.b1+1]}</dd><dt>BTC RSI 1 jam</dt><dd>${S.btc?S.btc.i1.rsi.toFixed(0):'—'}</dd><dt>Breadth 24 jam</dt><dd>${S.up} naik · ${S.dn} turun</dd><dt>Rata-rata funding</dt><dd>${(S.avgF*100).toFixed(4)}%</dd></dl>`:`<h2>Kondisi pasar</h2><p class="hint">Klik <b>Pindai sekarang</b> untuk membaca pasar.</p>`;
  const cfg=modeCfg(st),bal=stats(DB.trades).eq||DB.settings.initial;
- $('#avBudget').innerHTML=`<h2>Anggaran risiko Anda</h2><dl class="kv" style="margin-top:10px"><dt>Ekuitas jurnal</dt><dd>${money(bal,false)}</dd><dt>Risiko per trade (${cfg.k})</dt><dd>${pct(cfg.risk,1)} · ${money(bal*cfg.risk,false)}</dd><dt>Sisa kuota rugi hari ini</dt><dd class="${g.left<=0?'dn':''}">${money(g.left,false)}</dd><dt>Trade hari ini</dt><dd>${g.cnt} / ${g.max}</dd><dt>Posisi terbuka</dt><dd>${g.open}</dd><dt>Leverage maks. mode</dt><dd>${levCap(st)}x</dd></dl><p class="hint">Grade A/A+ = risiko penuh, B = setengah, C = tidak disarankan.</p>`;
+ $('#avBudget').innerHTML=`<h2>Anggaran risiko Anda</h2><dl class="kv" style="margin-top:10px"><dt>Ekuitas jurnal</dt><dd>${money(bal,false)}${rp(bal)}</dd><dt>Risiko per trade (${cfg.k})</dt><dd>${pct(cfg.risk,1)} · ${money(bal*cfg.risk,false)}${rp(bal*cfg.risk)}</dd><dt>Sisa kuota rugi hari ini</dt><dd class="${g.left<=0?'dn':''}">${money(g.left,false)}</dd><dt>Trade hari ini</dt><dd>${g.cnt} / ${g.max}</dd><dt>Posisi terbuka</dt><dd>${g.open}</dd><dt>Leverage maks. mode</dt><dd>${levCap(st)}x</dd></dl><p class="hint">Grade A/A+ = risiko penuh, B = setengah, C = tidak disarankan.</p>`;
  // planner check
  const pc=planCheck();$('#avPlan').innerHTML=`<h2>Cek rencana di Planner</h2>${pc?`<p class="hint">${esc(P.pair)} ${esc(P.side)} · entry ${price(P.e1)} · skor ${pc.score}/100</p><div class="verdict ${pc.c}" style="margin-top:8px"><b>${esc(pc.v)}</b><p>RSI 1j ${pc.i.rsi.toFixed(0)} · jarak dari EMA20 ${((pc.i.c-pc.i.e20)/pc.i.atr).toFixed(1)} ATR</p></div><ul class="checks" style="margin-top:8px">${pc.why.map(w=>`<li>${esc(w)}</li>`).join('')}${pc.warn.map(w=>`<li class="x">${esc(w)}</li>`).join('')}</ul><button style="margin-top:10px" onclick="location.hash='planner'">Buka Planner</button>`:`<p class="hint">Pair di Planner (${esc(P.pair)}) belum ada di hasil scan. Klik Pindai sekarang, atau pilih pair dengan volume besar.</p>`}`;
  // picks
@@ -1575,7 +1576,7 @@ function renderAdvisor(){
   ${spark(a.i1,p,a.dir)}
   ${derLine(a.der)}
   <dl class="kv small"><dt>${p.lim?'Entry limit':'Entry (market)'}</dt><dd class="mono">${price(p.entry)}</dd><dt>Stop loss</dt><dd class="mono dn">${price(p.sl)} (${pct(p.slPct,2)})</dd><dt>TP1 / TP2 / TP3</dt><dd class="mono up">${p.tps.map(price).join(' / ')}</dd>
-  <dt>Leverage · margin</dt><dd><b>${p.lev}x · ${money(p.margin,false)}</b></dd><dt>Qty · notional</dt><dd>${nf(p.qty,p.qty<1?5:3)} · ${money(p.notional,false)}</dd><dt>Risiko jika SL</dt><dd class="dn">${money(-p.riskUSD)} (${pct(p.riskUSD/p.bal,2)})</dd><dt>Est. likuidasi</dt><dd class="mono">${price(p.liq)}</dd></dl>
+  <dt>Leverage · margin</dt><dd><b>${p.lev}x · ${money(p.margin,false)}</b>${rp(p.margin)}</dd><dt>Qty · notional</dt><dd>${nf(p.qty,p.qty<1?5:3)} · ${money(p.notional,false)}</dd><dt>Risiko jika SL</dt><dd class="dn">${money(-p.riskUSD)}${rp(-p.riskUSD)} (${pct(p.riskUSD/p.bal,2)})</dd><dt>Est. likuidasi</dt><dd class="mono">${price(p.liq)}</dd></dl>
   <ul class="checks">${a.why.slice(0,4).map(w=>`<li>${esc(w)}</li>`).join('')}${a.warn.map(w=>`<li class="w">${esc(w)}</li>`).join('')}${al?'<li class="x">MODE WASPADA: kuota harian terlewati — ukuran sudah dipotong 50%</li>':''}${newsSoon().length?'<li class="x">Ada rilis berita HIGH IMPACT ≤60 menit — tunda entry atau kecilkan ukuran</li>':''}</ul>
   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:auto"><button class="sm ghost" data-chart="${esc(a.sym)}">Chart</button><button class="sm" data-avp="${ix}">Kirim ke Planner</button><button class="sm ${dmHas(a)?'ghost':''}" data-avd="${ix}" title="Paper trade tanpa uang asli untuk menguji saran ini">${dmHas(a)?'Demo berjalan ✓':'Test demo'}</button><button class="sm pri" data-avo="${ix}">Catat OPEN</button></div></article>`}).join(''):'<div class="empty">Tidak ada setup grade B ke atas saat ini — robot menyarankan menunggu.</div>';
  AV.picks=picks;renderDemo();
@@ -1590,7 +1591,7 @@ function renderExits(){const box=$('#avExits');if(!box)return;const open=DB.trad
   const lo=isN(sl)?sl:en-(c.dir)*Math.abs((isN(tp)?tp:en)-en||en*.01),hi=isN(tp)?tp:en+c.dir*Math.abs(en-lo)*2;const pos=isN(px)?Math.max(0,Math.min(1,(px-lo)/(hi-lo))):null,pe=Math.max(0,Math.min(1,(en-lo)/(hi-lo)));
   return `<article class="card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:flex-start"><div><h3 style="font-size:18px">${esc(t.pair)} <span class="pill ${String(t.side).toLowerCase()}">${esc(t.side)} ${esc(t.lev)}x</span></h3><span class="small mute">Entry ${price(en)} · ${fDate(t.entryAt)}</span></div>
    <span class="pill ${a.lv>=4?'loss':a.lv>=2?'open':'win'}" style="font-size:13px;padding:5px 12px">${a.label}</span></div>
-   <div class="xk"><div class="kpi"><span>Harga live</span><b class="mono">${price(px)}</b></div><div class="kpi"><span>Unrealized</span><b class="${cls(a.up)}">${money(a.up)}</b></div><div class="kpi"><span>R</span><b class="${cls(a.R)}">${rfmt(a.R)}</b></div><div class="kpi"><span>Ke likuidasi</span><b>${pct(a.liqD,1)}</b></div></div>
+   <div class="xk"><div class="kpi"><span>Harga live</span><b class="mono">${price(px)}</b></div><div class="kpi"><span>Unrealized</span><b class="${cls(a.up)}">${money(a.up)}</b>${rp(a.up)}</div><div class="kpi"><span>R</span><b class="${cls(a.R)}">${rfmt(a.R)}</b></div><div class="kpi"><span>Ke likuidasi</span><b>${pct(a.liqD,1)}</b></div></div>
    ${pos!=null?`<div class="slbar"><i style="left:${pe*100}%" class="en"></i><i style="left:${pos*100}%" class="px ${cls(a.R)}"></i></div><div class="small mute" style="display:flex;justify-content:space-between"><span>${isN(sl)?'SL '+price(sl):'tanpa SL'}</span><span>${isN(tp)?'TP '+price(tp):''}</span></div>`:''}
    <ul class="checks" style="margin-top:8px">${a.out.map(([l,txt])=>`<li class="${l>=3?'x':l>=1?'w':''}">${esc(txt)}</li>`).join('')}</ul>
    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">${isN(px)?`<button class="sm ${a.lv>=3?'bad':''}" data-avx="${esc(t.id)}">Tutup di ${price(px)}</button>`:''}${a.trail?`<button class="sm" data-avt="${esc(t.id)}" data-v="${a.trail}">Pakai trailing SL ${price(a.trail)}</button>`:''}${isN(a.R)&&a.R>=1&&isN(sl)&&(c.dir>0?sl<en:sl>en)?`<button class="sm" data-avt="${esc(t.id)}" data-v="${en}">SL ke BE</button>`:''}<button class="sm ghost" data-ave="${esc(t.id)}">Edit</button></div></article>`}).join('')}
@@ -2136,7 +2137,7 @@ function renderDemo(){const el=$('#dmLab');if(!el)return;const all=DML(),s=dmSta
   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><button class="sm pri" data-dmall>Test demo semua pick</button><button class="sm ghost" data-dmsync>Sinkron</button><button class="sm ghost bad" data-dmreset>Reset</button></div></div>
  <div style="display:flex;gap:16px;flex-wrap:wrap;margin:10px 0"><label class="small" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="dmAuto" ${DB.settings.demoAuto?'checked':''}> Auto-demo: setiap pick hasil scan langsung diuji</label><label class="small" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="dmBE" ${DB.settings.demoBE!==false?'checked':''}> Ikuti manajemen robot (SL ke BE setelah +1R)</label></div>
  <div class="verdict ${v[0]}"><b>${esc(v[1])}</b><p>${esc(v[2])}</p></div>
- <div class="kpis" style="margin-top:12px"><div class="kpi"><span>Demo selesai</span><b>${s.n}</b></div><div class="kpi"><span>Win rate</span><b>${pct(s.wr,0)}</b></div><div class="kpi"><span>Rata-rata R</span><b class="${cls(s.exp)}">${rfmt(s.exp)}</b></div><div class="kpi"><span>Total R</span><b class="${cls(s.totR)}">${rfmt(s.totR)}</b></div><div class="kpi"><span>PnL demo</span><b class="${cls(s.pnl)}">${money(s.n?s.pnl:null)}</b></div><div class="kpi"><span>Profit factor</span><b>${s.pf===Infinity?'∞':isN(s.pf)?s.pf.toFixed(2):'—'}</b></div><div class="kpi"><span>Sentuh TP1</span><b>${pct(s.tp1,0)}</b></div><div class="kpi"><span>Limit terisi</span><b>${pct(s.fill,0)}</b></div></div>
+ <div class="kpis" style="margin-top:12px"><div class="kpi"><span>Demo selesai</span><b>${s.n}</b></div><div class="kpi"><span>Win rate</span><b>${pct(s.wr,0)}</b></div><div class="kpi"><span>Rata-rata R</span><b class="${cls(s.exp)}">${rfmt(s.exp)}</b></div><div class="kpi"><span>Total R</span><b class="${cls(s.totR)}">${rfmt(s.totR)}</b></div><div class="kpi"><span>PnL demo</span><b class="${cls(s.pnl)}">${money(s.n?s.pnl:null)}</b>${s.n?rp(s.pnl):""}</div><div class="kpi"><span>Profit factor</span><b>${s.pf===Infinity?'∞':isN(s.pf)?s.pf.toFixed(2):'—'}</b></div><div class="kpi"><span>Sentuh TP1</span><b>${pct(s.tp1,0)}</b></div><div class="kpi"><span>Limit terisi</span><b>${pct(s.fill,0)}</b></div></div>
  <h3 style="font-size:15px;margin:16px 0 8px">Demo berjalan</h3><div id="dmAct"></div>
  ${s.n?`<div class="cols even" style="margin-top:16px">${grp('Per grade',d=>d.grade)}${grp('Per arah',d=>d.dir>0?'LONG':'SHORT')}${grp('Per setup',d=>d.setup)}${grp('Per rentang skor',d=>d.score>=80?'80–100':d.score>=70?'70–79':d.score>=55?'55–69':'< 55')}</div>
  <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:600">Riwayat demo (${cl.length})</summary><div class="scroll" style="margin-top:8px"><table class="stack"><thead><tr><th>Tutup</th><th>Pair</th><th class="r">Skor</th><th class="r">Entry → Exit</th><th>Hasil</th><th class="r">R</th><th class="r">PnL</th><th class="r">MFE</th><th class="r">Durasi</th><th></th></tr></thead><tbody>${cl.slice(0,100).map(d=>`<tr><td class="small">${fDate(localStr(new Date(d.exitAt)))}</td><td><b>${esc(d.sym)}</b> <span class="pill ${d.dir>0?'long':'short'}">${d.dir>0?'L':'S'}</span></td><td class="r">${d.score} <span class="small mute">${esc(d.grade)}</span></td><td class="r mono small">${price(d.entry)} → ${price(d.exit)}</td><td><span class="pill ${d.pnl>0?'win':d.res==='BE'?'open':'loss'}">${{TP:'TP2',SL:'SL',BE:'BE',WAKTU:'72 jam',MANUAL:'Manual'}[d.res]||d.res}</span></td><td class="r ${cls(d.R)}"><b>${rfmt(d.R)}</b></td><td class="r ${cls(d.pnl)}">${money(d.pnl)}</td><td class="r small">${rfmt(d.mfe)}</td><td class="r small">${dur((d.exitAt-d.fill)/6e4)}</td><td class="r"><button class="sm ghost" data-dmdel="${d.id}" aria-label="Hapus">×</button></td></tr>`).join('')}</tbody></table></div></details>`:''}
@@ -2363,6 +2364,33 @@ document.addEventListener('click',e=>{
  const sd=e.target.closest('[data-niactdel]');if(sd){delete NACT()[sd.dataset.niactdel];save();renderNews();return}
  const ai=e.target.closest('[data-niai]');if(ai){niAI(ai.dataset.niai);return}
  if(e.target.closest('#nwAI')){niAI('all')}});
+
+/* ========== KURS RUPIAH ========== */
+const KURS={v:null,at:0,src:'',busy:false};
+try{const k=JSON.parse(localStorage.getItem(KEY+'.kurs')||'null');if(k&&k.v>1000)Object.assign(KURS,k)}catch(_){}
+const kursNow=()=>{const m=num(DB.settings.idrManual);return m>1000?m:KURS.v};
+const idrOn=()=>DB.settings.idr!==false&&isN(kursNow());
+function rpFmt(usd){const k=kursNow();if(!isN(usd)||!isN(k))return'';const v=usd*k,a=Math.abs(v),s=v<0?'−':'';
+ return s+'Rp '+(a>=1e9?(a/1e9).toLocaleString('id-ID',{maximumFractionDigits:2})+' M':a>=1e6?(a/1e6).toLocaleString('id-ID',{maximumFractionDigits:2})+' jt':a>=1e3?(a/1e3).toLocaleString('id-ID',{maximumFractionDigits:0})+' rb':a.toLocaleString('id-ID',{maximumFractionDigits:0}))}
+const rp=usd=>idrOn()&&isN(usd)?`<em class="rp">≈ ${rpFmt(usd)}</em>`:'';
+const rpT=usd=>idrOn()&&isN(usd)?' (≈ '+rpFmt(usd)+')':'';
+async function kursLoad(force){if(KURS.busy)return;if(!force&&KURS.v&&Date.now()-KURS.at<6*36e5)return;KURS.busy=true;
+ const tries=[...(LOCALDATA?[['data/kurs.json',j=>j.idr,'GitHub Action']]:[]),
+  ['https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json',j=>j.usd&&j.usd.idr,'currency-api'],
+  ['https://latest.currency-api.pages.dev/v1/currencies/usd.json',j=>j.usd&&j.usd.idr,'currency-api'],
+  ['https://open.er-api.com/v6/latest/USD',j=>j.rates&&j.rates.IDR,'ExchangeRate-API']];
+ try{for(const[u,f,src]of tries){try{const v=+f(JSON.parse(await getText(u,8000)));if(v>1000&&v<1e6){Object.assign(KURS,{v,at:Date.now(),src});try{localStorage.setItem(KEY+'.kurs',JSON.stringify({v,at:KURS.at,src}))}catch(_){}break}}catch(_){}}}
+ finally{KURS.busy=false}
+ const h=location.hash.slice(1)||'dashboard';if(['dashboard','planner','advisor'].includes(h))route();renderIDRSet()}
+function renderIDRSet(){const el=$('#sIDR');if(!el)return;const s=DB.settings;
+ el.innerHTML=`<h2>Rupiah</h2><p class="hint">Tampilkan perkiraan Rupiah di angka penting (saldo, PnL, margin, risiko). USDT dianggap = 1 USD.</p>
+ <label class="small" style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="idrOn" ${s.idr!==false?'checked':''}> Tampilkan Rupiah</label>
+ <dl class="kv" style="margin-top:8px"><dt>Kurs otomatis</dt><dd>${KURS.v?'Rp '+Math.round(KURS.v).toLocaleString('id-ID')+' / USD':'belum didapat'}</dd><dt>Sumber · diperbarui</dt><dd class="small">${KURS.v?esc(KURS.src)+' · '+new Date(KURS.at).toLocaleString('id-ID',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'}):'—'}</dd></dl>
+ <div class="grid g2" style="margin-top:8px"><label class="f"><span>Kurs manual (opsional)</span><input id="idrMan" type="number" inputmode="decimal" placeholder="kosong = otomatis" value="${esc(s.idrManual||'')}"></label><div style="display:flex;align-items:flex-end"><button id="idrRe" class="ghost">Perbarui kurs</button></div></div>`;
+ $('#idrOn').onchange=e=>{s.idr=e.target.checked;save();toast(e.target.checked?'Rupiah ditampilkan':'Rupiah disembunyikan')};
+ $('#idrMan').onchange=e=>{const v=num(e.target.value);s.idrManual=v>1000?v:'';save();renderIDRSet();toast(v>1000?'Kurs manual dipakai':'Kembali ke kurs otomatis')};
+ $('#idrRe').onclick=()=>{toast('Mengambil kurs…');kursLoad(true)}}
+setTimeout(()=>kursLoad(false),1500);setInterval(()=>kursLoad(false),36e5);
 
 applyTheme();applyPrivacy();
 /* ========== router & wiring ========== */
