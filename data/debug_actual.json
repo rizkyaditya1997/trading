@@ -1,9 +1,9 @@
 {
  "cryptocraft_html": {
-  "panjang": 183664,
+  "panjang": 183683,
   "judul": "Calendar | Crypto Craft",
   "ada_state": true,
-  "cuplikan_state": "calendarComponentStates === 'undefined') { window.calendarComponentStates = {} }\nwindow.calendarComponentStates[1] = {\ndays: [{\"date\":\"Sun <span>Nov 29<\\/span>\",\"dateline\":1795939200,\"add\":\"\",\"events\":[{\"id\":157105,\"ebaseId\":632,\"name\":\"SP Parliamentary Election\",\"prefixedName\":\"SP Parliamentary Election\",\"trimmedPrefixedName\":\"SP Parliamentary Election\",\"soloTitle\":\"SP Parliamentary Election\",\"soloTitleFull\":\"SP Parliamentary Election\",\"soloTitleShort\":\"SP Parliamentary Election\",\"notice\":\"For historical accuracy, this event was added to the calendar \\tafter its release time;\",\"dateline\":1795"
+  "cuplikan_state": "calendarComponentStates === 'undefined') { window.calendarComponentStates = {} }\nwindow.calendarComponentStates[1] = {\ndays: [{\"date\":\"Sun <span>Nov 29<\\/span>\",\"dateline\":1795932000,\"add\":\"\",\"events\":[{\"id\":157105,\"ebaseId\":632,\"name\":\"SP Parliamentary Election\",\"prefixedName\":\"SP Parliamentary Election\",\"trimmedPrefixedName\":\"SP Parliamentary Election\",\"soloTitle\":\"SP Parliamentary Election\",\"soloTitleFull\":\"SP Parliamentary Election\",\"soloTitleShort\":\"SP Parliamentary Election\",\"notice\":\"For historical accuracy, this event was added to the calendar \\tafter its release time;\",\"dateline\":1795"
  },
  "contoh_event_cc": {
   "id": 157105,
@@ -350,5 +350,5 @@
   "United Kingdom",
   "United States"
  ],
- "waktu": "2026-12-05T17:25:10.802119+00:00"
+ "waktu": "2026-12-05T17:53:55.528988+00:00"
 }
