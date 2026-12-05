@@ -1,0 +1,446 @@
+{
+ "cryptocraft_html": {
+  "panjang": 183703,
+  "judul": "Calendar | Crypto Craft",
+  "ada_state": true,
+  "cuplikan_state": "calendarComponentStates === 'undefined') { window.calendarComponentStates = {} }\nwindow.calendarComponentStates[1] = {\ndays: [{\"date\":\"Sun <span>Nov 29<\\/span>\",\"dateline\":1795928400,\"add\":\"\",\"events\":[{\"id\":157105,\"ebaseId\":632,\"name\":\"SP Parliamentary Election\",\"prefixedName\":\"SP Parliamentary Election\",\"trimmedPrefixedName\":\"SP Parliamentary Election\",\"soloTitle\":\"SP Parliamentary Election\",\"soloTitleFull\":\"SP Parliamentary Election\",\"soloTitleShort\":\"SP Parliamentary Election\",\"notice\":\"For historical accuracy, this event was added to the calendar \\tafter its release time;\",\"dateline\":1795"
+ },
+ "nasdaq_contoh": [
+  {
+   "day": "2026-12-01",
+   "gmt": "09:45",
+   "country": "United States",
+   "name": "Chicago PMI",
+   "actual": "57.4"
+  },
+  {
+   "day": "2026-12-01",
+   "gmt": "10:30",
+   "country": "United States",
+   "name": "Dallas Fed Mfg Business Index",
+   "actual": "6.8"
+  },
+  {
+   "day": "2026-12-01",
+   "gmt": "11:30",
+   "country": "United States",
+   "name": "3-Month Bill Auction",
+   "actual": "4.220%"
+  },
+  {
+   "day": "2026-12-01",
+   "gmt": "11:30",
+   "country": "United States",
+   "name": "6-Month Bill Auction",
+   "actual": "4.370%"
+  },
+  {
+   "day": "2026-12-01",
+   "gmt": "15:30",
+   "country": "United States",
+   "name": "CFTC Aluminium speculative net positions",
+   "actual": "-2.3K"
+  },
+  {
+   "day": "2026-12-01",
+   "gmt": "15:30",
+   "country": "United States",
+   "name": "CFTC Copper speculative net positions",
+   "actual": "9.6K"
+  },
+  {
+   "day": "2026-12-01",
+   "gmt": "15:30",
+   "country": "United States",
+   "name": "CFTC Corn speculative net positions",
+   "actual": "5.3K"
+  },
+  {
+   "day": "2026-12-01",
+   "gmt": "15:30",
+   "country": "United States",
+   "name": "CFTC Crude Oil speculative net positions",
+   "actual": "52.4K"
+  },
+  {
+   "day": "2026-12-01",
+   "gmt": "15:30",
+   "country": "United States",
+   "name": "CFTC Gold speculative net positions",
+   "actual": "157.3K"
+  },
+  {
+   "day": "2026-12-01",
+   "gmt": "15:30",
+   "country": "United States",
+   "name": "CFTC Nasdaq 100 speculative net positions",
+   "actual": "14.4K"
+  },
+  {
+   "day": "2026-12-01",
+   "gmt": "15:30",
+   "country": "United States",
+   "name": "CFTC Natural Gas speculative net positions",
+   "actual": "-257.5K"
+  },
+  {
+   "day": "2026-12-01",
+   "gmt": "15:30",
+   "country": "United States",
+   "name": "CFTC S&P 500 speculative net positions",
+   "actual": "-52.2K"
+  },
+  {
+   "day": "2026-12-01",
+   "gmt": "15:30",
+   "country": "United States",
+   "name": "CFTC Silver speculative net positions",
+   "actual": "15.8K"
+  },
+  {
+   "day": "2026-12-01",
+   "gmt": "15:30",
+   "country": "United States",
+   "name": "CFTC Soybeans speculative net positions",
+   "actual": "155.7K"
+  },
+  {
+   "day": "2026-12-01",
+   "gmt": "15:30",
+   "country": "United States",
+   "name": "CFTC Wheat speculative net positions",
+   "actual": "-64.6K"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "05:30",
+   "country": "United States",
+   "name": "Challenger Job Cuts",
+   "actual": "5.6%"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "05:30",
+   "country": "United States",
+   "name": "Challenger Job Cuts",
+   "actual": "75.321K"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "08:30",
+   "country": "United States",
+   "name": "Continuing Jobless Claims",
+   "actual": "1,730K"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "08:30",
+   "country": "United States",
+   "name": "Initial Jobless Claims",
+   "actual": "181K"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "08:30",
+   "country": "United States",
+   "name": "Jobless Claims 4-Week Avg.",
+   "actual": "194.00K"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "09:45",
+   "country": "United States",
+   "name": "S&P Global Composite PMI",
+   "actual": "53.7"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "09:45",
+   "country": "United States",
+   "name": "S&P Global Services PMI",
+   "actual": "53.8"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "10:00",
+   "country": "United States",
+   "name": "Durables Excluding Defense",
+   "actual": "0.4%"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "10:00",
+   "country": "United States",
+   "name": "Durables Excluding Transport",
+   "actual": "0.5%"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "10:00",
+   "country": "United States",
+   "name": "Factory Orders",
+   "actual": "1.0%"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "10:00",
+   "country": "United States",
+   "name": "Factory orders ex transportation",
+   "actual": "1.3%"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "10:00",
+   "country": "United States",
+   "name": "ISM Non-Manufacturing Business Activity",
+   "actual": "59.4"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "10:00",
+   "country": "United States",
+   "name": "ISM Non-Manufacturing Employment",
+   "actual": "48.9"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "10:00",
+   "country": "United States",
+   "name": "ISM Non-Manufacturing New Orders",
+   "actual": "61.9"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "10:00",
+   "country": "United States",
+   "name": "ISM Non-Manufacturing PMI",
+   "actual": "55.8"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "10:00",
+   "country": "United States",
+   "name": "ISM Non-Manufacturing Prices",
+   "actual": "68.5"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "10:30",
+   "country": "United States",
+   "name": "Natural Gas Storage",
+   "actual": "-24B"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "11:30",
+   "country": "United States",
+   "name": "4-Week Bill Auction",
+   "actual": "4.100%"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "11:30",
+   "country": "United States",
+   "name": "8-Week Bill Auction",
+   "actual": "4.160%"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "16:30",
+   "country": "United States",
+   "name": "Fed's Balance Sheet",
+   "actual": "6,738B"
+  },
+  {
+   "day": "2026-12-04",
+   "gmt": "16:30",
+   "country": "United States",
+   "name": "Reserve Balances with Federal Reserve Banks",
+   "actual": "2.911T"
+  }
+ ],
+ "nasdaq_negara": [
+  "Australia",
+  "Brazil",
+  "Canada",
+  "China",
+  "Euro Zone",
+  "France",
+  "Germany",
+  "Hong Kong",
+  "India",
+  "Italy",
+  "Japan",
+  "New Zealand",
+  "Russia",
+  "South Africa",
+  "South Korea",
+  "Spain",
+  "Switzerland",
+  "United Kingdom",
+  "United States"
+ ],
+ "tidak_cocok": [
+  {
+   "event": "ISM Manufacturing PMI",
+   "negara": "USD",
+   "utc": "2026-12-01T15:00:00+00:00",
+   "et": "2026-12-01T10:00:00-05:00",
+   "kandidat": [
+    {
+     "skor": 0.91,
+     "day": "2026-12-04",
+     "gmt": "10:00",
+     "country": "United States",
+     "name": "ISM Non-Manufacturing PMI",
+     "actual": "55.8"
+    },
+    {
+     "skor": 0.82,
+     "day": "2026-12-04",
+     "gmt": "10:00",
+     "country": "United States",
+     "name": "ISM Non-Manufacturing Prices",
+     "actual": "68.5"
+    },
+    {
+     "skor": 0.75,
+     "day": "2026-12-04",
+     "gmt": "10:00",
+     "country": "United States",
+     "name": "ISM Non-Manufacturing Employment",
+     "actual": "48.9"
+    }
+   ]
+  },
+  {
+   "event": "JOLTS Job Openings",
+   "negara": "USD",
+   "utc": "2026-12-01T15:00:00+00:00",
+   "et": "2026-12-01T10:00:00-05:00",
+   "kandidat": [
+    {
+     "skor": 0.43,
+     "day": "2026-12-04",
+     "gmt": "09:45",
+     "country": "United States",
+     "name": "S&P Global Composite PMI",
+     "actual": "53.7"
+    },
+    {
+     "skor": 0.42,
+     "day": "2026-12-04",
+     "gmt": "08:30",
+     "country": "United States",
+     "name": "Continuing Jobless Claims",
+     "actual": "1,730K"
+    },
+    {
+     "skor": 0.4,
+     "day": "2026-12-04",
+     "gmt": "08:30",
+     "country": "United States",
+     "name": "Initial Jobless Claims",
+     "actual": "181K"
+    }
+   ]
+  },
+  {
+   "event": "Average Hourly Earnings m/m",
+   "negara": "USD",
+   "utc": "2026-12-04T13:30:00+00:00",
+   "et": "2026-12-04T08:30:00-05:00",
+   "kandidat": [
+    {
+     "skor": 0.37,
+     "day": "2026-12-04",
+     "gmt": "10:00",
+     "country": "United States",
+     "name": "ISM Non-Manufacturing Employment",
+     "actual": "48.9"
+    },
+    {
+     "skor": 0.36,
+     "day": "2026-12-04",
+     "gmt": "10:00",
+     "country": "United States",
+     "name": "Durables Excluding Transport",
+     "actual": "0.5%"
+    },
+    {
+     "skor": 0.35,
+     "day": "2026-12-04",
+     "gmt": "10:00",
+     "country": "United States",
+     "name": "ISM Non-Manufacturing PMI",
+     "actual": "55.8"
+    }
+   ]
+  },
+  {
+   "event": "Non-Farm Employment Change",
+   "negara": "USD",
+   "utc": "2026-12-04T13:30:00+00:00",
+   "et": "2026-12-04T08:30:00-05:00",
+   "kandidat": [
+    {
+     "skor": 0.45,
+     "day": "2026-12-04",
+     "gmt": "10:00",
+     "country": "United States",
+     "name": "ISM Non-Manufacturing Prices",
+     "actual": "68.5"
+    },
+    {
+     "skor": 0.4,
+     "day": "2026-12-04",
+     "gmt": "10:00",
+     "country": "United States",
+     "name": "Factory Orders",
+     "actual": "1.0%"
+    },
+    {
+     "skor": 0.39,
+     "day": "2026-12-04",
+     "gmt": "10:00",
+     "country": "United States",
+     "name": "ISM Non-Manufacturing PMI",
+     "actual": "55.8"
+    }
+   ]
+  },
+  {
+   "event": "Unemployment Rate",
+   "negara": "USD",
+   "utc": "2026-12-04T13:30:00+00:00",
+   "et": "2026-12-04T08:30:00-05:00",
+   "kandidat": [
+    {
+     "skor": 0.49,
+     "day": "2026-12-04",
+     "gmt": "10:00",
+     "country": "United States",
+     "name": "ISM Non-Manufacturing Employment",
+     "actual": "48.9"
+    },
+    {
+     "skor": 0.38,
+     "day": "2026-12-01",
+     "gmt": "11:30",
+     "country": "United States",
+     "name": "3-Month Bill Auction",
+     "actual": "4.220%"
+    },
+    {
+     "skor": 0.38,
+     "day": "2026-12-01",
+     "gmt": "11:30",
+     "country": "United States",
+     "name": "6-Month Bill Auction",
+     "actual": "4.370%"
+    }
+   ]
+  }
+ ],
+ "waktu": "2026-12-05T17:16:39.455749+00:00"
+}
