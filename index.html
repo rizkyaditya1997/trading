@@ -364,7 +364,7 @@ details.how summary{cursor:pointer;font-weight:600}
    <div style="display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap"><button id="scKeySave">Simpan key</button><span class="hint" style="margin:0">Key hanya disimpan di browser ini, tidak ikut backup. Gambar dikirim langsung ke API Anthropic; biaya sesuai pemakaian akun API Anda.</span></div></div>
   <label class="drop" id="scDrop"><input type="file" id="scFile" accept="image/*" multiple hidden>
    <b>Pilih / seret screenshot ke sini</b><span class="small mute">atau tempel langsung (Ctrl/Cmd + V). Bisa beberapa gambar sekaligus.</span>
-   <span class="small mute">Paling akurat: detail <b>Position History</b>, kartu posisi terbuka, atau kartu share PnL — tidak di-crop terlalu kecil.</span></label>
+   <span class="small mute">Didukung: <b>detail order</b> (Order No. · Trade Details), <b>Position History</b>, kartu posisi terbuka, kartu share PnL. Upload order buka dulu, lalu order tutup untuk menutup posisinya otomatis.</span></label>
   <div id="scList" style="margin-top:12px"></div>
  </div>
  <div class="mfoot"><button id="scClear" class="ghost">Bersihkan daftar</button><span class="sp"></span><button id="scAll" class="pri" hidden>Simpan semua</button><button data-close>Tutup</button></div></dialog>
@@ -591,7 +591,7 @@ let editing=null;
 function sessionFor(s){const d=pDate(s);if(!d)return '';const h=(d.getUTCHours()+7)%24,wd=new Date(d.getTime()+7*36e5).getUTCDay();const f=p=>L('session').find(x=>x.startsWith(p))||'';
  if(wd===0||wd===6)return f('Weekend');if(h>=7&&h<14)return f('Asia');if(h>=14&&h<19)return f('London');if(h>=19)return f('NY');return f('US Late')}
 function openTrade(t,dup,opts={}){
- SHOT.pending=opts.shot||null;SHOT.onSaved=opts.onSaved||null;SHOT.onCancel=opts.onCancel||null;SHOT.saved=false;
+ SHOT.pending=opts.shot||null;SHOT.notional=opts.notional||null;SHOT.onSaved=opts.onSaved||null;SHOT.onCancel=opts.onCancel||null;SHOT.saved=false;
  editing=t&&!dup?t.id:null;const _b={entryAt:localStr(new Date()),side:'LONG',lev:10,contract:L('contract')[0],marginAsset:DB.settings.bnb?L('marginAsset').find(x=>/BNB/.test(x))||'USDT':'USDT',marginMode:'Isolated',posMode:L('posMode')[0],orderIn:L('orderIn')[0],orderOut:L('orderOut')[0],macro:L('macro')[0],tone:L('tone')[0],balance:+(stats(DB.trades).eq||DB.settings.initial).toFixed(2),status:'RUNNING / OPEN'};const d=t?(t.id?{...t}:{..._b,...t}):_b;
  if(dup){d.entryAt=localStr(new Date());d.exitAt='';d.exit='';d.gross='';d.fee='';d.funding='';d.status='RUNNING / OPEN';d.notes='';}
  if(!d.session)d.session=sessionFor(d.entryAt);
@@ -606,7 +606,8 @@ function openTrade(t,dup,opts={}){
  const f=$('#tradeForm');
  const upd=()=>{const t=readForm(),c=calc(t);$('#tfCalc').innerHTML=[['Notional',money(c.notional,false)],['Qty koin',isN(c.qty)?nf(c.qty,c.qty<1?5:3):'—'],['Est. likuidasi',price(c.liq)],['Risiko SL',money(c.risk,false)+(isN(c.riskPct)?' · '+pct(c.riskPct):'')],['Rencana R:R',isN(c.rr)?nf(c.rr,2)+'R':'—'],['Gross PnL'+(isN(num(t.gross))?'':' (auto)'),money(c.gross),c.gross],['Net PnL',money(c.net),c.net],['ROE',pct(c.roe,1,true),c.roe],['R-multiple',rfmt(c.R),c.R],['Durasi',dur(c.hold)]].map(([a,b,v])=>`<div><span>${a}</span><b class="${v===undefined?'':cls(v)}">${b}</b></div>`).join('');
   const liqBad=isN(c.liq)&&isN(num(t.sl))&&(c.dir>0?num(t.sl)<=c.liq:num(t.sl)>=c.liq);if(liqBad)$('#tfCalc').insertAdjacentHTML('beforeend','<div style="grid-column:1/-1" class="dn small"><b>Bahaya:</b> SL berada di luar harga likuidasi — posisi akan terlikuidasi sebelum SL kena.</div>')};
- f.oninput=e=>{if(e.target.name==='entryAt'&&!editing)f.session.value=sessionFor(e.target.value)||f.session.value;
+ f.oninput=e=>{if(e.target.name==='lev'&&SHOT.notional&&+e.target.value>0)f.margin.value=+(SHOT.notional/+e.target.value).toFixed(4);
+  if(e.target.name==='entryAt'&&!editing)f.session.value=sessionFor(e.target.value)||f.session.value;
   if(e.target.name==='exit'&&f.status.value==='RUNNING / OPEN'&&e.target.value){const c=calc(readForm());if(isN(c.net))f.status.value=c.net>0.0001?'WIN':c.net<-0.0001?'LOSS':'BREAKEVEN (BE)';if(!f.exitAt.value)f.exitAt.value=localStr(new Date())}
   upd()};
  $('#tfNow').onclick=e=>{e.preventDefault();f.exitAt.value=localStr(new Date());upd()};
@@ -1016,15 +1017,17 @@ const SCAN=(()=>{
   ['entry',/(avg\.?\s*(entry|open)\s*price|entry\s*price|open\s*price|harga\s*(masuk|entri|pembukaan)(\s*rata-?rata)?)/i],
   ['mark',/(mark\s*price|harga\s*(tanda|mark))/i],
   ['last',/(last\s*price|harga\s*terakhir)/i],
+  ['price',/^\s*(avg\.?\s*\/\s*price|avg\.?\s*price|average\s*price|filled\s*price|price|rata-?rata\s*\/\s*harga|harga(\s*rata-?rata)?)\s*$/i],
+  ['filledAt',/^\s*(date|tanggal|time|waktu)\s*$/i],
   ['liq',/(liq\.?(uidation)?\s*price|harga\s*likuidasi|liq\.)/i],
   ['funding',/(funding\s*fee|biaya\s*pendanaan)/i],
-  ['size',/(max\s*open\s*interest|closed\s*vol(ume)?\.?|\bsize\b|ukuran|posisi\s*terbuka\s*maks|volume\s*tertutup|\bqty\b|\bamount\b|\bjumlah\b)/i],
+  ['size',/(max\s*open\s*interest|closed\s*vol(ume)?\.?|\bsize\b|ukuran|posisi\s*terbuka\s*maks|volume\s*tertutup|\bqty\b|\bquantity\b|\bkuantitas\b|\bamount\b|\bjumlah\b)/i],
   ['margin',/\bmargin\b(?!\s*(ratio|mode|rasio|balance|saldo))/i],
   ['fee',/(trading\s*fee|\bfees?\b|commission|biaya(\s*transaksi)?|komisi)/i],
   ['pnl',/((closing|realized|unrealized)\s*pnl|\bpnl\b|\bl\/r\b)/i],
   ['roi',/\b(roi|roe)\b/i],
-  ['opened',/(opened|open\s*time|time\s*opened|dibuka|waktu\s*(buka|pembukaan))/i],
-  ['closed',/(close\s*time|time\s*closed|\bclosed\b|ditutup|waktu\s*(tutup|penutupan))/i]];
+  ['opened',/(opened|open\s*time|time\s*opened|time\s*created|dibuka|dibuat|waktu\s*(buka|pembukaan|dibuat))/i],
+  ['closed',/(close\s*time|time\s*closed|time\s*updated|\bclosed\b|ditutup|diperbarui|waktu\s*(tutup|penutupan|diperbarui))/i]];
  const PAIR=/\b([A-Z0-9]{2,15}?)(USDT|USDC|FDUSD|BUSD)(?:[_ ]?PERP)?\b|\b([A-Z0-9]{2,10})USD_?PERP\b/;
  function fromTSV(tsv){const out=[];for(const ln of String(tsv).split('\n').slice(1)){const c=ln.split('\t');if(c.length<12||c[0]!=='5')continue;const t=c.slice(11).join('\t').trim();if(!t)continue;const x=+c[6],y=+c[7],w=+c[8],h=+c[9];out.push({t,x0:x,y0:y,x1:x+w,y1:y+h})}return out}
  function fromText(text){const out=[];String(text).split('\n').forEach((l,i)=>{let x=0;for(const w of l.split(/(\s+)/)){if(w.trim())out.push({t:w,x0:x*10,y0:i*30,x1:(x+w.length)*10,y1:i*30+20});x+=w.length}});return out}
@@ -1047,7 +1050,7 @@ const SCAN=(()=>{
      vals.push({type:'num',v:n,pct:/%/.test(w)||nxt==='%',unit:/^[A-Z]{2,6}$/.test(nxt)?nxt:(w.match(/[A-Z]{2,6}$/)||[''])[0],raw:w,x0:ws[i].x0,x1:ws[i].x1,y0:ws[i].y0,y1:ws[i].y1,yc:(ws[i].y0+ws[i].y1)/2,c})}}}
   // labels inside same chunk with a value right after: prefer it
   const pairs=[];
-  for(const l of labels){const want=l.k==='opened'||l.k==='closed'?'date':'num';
+  for(const l of labels){const want=l.k==='opened'||l.k==='closed'||l.k==='filledAt'?'date':'num';
    for(const v of vals){if(v.type!==want)continue;let d=null;
     if(Math.abs(v.yc-l.yc)<H*.6&&v.x0>=l.x0-2)d=(v.c===l.c?0:Math.max(0,v.x0-l.x1))+1;
     else if(v.yc>l.yc&&v.y0-l.y1<H*3.2){const gap=Math.max(0,Math.max(l.x0,v.x0)-Math.min(l.x1,v.x1));d=(v.y0-l.y1)+gap*3+H*.5}
@@ -1065,6 +1068,9 @@ const SCAN=(()=>{
   const sd=text.match(/\b(long|short|buy|sell|beli|jual)\b/i);if(sd)f.side=/long|buy|beli/i.test(sd[1])?'LONG':'SHORT';
   const lv=text.match(/\b(\d{1,3})\s?[xX×]\b/);if(lv&&+lv[1]>=1&&+lv[1]<=200)f.lev=+lv[1];
   const mm=text.match(/\b(cross|isolated|silang|terisolasi)\b/i);if(mm)f.marginMode=/cross|silang/i.test(mm[1])?'Cross':'Isolated';
+  const ot=text.match(/\b(limit|market|stop\s*market|stop\s*limit|take\s*profit(\s*market|\s*limit)?|stop\s*loss|trailing\s*stop|post\s*only)\s*\/\s*(buy|sell|beli|jual)\b/i);
+  if(ot||/order\s*no|filled\s*\d+\s*%|trade\s*details|no\.?\s*(order|pesanan)|detail\s*(perdagangan|transaksi)/i.test(text)){f.order=true;if(ot){f.orderKind=ot[1];f.orderSide=/buy|beli/i.test(ot[3])?'BUY':'SELL'}else if(sd)f.orderSide=/long|buy|beli/i.test(sd[1])?'BUY':'SELL';
+   const ro=text.match(/\b(maker|taker)\b/i);if(ro)f.role=ro[1].toLowerCase();f.closing=/reduce\s*only|close\s*(long|short|position)|tutup/i.test(text)}
   f.unreal=/unrealized|belum\s*terealisasi/i.test(text);f.closedFlag=/closing\s*pnl|realized\s*pnl|\bclosed\b|ditutup|close\s*price|harga\s*penutupan/i.test(text)&&!f.unreal;
   return f}
  function parse(tok){
@@ -1073,7 +1079,20 @@ const SCAN=(()=>{
   const heads=C.filter(c=>PAIR.test(c.s)).sort((a,b)=>a.yc-b.yc).filter((c,i,a)=>!i||c.yc-a[i-1].yc>H*3);
   if(heads.length<2)return[seg(C,H)].filter(f=>f.pair||f.entry!=null);
   return heads.map((h,i)=>{const top=i?h.yc-H*.6:-1e9,bot=heads[i+1]?heads[i+1].yc-H*.6:1e9;return seg(C.filter(c=>c.yc>=top&&c.yc<bot),H)}).filter(f=>f.entry!=null||f.pnl!=null)}
+ function toTradeOrder(f){
+  const p=f.price??f.entry??f.exit??null,r=x=>x==null||!isFinite(x)?'':+(+x).toPrecision(8);let qty=null,notional=null;
+  if(f.size!=null){const s=Math.abs(f.size);if(/^(USDT|USDC|USD|BUSD|FDUSD)$/.test(f.sizeUnit||'')){notional=s;qty=p?s/p:null}else{qty=s;notional=p?s*p:null}}
+  const pnl=f.pnl??null,closing=(pnl!=null&&Math.abs(pnl)>1e-9)||!!f.closing,buy=f.orderSide!=='SELL';
+  const side=closing?(buy?'SHORT':'LONG'):(buy?'LONG':'SHORT'),dir=side==='SHORT'?-1:1,time=f.filledAt||f.closed||f.opened||'';
+  const mk=/market/i.test(f.orderKind||'')||f.role==='taker',kindIn=mk?'Market (Taker)':/post/i.test(f.orderKind||'')?'Post Only (Maker)':'Limit (Maker)';
+  const t={pair:f.pair||'',side,lev:f.lev||'',marginMode:f.marginMode||'',fee:f.fee!=null?r(Math.abs(f.fee)):'',funding:'',_order:closing?'close':'open',_notional:notional,_mark:null,_liq:null};
+  if(!closing){Object.assign(t,{entry:r(p),exit:'',gross:'',entryAt:time,exitAt:'',status:'RUNNING / OPEN',orderIn:kindIn,_open:true})}
+  else{const en=qty&&p?p-pnl/(qty*dir):null;Object.assign(t,{entry:r(en),exit:r(p),gross:r(pnl),entryAt:'',exitAt:time,status:pnl>0?'WIN':pnl<0?'LOSS':'BREAKEVEN (BE)',orderOut:mk?'Manual Close (Market)':'Manual Close (Limit)',_open:false})}
+  if(f.lev&&notional)t.margin=r(+(notional/f.lev).toFixed(4));else t.margin='';
+  const keys=closing?['pair','exit','gross','exitAt','fee']:['pair','entry','entryAt','fee'];if(notional)t._found=keys.filter(k=>t[k]!==''&&t[k]!=null).length+1;else t._found=keys.filter(k=>t[k]!==''&&t[k]!=null).length;t._of=keys.length+1;
+  return t}
  function toTrade(f){
+  if(f.order)return toTradeOrder(f);
   const dir=f.side==='SHORT'?-1:1,en=f.entry;let lev=f.lev||null,qty=null,notional=null;
   if(f.size!=null){const s=Math.abs(f.size);if(/^(USDT|USDC|USD|BUSD|FDUSD)$/.test(f.sizeUnit||''))notional=s;else qty=s}
   if(qty==null&&notional!=null&&en)qty=notional/en;
@@ -1129,8 +1148,8 @@ const AIK=KEY+'.ai';
 function aiCfg(){try{return JSON.parse(localStorage.getItem(AIK)||'{}')}catch(e){return{}}}
 const AI_PROMPT=`You read screenshots from the Binance Futures app or website (any language, light or dark mode): position history, open positions, PnL share cards, trade/order history.
 Return ONLY a JSON array, one object per distinct position visible (no prose, no code fence). Use null for anything not shown. Numbers as plain numbers (no thousands separators, dot decimal). Fields:
-{"pair":"BTCUSDT","side":"LONG|SHORT","leverage":20,"margin_mode":"Cross|Isolated","entry_price":0,"exit_price":0,"mark_price":0,"liq_price":0,"quantity":0,"quantity_unit":"coin|quote","margin":0,"pnl":0,"pnl_is_unrealized":false,"roi_percent":0,"fee":0,"funding_fee":0,"opened_at":"YYYY-MM-DD HH:MM","closed_at":"YYYY-MM-DD HH:MM","is_closed":true}
-Rules: "Buy/Long" => LONG, "Sell/Short" => SHORT. exit_price is the average close price for closed positions. Funding fee: negative if paid by the trader. Keep timestamps exactly as shown.`;
+{"screenshot_kind":"position|order","order_side":"BUY|SELL|null","order_type":"Limit|Market|...","role":"maker|taker|null","price":0,"filled_at":"YYYY-MM-DD HH:MM","pair":"BTCUSDT","side":"LONG|SHORT","leverage":20,"margin_mode":"Cross|Isolated","entry_price":0,"exit_price":0,"mark_price":0,"liq_price":0,"quantity":0,"quantity_unit":"coin|quote","margin":0,"pnl":0,"pnl_is_unrealized":false,"roi_percent":0,"fee":0,"funding_fee":0,"opened_at":"YYYY-MM-DD HH:MM","closed_at":"YYYY-MM-DD HH:MM","is_closed":true}
+Rules: for a single order detail screen (Order No., Filled %, Trade Details) set screenshot_kind="order", order_side, order_type, role, price = average fill price, quantity + quantity_unit (Amount/Quantity in USDT => "quote"), pnl = Realized PNL, fee, filled_at = trade date; leave side null. Otherwise screenshot_kind="position" and "Buy/Long" => LONG, "Sell/Short" => SHORT. Numbers may use comma decimals (3.116,40 = 3116.40). exit_price is the average close price for closed positions. Funding fee: negative if paid by the trader. Keep timestamps exactly as shown.`;
 async function aiRead(file){const cfg=aiCfg();if(!cfg.key)throw new Error('API key Claude belum diisi.');
  const blob=await shrink(file,1568,.9),b64=await new Promise(r=>{const fr=new FileReader();fr.onload=()=>r(String(fr.result).split(',')[1]);fr.readAsDataURL(blob)});
  const res=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'content-type':'application/json','x-api-key':cfg.key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},
@@ -1138,14 +1157,17 @@ async function aiRead(file){const cfg=aiCfg();if(!cfg.key)throw new Error('API k
  const j=await res.json().catch(()=>({}));if(!res.ok)throw new Error((j.error&&j.error.message)||('HTTP '+res.status));
  const txt=(j.content||[]).map(c=>c.text||'').join('');const m=txt.match(/\[[\s\S]*\]/);if(!m)throw new Error('Jawaban AI tidak berisi data trade.');
  return JSON.parse(m[0]).map(o=>{const n=v=>v==null||v===''?null:SCAN.num(v);const closed=o.is_closed!==false&&!o.pnl_is_unrealized&&(o.exit_price!=null||o.closed_at);
+  if(o.screenshot_kind==='order')return SCAN.toTrade({order:true,pair:o.pair?String(o.pair).toUpperCase().replace(/[^A-Z0-9_]/g,''):null,orderSide:/sell|jual/i.test(o.order_side||'')?'SELL':'BUY',orderKind:o.order_type||'',role:(o.role||'').toLowerCase(),price:n(o.price)??n(o.entry_price),size:n(o.quantity),sizeUnit:o.quantity_unit==='quote'?'USDT':'',pnl:n(o.pnl),fee:n(o.fee),lev:n(o.leverage),marginMode:o.margin_mode?(/cross/i.test(o.margin_mode)?'Cross':'Isolated'):null,filledAt:o.filled_at?SCAN.date(String(o.filled_at)):null});
   return SCAN.toTrade({pair:o.pair?String(o.pair).toUpperCase().replace(/[^A-Z0-9_]/g,''):null,side:/short|sell/i.test(o.side||'')?'SHORT':o.side?'LONG':null,lev:n(o.leverage),marginMode:o.margin_mode?(/cross/i.test(o.margin_mode)?'Cross':'Isolated'):null,
    entry:n(o.entry_price),exit:n(o.exit_price),mark:n(o.mark_price),liq:n(o.liq_price),size:n(o.quantity),sizeUnit:o.quantity_unit==='quote'?'USDT':'',margin:n(o.margin),pnl:n(o.pnl),roi:n(o.roi_percent),fee:n(o.fee),funding:n(o.funding_fee),
    opened:o.opened_at?SCAN.date(String(o.opened_at)):null,closed:o.closed_at?SCAN.date(String(o.closed_at)):null,unreal:!closed,closedFlag:closed})})}
 const SQ=[];let scanEngine=(()=>{try{return localStorage.getItem(KEY+'.engine')||'ocr'}catch(e){return 'ocr'}})();
 function scanDefaults(t){const tr={...t};for(const k in tr)if(k[0]==='_')delete tr[k];
  tr.balance=+(stats(DB.trades).eq||DB.settings.initial).toFixed(2);tr.contract=L('contract')[0];tr.posMode=L('posMode')[0];tr.marginAsset=DB.settings.bnb?(L('marginAsset').find(x=>/BNB/.test(x))||'USDT'):'USDT';
- tr.macro=L('macro')[0];tr.tone=L('tone')[0];if(!tr.entryAt)tr.entryAt=localStr(new Date());tr.session=sessionFor(tr.entryAt);tr.tags='screenshot';
- tr.notes=`Import screenshot (${scanEngine==='ai'?'AI':'OCR'})${t._mark?` · mark saat screenshot ${price(t._mark)}`:''}${t._liq?` · likuidasi ${price(t._liq)}`:''}`;
+ if(!tr.lev&&t._notional){const pv=[...DB.trades].reverse(),lt=pv.find(x=>x.pair===tr.pair&&num(x.lev))||pv.find(x=>num(x.lev));tr.lev=lt?num(lt.lev):10;t._levGuess=tr.lev}
+ if(tr.margin===''&&t._notional&&num(tr.lev))tr.margin=+(t._notional/num(tr.lev)).toFixed(4);
+ tr.macro=L('macro')[0];tr.tone=L('tone')[0];if(!tr.entryAt)tr.entryAt=tr.exitAt||localStr(new Date());tr.session=sessionFor(tr.entryAt);tr.tags='screenshot';
+ tr.notes=`Import screenshot (${scanEngine==='ai'?'AI':'OCR'}${t._order?', detail order':''})${t._mark?` · mark saat screenshot ${price(t._mark)}`:''}${t._liq?` · likuidasi ${price(t._liq)}`:''}`;
  if(!tr.status)tr.status='RUNNING / OPEN';return tr}
 function openScan(files){const d=$('#dlgScan');if(!d.open)d.showModal();renderScan();if(files&&files.length)addScan(files)}
 function renderScan(){
@@ -1159,7 +1181,8 @@ function renderScan(){
   ${it.trades&&!it.trades.length?'<p class="warn small" style="margin:6px 0">Tidak ada data trade yang terbaca. Coba screenshot yang lebih jelas (detail posisi / Position History), atau pakai mode AI.</p>':''}
   ${(it.trades||[]).map((t,k)=>`<div class="scrow"><div style="min-width:0"><b>${esc(t.pair||'Pair ?')}</b> <span class="pill ${String(t.side).toLowerCase()}">${esc(t.side||'?')} ${t.lev?esc(t.lev)+'x':''}</span> ${t._open?'<span class="pill open">OPEN</span>':''}
    <div class="small mono">${price(num(t.entry))} → ${t._open?'(terbuka)':price(num(t.exit))} · ${t.gross!==''?`<b class="${cls(num(t.gross))}">${money(num(t.gross))}</b>`:'PnL ?'}</div>
-   <div class="small mute">${t._found}/${t._of} kolom terbaca${t._found<t._of?' — lengkapi saat review':''}</div></div>
+   <div class="small mute">${t._found}/${t._of} kolom terbaca${t._found<t._of?' — lengkapi saat review':''}${t._order?` · order ${t._order==='open'?'pembuka':'penutup'}`:''}${!t.lev&&t._notional?' · leverage tidak tampil, akan diisi dari trade terakhir':''}</div>
+   ${t._order==='close'&&!t.saved?openMatch(t).map(o=>`<button class="sm go" style="margin-top:6px" data-cl="${i}:${k}:${esc(o.id)}">Tutup posisi OPEN ${esc(o.pair)} ${esc(o.side)} · entry ${price(num(o.entry))} · ${fDate(o.entryAt)}</button>`).join(' '):''}</div>
    <div style="display:flex;gap:6px;flex-wrap:wrap">${t.saved?'<span class="pill win">Tersimpan</span>':`<button class="sm" data-rv="${i}:${k}">Review</button><button class="sm pri" data-sv="${i}:${k}">Simpan</button>`}</div></div>`).join('')}</div></div>`).join(''):'';
  const ready=SQ.flatMap(it=>(it.trades||[]).filter(t=>!t.saved&&t.pair&&num(t.entry)));
  $('#scAll').hidden=ready.length<2;$('#scAll').textContent=`Simpan semua (${ready.length})`}
@@ -1170,11 +1193,17 @@ async function addScan(files){
   try{it.trades=scanEngine==='ai'?await aiRead(it.file):await ocr(it.file,p=>{it.p=p;const el=$('#scp'+SQ.indexOf(it));if(el)el.style.width=Math.round(p*100)+'%'});
    it.state='done';it.shot=await shrink(it.file,1600,.82)}
   catch(e){it.state='err';it.err=(e&&e.message)||'Gagal membaca gambar.'}renderScan()}}
+function openMatch(t){return DB.trades.filter(x=>C(x).open&&x.pair===t.pair&&(!t.side||x.side===t.side))}
+function closeWith(i,k,id){const it=SQ[i],t=it.trades[k],x=DB.trades.find(y=>y.id===id);if(!x)return;
+ x.exit=t.exit;x.exitAt=t.exitAt||localStr(new Date());if(t.gross!=='')x.gross=t.gross;x.fee=+(((num(x.fee)||0)+(num(t.fee)||0)).toFixed(8));
+ CACHE.delete(x.id);const n=calc(x).net;x.status=isN(n)?(n>0.0001?'WIN':n<-0.0001?'LOSS':'BREAKEVEN (BE)'):'WIN';
+ x.notes=((x.notes||'')+` · ditutup dari screenshot order (${scanEngine==='ai'?'AI':'OCR'})`).replace(/^ · /,'');if(it.shot&&!x.shot){x.shot=true;IDB.put(x.id,it.shot).catch(()=>{})}
+ t.saved=true;commit();renderScan();toast(`${x.pair} ditutup · net ${money(calc(x).net)}`)}
 function saveScanTrade(i,k,review){const it=SQ[i],t=it.trades[k],tr=scanDefaults(t);
- if(review){$('#dlgScan').close();openTrade(tr,false,{shot:it.shot,note:`<b>Hasil baca screenshot — cek ulang semua angka.</b> ${t._found}/${t._of} kolom terisi otomatis. Bila PnL di Binance sudah termasuk fee, kosongkan kolom fee.`,onSaved:()=>{t.saved=true;openScan()},onCancel:()=>openScan()});return}
+ if(review){$('#dlgScan').close();openTrade(tr,false,{shot:it.shot,notional:t._notional,note:`<b>Hasil baca screenshot — cek ulang semua angka.</b> ${t._found}/${t._of} kolom terisi otomatis.${t._levGuess?` Leverage tidak ada di screenshot, diisi <b>${t._levGuess}x</b> dari trade terakhir — ubah jika berbeda, margin ikut menyesuaikan (notional ${money(t._notional,false)}).`:''}${t._order==='close'?' Ini order penutup: harga entry dihitung balik dari Realized PNL.':''}${t._order?'':' Bila PnL di Binance sudah termasuk fee, kosongkan kolom fee.'}`,onSaved:()=>{t.saved=true;openScan()},onCancel:()=>openScan()});return}
  if(!tr.pair||!num(tr.entry)){toast('Pair/entry belum terbaca — pakai Review');return}
  const id=uid();DB.trades.push({...tr,id,shot:!!it.shot});if(it.shot)IDB.put(id,it.shot).catch(()=>{});t.saved=true;commit();renderScan();toast(`${tr.pair} disimpan ke jurnal`)}
-$('#scList').addEventListener('click',e=>{const r=e.target.closest('[data-rv]'),s=e.target.closest('[data-sv]');if(r){const[i,k]=r.dataset.rv.split(':').map(Number);saveScanTrade(i,k,true)}if(s){const[i,k]=s.dataset.sv.split(':').map(Number);saveScanTrade(i,k,false)}});
+$('#scList').addEventListener('click',e=>{const cl=e.target.closest('[data-cl]');if(cl){const[i,k,id]=cl.dataset.cl.split(':');closeWith(+i,+k,id);return}const r=e.target.closest('[data-rv]'),s=e.target.closest('[data-sv]');if(r){const[i,k]=r.dataset.rv.split(':').map(Number);saveScanTrade(i,k,true)}if(s){const[i,k]=s.dataset.sv.split(':').map(Number);saveScanTrade(i,k,false)}});
 $('#scAll').onclick=()=>{SQ.forEach((it,i)=>(it.trades||[]).forEach((t,k)=>{if(!t.saved&&t.pair&&num(t.entry))saveScanTrade(i,k,false)}))};
 $('#scClear').onclick=()=>{SQ.splice(0).forEach(it=>URL.revokeObjectURL(it.url));renderScan()};
 $('#scFile').onchange=e=>{addScan(e.target.files);e.target.value=''};
