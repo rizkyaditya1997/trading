@@ -35,6 +35,16 @@ Web app jurnal trading Binance Futures (USDⓈ-M & COIN-M), versi web dari *Jurn
 3. Buka **Settings → Pages**, pilih **Deploy from a branch**, branch `main`, folder `/ (root)`, lalu **Save**.
 4. Setelah ±1 menit, web aktif di `https://<username>.github.io/jurnal-futures/`.
 
+## Berita selalu jalan (GitHub Action)
+
+Browser tidak boleh mengambil feed Crypto Craft langsung dari situs lain (CORS), dan proxy publik sering lambat atau diblokir provider. Solusinya: biarkan server GitHub yang mengambil data tiap jam lalu menyimpannya di repo Anda.
+
+1. Di repo GitHub: **Add file → Create new file**, nama file `.github/workflows/berita.yml`, lalu tempel isi file `berita.yml` dari zip. **Commit**.
+2. Buka tab **Actions** → pilih **Update berita** → **Run workflow** (sekali saja untuk mengisi data pertama).
+3. Setelah selesai (±30 detik), muncul folder `data/` di repo. Tab Berita membaca dari sana (tertulis "via GitHub Action"); selanjutnya diperbarui otomatis tiap jam.
+
+Tanpa Action, web tetap mencoba rss2json dan beberapa proxy publik secara bersamaan.
+
 ## Kalau data live tidak muncul
 
 Web menyambung ulang otomatis ke Binance (5 → 10 → 20 → 30 detik), langsung saat internet kembali, setelah laptop bangun dari sleep, dan saat tab dibuka lagi. Tombol **Cek koneksi** (di Pasar, AI Advisor, Chart, dan Pengaturan) memeriksa lokasi halaman, internet, API, dan WebSocket Binance lalu memberi kesimpulan. Bila jaringan memblokir Binance: nyalakan VPN / Cloudflare WARP, ganti DNS ke 1.1.1.1 atau 8.8.8.8, atau pakai jaringan lain. Cek manual: https://fapi.binance.com/fapi/v1/ping harus menampilkan `{}`.
