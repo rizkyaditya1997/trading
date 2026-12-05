@@ -21,6 +21,7 @@
 --acc:light-dark(#0b0b10,#e9f3ee);--warn:light-dark(#b26a00,#ffbf5e);--warnbg:light-dark(#fff4e0,#33260d)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;margin:0;line-height:1.1;text-wrap:balance}
@@ -148,6 +149,25 @@ tbody tr.click{cursor:pointer}tbody tr.click:hover{background:var(--bg2)}
 .pmini{display:none}
 @media(max-width:1000px){.pmini{display:flex;flex-direction:column;position:sticky;bottom:12px;z-index:5;margin-top:12px;padding:10px 14px;border-radius:12px;background:var(--up);color:#fff;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.2)}.pmini.no{background:var(--dn)}.pmini.mid{background:#b26a00}.pmini b{font:700 16px 'Space Grotesk',sans-serif}.pmini span{font-size:13px;opacity:.95}
  #pForm .g2{grid-template-columns:repeat(auto-fill,minmax(min(100%,140px),1fr))}}
+.mvgrid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.mvl{list-style:none;margin:8px 0 0;padding:0}
+.mv{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto 78px;gap:8px;text-align:left;min-height:36px;padding:0 6px;border-radius:8px}
+.mv:hover{background:var(--bg2)}.mv span:last-child{text-align:right}
+button.sm{min-height:32px;padding:0 10px;font-size:13px}
+.star{border:0;background:transparent;min-height:32px;width:32px;padding:0;justify-content:center;font-size:18px;color:var(--mute)}
+.star.on{color:#e0a100}
+.fu{animation:fu .9s ease}.fd{animation:fd .9s ease}
+@keyframes fu{from{background:color-mix(in srgb,var(--up) 30%,transparent)}to{background:transparent}}
+@keyframes fd{from{background:color-mix(in srgb,var(--dn) 30%,transparent)}to{background:transparent}}
+@media (prefers-reduced-motion:reduce){.fu,.fd{animation:none}}
+.drop{display:flex;flex-direction:column;gap:4px;align-items:center;text-align:center;padding:26px 16px;border:2px dashed var(--line);border-radius:14px;cursor:pointer;background:var(--bg2)}
+.drop:hover,.drop.over{border-color:var(--up);background:var(--mist)}
+.scitem{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.scitem>img{width:76px;height:110px;object-fit:cover;object-position:top;border-radius:8px;border:1px solid var(--line);flex:none}
+.scrow{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-top:1px dashed var(--line)}
+.scrow:first-of-type{border-top:0}
+.shotbar{display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap;margin-bottom:14px}
+.shotthumb img{display:block;max-height:180px;max-width:220px;border-radius:10px;border:1px solid var(--line)}
 /* modal */
 dialog{border:0;padding:0;border-radius:16px;background:var(--bg);color:var(--ink);width:min(980px,96vw);max-height:92vh;box-shadow:0 30px 80px rgba(0,0,0,.35)}
 dialog::backdrop{background:rgba(5,12,9,.55)}
@@ -181,6 +201,7 @@ details.how summary{cursor:pointer;font-weight:600}
  <nav class="tabs" id="tabs">
   <a href="#dashboard">Dashboard</a>
   <a href="#jurnal">Jurnal</a>
+  <a href="#pasar">Pasar</a>
   <a href="#planner">Pre-Trade Planner</a>
   <a href="#analitik">Analitik</a>
   <a href="#kalender">Kalender</a>
@@ -214,7 +235,7 @@ details.how summary{cursor:pointer;font-weight:600}
 <!-- JURNAL -->
 <section class="view" id="v-jurnal">
  <div class="vhead"><div><h1>Jurnal trade</h1><p>Klik baris untuk edit. Kolom abu-abu di form dihitung otomatis (notional, qty, likuidasi, risiko SL, R:R, Gross PnL, ROE, R-multiple).</p></div>
-  <div class="acts"><button id="btnImportX">Import Excel</button><button id="btnCsv">Export CSV</button></div></div>
+  <div class="acts"><button id="btnScan" class="pri">Upload screenshot Binance</button><button id="btnImportX">Import Excel</button><button id="btnCsv">Export CSV</button></div></div>
  <div class="filters">
   <input id="fQ" class="wide" placeholder="Cari pair, catatan, strategi…" aria-label="Cari">
   <input id="fFrom" type="date" aria-label="Dari tanggal"><input id="fTo" type="date" aria-label="Sampai tanggal">
@@ -258,6 +279,23 @@ details.how summary{cursor:pointer;font-weight:600}
  <div class="vhead"><div><h1 id="kTitle">Kalender PnL</h1><p id="kSub"></p></div>
   <div class="acts"><button id="kPrev" aria-label="Bulan sebelumnya">←</button><button id="kToday">Bulan ini</button><button id="kNext" aria-label="Bulan berikutnya">→</button></div></div>
  <div class="cal" id="kGrid"></div>
+</section>
+
+<!-- PASAR -->
+<section class="view" id="v-pasar">
+ <div class="vhead"><div><h1 id="mkTitle">Harga pasar futures</h1><p>Harga live semua kontrak Binance USDⓈ-M Futures: perubahan 24 jam, volume, dan funding rate. Klik <b>Plan</b> untuk memuat pair & harga ke Pre-Trade Planner, atau <b>+ Trade</b> untuk langsung mencatat.</p></div>
+  <div class="acts" style="align-items:center"><span class="pill" id="mkStatus">—</span><span class="small mute" id="mkUpd"></span><button id="mkRefresh">Refresh</button></div></div>
+ <div class="kpis" id="mkKpis"></div>
+ <div id="mkPos"></div>
+ <div class="mvgrid" id="mkMovers"></div>
+ <div class="filters" style="margin-top:16px">
+  <input id="mkQ" class="wide" placeholder="Cari coin, mis. PEPE" aria-label="Cari coin" style="text-transform:uppercase">
+  <select id="mkView" aria-label="Tampilan"><option value="">Semua kontrak</option><option value="fav">★ Favorit</option><option value="pos">Posisi terbuka</option></select>
+  <select id="mkQuote" aria-label="Quote"><option value="USDT">USDT</option><option value="USDC">USDC</option><option value="">Semua quote</option></select>
+  <select id="mkSort" aria-label="Urutkan"><option value="q:-1">Volume terbesar</option><option value="P:-1">Naik terbanyak</option><option value="P:1">Turun terbanyak</option><option value="r:-1">Funding tertinggi</option><option value="r:1">Funding terendah</option><option value="s:1">Nama A–Z</option></select>
+  <span class="small mute" id="mkCount" style="align-self:center"></span>
+ </div>
+ <div class="card" style="padding:0"><div class="scroll" id="mkTable"></div></div>
 </section>
 
 <!-- RISK LAB -->
@@ -309,13 +347,27 @@ details.how summary{cursor:pointer;font-weight:600}
 
 <dialog id="dlgTrade"><form method="dialog" id="tradeForm">
  <div class="mhead"><h2 id="tfTitle">Trade baru</h2><button type="button" class="ghost" data-close aria-label="Tutup">✕</button></div>
- <div class="mbody"><div class="calc" id="tfCalc"></div><div id="tfFields"></div></div>
+ <div class="mbody"><div id="tfShot"></div><div class="calc" id="tfCalc"></div><div id="tfFields"></div></div>
  <div class="mfoot"><button type="button" class="bad" id="tfDel">Hapus</button><button type="button" id="tfDup">Duplikat</button><span class="sp"></span><button type="button" data-close>Batal</button><button type="submit" class="pri">Simpan</button></div>
 </form></dialog>
 
 <dialog id="dlgMsg" class="sm"><div class="mhead"><h2 id="mTitle"></h2><button class="ghost" data-close aria-label="Tutup">✕</button></div>
  <div class="mbody" id="mBody"></div><div class="mfoot" id="mFoot"></div></dialog>
 
+<dialog id="dlgScan"><div class="mhead"><h2>Import dari screenshot Binance</h2><button class="ghost" data-close aria-label="Tutup">✕</button></div>
+ <div class="mbody">
+  <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px"><span class="small mute">Mesin pembaca</span>
+   <div class="seg" id="scEngine"><button data-e="ocr">OCR lokal · gratis</button><button data-e="ai">AI Claude · lebih akurat</button></div></div>
+  <div id="scAI" class="card" style="margin-bottom:12px" hidden><div class="grid g2">
+   <label class="f"><span>API key Claude (console.anthropic.com)</span><input id="scKey" type="password" autocomplete="off" placeholder="sk-ant-..."></label>
+   <label class="f"><span>Model</span><input id="scModel" placeholder="claude-sonnet-5-5"></label></div>
+   <div style="display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap"><button id="scKeySave">Simpan key</button><span class="hint" style="margin:0">Key hanya disimpan di browser ini, tidak ikut backup. Gambar dikirim langsung ke API Anthropic; biaya sesuai pemakaian akun API Anda.</span></div></div>
+  <label class="drop" id="scDrop"><input type="file" id="scFile" accept="image/*" multiple hidden>
+   <b>Pilih / seret screenshot ke sini</b><span class="small mute">atau tempel langsung (Ctrl/Cmd + V). Bisa beberapa gambar sekaligus.</span>
+   <span class="small mute">Paling akurat: detail <b>Position History</b>, kartu posisi terbuka, atau kartu share PnL — tidak di-crop terlalu kecil.</span></label>
+  <div id="scList" style="margin-top:12px"></div>
+ </div>
+ <div class="mfoot"><button id="scClear" class="ghost">Bersihkan daftar</button><span class="sp"></span><button id="scAll" class="pri" hidden>Simpan semua</button><button data-close>Tutup</button></div></dialog>
 <input type="file" id="fileX" accept=".xlsx,.xls" hidden>
 <input type="file" id="fileJ" accept=".json,application/json" hidden>
 <div class="toast" id="toast"></div>
@@ -538,8 +590,9 @@ const FIELDS=[
 let editing=null;
 function sessionFor(s){const d=pDate(s);if(!d)return '';const h=(d.getUTCHours()+7)%24,wd=new Date(d.getTime()+7*36e5).getUTCDay();const f=p=>L('session').find(x=>x.startsWith(p))||'';
  if(wd===0||wd===6)return f('Weekend');if(h>=7&&h<14)return f('Asia');if(h>=14&&h<19)return f('London');if(h>=19)return f('NY');return f('US Late')}
-function openTrade(t,dup){
- editing=t&&!dup?t.id:null;const d=t?{...t}:{entryAt:localStr(new Date()),side:'LONG',lev:10,contract:L('contract')[0],marginAsset:DB.settings.bnb?L('marginAsset').find(x=>/BNB/.test(x))||'USDT':'USDT',marginMode:'Isolated',posMode:L('posMode')[0],orderIn:L('orderIn')[0],orderOut:L('orderOut')[0],macro:L('macro')[0],tone:L('tone')[0],balance:+(stats(DB.trades).eq||DB.settings.initial).toFixed(2),status:'RUNNING / OPEN'};
+function openTrade(t,dup,opts={}){
+ SHOT.pending=opts.shot||null;SHOT.onSaved=opts.onSaved||null;SHOT.onCancel=opts.onCancel||null;SHOT.saved=false;
+ editing=t&&!dup?t.id:null;const _b={entryAt:localStr(new Date()),side:'LONG',lev:10,contract:L('contract')[0],marginAsset:DB.settings.bnb?L('marginAsset').find(x=>/BNB/.test(x))||'USDT':'USDT',marginMode:'Isolated',posMode:L('posMode')[0],orderIn:L('orderIn')[0],orderOut:L('orderOut')[0],macro:L('macro')[0],tone:L('tone')[0],balance:+(stats(DB.trades).eq||DB.settings.initial).toFixed(2),status:'RUNNING / OPEN'};const d=t?(t.id?{...t}:{..._b,...t}):_b;
  if(dup){d.entryAt=localStr(new Date());d.exitAt='';d.exit='';d.gross='';d.fee='';d.funding='';d.status='RUNNING / OPEN';d.notes='';}
  if(!d.session)d.session=sessionFor(d.entryAt);
  $('#tfTitle').textContent=editing?`Edit trade · ${d.pair||''}`:'Trade baru';$('#tfDel').hidden=!editing;$('#tfDup').hidden=!editing;
@@ -559,14 +612,17 @@ function openTrade(t,dup){
  $('#tfNow').onclick=e=>{e.preventDefault();f.exitAt.value=localStr(new Date());upd()};
  $('#tfFee').onclick=e=>{e.preventDefault();const c=calc(readForm());if(isN(c.feeEst)){f.fee.value=c.feeEst.toFixed(4);upd()}else toast('Isi leverage, margin, dan entry dulu')};
  $('#tfLive').onclick=async e=>{e.preventDefault();const p=await live(f.pair.value);if(p){f.entry.value=p.price;upd();toast(`${f.pair.value.toUpperCase()} ${price(p.price)} · funding ${pct(p.fr,4)}`)}};
- upd();$('#dlgTrade').showModal();
+ upd();shotUI(editing,opts.note);$('#dlgTrade').showModal();
 }
 function readForm(){const f=$('#tradeForm'),o={};for(const[,fs]of FIELDS)for(const[k,,ty]of fs){const v=f.elements[k]?.value??'';o[k]=ty==='n'||ty==='fee'?(v===''?'':+v):(k==='pair'?v.toUpperCase().trim():v)}return o}
 $('#tradeForm').addEventListener('submit',e=>{e.preventDefault();const o=readForm();if(!o.pair){toast('Pair wajib diisi');return}
- if(editing){const i=DB.trades.findIndex(t=>t.id===editing);DB.trades[i]={...DB.trades[i],...o}}else DB.trades.push({...o,id:uid()});
+ const id=editing||uid();if(SHOT.pending==='remove'){o.shot=false;IDB.del(id).catch(()=>{})}else if(SHOT.pending){o.shot=true;IDB.put(id,SHOT.pending).catch(()=>toast('Screenshot gagal disimpan'))}
+ if(editing){const i=DB.trades.findIndex(t=>t.id===editing);DB.trades[i]={...DB.trades[i],...o}}else DB.trades.push({...o,id});
+ SHOT.saved=true;const cb=SHOT.onSaved;SHOT.onSaved=null;SHOT.onCancel=null;
  for(const k of ['strategy','pair'])if(o[k]&&!L(k).includes(o[k]))DB.lists[k].push(o[k]);
- commit();$('#dlgTrade').close();toast(editing?'Trade diperbarui':'Trade disimpan')});
-$('#tfDel').onclick=async()=>{if(await ask('Hapus trade ini?','Tindakan ini tidak bisa dibatalkan kecuali Anda punya backup.',['Hapus','bad'])){DB.trades=DB.trades.filter(t=>t.id!==editing);commit();$('#dlgTrade').close();toast('Trade dihapus')}};
+ commit();$('#dlgTrade').close();toast(editing?'Trade diperbarui':'Trade disimpan');if(cb)cb(id)});
+$('#dlgTrade').addEventListener('close',()=>{const c=SHOT.onCancel;SHOT.onCancel=null;SHOT.onSaved=null;if(c&&!SHOT.saved)c()});
+$('#tfDel').onclick=async()=>{if(await ask('Hapus trade ini?','Tindakan ini tidak bisa dibatalkan kecuali Anda punya backup.',['Hapus','bad'])){IDB.del(editing).catch(()=>{});DB.trades=DB.trades.filter(t=>t.id!==editing);commit();$('#dlgTrade').close();toast('Trade dihapus')}};
 $('#tfDup').onclick=()=>{const t=DB.trades.find(x=>x.id===editing);$('#dlgTrade').close();openTrade(t,true)};
 
 /* ========== live price ========== */
@@ -851,9 +907,289 @@ $('#btnCsv').onclick=()=>{const keys=['entryAt','exitAt','session','contract','m
  const ex=['notional','qty','liq','risk','rr','gross','net','roe','growth','R','hold'];const q=v=>{v=v??'';v=isN(v)?+v.toFixed(8):v;v=String(v);return /[",\n;]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
  const csv=[[...keys,...ex].join(','),...DB.trades.map(t=>{const c=C(t);return [...keys.map(k=>q(t[k])),...ex.map(k=>q(c[k]))].join(',')})].join('\n');offerFile(`jurnal-futures-${dayKey(new Date())}.csv`,csv,'text/csv')};
 
+/* ========== PASAR (harga live Binance Futures) ========== */
+const MK={rows:new Map(),order:[],ws:null,poll:null,tick:null,state:'idle',last:0,limit:100,sort:'q',dir:-1,dirty:false};
+const FAPI='https://fapi.binance.com/fapi/v1/';
+if(!Array.isArray(DB.settings.favs))DB.settings.favs=['BTCUSDT','ETHUSDT','SOLUSDT'];
+const isFav=s=>DB.settings.favs.includes(s);
+const compact=v=>!isN(v)?'—':v>=1e9?'$'+(v/1e9).toFixed(2)+'B':v>=1e6?'$'+(v/1e6).toFixed(1)+'M':v>=1e3?'$'+(v/1e3).toFixed(0)+'K':'$'+v.toFixed(0);
+const cd=ms=>{if(!isN(ms)||ms<0)return '—';const s=Math.floor(ms/1000);return `${pad(Math.floor(s/3600))}:${pad(Math.floor(s%3600/60))}:${pad(s%60)}`};
+function mkUpsert(s,o){const r=MK.rows.get(s)||{s};Object.assign(r,o);MK.rows.set(s,r);return r}
+async function mkLoad(){
+ const [t,p]=await Promise.all([fetch(FAPI+'ticker/24hr').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch(FAPI+'premiumIndex').then(r=>r.ok?r.json():[]).catch(()=>[])]);
+ const fresh=Date.now()-36e5*2;
+ for(const x of t){if(+x.closeTime<fresh||!+x.count)continue;mkUpsert(x.symbol,{c:+x.lastPrice,P:+x.priceChangePercent,h:+x.highPrice,l:+x.lowPrice,q:+x.quoteVolume})}
+ for(const x of p)if(MK.rows.has(x.symbol))mkUpsert(x.symbol,{m:+x.markPrice,r:+x.lastFundingRate,T:+x.nextFundingTime});
+ MK.last=Date.now()}
+function mkWS(){
+ try{const ws=new WebSocket('wss://fstream.binance.com/stream?streams=!ticker@arr/!markPrice@arr@1s');MK.ws=ws;let opened=false;
+  ws.onopen=()=>{opened=true;MK.state='live';mkStatus()};
+  ws.onmessage=e=>{const j=JSON.parse(e.data),d=j.data;if(!Array.isArray(d))return;
+   if(j.stream.startsWith('!ticker'))for(const x of d)mkUpsert(x.s,{c:+x.c,P:+x.P,h:+x.h,l:+x.l,q:+x.q});
+   else for(const x of d)if(MK.rows.has(x.s))mkUpsert(x.s,{m:+x.p,r:+x.r,T:+x.T});
+   MK.last=Date.now();MK.dirty=true};
+  ws.onclose=()=>{if(MK.ws!==ws)return;MK.ws=null;if(!opened||MK.state==='live')mkPoll()};
+  ws.onerror=()=>{try{ws.close()}catch(_){}}}catch(e){mkPoll()}}
+function mkPoll(){if(MK.poll)return;MK.state='poll';mkStatus();MK.poll=setInterval(async()=>{try{await mkLoad();MK.dirty=true}catch(e){}},10000)}
+async function mkStart(){
+ if(MK.state==='live'||MK.state==='poll'||MK.state==='loading'){mkRender();return}
+ MK.state='loading';mkStatus();mkRender();
+ try{await mkLoad();if(MK.state!=='loading')return;MK.state='rest';mkSortRows();mkRender();mkWS()}catch(e){MK.state='off';mkStatus();mkRender();return}
+ clearInterval(MK.tick);MK.tick=setInterval(()=>{if(MK.dirty){MK.dirty=false;mkTick()}mkCountdown()},1000)}
+function mkStop(){if(MK.state==='idle'||MK.state==='off'){MK.state='idle';return}MK.state='stopped';const w=MK.ws;MK.ws=null;try{w?.close()}catch(_){}clearInterval(MK.poll);MK.poll=null;clearInterval(MK.tick);MK.state='idle'}
+function mkStatus(){const e=$('#mkStatus');if(!e)return;const m={loading:['open','Memuat…'],rest:['open','Menyambung live…'],live:['win','● Live'],poll:['open','Update tiap 10 detik'],off:['loss','Offline'],idle:['','—'],stopped:['','—']}[MK.state]||['',''];e.className='pill '+m[0];e.textContent=m[1]}
+function mkFiltered(){
+ const q=$('#mkQ').value.trim().toUpperCase(),quote=$('#mkQuote').value,view=$('#mkView').value;
+ return MK.order.filter(s=>{if(q&&!s.includes(q))return false;if(quote&&!s.endsWith(quote))return false;if(view==='fav'&&!isFav(s))return false;if(view==='pos'&&!DB.trades.some(t=>C(t).open&&t.pair===s))return false;return true})}
+function mkSortRows(){const k=MK.sort,d=MK.dir;MK.order=[...MK.rows.keys()].sort((a,b)=>{const x=MK.rows.get(a),y=MK.rows.get(b);if(k==='s')return a.localeCompare(b)*d;const vx=x[k]??-1e18,vy=y[k]??-1e18;return (vx>vy?1:vx<vy?-1:0)*d})}
+function mkRender(){
+ const box=$('#mkTable');if(!box)return;mkStatus();
+ if(MK.state==='off'){box.innerHTML=`<div class="empty" style="margin:16px">Data pasar tidak bisa diambil dari halaman ini.<br>Di preview Claude koneksi ke Binance memang diblokir; setelah dipasang di GitHub Pages, tab ini langsung live.<br><span class="small">Jika tetap offline di GitHub Pages, kemungkinan jaringan/ISP Anda memblokir fapi.binance.com — coba jaringan lain atau VPN.</span><br><button id="mkRetry" style="margin-top:12px">Coba lagi</button></div>`;$('#mkRetry').onclick=()=>{MK.state='idle';mkStart()};mkSummary();mkPositions();return}
+ if(!MK.rows.size){box.innerHTML='<div class="empty" style="margin:16px">Memuat harga pasar…</div>';return}
+ const rows=mkFiltered(),show=rows.slice(0,MK.limit);
+ const th=(k,l,c='')=>`<th class="${c}" data-mk="${k}">${l}${MK.sort===k?(MK.dir>0?' ↑':' ↓'):''}</th>`;
+ box.innerHTML=`<table class="stack mk"><thead><tr><th style="width:36px"></th>${th('s','Pair')}${th('c','Harga','r')}${th('P','24 jam','r')}${th('h','High 24j','r')}${th('l','Low 24j','r')}${th('q','Volume 24j','r')}${th('r','Funding','r')}<th class="r">Funding berikut</th><th></th></tr></thead><tbody>${show.map(s=>{const r=MK.rows.get(s);
+  return `<tr data-s="${esc(s)}"><td><button class="star ${isFav(s)?'on':''}" data-fav="${esc(s)}" aria-label="Favorit ${esc(s)}">${isFav(s)?'★':'☆'}</button></td><td><b>${esc(s)}</b>${DB.trades.some(t=>C(t).open&&t.pair===s)?' <span class="pill open">posisi</span>':''}</td><td class="r mono" data-k="c">${price(r.c)}</td><td class="r ${cls(r.P)}" data-k="P">${isN(r.P)?(r.P>0?'+':'')+r.P.toFixed(2)+'%':'—'}</td><td class="r mono small" data-k="h">${price(r.h)}</td><td class="r mono small" data-k="l">${price(r.l)}</td><td class="r" data-k="q">${compact(r.q)}</td><td class="r ${r.r>0?'':'up'}" data-k="r">${isN(r.r)?(r.r*100).toFixed(4)+'%':'—'}</td><td class="r mono small" data-k="T">${cd(r.T-Date.now())}</td>
+  <td class="nw"><button class="sm" data-plan="${esc(s)}">Plan</button> <button class="sm" data-trade="${esc(s)}">+ Trade</button></td></tr>`}).join('')}</tbody></table>
+  ${rows.length>show.length?`<div style="padding:12px;text-align:center"><button id="mkMore">Tampilkan semua (${rows.length})</button></div>`:''}${!rows.length?'<div class="empty" style="margin:16px">Tidak ada pair yang cocok.</div>':''}`;
+ const more=$('#mkMore');if(more)more.onclick=()=>{MK.limit=1e9;mkRender()};
+ $('#mkCount').textContent=`${rows.length} dari ${MK.rows.size} kontrak`;
+ mkSummary();mkPositions()}
+function mkTick(){
+ for(const tr of $$('#mkTable tr[data-s]')){const r=MK.rows.get(tr.dataset.s);if(!r)continue;
+  const c=tr.querySelector('[data-k=c]'),old=+c.dataset.v;if(old&&r.c!==old){c.classList.remove('fu','fd');void c.offsetWidth;c.classList.add(r.c>old?'fu':'fd')}c.dataset.v=r.c;c.textContent=price(r.c);
+  const p=tr.querySelector('[data-k=P]');p.textContent=isN(r.P)?(r.P>0?'+':'')+r.P.toFixed(2)+'%':'—';p.className='r '+cls(r.P);
+  tr.querySelector('[data-k=h]').textContent=price(r.h);tr.querySelector('[data-k=l]').textContent=price(r.l);tr.querySelector('[data-k=q]').textContent=compact(r.q);
+  const f=tr.querySelector('[data-k=r]');f.textContent=isN(r.r)?(r.r*100).toFixed(4)+'%':'—';f.className='r '+(r.r>0?'':'up')}
+ mkSummary();mkPositions()}
+function mkCountdown(){const now=Date.now();for(const e of $$('#mkTable [data-k=T]')){const r=MK.rows.get(e.closest('tr').dataset.s);if(r)e.textContent=cd(r.T-now)}const u=$('#mkUpd');if(u&&MK.last)u.textContent='Update '+new Date(MK.last).toLocaleTimeString('id-ID')}
+function mkSummary(){
+ const el=$('#mkKpis');if(!el)return;const all=[...MK.rows.values()].filter(r=>r.s.endsWith('USDT'));
+ if(!all.length){el.innerHTML='';$('#mkTitle').textContent='Harga pasar futures';return}
+ const g=s=>MK.rows.get(s)||{},up=all.filter(r=>r.P>0).length,dn=all.filter(r=>r.P<0).length,vol=sum(all.map(r=>r.q||0));
+ const fr=all.filter(r=>isN(r.r)),avgF=fr.length?sum(fr.map(r=>r.r))/fr.length:null;const b=g('BTCUSDT'),e=g('ETHUSDT'),so=g('SOLUSDT');
+ $('#mkTitle').textContent=`BTC ${price(b.c)} (${isN(b.P)?(b.P>0?'+':'')+b.P.toFixed(2)+'%':'—'}) · ${up} coin naik, ${dn} turun`;
+ el.innerHTML=[['BTCUSDT',b],['ETHUSDT',e],['SOLUSDT',so]].map(([n,r])=>`<div class="kpi"><span>${n}</span><b class="mono">${price(r.c)}</b><small class="${cls(r.P)}">${isN(r.P)?(r.P>0?'+':'')+r.P.toFixed(2)+'% · funding '+(r.r*100).toFixed(4)+'%':'—'}</small></div>`).join('')+
+  `<div class="kpi"><span>Breadth pasar (USDT)</span><b>${pct(up/Math.max(1,up+dn),0)} naik</b><div class="meter" style="margin:6px 0 0"><i style="width:${up/Math.max(1,up+dn)*100}%"></i></div></div>`+
+  `<div class="kpi"><span>Rata-rata funding</span><b class="${avgF>0.0001?'warn':''}">${isN(avgF)?(avgF*100).toFixed(4)+'%':'—'}</b><small>${avgF>0.0003?'Long sangat ramai':avgF>0.0001?'Long dominan':avgF<0?'Short dominan':'Netral'}</small></div>`+
+  `<div class="kpi"><span>Volume 24 jam</span><b>${compact(vol)}</b><small>${all.length} kontrak USDT</small></div>`;
+ const top=(arr,n)=>arr.slice(0,n).map(r=>`<li><button class="ghost mv" data-plan="${esc(r.s)}"><b>${esc(r.s.replace(/USDT$/,''))}</b><span class="mono small">${price(r.c)}</span><span class="${cls(r.P)} num">${(r.P>0?'+':'')+r.P.toFixed(2)}%</span></button></li>`).join('');
+ const liq=all.filter(r=>r.q>5e6);
+ $('#mkMovers').innerHTML=`<div class="card"><h3>Top naik 24j</h3><ul class="mvl">${top([...liq].sort((a,b)=>b.P-a.P),6)}</ul></div><div class="card"><h3>Top turun 24j</h3><ul class="mvl">${top([...liq].sort((a,b)=>a.P-b.P),6)}</ul></div><div class="card"><h3>Funding paling ekstrem</h3><ul class="mvl">${[...liq].filter(r=>isN(r.r)).sort((a,b)=>Math.abs(b.r)-Math.abs(a.r)).slice(0,6).map(r=>`<li><button class="ghost mv" data-plan="${esc(r.s)}"><b>${esc(r.s.replace(/USDT$/,''))}</b><span class="mono small">${price(r.c)}</span><span class="${r.r>0?'dn':'up'} num">${(r.r*100).toFixed(4)}%</span></button></li>`).join('')}</ul></div>`}
+function mkPositions(){
+ const box=$('#mkPos');if(!box)return;const open=DB.trades.filter(t=>C(t).open);
+ if(!open.length){box.innerHTML='';return}
+ let tot=0;const rows=open.map(t=>{const r=MK.rows.get(t.pair)||{},mk=r.m||r.c,c=C(t),en=num(t.entry);
+  const u=isN(mk)&&isN(c.qty)?c.qty*(mk-en)*c.dir:null;if(isN(u))tot+=u;
+  const toSL=isN(num(t.sl))&&isN(mk)?Math.abs(mk-num(t.sl))/mk:null,toLiq=isN(c.liq)&&isN(mk)?Math.abs(mk-c.liq)/mk:null;
+  return `<tr class="click" data-id="${esc(t.id)}"><td><b>${esc(t.pair)}</b> <span class="pill ${String(t.side).toLowerCase()}">${esc(t.side)} ${esc(t.lev)}x</span></td><td class="r mono">${price(en)}</td><td class="r mono">${price(mk)}</td><td class="r ${cls(u)}"><b>${money(u)}</b></td><td class="r ${cls(u)}">${isN(u)&&num(t.margin)>0?pct(u/num(t.margin),1,true):'—'}</td><td class="r ${cls(u)}">${isN(u)&&c.risk>0?rfmt(u/c.risk):'—'}</td><td class="r">${pct(toSL,2)}</td><td class="r ${toLiq!=null&&toLiq<.03?'dn':''}">${pct(toLiq,2)}</td></tr>`}).join('');
+ box.innerHTML=`<div class="card" style="margin-bottom:16px"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline"><h2>Posisi terbuka di jurnal</h2><span>Unrealized PnL <b class="${cls(tot)} num">${money(tot)}</b></span></div><p class="hint">Dihitung dari mark price live dan data entry di jurnal. Klik baris untuk menutup / mengedit trade.</p><div class="scroll"><table class="stack"><thead><tr><th>Posisi</th><th class="r">Entry</th><th class="r">Mark</th><th class="r">Unrealized</th><th class="r">ROE</th><th class="r">R</th><th class="r">Jarak ke SL</th><th class="r">Jarak ke likuidasi</th></tr></thead><tbody>${rows}</tbody></table></div></div>`}
+function renderMarket(){mkStart()}
+$('#mkQ').addEventListener('input',()=>{MK.limit=100;mkRender()});
+['#mkQuote','#mkView'].forEach(s=>$(s).addEventListener('change',()=>{MK.limit=100;mkRender()}));
+$('#mkSort').addEventListener('change',e=>{const[k,d]=e.target.value.split(':');MK.sort=k;MK.dir=+d;mkSortRows();mkRender()});
+$('#mkRefresh').onclick=async()=>{try{await mkLoad();mkSortRows();mkRender();toast('Harga diperbarui')}catch(e){toast('Gagal mengambil data pasar')}};
+document.addEventListener('click',e=>{
+ const th=e.target.closest('th[data-mk]');if(th){const k=th.dataset.mk;MK.dir=MK.sort===k?-MK.dir:(k==='s'?1:-1);MK.sort=k;$('#mkSort').value='';mkSortRows();mkRender();return}
+ const f=e.target.closest('[data-fav]');if(f){const s=f.dataset.fav,a=DB.settings.favs;const i=a.indexOf(s);i<0?a.push(s):a.splice(i,1);save();f.classList.toggle('on',i<0);f.textContent=i<0?'★':'☆';if($('#mkView').value==='fav')mkRender();return}
+ const p=e.target.closest('[data-plan]');if(p){const s=p.dataset.plan,r=MK.rows.get(s)||{};P.pair=s;if(isN(r.m||r.c))P.e1=+(r.m||r.c).toPrecision(8);if(isN(r.r))P.fr=+(r.r*100).toFixed(4);try{localStorage.setItem(KEY+'.planner',JSON.stringify(P))}catch(_){}location.hash='planner';toast(`${s} dimuat ke planner`);return}
+ const tb=e.target.closest('[data-trade]');if(tb){const s=tb.dataset.trade,r=MK.rows.get(s)||{};openTrade(null);const fm=$('#tradeForm');fm.pair.value=s;if(isN(r.c))fm.entry.value=r.c;fm.dispatchEvent(new Event('input',{bubbles:true}));return}
+});
+document.addEventListener('visibilitychange',()=>{if(location.hash.slice(1)!=='pasar')return;if(document.hidden)mkStop();else mkStart()});
+
+/* ========== SCAN: parser screenshot Binance (layout-aware) ========== */
+const SCAN=(()=>{
+ const num=s=>{if(s==null)return null;let t=String(s).trim().replace(/[≈~$\s]/g,'').replace(/[−–—]/g,'-').replace(/(USDT|USDC|USD|BUSD|FDUSD|[A-Z]{2,6})$/,'').replace(/%$/,'').replace(/[()]/g,'');
+  t=t.replace(/[Oo](?=[\d.,])/g,'0').replace(/([\d.,])[Oo]/g,'$10').replace(/^\+/,'');
+  if(!/^-?[\d.,]+$/.test(t)||!/\d/.test(t))return null;
+  const neg=t.startsWith('-');t=t.replace(/^-/,'');const lc=t.lastIndexOf(','),ld=t.lastIndexOf('.');
+  if(lc>-1&&ld>-1){t=lc>ld?t.replace(/\./g,'').replace(',','.'):t.replace(/,/g,'')}
+  else if(lc>-1){const p=t.split(',');t=(p.length>2||(p[1].length===3&&p[0]!=='0'))?t.replace(/,/g,''):t.replace(',','.')}
+  else if(ld>-1&&t.split('.').length>2)t=t.replace(/\./g,'');
+  const n=parseFloat(t);return isFinite(n)?(neg?-n:n):null};
+ const DATE=/^(\d{4}[-/.]\d{1,2}[-/.]\d{1,2}|\d{1,2}[-/]\d{1,2})$/,TIME=/^\d{1,2}:\d{2}(:\d{2})?$/;
+ const pd=n=>String(n).padStart(2,'0');
+ function date(s){const m=s.match(/^(?:(\d{4})[-/.])?(\d{1,2})[-/.](\d{1,2})(?:[ T](\d{1,2}):(\d{2}))?/);if(!m)return null;
+  const y=m[1]||new Date().getFullYear(),mo=+m[2],d=+m[3];if(mo<1||mo>12||d<1||d>31)return null;return `${y}-${pd(mo)}-${pd(d)}T${pd(m[4]||0)}:${pd(m[5]||0)}`}
+ const LBL=[
+  ['exit',/(avg\.?\s*close\s*price|close\s*price|closing\s*price|exit\s*price|harga\s*penutupan(\s*rata-?rata)?|harga\s*keluar|harga\s*tutup)/i],
+  ['entry',/(avg\.?\s*(entry|open)\s*price|entry\s*price|open\s*price|harga\s*(masuk|entri|pembukaan)(\s*rata-?rata)?)/i],
+  ['mark',/(mark\s*price|harga\s*(tanda|mark))/i],
+  ['last',/(last\s*price|harga\s*terakhir)/i],
+  ['liq',/(liq\.?(uidation)?\s*price|harga\s*likuidasi|liq\.)/i],
+  ['funding',/(funding\s*fee|biaya\s*pendanaan)/i],
+  ['size',/(max\s*open\s*interest|closed\s*vol(ume)?\.?|\bsize\b|ukuran|posisi\s*terbuka\s*maks|volume\s*tertutup|\bqty\b|\bamount\b|\bjumlah\b)/i],
+  ['margin',/\bmargin\b(?!\s*(ratio|mode|rasio|balance|saldo))/i],
+  ['fee',/(trading\s*fee|\bfees?\b|commission|biaya(\s*transaksi)?|komisi)/i],
+  ['pnl',/((closing|realized|unrealized)\s*pnl|\bpnl\b|\bl\/r\b)/i],
+  ['roi',/\b(roi|roe)\b/i],
+  ['opened',/(opened|open\s*time|time\s*opened|dibuka|waktu\s*(buka|pembukaan))/i],
+  ['closed',/(close\s*time|time\s*closed|\bclosed\b|ditutup|waktu\s*(tutup|penutupan))/i]];
+ const PAIR=/\b([A-Z0-9]{2,15}?)(USDT|USDC|FDUSD|BUSD)(?:[_ ]?PERP)?\b|\b([A-Z0-9]{2,10})USD_?PERP\b/;
+ function fromTSV(tsv){const out=[];for(const ln of String(tsv).split('\n').slice(1)){const c=ln.split('\t');if(c.length<12||c[0]!=='5')continue;const t=c.slice(11).join('\t').trim();if(!t)continue;const x=+c[6],y=+c[7],w=+c[8],h=+c[9];out.push({t,x0:x,y0:y,x1:x+w,y1:y+h})}return out}
+ function fromText(text){const out=[];String(text).split('\n').forEach((l,i)=>{let x=0;for(const w of l.split(/(\s+)/)){if(w.trim())out.push({t:w,x0:x*10,y0:i*30,x1:(x+w.length)*10,y1:i*30+20});x+=w.length}});return out}
+ function lines(tok){
+  const T=tok.map(o=>({...o,yc:(o.y0+o.y1)/2,h:o.y1-o.y0})).sort((a,b)=>a.yc-b.yc);const hs=T.map(o=>o.h).sort((a,b)=>a-b),H=hs[hs.length>>1]||20;
+  const L=[];for(const o of T){const l=L.find(l=>Math.abs(l.yc-o.yc)<H*.55);if(l){l.t.push(o);l.yc=(l.yc*(l.t.length-1)+o.yc)/l.t.length}else L.push({yc:o.yc,t:[o]})}
+  for(const l of L)l.t.sort((a,b)=>a.x0-b.x0);
+  // split a line into chunks where horizontal gap is large (columns)
+  const C=[];for(const l of L){let cur=null;for(const o of l.t){if(cur&&o.x0-cur.x1<H*1.6){cur.t.push(o);cur.x1=o.x1}else{cur={t:[o],x0:o.x0,x1:o.x1,yc:l.yc};C.push(cur)}}}
+  for(const c of C){c.s=c.t.map(o=>o.t).join(' ');c.y0=Math.min(...c.t.map(o=>o.y0));c.y1=Math.max(...c.t.map(o=>o.y1))}
+  return{L:L.sort((a,b)=>a.yc-b.yc),C,H}}
+ function seg(C,H){
+  const labels=[],vals=[];
+  for(const c of C){let s=c.s,rest=s,used=[];
+   for(const[k,re]of LBL){const m=rest.match(re);if(m&&!labels.some(l=>l.c===c&&l.k===k)){labels.push({k,c,x0:c.x0,x1:c.x1,y0:c.y0,y1:c.y1,yc:c.yc,unit:((c.s.match(/\((USDT|USDC|USD|BUSD|FDUSD)\)/i)||[])[1]||'').toUpperCase()});rest=rest.replace(m[0],' '.repeat(m[0].length))}}
+   // values inside chunk (numbers/dates not part of label words)
+   const ws=c.t;for(let i=0;i<ws.length;i++){const w=ws[i].t;
+    if(DATE.test(w)){const tm=ws[i+1]&&TIME.test(ws[i+1].t)?ws[i+1].t:'';const d=date(w+(tm?' '+tm:''));if(d)vals.push({type:'date',v:d,x0:ws[i].x0,x1:(tm?ws[i+1]:ws[i]).x1,y0:ws[i].y0,y1:ws[i].y1,yc:(ws[i].y0+ws[i].y1)/2,c});if(tm)i++;continue}
+    const n=num(w);if(n!=null&&!/^\d{1,3}[xX×]$/.test(w)&&!(PAIR.test(w))){const nxt=(ws[i+1]?.t||'').toUpperCase();
+     vals.push({type:'num',v:n,pct:/%/.test(w)||nxt==='%',unit:/^[A-Z]{2,6}$/.test(nxt)?nxt:(w.match(/[A-Z]{2,6}$/)||[''])[0],raw:w,x0:ws[i].x0,x1:ws[i].x1,y0:ws[i].y0,y1:ws[i].y1,yc:(ws[i].y0+ws[i].y1)/2,c})}}}
+  // labels inside same chunk with a value right after: prefer it
+  const pairs=[];
+  for(const l of labels){const want=l.k==='opened'||l.k==='closed'?'date':'num';
+   for(const v of vals){if(v.type!==want)continue;let d=null;
+    if(Math.abs(v.yc-l.yc)<H*.6&&v.x0>=l.x0-2)d=(v.c===l.c?0:Math.max(0,v.x0-l.x1))+1;
+    else if(v.yc>l.yc&&v.y0-l.y1<H*3.2){const gap=Math.max(0,Math.max(l.x0,v.x0)-Math.min(l.x1,v.x1));d=(v.y0-l.y1)+gap*3+H*.5}
+    if(d!=null)pairs.push({l,v,d})}}
+  pairs.sort((a,b)=>a.d-b.d);const f={},usedV=new Set(),usedL=new Set();
+  for(const p of pairs){if(usedV.has(p.v)||usedL.has(p.l)||f[p.l.k]!=null)continue;
+   if(p.l.k==='roi'&&!p.v.pct&&Math.abs(p.v.v)>1000)continue;
+   if(p.l.k!=='roi'&&p.v.pct)continue;
+   f[p.l.k]=p.v.v;if(p.l.k==='size')f.sizeUnit=p.v.unit||p.l.unit;if(p.l.k==='margin'||p.l.k==='pnl')f[p.l.k+'Unit']=p.v.unit;usedV.add(p.v);usedL.add(p.l)}
+  const text=C.map(c=>c.s).join('\n');
+  if(f.roi==null){const r=vals.find(v=>v.pct&&!usedV.has(v));if(r&&/roi|roe/i.test(text)){f.roi=r.v;usedV.add(r)}}
+  const ds=vals.filter(v=>v.type==='date'&&!usedV.has(v)).map(v=>v.v).sort();
+  if(f.opened==null&&ds.length)f.opened=ds.shift();if(f.closed==null&&ds.length)f.closed=ds.pop();
+  const pm=text.match(PAIR);f.pair=pm?(pm[1]?pm[1]+pm[2]:pm[3]+'USD_PERP'):null;
+  const sd=text.match(/\b(long|short|buy|sell|beli|jual)\b/i);if(sd)f.side=/long|buy|beli/i.test(sd[1])?'LONG':'SHORT';
+  const lv=text.match(/\b(\d{1,3})\s?[xX×]\b/);if(lv&&+lv[1]>=1&&+lv[1]<=200)f.lev=+lv[1];
+  const mm=text.match(/\b(cross|isolated|silang|terisolasi)\b/i);if(mm)f.marginMode=/cross|silang/i.test(mm[1])?'Cross':'Isolated';
+  f.unreal=/unrealized|belum\s*terealisasi/i.test(text);f.closedFlag=/closing\s*pnl|realized\s*pnl|\bclosed\b|ditutup|close\s*price|harga\s*penutupan/i.test(text)&&!f.unreal;
+  return f}
+ function parse(tok){
+  const{C,H}=lines(tok);if(!C.length)return[];
+  // split by pair headers (multiple positions in one screenshot)
+  const heads=C.filter(c=>PAIR.test(c.s)).sort((a,b)=>a.yc-b.yc).filter((c,i,a)=>!i||c.yc-a[i-1].yc>H*3);
+  if(heads.length<2)return[seg(C,H)].filter(f=>f.pair||f.entry!=null);
+  return heads.map((h,i)=>{const top=i?h.yc-H*.6:-1e9,bot=heads[i+1]?heads[i+1].yc-H*.6:1e9;return seg(C.filter(c=>c.yc>=top&&c.yc<bot),H)}).filter(f=>f.entry!=null||f.pnl!=null)}
+ function toTrade(f){
+  const dir=f.side==='SHORT'?-1:1,en=f.entry;let lev=f.lev||null,qty=null,notional=null;
+  if(f.size!=null){const s=Math.abs(f.size);if(/^(USDT|USDC|USD|BUSD|FDUSD)$/.test(f.sizeUnit||''))notional=s;else qty=s}
+  if(qty==null&&notional!=null&&en)qty=notional/en;
+  let margin=f.margin!=null?Math.abs(f.margin):null;
+  const isOpen=f.unreal||(!f.closedFlag&&f.exit==null);
+  const pnl=f.pnl;
+  if(margin==null&&pnl!=null&&f.roi)margin=Math.abs(pnl/(f.roi/100));
+  let exit=f.exit??null;
+  if(qty==null&&pnl!=null&&en&&exit!=null&&exit!==en)qty=Math.abs(pnl/((exit-en)*dir));
+  if(qty==null&&margin!=null&&lev&&en)qty=margin*lev/en;
+  if(margin==null&&qty!=null&&lev&&en)margin=qty*en/lev;
+  if(!lev&&margin&&qty&&en)lev=Math.max(1,Math.round(qty*en/margin));
+  if(!isOpen&&exit==null&&pnl!=null&&qty&&en)exit=en+pnl/(qty*dir);
+  const r=x=>x==null||!isFinite(x)?'':+(+x).toPrecision(8);
+  const t={pair:f.pair||'',side:f.side||'',lev:lev||'',marginMode:f.marginMode||'',entry:r(en),exit:isOpen?'':r(exit),margin:r(margin!=null?+margin.toFixed(4):null),
+   gross:!isOpen&&pnl!=null?r(pnl):'',fee:f.fee!=null?r(Math.abs(f.fee)):'',funding:f.funding!=null?r(-f.funding):'',entryAt:f.opened||'',exitAt:isOpen?'':(f.closed||''),
+   status:isOpen?'RUNNING / OPEN':pnl!=null?(pnl>0?'WIN':pnl<0?'LOSS':'BREAKEVEN (BE)'):''};
+  const keys=['pair','side','lev','entry','margin','entryAt'].concat(isOpen?[]:['exit','gross','exitAt']);
+  t._found=keys.filter(k=>t[k]!==''&&t[k]!=null).length;t._of=keys.length;t._mark=f.mark??f.last??null;t._liq=f.liq??null;t._open=isOpen;
+  return t}
+ return{num,date,fromTSV,fromText,parse,toTrade,lines}
+})();
+
+/* ========== SCREENSHOT → JURNAL ========== */
+const IDB={p:null,open(){return this.p||(this.p=new Promise((res,rej)=>{try{const r=indexedDB.open('jfp-shots',1);r.onupgradeneeded=()=>r.result.createObjectStore('img');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}}))},
+ async op(mode,fn){const db=await this.open();return new Promise((res,rej)=>{const tx=db.transaction('img',mode),st=tx.objectStore('img');const r=fn(st);tx.oncomplete=()=>res(r&&r.result);tx.onerror=()=>rej(tx.error)})},
+ put(k,v){return this.op('readwrite',s=>s.put(v,k))},get(k){return this.op('readonly',s=>s.get(k))},del(k){return this.op('readwrite',s=>s.delete(k))}};
+const SHOT={pending:null,onSaved:null,url:null};
+function shotUI(id,note){const box=$('#tfShot');if(!box)return;if(SHOT.url){URL.revokeObjectURL(SHOT.url);SHOT.url=null}
+ const show=blob=>{SHOT.url=blob?URL.createObjectURL(blob):null;
+  box.innerHTML=`<div class="shotbar">${SHOT.url?`<a href="${SHOT.url}" target="_blank" rel="noopener" class="shotthumb"><img src="${SHOT.url}" alt="Screenshot trade"></a>`:''}<div style="flex:1;min-width:200px">${note?`<p class="small" style="margin:0 0 8px">${note}</p>`:''}<label class="btn" style="display:inline-flex">${SHOT.url?'Ganti screenshot':'Lampirkan screenshot'}<input type="file" accept="image/*" hidden id="tfShotIn"></label>${SHOT.url?' <button type="button" class="ghost" id="tfShotDel">Lepas</button>':''}</div></div>`;
+  $('#tfShotIn').onchange=async e=>{const f=e.target.files[0];if(!f)return;SHOT.pending=await shrink(f,1600,.82);show(SHOT.pending)};
+  const d=$('#tfShotDel');if(d)d.onclick=()=>{SHOT.pending='remove';show(null)}};
+ if(SHOT.pending&&SHOT.pending!=='remove')show(SHOT.pending);else if(id&&DB.trades.find(t=>t.id===id)?.shot)IDB.get(id).then(show).catch(()=>show(null));else show(null)}
+function loadImg(file){return new Promise((res,rej)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{res(im);setTimeout(()=>URL.revokeObjectURL(u),1000)};im.onerror=rej;im.src=u})}
+async function shrink(file,max,q){const im=await loadImg(file),s=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext('2d').drawImage(im,0,0,c.width,c.height);return new Promise(r=>c.toBlob(r,'image/jpeg',q))}
+async function prepOCR(file){const im=await loadImg(file),sc=Math.min(2.5,Math.max(1,1600/im.width)),c=document.createElement('canvas');c.width=Math.round(im.width*sc);c.height=Math.round(im.height*sc);
+ const x=c.getContext('2d',{willReadFrequently:true});x.imageSmoothingQuality='high';x.drawImage(im,0,0,c.width,c.height);const d=x.getImageData(0,0,c.width,c.height),p=d.data;let sumL=0;const g=new Uint8ClampedArray(p.length/4);
+ for(let i=0,j=0;i<p.length;i+=4,j++){const l=.299*p[i]+.587*p[i+1]+.114*p[i+2];g[j]=l;sumL+=l}
+ const inv=sumL/g.length<110;const h=new Uint32Array(256);for(let j=0;j<g.length;j++){if(inv)g[j]=255-g[j];h[g[j]]++}
+ let lo=0,hi=255,acc=0;const cut=g.length*.01;for(;lo<255&&(acc+=h[lo])<cut;lo++);acc=0;for(;hi>0&&(acc+=h[hi])<cut;hi--);const rg=Math.max(1,hi-lo);
+ for(let i=0,j=0;i<p.length;i+=4,j++){const v=Math.max(0,Math.min(255,(g[j]-lo)*255/rg));p[i]=p[i+1]=p[i+2]=v}x.putImageData(d,0,0);return c}
+let tessP=null;
+function loadTess(){return tessP||(tessP=new Promise((res,rej)=>{if(window.Tesseract)return res();const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js';s.onload=res;s.onerror=()=>{tessP=null;rej(new Error('Mesin OCR tidak bisa dimuat (perlu internet).'))};document.head.appendChild(s)}))}
+let tessW=null;
+async function ocr(file,prog){await loadTess();if(!tessW)tessW=await Tesseract.createWorker('eng',1,{logger:m=>{if(m.status==='recognizing text')prog(m.progress)}});
+ const c=await prepOCR(file);let best=[];
+ for(const psm of ['11','3']){await tessW.setParameters({tessedit_pageseg_mode:psm,preserve_interword_spaces:'1'});const{data}=await tessW.recognize(c,{},{tsv:true,text:true});
+  const tok=data.tsv?SCAN.fromTSV(data.tsv):SCAN.fromText(data.text||'');const tr=SCAN.parse(tok).map(SCAN.toTrade);const sc=t=>t.reduce((s,x)=>s+x._found,0);
+  if(sc(tr)>sc(best))best=tr;if(best.length&&best.every(t=>t._found===t._of))break}
+ return best}
+const AIK=KEY+'.ai';
+function aiCfg(){try{return JSON.parse(localStorage.getItem(AIK)||'{}')}catch(e){return{}}}
+const AI_PROMPT=`You read screenshots from the Binance Futures app or website (any language, light or dark mode): position history, open positions, PnL share cards, trade/order history.
+Return ONLY a JSON array, one object per distinct position visible (no prose, no code fence). Use null for anything not shown. Numbers as plain numbers (no thousands separators, dot decimal). Fields:
+{"pair":"BTCUSDT","side":"LONG|SHORT","leverage":20,"margin_mode":"Cross|Isolated","entry_price":0,"exit_price":0,"mark_price":0,"liq_price":0,"quantity":0,"quantity_unit":"coin|quote","margin":0,"pnl":0,"pnl_is_unrealized":false,"roi_percent":0,"fee":0,"funding_fee":0,"opened_at":"YYYY-MM-DD HH:MM","closed_at":"YYYY-MM-DD HH:MM","is_closed":true}
+Rules: "Buy/Long" => LONG, "Sell/Short" => SHORT. exit_price is the average close price for closed positions. Funding fee: negative if paid by the trader. Keep timestamps exactly as shown.`;
+async function aiRead(file){const cfg=aiCfg();if(!cfg.key)throw new Error('API key Claude belum diisi.');
+ const blob=await shrink(file,1568,.9),b64=await new Promise(r=>{const fr=new FileReader();fr.onload=()=>r(String(fr.result).split(',')[1]);fr.readAsDataURL(blob)});
+ const res=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'content-type':'application/json','x-api-key':cfg.key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},
+  body:JSON.stringify({model:cfg.model||'claude-sonnet-5-5',max_tokens:2000,messages:[{role:'user',content:[{type:'image',source:{type:'base64',media_type:'image/jpeg',data:b64}},{type:'text',text:AI_PROMPT}]}]})});
+ const j=await res.json().catch(()=>({}));if(!res.ok)throw new Error((j.error&&j.error.message)||('HTTP '+res.status));
+ const txt=(j.content||[]).map(c=>c.text||'').join('');const m=txt.match(/\[[\s\S]*\]/);if(!m)throw new Error('Jawaban AI tidak berisi data trade.');
+ return JSON.parse(m[0]).map(o=>{const n=v=>v==null||v===''?null:SCAN.num(v);const closed=o.is_closed!==false&&!o.pnl_is_unrealized&&(o.exit_price!=null||o.closed_at);
+  return SCAN.toTrade({pair:o.pair?String(o.pair).toUpperCase().replace(/[^A-Z0-9_]/g,''):null,side:/short|sell/i.test(o.side||'')?'SHORT':o.side?'LONG':null,lev:n(o.leverage),marginMode:o.margin_mode?(/cross/i.test(o.margin_mode)?'Cross':'Isolated'):null,
+   entry:n(o.entry_price),exit:n(o.exit_price),mark:n(o.mark_price),liq:n(o.liq_price),size:n(o.quantity),sizeUnit:o.quantity_unit==='quote'?'USDT':'',margin:n(o.margin),pnl:n(o.pnl),roi:n(o.roi_percent),fee:n(o.fee),funding:n(o.funding_fee),
+   opened:o.opened_at?SCAN.date(String(o.opened_at)):null,closed:o.closed_at?SCAN.date(String(o.closed_at)):null,unreal:!closed,closedFlag:closed})})}
+const SQ=[];let scanEngine=(()=>{try{return localStorage.getItem(KEY+'.engine')||'ocr'}catch(e){return 'ocr'}})();
+function scanDefaults(t){const tr={...t};for(const k in tr)if(k[0]==='_')delete tr[k];
+ tr.balance=+(stats(DB.trades).eq||DB.settings.initial).toFixed(2);tr.contract=L('contract')[0];tr.posMode=L('posMode')[0];tr.marginAsset=DB.settings.bnb?(L('marginAsset').find(x=>/BNB/.test(x))||'USDT'):'USDT';
+ tr.macro=L('macro')[0];tr.tone=L('tone')[0];if(!tr.entryAt)tr.entryAt=localStr(new Date());tr.session=sessionFor(tr.entryAt);tr.tags='screenshot';
+ tr.notes=`Import screenshot (${scanEngine==='ai'?'AI':'OCR'})${t._mark?` · mark saat screenshot ${price(t._mark)}`:''}${t._liq?` · likuidasi ${price(t._liq)}`:''}`;
+ if(!tr.status)tr.status='RUNNING / OPEN';return tr}
+function openScan(files){const d=$('#dlgScan');if(!d.open)d.showModal();renderScan();if(files&&files.length)addScan(files)}
+function renderScan(){
+ const cfg=aiCfg();$$('#scEngine button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.e===scanEngine));
+ $('#scAI').hidden=scanEngine!=='ai';$('#scKey').value=cfg.key||'';$('#scModel').value=cfg.model||'claude-sonnet-5-5';
+ const list=$('#scList');
+ list.innerHTML=SQ.length?SQ.map((it,i)=>`<div class="scitem"><img src="${it.url}" alt=""><div style="flex:1;min-width:0">
+  <div class="small mute" style="display:flex;justify-content:space-between;gap:8px"><span>${esc(it.name)}</span><span>${it.state==='work'?'Membaca…':it.state==='err'?'':it.trades?it.trades.length+' posisi terdeteksi':''}</span></div>
+  ${it.state==='work'?`<div class="meter"><i id="scp${i}" style="width:${Math.round((it.p||0)*100)}%"></i></div>`:''}
+  ${it.state==='err'?`<p class="dn small" style="margin:6px 0">${esc(it.err)}</p>`:''}
+  ${it.trades&&!it.trades.length?'<p class="warn small" style="margin:6px 0">Tidak ada data trade yang terbaca. Coba screenshot yang lebih jelas (detail posisi / Position History), atau pakai mode AI.</p>':''}
+  ${(it.trades||[]).map((t,k)=>`<div class="scrow"><div style="min-width:0"><b>${esc(t.pair||'Pair ?')}</b> <span class="pill ${String(t.side).toLowerCase()}">${esc(t.side||'?')} ${t.lev?esc(t.lev)+'x':''}</span> ${t._open?'<span class="pill open">OPEN</span>':''}
+   <div class="small mono">${price(num(t.entry))} → ${t._open?'(terbuka)':price(num(t.exit))} · ${t.gross!==''?`<b class="${cls(num(t.gross))}">${money(num(t.gross))}</b>`:'PnL ?'}</div>
+   <div class="small mute">${t._found}/${t._of} kolom terbaca${t._found<t._of?' — lengkapi saat review':''}</div></div>
+   <div style="display:flex;gap:6px;flex-wrap:wrap">${t.saved?'<span class="pill win">Tersimpan</span>':`<button class="sm" data-rv="${i}:${k}">Review</button><button class="sm pri" data-sv="${i}:${k}">Simpan</button>`}</div></div>`).join('')}</div></div>`).join(''):'';
+ const ready=SQ.flatMap(it=>(it.trades||[]).filter(t=>!t.saved&&t.pair&&num(t.entry)));
+ $('#scAll').hidden=ready.length<2;$('#scAll').textContent=`Simpan semua (${ready.length})`}
+async function addScan(files){
+ for(const f of [...files]){if(!/^image\//.test(f.type))continue;SQ.push({file:f,name:f.name||'tempelan.png',url:URL.createObjectURL(f),state:'wait'})}
+ renderScan();
+ for(const it of SQ){if(it.state!=='wait')continue;it.state='work';it.p=0;renderScan();
+  try{it.trades=scanEngine==='ai'?await aiRead(it.file):await ocr(it.file,p=>{it.p=p;const el=$('#scp'+SQ.indexOf(it));if(el)el.style.width=Math.round(p*100)+'%'});
+   it.state='done';it.shot=await shrink(it.file,1600,.82)}
+  catch(e){it.state='err';it.err=(e&&e.message)||'Gagal membaca gambar.'}renderScan()}}
+function saveScanTrade(i,k,review){const it=SQ[i],t=it.trades[k],tr=scanDefaults(t);
+ if(review){$('#dlgScan').close();openTrade(tr,false,{shot:it.shot,note:`<b>Hasil baca screenshot — cek ulang semua angka.</b> ${t._found}/${t._of} kolom terisi otomatis. Bila PnL di Binance sudah termasuk fee, kosongkan kolom fee.`,onSaved:()=>{t.saved=true;openScan()},onCancel:()=>openScan()});return}
+ if(!tr.pair||!num(tr.entry)){toast('Pair/entry belum terbaca — pakai Review');return}
+ const id=uid();DB.trades.push({...tr,id,shot:!!it.shot});if(it.shot)IDB.put(id,it.shot).catch(()=>{});t.saved=true;commit();renderScan();toast(`${tr.pair} disimpan ke jurnal`)}
+$('#scList').addEventListener('click',e=>{const r=e.target.closest('[data-rv]'),s=e.target.closest('[data-sv]');if(r){const[i,k]=r.dataset.rv.split(':').map(Number);saveScanTrade(i,k,true)}if(s){const[i,k]=s.dataset.sv.split(':').map(Number);saveScanTrade(i,k,false)}});
+$('#scAll').onclick=()=>{SQ.forEach((it,i)=>(it.trades||[]).forEach((t,k)=>{if(!t.saved&&t.pair&&num(t.entry))saveScanTrade(i,k,false)}))};
+$('#scClear').onclick=()=>{SQ.splice(0).forEach(it=>URL.revokeObjectURL(it.url));renderScan()};
+$('#scFile').onchange=e=>{addScan(e.target.files);e.target.value=''};
+const dz=$('#scDrop');dz.addEventListener('dragover',e=>{e.preventDefault();dz.classList.add('over')});dz.addEventListener('dragleave',()=>dz.classList.remove('over'));
+dz.addEventListener('drop',e=>{e.preventDefault();dz.classList.remove('over');addScan(e.dataTransfer.files)});
+$('#scEngine').onclick=e=>{const b=e.target.closest('button[data-e]');if(!b)return;scanEngine=b.dataset.e;try{localStorage.setItem(KEY+'.engine',scanEngine)}catch(_){}renderScan()};
+$('#scKeySave').onclick=()=>{try{localStorage.setItem(AIK,JSON.stringify({key:$('#scKey').value.trim(),model:$('#scModel').value.trim()||'claude-sonnet-5-5'}));toast('API key disimpan di browser ini')}catch(e){toast('Gagal menyimpan')}};
+$('#btnScan').onclick=()=>openScan();
+document.addEventListener('paste',e=>{const fs=[...(e.clipboardData?.items||[])].filter(i=>i.kind==='file'&&/^image\//.test(i.type)).map(i=>i.getAsFile());if(!fs.length)return;
+ if($('#dlgTrade').open){e.preventDefault();shrink(fs[0],1600,.82).then(b=>{SHOT.pending=b;shotUI(editing)});toast('Screenshot dilampirkan');return}
+ if(e.target.closest('input,textarea'))return;e.preventDefault();openScan(fs)});
+
 /* ========== router & wiring ========== */
-const VIEWS={dashboard:renderDash,jurnal:renderJournal,planner:()=>{renderPlannerForm();renderPlanner()},analitik:renderAnalytics,kalender:renderCal,'risk-lab':runMC,pengaturan:renderSettings};
-function route(){let v=location.hash.slice(1);if(!VIEWS[v])v='dashboard';$$('section.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
+const VIEWS={dashboard:renderDash,jurnal:renderJournal,planner:()=>{renderPlannerForm();renderPlanner()},analitik:renderAnalytics,kalender:renderCal,pasar:renderMarket,'risk-lab':runMC,pengaturan:renderSettings};
+function route(){let v=location.hash.slice(1);if(!VIEWS[v])v='dashboard';if(v!=='pasar')mkStop();$$('section.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
  $$('#tabs a').forEach(a=>{if(a.hash==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  try{VIEWS[v]()}catch(e){console.error(e)}window.scrollTo(0,0)}
 function commit(){CACHE=new Map();save();route()}
