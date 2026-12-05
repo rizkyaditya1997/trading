@@ -188,6 +188,13 @@ button.sm{min-height:32px;padding:0 10px;font-size:13px}
 .chmain canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;user-select:none}
 #chSide .verdict b{font-size:18px}
 @media(max-width:1000px){.chwrap{grid-template-columns:minmax(0,1fr)}.chmain{height:clamp(380px,62vh,620px)}}
+.xl details summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.xl details summary::-webkit-details-marker{display:none}
+.xl details summary span::after{content:' ›';color:var(--mute);display:inline-block;transition:transform .15s}
+.xl details[open] summary span::after{transform:rotate(90deg)}
+.xl details summary:hover span{text-decoration:underline;text-decoration-color:var(--line)}
+.xp{margin:8px 0 4px;padding:10px 12px;background:var(--bg2);border-radius:10px;font-size:13.5px;line-height:1.5}
+.xp h4{font:600 12px Inter,sans-serif;color:var(--mute);margin:10px 0 2px}.xp h4:first-of-type{margin-top:0}.xp p{margin:0}.xp button{margin-top:10px}
 /* modal */
 dialog{border:0;padding:0;border-radius:16px;background:var(--bg);color:var(--ink);width:min(980px,96vw);max-height:92vh;max-height:92dvh;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.35)}
 dialog[open]{display:flex;flex-direction:column}
@@ -1502,31 +1509,31 @@ const PAT=(()=>{
  function detect(b){
   const n=b.length;if(n<60)return null;const c=b.map(x=>x.c),R=rsi(c),At=atr(b),A=At[n-1]||((b[n-1].h-b[n-1].l)||1),e20=ema(c,20),e50=ema(c,50),e200=n>=200?ema(c,200):null;
   const from=Math.max(0,n-300),P=pivots(b,5,from),p3=pivots(b,3,Math.max(0,n-80)),last=b[n-1],out={zones:zones(b,P,A,from),trends:[],patterns:[],candles:[],divs:[],fib:null,A,R,e20,e50,e200};
-  const why=[];let sc=0;const add=(v,t)=>{sc+=v;why.push([v,t])};
+  const why=[];let sc=0;const add=(v,t,k,ctx)=>{sc+=v;why.push([v,t,k,ctx])};const lastP=()=>out.patterns[out.patterns.length-1];
   // trend & structure
-  if(e200){if(last.c>e20[n-1]&&e20[n-1]>e50[n-1]&&e50[n-1]>e200[n-1])add(2,'EMA20 > EMA50 > EMA200 — tren naik tersusun');else if(last.c<e20[n-1]&&e20[n-1]<e50[n-1]&&e50[n-1]<e200[n-1])add(-2,'EMA20 < EMA50 < EMA200 — tren turun tersusun')}
-  else if(e20[n-1]>e50[n-1])add(1,'EMA20 di atas EMA50');else add(-1,'EMA20 di bawah EMA50');
+  if(e200){if(last.c>e20[n-1]&&e20[n-1]>e50[n-1]&&e50[n-1]>e200[n-1])add(2,'EMA20 > EMA50 > EMA200 — tren naik tersusun','ema3',{dir:1});else if(last.c<e20[n-1]&&e20[n-1]<e50[n-1]&&e50[n-1]<e200[n-1])add(-2,'EMA20 < EMA50 < EMA200 — tren turun tersusun','ema3',{dir:-1})}
+  else if(e20[n-1]>e50[n-1])add(1,'EMA20 di atas EMA50','ema2',{dir:1});else add(-1,'EMA20 di bawah EMA50','ema2',{dir:-1});
   const H=P.H.slice(-2),Lw=P.L.slice(-2);
-  if(H.length===2&&Lw.length===2){if(H[1].p>H[0].p&&Lw[1].p>Lw[0].p)add(2,'Struktur higher high & higher low');else if(H[1].p<H[0].p&&Lw[1].p<Lw[0].p)add(-2,'Struktur lower high & lower low')}
+  if(H.length===2&&Lw.length===2){if(H[1].p>H[0].p&&Lw[1].p>Lw[0].p){if(last.c<Lw[1].p)add(-1,'Struktur naik rusak — close di bawah higher low terakhir','struct',{dir:1,H,L:Lw,brk:true});else add(2,'Struktur higher high & higher low','struct',{dir:1,H,L:Lw})}else if(H[1].p<H[0].p&&Lw[1].p<Lw[0].p){if(last.c>H[1].p)add(1,'Struktur turun rusak — close di atas lower high terakhir','struct',{dir:-1,H,L:Lw,brk:true});else add(-2,'Struktur lower high & lower low','struct',{dir:-1,H,L:Lw})}}
   // trendlines
-  const ts=trend(b,P.L.slice(-8),A,'sup'),tr=trend(b,P.H.slice(-8),A,'res');if(ts){out.trends.push(ts);if(ts.brk)add(-1.5,'Trendline support baru ditembus (breakdown)')}if(tr){out.trends.push(tr);if(tr.brk)add(1.5,'Trendline resistance baru ditembus (breakout)')}
+  const ts=trend(b,P.L.slice(-8),A,'sup'),tr=trend(b,P.H.slice(-8),A,'res');if(ts){out.trends.push(ts);if(ts.brk)add(-1.5,'Trendline support baru ditembus (breakdown)','tlbrk',ts)}if(tr){out.trends.push(tr);if(tr.brk)add(1.5,'Trendline resistance baru ditembus (breakout)','tlbrk',tr)}
   if(ts&&tr&&Math.min(ts.b.i,tr.b.i)>n-150){const su=tr.slope,sl=ts.slope,conv=su-sl<-0.004,par=Math.abs(su-sl)<0.006,flat=x=>Math.abs(x)<0.006;let name=null,kind='neutral';
    if(conv&&flat(su)&&sl>0){name='Ascending triangle';kind='bull'}else if(conv&&flat(sl)&&su<0){name='Descending triangle';kind='bear'}else if(conv&&su<0&&sl>0){name='Symmetrical triangle';kind='neutral'}
    else if(conv&&su>0&&sl>0){name='Rising wedge';kind='bear'}else if(conv&&su<0&&sl<0){name='Falling wedge';kind='bull'}else if(par&&sl>0.004){name='Channel naik';kind='bull'}else if(par&&sl<-0.004){name='Channel turun';kind='bear'}
-   if(name){if(tr.brk)kind='bull';else if(ts.brk)kind='bear';out.patterns.push({name,kind,pts:[],lines:[ts,tr],at:n-1,note:tr.brk?'Sudah breakout ke atas':ts.brk?'Sudah breakdown ke bawah':kind==='bull'?'Cenderung pecah ke atas':kind==='bear'?'Cenderung pecah ke bawah':'Tunggu arah breakout'});add(kind==='bull'?1.5:kind==='bear'?-1.5:0,`Pola ${name}`)}}
+   if(name){if(tr.brk)kind='bull';else if(ts.brk)kind='bear';out.patterns.push({name,kind,pts:[],lines:[ts,tr],at:n-1,note:tr.brk?'Sudah breakout ke atas':ts.brk?'Sudah breakdown ke bawah':kind==='bull'?'Cenderung pecah ke atas':kind==='bear'?'Cenderung pecah ke bawah':'Tunggu arah breakout'});add(kind==='bull'?1.5:kind==='bear'?-1.5:0,`Pola ${name}`,'pat',lastP())}}
   // double top/bottom
   const H5=P.H.filter(x=>x.i>n-120),L5=P.L.filter(x=>x.i>n-120);
-  if(H5.length>=2){const[a,c2]=H5.slice(-2);if(Math.abs(a.p-c2.p)<0.6*A&&c2.i-a.i>=6){const tr_=Math.min(...b.slice(a.i,c2.i+1).map(x=>x.l));if((Math.min(a.p,c2.p)-tr_)>1.5*A&&last.c<Math.min(a.p,c2.p)){const conf=last.c<tr_;out.patterns.push({name:'Double top',kind:'bear',pts:[a,{i:b.slice(a.i,c2.i+1).findIndex(x=>x.l===tr_)+a.i,p:tr_},c2],neck:tr_,at:c2.i,note:conf?'Terkonfirmasi — close di bawah neckline':'Belum konfirmasi — neckline '+tr_.toPrecision(6)});add(conf?-2.5:-1,`Double top${conf?' terkonfirmasi':''}`)}}}
-  if(L5.length>=2){const[a,c2]=L5.slice(-2);if(Math.abs(a.p-c2.p)<0.6*A&&c2.i-a.i>=6){const pk=Math.max(...b.slice(a.i,c2.i+1).map(x=>x.h));if((pk-Math.max(a.p,c2.p))>1.5*A&&last.c>Math.max(a.p,c2.p)){const conf=last.c>pk;out.patterns.push({name:'Double bottom',kind:'bull',pts:[a,{i:b.slice(a.i,c2.i+1).findIndex(x=>x.h===pk)+a.i,p:pk},c2],neck:pk,at:c2.i,note:conf?'Terkonfirmasi — close di atas neckline':'Belum konfirmasi — neckline '+pk.toPrecision(6)});add(conf?2.5:1,`Double bottom${conf?' terkonfirmasi':''}`)}}}
+  if(H5.length>=2){const[a,c2]=H5.slice(-2);if(Math.abs(a.p-c2.p)<0.6*A&&c2.i-a.i>=6){const tr_=Math.min(...b.slice(a.i,c2.i+1).map(x=>x.l));if((Math.min(a.p,c2.p)-tr_)>1.5*A&&last.c<Math.min(a.p,c2.p)){const conf=last.c<tr_;out.patterns.push({name:'Double top',kind:'bear',pts:[a,{i:b.slice(a.i,c2.i+1).findIndex(x=>x.l===tr_)+a.i,p:tr_},c2],neck:tr_,at:c2.i,note:conf?'Terkonfirmasi — close di bawah neckline':'Belum konfirmasi — neckline '+tr_.toPrecision(6)});add(conf?-2.5:-1,`Double top${conf?' terkonfirmasi':''}`,'pat',lastP())}}}
+  if(L5.length>=2){const[a,c2]=L5.slice(-2);if(Math.abs(a.p-c2.p)<0.6*A&&c2.i-a.i>=6){const pk=Math.max(...b.slice(a.i,c2.i+1).map(x=>x.h));if((pk-Math.max(a.p,c2.p))>1.5*A&&last.c>Math.max(a.p,c2.p)){const conf=last.c>pk;out.patterns.push({name:'Double bottom',kind:'bull',pts:[a,{i:b.slice(a.i,c2.i+1).findIndex(x=>x.h===pk)+a.i,p:pk},c2],neck:pk,at:c2.i,note:conf?'Terkonfirmasi — close di atas neckline':'Belum konfirmasi — neckline '+pk.toPrecision(6)});add(conf?2.5:1,`Double bottom${conf?' terkonfirmasi':''}`,'pat',lastP())}}}
   // head & shoulders
   const hs=(arr,inv)=>{if(arr.length<3)return;const[a,h,c3]=arr.slice(-3),s=inv?-1:1;if(s*(h.p-a.p)>A&&s*(h.p-c3.p)>A&&Math.abs(a.p-c3.p)<1.2*A&&c3.i>n-60){const t1i=a.i+b.slice(a.i,h.i+1).reduce((m,x,j,ar)=>(inv?x.h>ar[m].h:x.l<ar[m].l)?j:m,0),t2i=h.i+b.slice(h.i,c3.i+1).reduce((m,x,j,ar)=>(inv?x.h>ar[m].h:x.l<ar[m].l)?j:m,0);
     const t1={i:t1i,p:inv?b[t1i].h:b[t1i].l},t2={i:t2i,p:inv?b[t2i].h:b[t2i].l},nk=lineAt(t1,t2,n-1),conf=inv?last.c>nk:last.c<nk;
-    out.patterns.push({name:inv?'Inverse head & shoulders':'Head & shoulders',kind:inv?'bull':'bear',pts:[a,t1,h,t2,c3],neckLine:[t1,t2],at:c3.i,note:conf?'Neckline sudah ditembus':'Pantau neckline '+nk.toPrecision(6)});add((inv?1:-1)*(conf?3:1.5),`${inv?'Inverse H&S':'Head & shoulders'}${conf?' terkonfirmasi':''}`)}};
+    out.patterns.push({name:inv?'Inverse head & shoulders':'Head & shoulders',kind:inv?'bull':'bear',pts:[a,t1,h,t2,c3],neckLine:[t1,t2],at:c3.i,note:conf?'Neckline sudah ditembus':'Pantau neckline '+nk.toPrecision(6)});add((inv?1:-1)*(conf?3:1.5),`${inv?'Inverse H&S':'Head & shoulders'}${conf?' terkonfirmasi':''}`,'pat',lastP())}};
   hs(P.H.filter(x=>x.i>n-150),false);hs(P.L.filter(x=>x.i>n-150),true);
   // divergence
   const dH=p3.H.slice(-2),dL=p3.L.slice(-2);
-  if(dH.length===2&&R[dH[1].i]!=null&&dH[1].p>dH[0].p&&R[dH[1].i]<R[dH[0].i]-3&&dH[1].i>n-25){out.divs.push({kind:'bear',a:dH[0],b:dH[1],ra:R[dH[0].i],rb:R[dH[1].i]});add(-1.5,'Bearish divergence RSI (harga HH, RSI LH)')}
-  if(dL.length===2&&R[dL[1].i]!=null&&dL[1].p<dL[0].p&&R[dL[1].i]>R[dL[0].i]+3&&dL[1].i>n-25){out.divs.push({kind:'bull',a:dL[0],b:dL[1],ra:R[dL[0].i],rb:R[dL[1].i]});add(1.5,'Bullish divergence RSI (harga LL, RSI HL)')}
+  if(dH.length===2&&R[dH[1].i]!=null&&dH[1].p>dH[0].p&&R[dH[1].i]<R[dH[0].i]-3&&dH[1].i>n-25){out.divs.push({kind:'bear',a:dH[0],b:dH[1],ra:R[dH[0].i],rb:R[dH[1].i]});add(-1.5,'Bearish divergence RSI (harga HH, RSI LH)','div',out.divs[out.divs.length-1])}
+  if(dL.length===2&&R[dL[1].i]!=null&&dL[1].p<dL[0].p&&R[dL[1].i]>R[dL[0].i]+3&&dL[1].i>n-25){out.divs.push({kind:'bull',a:dL[0],b:dL[1],ra:R[dL[0].i],rb:R[dL[1].i]});add(1.5,'Bullish divergence RSI (harga LL, RSI HL)','div',out.divs[out.divs.length-1])}
   // candles (last 3 closed bars)
   for(let i=n-3;i<n;i++){const x=b[i],p=b[i-1],q=b[i-2],rg=x.h-x.l||1e-9,bd=Math.abs(x.c-x.o),up=x.h-Math.max(x.o,x.c),lo=Math.min(x.o,x.c)-x.l;
    const push=(name,kind)=>out.candles.push({i,name,kind});
@@ -1537,14 +1544,14 @@ const PAT=(()=>{
    else if(bd/rg<0.1)push('Doji','neutral');
    if(q.c<q.o&&Math.abs(p.c-p.o)<Math.abs(q.c-q.o)*0.35&&x.c>x.o&&x.c>(q.o+q.c)/2)push('Morning star','bull');
    if(q.c>q.o&&Math.abs(p.c-p.o)<Math.abs(q.c-q.o)*0.35&&x.c<x.o&&x.c<(q.o+q.c)/2)push('Evening star','bear')}
-  for(const cd of out.candles.filter(c=>c.i>=n-2))add(cd.kind==='bull'?0.75:cd.kind==='bear'?-0.75:0,`Candle ${cd.name}`);
+  for(const cd of out.candles.filter(c=>c.i>=n-2))add(cd.kind==='bull'?0.75:cd.kind==='bear'?-0.75:0,`Candle ${cd.name}`,'candle',cd);
   // fib on last major swing
   const seg=b.slice(-120);let hi=-1e18,lo=1e18,hiI=0,loI=0;seg.forEach((x,j)=>{if(x.h>hi){hi=x.h;hiI=j}if(x.l<lo){lo=x.l;loI=j}});
   const off=n-seg.length;out.fib={up:loI<hiI,a:{i:off+(loI<hiI?loI:hiI),p:loI<hiI?lo:hi},b:{i:off+(loI<hiI?hiI:loI),p:loI<hiI?hi:lo}};
   // location vs zones
   const sup=out.zones.filter(z=>z.kind==='S').sort((a,b)=>b.hi-a.hi)[0],res=out.zones.filter(z=>z.kind==='R').sort((a,b)=>a.lo-b.lo)[0];
-  if(sup&&last.c-sup.hi<0.6*A)add(0.75,`Harga di atas support kuat (${sup.n}× sentuh)`);if(res&&res.lo-last.c<0.6*A)add(-0.75,`Harga di bawah resistance (${res.n}× sentuh)`);
-  if(R[n-1]>72)add(-0.5,`RSI ${R[n-1].toFixed(0)} overbought`);else if(R[n-1]<28)add(0.5,`RSI ${R[n-1].toFixed(0)} oversold`);
+  if(sup&&last.c-sup.hi<0.6*A)add(0.75,`Harga di atas support kuat (${sup.n}× sentuh)`,'zone',sup);if(res&&res.lo-last.c<0.6*A)add(-0.75,`Harga di bawah resistance (${res.n}× sentuh)`,'zone',res);
+  if(R[n-1]>72)add(-0.5,`RSI ${R[n-1].toFixed(0)} overbought`,'rsi',{v:R[n-1]});else if(R[n-1]<28)add(0.5,`RSI ${R[n-1].toFixed(0)} oversold`,'rsi',{v:R[n-1]});
   const bias=sc>=2?'BULLISH':sc<=-2?'BEARISH':'NETRAL',conf=Math.min(95,Math.round(40+Math.abs(sc)*8));
   // plan
   let plan=null;const res2=out.zones.filter(z=>z.kind==='R').sort((a,b)=>a.lo-b.lo),sup2=out.zones.filter(z=>z.kind==='S').sort((a,b)=>b.hi-a.hi);
@@ -1624,7 +1631,7 @@ function chDraw(){
  // journal trades
  if(CH.show.trades)drawTrades(x,g,K);
  // user drawings
- for(const d of CH.draws)drawShape(x,g,K,d,false);if(CH.tmp&&CH.mouse)drawShape(x,g,K,{...CH.tmp,b:CH.mouse.tp},true);
+ for(const d of CH.draws)drawShape(x,g,K,d,false);drawHL(x,g,K);if(CH.tmp&&CH.mouse)drawShape(x,g,K,{...CH.tmp,b:CH.mouse.tp},true);
  x.restore();
  // last price tag
  const lb=B[B.length-1],ly=g.y(lb.c);if(ly>0&&ly<g.mainH){x.setLineDash([2,3]);x.strokeStyle=lb.c>=lb.o?K.up:K.dn;x.beginPath();x.moveTo(0,ly);x.lineTo(g.pw,ly);x.stroke();x.setLineDash([]);tag(x,g,ly,price(lb.c),lb.c>=lb.o?K.up:K.dn)}
@@ -1704,15 +1711,16 @@ function chBind(){const cv=CH.cv;
 /* ---------- side panel ---------- */
 function renderChSide(){const box=$('#chSide');if(!box)return;const a=CH.an;
  if(!a){box.innerHTML=`<div class="card"><h2>Analisis AI</h2><p class="hint">${CH.err?esc(CH.err):'Menunggu data candle…'}</p>${CH.err?netHelp():''}</div>`;return}
- const b=a.bias,cc=b.label==='BULLISH'?'':b.label==='BEARISH'?'no':'mid',pl=a.plan,last=CH.bars[CH.bars.length-1];
+ const b=a.bias,cc=b.label==='BULLISH'?'':b.label==='BEARISH'?'no':'mid',pl=a.plan,last=CH.bars[CH.bars.length-1];const openX=new Set($$('#chSide details[open]').map(d=>d.querySelector('summary span')?.textContent));CH.xitems=[];
  box.innerHTML=`<div class="verdict ${cc}"><b>${b.label} · ${b.conf}% yakin</b><p>Skor ${b.score>0?'+':''}${b.score} dari ${b.why.length} sinyal · ${esc(CH.sym)} ${esc(CH.tf)}</p></div>
- <div class="card"><h3>Yang terdeteksi</h3><ul class="checks" style="margin-top:6px">${b.why.map(([v,t])=>`<li class="${v>0?'':v<0?'x':'w'}"><span style="display:flex;justify-content:space-between;gap:8px"><span>${esc(t)}</span><b class="num ${v>0?'up':v<0?'dn':''}">${v>0?'+':''}${v}</b></span></li>`).join('')||'<li class="w">Tidak ada sinyal kuat.</li>'}</ul>
-  ${a.patterns.length?`<h3 style="margin-top:12px">Pola chart</h3><ul class="checks">${a.patterns.map(p=>`<li class="${p.kind==='bull'?'':p.kind==='bear'?'x':'w'}"><span><b>${esc(p.name)}</b> — ${esc(p.note)}</span></li>`).join('')}</ul>`:''}
-  ${a.candles.length?`<h3 style="margin-top:12px">Pola candle</h3><ul class="checks">${a.candles.map(c=>`<li class="${c.kind==='bull'?'':c.kind==='bear'?'x':'w'}">${esc(c.name)} · ${fDate(localStr(new Date(CH.bars[c.i].t)))}</li>`).join('')}</ul>`:''}</div>
+ <div class="card"><h3>Yang terdeteksi</h3><p class="hint" style="margin:2px 0 6px">Klik poin untuk penjelasan. Angka = bobot ke skor: total ≥ +2 BULLISH, ≤ −2 BEARISH, di antaranya NETRAL.</p><ul class="checks xl">${b.why.map(([v,t,k,ctx])=>{const ix=CH.xitems.push({v,t,k,ctx})-1;return `<li class="${v>0?'':v<0?'x':'w'}"><details data-xi="${ix}"><summary><span>${esc(t)}</span><b class="num ${v>0?'up':v<0?'dn':''}">${v>0?'+':''}${v}</b></summary></details></li>`}).join('')||'<li class="w">Tidak ada sinyal kuat.</li>'}</ul>
+  ${a.patterns.length?`<h3 style="margin-top:12px">Pola chart</h3><ul class="checks xl">${a.patterns.map(p=>{const ix=CH.xitems.push({v:null,t:p.name,k:'pat',ctx:p})-1;return `<li class="${p.kind==='bull'?'':p.kind==='bear'?'x':'w'}"><details data-xi="${ix}"><summary><span><b>${esc(p.name)}</b> — ${esc(p.note)}</span></summary></details></li>`}).join('')}</ul>`:''}
+  ${a.candles.length?`<h3 style="margin-top:12px">Pola candle</h3><ul class="checks xl">${a.candles.map(c=>{const ix=CH.xitems.push({v:null,t:c.name,k:'candle',ctx:c})-1;return `<li class="${c.kind==='bull'?'':c.kind==='bear'?'x':'w'}"><details data-xi="${ix}"><summary><span>${esc(c.name)} · ${fDate(localStr(new Date(CH.bars[c.i].t)))}</span></summary></details></li>`}).join('')}</ul>`:''}</div>
  <div class="card"><h3>Level kunci</h3><dl class="kv" style="margin-top:8px">${a.zones.filter(z=>z.kind==='R').sort((x,y)=>y.lo-x.lo).map(z=>`<dt>Resistance (${z.n}×)</dt><dd class="mono dn">${price(z.lo)} – ${price(z.hi)}</dd>`).join('')}<dt>Harga sekarang</dt><dd class="mono"><b>${price(last.c)}</b></dd>${a.zones.filter(z=>z.kind==='S').sort((x,y)=>y.hi-x.hi).map(z=>`<dt>Support (${z.n}×)</dt><dd class="mono up">${price(z.lo)} – ${price(z.hi)}</dd>`).join('')}<dt>ATR</dt><dd class="mono">${price(a.A)}</dd></dl></div>
  <div class="card"><h3>Rencana dari pola</h3>${pl?`<dl class="kv" style="margin-top:8px"><dt>Arah</dt><dd><span class="pill ${pl.side==='LONG'?'long':'short'}">${pl.side}</span></dd><dt>Entry</dt><dd class="mono">${price(pl.entry)}</dd><dt>Stop loss</dt><dd class="mono dn">${price(pl.sl)}</dd><dt>TP1 / TP2</dt><dd class="mono up">${price(pl.tp1)} / ${price(pl.tp2)}</dd><dt>R:R ke TP2</dt><dd>${pl.rr.toFixed(2)}R</dd></dl><button class="go" id="chToPlan" style="margin-top:10px;width:100%">Kirim ke Planner</button>`:`<p class="hint">Bias netral — tunggu breakout di atas ${price(a.wait.up)} atau breakdown di bawah ${price(a.wait.dn)}.</p>`}</div>
  <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap"><h3>Claude vision</h3><button class="sm" id="chClaude">Analisis gambar chart</button></div><p class="hint">Mengirim gambar chart + data level ke Claude (API key Anda). Claude menggambar level/pola tambahan berwarna ungu di chart.</p><div id="chClOut">${CH.cl?clHTML():''}</div></div>
  <p class="hint">Deteksi pola otomatis berbasis aturan — bukan jaminan arah harga. Konfirmasi dengan rencana & SL Anda.</p>`;
+ for(const d of $$('#chSide details[data-xi]')){const it=CH.xitems[+d.dataset.xi];const fill=()=>{if(!d.querySelector('.xp'))d.insertAdjacentHTML('beforeend',xHTML(it,+d.dataset.xi))};if(openX.has(d.querySelector('summary span')?.textContent)){d.open=true;fill()}d.addEventListener('toggle',()=>{if(d.open)fill()})}
  const tp=$('#chToPlan');if(tp)tp.onclick=()=>{Object.assign(P,{pair:CH.sym,side:pl.side,e1:+pl.entry.toPrecision(8),priceMode:L('priceMode').find(x=>/^CUSTOM/.test(x))||P.priceMode,split:L('split')[0],slC:+pl.sl.toPrecision(8),tp1C:+pl.tp1.toPrecision(8),tp2C:+pl.tp2.toPrecision(8),tp3C:+(pl.tp2+(pl.tp2-pl.entry)*.5).toPrecision(8),tf:CH.tf});try{localStorage.setItem(KEY+'.planner',JSON.stringify(P))}catch(_){}location.hash='planner';toast('Rencana dari chart dikirim ke Planner')};
  $('#chClaude').onclick=chClaude}
 function clHTML(){const c=CH.cl;return `${c.bias?`<p><b>Bias Claude: ${esc(c.bias)}</b></p>`:''}${String(c.analysis||'').split(/\n{2,}/).map(p=>`<p>${esc(p).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>')}</p>`).join('')}<p class="hint">${(c.drawings||[]).length} gambar dari Claude · ${esc(c.at||'')}</p>`}
@@ -1745,7 +1753,7 @@ $('#chRe').onclick=()=>{chAnalyze();chKick();toast('Analisis pola diperbarui')};
 $('#chTV').onclick=()=>{const box=$('#tvBox'),on=box.hidden;box.hidden=!on;$('#chTV').textContent=on?'Tutup TradingView':'TradingView penuh';if(!on){box.innerHTML='';return}
  box.innerHTML='<div id="tvInner" style="height:100%"></div>';const mk=()=>{try{new TradingView.widget({autosize:true,symbol:'BINANCE:'+CH.sym+'.P',interval:({'1m':'1','3m':'3','5m':'5','15m':'15','30m':'30','1h':'60','2h':'120','4h':'240','1d':'D'})[CH.tf],timezone:'Asia/Jakarta',theme:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light',style:'1',locale:'id',allow_symbol_change:true,hide_side_toolbar:false,withdateranges:true,container_id:'tvInner'})}catch(e){box.innerHTML='<div class="empty">TradingView tidak bisa dimuat di sini (aktif di GitHub Pages).</div>'}};
  if(window.TradingView)mk();else{const s=document.createElement('script');s.src='https://s3.tradingview.com/tv.js';s.onload=mk;s.onerror=()=>{box.innerHTML='<div class="empty">TradingView tidak bisa dimuat di sini (aktif di GitHub Pages).</div>'};document.head.appendChild(s)}};
-document.addEventListener('click',e=>{const c=e.target.closest('[data-chart]');if(c){e.preventDefault();openChart(c.dataset.chart)}});
+document.addEventListener('click',e=>{const xf=e.target.closest('[data-xf]');if(xf){const it=CH.xitems[+xf.dataset.xf];if(it){const f=explain(it).focus;if(f)chFocus(f)}return}const c=e.target.closest('[data-chart]');if(c){e.preventDefault();openChart(c.dataset.chart)}});
 
 /* ========== NET: auto-reconnect & diagnosis ========== */
 const NET={fails:0,timer:null,next:0,beat:Date.now()};
@@ -1788,6 +1796,80 @@ async function netDiag(){const d=$('#dlgMsg');$('#mTitle').textContent='Cek kone
  paint(c)}
 document.addEventListener('click',e=>{if(e.target.closest('[data-netdiag]')){e.preventDefault();netDiag()}});
 
+/* ========== PENJELASAN SINYAL (klik untuk detail) ========== */
+const XD=i=>CH.bars[Math.max(0,Math.min(CH.bars.length-1,i))]?fDate(localStr(new Date(CH.bars[Math.max(0,Math.min(CH.bars.length-1,i))].t))):'—';
+const XP=p=>`<b class="mono">${price(p)}</b>`;
+const PATX={
+ 'Double top':{what:'Harga dua kali gagal menembus puncak yang hampir sama — pembeli kehabisan tenaga di level itu. Lembah di antara kedua puncak disebut <b>neckline</b>.',how:'Konfirmasi = candle <b>close di bawah neckline</b>. Target klasik = tinggi pola (puncak − neckline) diproyeksikan dari neckline ke bawah. SL wajar sedikit di atas puncak kedua. Sebagian trader menunggu <i>retest</i> neckline dari bawah untuk SHORT yang lebih aman.',care:'Sebelum neckline ditembus, ini baru <i>kemungkinan</i> double top — harga masih bisa menembus puncak ke atas.'},
+ 'Double bottom':{what:'Harga dua kali gagal turun di bawah lembah yang hampir sama — penjual kehabisan tenaga. Puncak di antara kedua lembah disebut <b>neckline</b>.',how:'Konfirmasi = candle <b>close di atas neckline</b>. Target klasik = tinggi pola (neckline − lembah) diproyeksikan ke atas. SL wajar sedikit di bawah lembah kedua, atau tunggu retest neckline dari atas.',care:'Sebelum neckline ditembus, pola belum valid — harga masih bisa membuat lembah baru.'},
+ 'Head & shoulders':{what:'Tiga puncak: bahu kiri, <b>kepala</b> (tertinggi), bahu kanan yang lebih rendah. Garis yang menghubungkan dua lembah di antaranya adalah <b>neckline</b>. Ini salah satu pola pembalikan turun yang paling dikenal.',how:'Valid setelah close di bawah neckline. Target = jarak kepala ke neckline, diproyeksikan dari titik tembus ke bawah. SL di atas bahu kanan.',care:'Bahu kanan yang hampir setinggi kepala atau neckline yang miring naik tajam membuat pola lebih lemah.'},
+ 'Inverse head & shoulders':{what:'Kebalikan head & shoulders: tiga lembah dengan lembah tengah (<b>kepala</b>) paling dalam. Neckline menghubungkan dua puncak di antaranya — pola pembalikan naik.',how:'Valid setelah close di atas neckline. Target = jarak kepala ke neckline, diproyeksikan ke atas. SL di bawah bahu kanan.',care:'Tanpa kenaikan volume saat neckline ditembus, breakout lebih sering gagal.'},
+ 'Ascending triangle':{what:'Puncak-puncak mendatar (resistance horizontal) sementara lembah makin tinggi — pembeli makin agresif menekan resistance. Biasanya pecah ke atas.',how:'Masuk setelah candle close di atas garis atas; SL di bawah lembah terakhir; target = tinggi segitiga di bagian awalnya.',care:'Jika malah pecah ke bawah (breakdown), pola gagal dan sering diikuti penurunan cepat.'},
+ 'Descending triangle':{what:'Lembah-lembah mendatar (support horizontal) sementara puncak makin rendah — penjual makin agresif. Biasanya pecah ke bawah.',how:'Masuk SHORT setelah close di bawah garis bawah; SL di atas puncak terakhir; target = tinggi segitiga di awal.',care:'Breakout ke atas membatalkan pola.'},
+ 'Symmetrical triangle':{what:'Puncak makin rendah dan lembah makin tinggi — harga menyempit karena pembeli & penjual seimbang. Arahnya netral.',how:'Jangan menebak arah: ikuti candle yang close di luar segitiga, SL di sisi seberang, target = lebar segitiga di awal.',care:'Breakout dekat ujung segitiga (apex) cenderung lemah.'},
+ 'Rising wedge':{what:'Kedua garis naik tetapi menyempit — harga masih naik namun tiap dorongan makin lemah. Sering berakhir pecah ke bawah.',how:'Waspadai LONG baru; amankan profit. SHORT setelah close di bawah garis bawah, SL di atas puncak terakhir.',care:'Di tren naik sangat kuat, wedge bisa pecah ke atas.'},
+ 'Falling wedge':{what:'Kedua garis turun tetapi menyempit — penurunan makin lemah. Sering berakhir pecah ke atas.',how:'LONG setelah close di atas garis atas, SL di bawah lembah terakhir.',care:'Di tren turun sangat kuat, wedge bisa pecah ke bawah.'},
+ 'Channel naik':{what:'Harga bergerak naik di antara dua garis yang hampir sejajar.',how:'Ikuti arah channel: cari LONG di dekat garis bawah, ambil profit di dekat garis atas. Close di bawah garis bawah = channel pecah.',care:'Di tengah channel risiko/hasil kurang menarik.'},
+ 'Channel turun':{what:'Harga bergerak turun di antara dua garis yang hampir sejajar.',how:'Ikuti arah channel: cari SHORT di dekat garis atas, ambil profit di dekat garis bawah. Close di atas garis atas = channel pecah.',care:'Di tengah channel risiko/hasil kurang menarik.'}};
+const CDX={
+ 'Bullish engulfing':{what:'Candle hijau yang badannya <b>menelan penuh</b> badan candle merah sebelumnya — pembeli mengambil alih.',how:'Paling bermakna di support atau setelah penurunan. Entry di atas high candle ini, SL di bawah low-nya.'},
+ 'Bearish engulfing':{what:'Candle merah yang badannya <b>menelan penuh</b> badan candle hijau sebelumnya — penjual mengambil alih.',how:'Paling bermakna di resistance atau setelah kenaikan. Entry di bawah low candle ini, SL di atas high-nya.'},
+ 'Hammer / pin bar bawah':{what:'Ekor bawah panjang (≥2× badan) dan ekor atas kecil — harga sempat dijual dalam tapi ditolak, lalu ditutup dekat atas.',how:'Valid di area support / setelah turun. Tunggu candle berikutnya close di atas high hammer; SL di bawah ujung ekornya.'},
+ 'Shooting star / pin bar atas':{what:'Ekor atas panjang (≥2× badan) dan ekor bawah kecil — harga sempat didorong tinggi tapi ditolak, lalu ditutup dekat bawah.',how:'Valid di area resistance / setelah naik. Tunggu candle berikutnya close di bawah low-nya; SL di atas ujung ekor.'},
+ 'Doji':{what:'Open hampir sama dengan close — pembeli & penjual seimbang, pasar ragu.',how:'Sendirian bukan sinyal arah. Di ujung tren yang panjang bisa jadi tanda kelelahan; tunggu candle konfirmasi.'},
+ 'Morning star':{what:'Pola 3 candle: merah besar, candle kecil (ragu), lalu hijau besar yang menutup di atas tengah candle merah pertama — pembalikan naik.',how:'Kuat di support. Entry setelah candle ketiga close, SL di bawah low candle tengah.'},
+ 'Evening star':{what:'Pola 3 candle: hijau besar, candle kecil (ragu), lalu merah besar yang menutup di bawah tengah candle hijau pertama — pembalikan turun.',how:'Kuat di resistance. Entry setelah candle ketiga close, SL di atas high candle tengah.'}};
+function lineAtX(a,b,i){return a.p+(b.p-a.p)*(i-a.i)/(b.i-a.i)}
+function explain(it){const a=CH.an,n=CH.bars.length,I=CH.ind,last=CH.bars[n-1],A=a.A,k=it.k,c=it.ctx||{},bear=a.bias.label==='BEARISH',bull=a.bias.label==='BULLISH';let x={what:'',why:'',how:'',care:'',focus:null};
+ if(k==='ema3'||k==='ema2'){const up=c.dir>0;x.what=`EMA = rata-rata harga yang lebih menekankan candle terbaru. <b>EMA20</b> menggambarkan arah jangka pendek, <b>EMA50</b> menengah${k==='ema3'?', <b>EMA200</b> jangka panjang. Bila ketiganya berurutan, semua jangka waktu sepakat pada satu arah':''}.`;
+  x.why=`Di candle terakhir: harga ${XP(last.c)}, EMA20 ${XP(I.e20[n-1])}, EMA50 ${XP(I.e50[n-1])}${k==='ema3'?`, EMA200 ${XP(I.e200[n-1])}`:''}. Jarak harga ke EMA20: ${((last.c-I.e20[n-1])/A).toFixed(1)} ATR.`;
+  x.how=up?'Selama susunan ini bertahan, prioritaskan <b>LONG saat pullback</b> ke area EMA20–EMA50, dan hindari SHORT melawan tren.':'Selama susunan ini bertahan, prioritaskan <b>SHORT saat harga memantul</b> ke area EMA20–EMA50, dan hindari LONG melawan tren.';
+  x.care='EMA bereaksi lambat: saat tren baru berbalik, susunan ini masih terlihat beberapa candle. Di pasar sideways EMA sering saling silang dan sinyalnya tidak berguna.';x.focus={i0:Math.max(0,n-80),i1:n-1,pts:[]}}
+ else if(k==='struct'){const up=c.dir>0,[h0,h1]=c.H,[l0,l1]=c.L;x.what='Struktur pasar membaca puncak (<i>swing high</i>) dan lembah (<i>swing low</i>). Tren naik sehat = puncak & lembah makin tinggi (HH & HL). Tren turun = makin rendah (LH & LL).';
+  x.why=`Puncak: ${XP(h0.p)} (${XD(h0.i)}) → ${XP(h1.p)} (${XD(h1.i)}).<br>Lembah: ${XP(l0.p)} (${XD(l0.i)}) → ${XP(l1.p)} (${XD(l1.i)}).`;
+  x.how=up?`Selama tidak ada close di bawah higher low terakhir (${XP(l1.p)}), tren naik masih utuh — pullback adalah peluang LONG. Close di bawah ${XP(l1.p)} = struktur rusak.`:`Selama tidak ada close di atas lower high terakhir (${XP(h1.p)}), tren turun masih utuh — rally ke area itu adalah peluang SHORT. Close di atas ${XP(h1.p)} = struktur berubah.`;
+  if(c.brk)x.how=up?`<b>Struktur naik sudah rusak:</b> close sekarang ${XP(last.c)} berada di bawah higher low terakhir ${XP(l1.p)}. Ini tanda awal tren naik melemah — hindari LONG baru sampai terbentuk higher low baru, dan pertimbangkan mengamankan profit LONG.`:`<b>Struktur turun sudah rusak:</b> close sekarang ${XP(last.c)} berada di atas lower high terakhir ${XP(h1.p)}. Ini tanda awal tren turun melemah — hindari SHORT baru sampai terbentuk lower high baru, dan pertimbangkan mengamankan profit SHORT.`;
+  x.care='Sebuah puncak/lembah baru dianggap sah setelah 5 candle sesudahnya, jadi sinyal ini selalu sedikit terlambat.';x.focus={hl:[up?l1.p:h1.p],i0:Math.min(h0.i,l0.i)-5,i1:n-1,pts:[h0,h1,l0,l1]}}
+ else if(k==='tlbrk'){const sup=c.kind==='sup',v=lineAtX(c.a,c.b,n-1);x.what=sup?'Trendline support menghubungkan lembah-lembah yang makin naik. <b>Ditembus</b> = candle close di bawah garis dengan jelas (lebih dari ¼ ATR).':'Trendline resistance menghubungkan puncak-puncak yang makin turun. <b>Ditembus</b> = candle close di atas garis dengan jelas (lebih dari ¼ ATR).';
+  x.why=`Garis ditarik dari ${XP(c.a.p)} (${XD(c.a.i)}) ke ${XP(c.b.p)} (${XD(c.b.i)}), disentuh ${c.touches}×. Nilai garis di candle terakhir ≈ ${XP(v)}, close ${XP(last.c)} (selisih ${(Math.abs(last.c-v)/A).toFixed(1)} ATR).`;
+  x.how=sup?`Breakdown sering menjadi awal koreksi. Banyak trader menunggu <b>retest</b>: harga naik lagi menyentuh garis (≈${XP(v)}) dari bawah lalu gagal — area SHORT dengan SL di atas garis.`:`Breakout sering menjadi awal kenaikan. Banyak trader menunggu <b>retest</b>: harga turun lagi menyentuh garis (≈${XP(v)}) dari atas lalu memantul — area LONG dengan SL di bawah garis.`;
+  x.care='Breakout palsu (fakeout) sering terjadi, terutama dengan volume kecil atau di timeframe kecil. Tunggu close candle berikutnya atau retest sebelum masuk.';x.focus={i0:c.a.i-3,i1:n-1,pts:[c.a,c.b],line:[c.a,c.b]}}
+ else if(k==='pat'){const p=c,d=PATX[p.name]||{what:'',how:'',care:''};x.what=d.what;x.how=d.how;x.care=d.care;
+  if(p.name==='Double top'||p.name==='Double bottom'){const top=p.name==='Double top',[p1,t,p2]=p.pts,hgt=Math.abs(Math.max(p1.p,p2.p)-p.neck)*(top?1:1),tgt=top?p.neck-Math.abs(p1.p-p.neck):p.neck+Math.abs(p.neck-p1.p);
+   x.why=`${top?'Puncak':'Lembah'} 1: ${XP(p1.p)} (${XD(p1.i)}), ${top?'puncak':'lembah'} 2: ${XP(p2.p)} (${XD(p2.i)}) — selisih ${(Math.abs(p1.p-p2.p)/A).toFixed(2)} ATR. Neckline ${XP(p.neck)}; close sekarang ${XP(last.c)} → <b>${p.note}</b>. Proyeksi target klasik ≈ ${XP(tgt)}.`;x.focus={i0:p1.i-5,i1:n-1,pts:p.pts,hl:[p.neck]}}
+  else if(/head/i.test(p.name)){const[ls,t1,h,t2,rs]=p.pts,nk=lineAtX(t1,t2,n-1),tgt=nk-(h.p-lineAtX(t1,t2,h.i));
+   x.why=`Bahu kiri ${XP(ls.p)} (${XD(ls.i)}), kepala ${XP(h.p)} (${XD(h.i)}), bahu kanan ${XP(rs.p)} (${XD(rs.i)}). Neckline sekarang ≈ ${XP(nk)}; close ${XP(last.c)} → <b>${p.note}</b>. Proyeksi target ≈ ${XP(tgt)}.`;x.focus={i0:ls.i-5,i1:n-1,pts:p.pts,line:[t1,t2]}}
+  else if(p.lines){const[ts,tr]=p.lines;x.why=`Garis atas: ${XP(tr.a.p)} (${XD(tr.a.i)}) → ${XP(tr.b.p)} (${XD(tr.b.i)}), ${tr.touches}× sentuh. Garis bawah: ${XP(ts.a.p)} (${XD(ts.a.i)}) → ${XP(ts.b.p)} (${XD(ts.b.i)}), ${ts.touches}× sentuh. Status: <b>${p.note}</b>.`;x.focus={i0:Math.min(ts.a.i,tr.a.i)-3,i1:n-1,pts:[ts.a,ts.b,tr.a,tr.b],line:[tr.a,tr.b],line2:[ts.a,ts.b]}}}
+ else if(k==='div'){const bl=c.kind==='bull';x.what=bl?'<b>Bullish divergence</b>: harga membuat lembah lebih rendah, tetapi RSI membuat lembah lebih tinggi — tekanan jual melemah walau harga masih turun.':'<b>Bearish divergence</b>: harga membuat puncak lebih tinggi, tetapi RSI membuat puncak lebih rendah — tenaga kenaikan melemah walau harga masih naik.';
+  x.why=`Harga: ${XP(c.a.p)} (${XD(c.a.i)}) → ${XP(c.b.p)} (${XD(c.b.i)}). RSI: ${c.ra.toFixed(1)} → ${c.rb.toFixed(1)}.`;
+  x.how=bl?'Bukan sinyal entry sendirian. Pakai sebagai alasan berhenti SHORT / mengamankan profit SHORT, atau konfirmasi tambahan bila muncul di support bersama pola candle bullish.':'Bukan sinyal entry sendirian. Pakai sebagai alasan mengamankan profit LONG / mengetatkan SL, atau konfirmasi tambahan bila muncul di resistance bersama pola candle bearish.';
+  x.care='Di tren yang kuat, divergensi bisa muncul berkali-kali sebelum harga benar-benar berbalik.';x.focus={i0:c.a.i-5,i1:n-1,pts:[c.a,c.b],line:[c.a,c.b]}}
+ else if(k==='candle'){const d=CDX[c.name]||{what:'',how:''},b=CH.bars[c.i],body=Math.abs(b.c-b.o),rg=b.h-b.l||1e-9;x.what=d.what;x.how=d.how;
+  x.why=`Candle ${XD(c.i)}: O ${XP(b.o)} · H ${XP(b.h)} · L ${XP(b.l)} · C ${XP(b.c)}. Badan ${(body/rg*100).toFixed(0)}% dari panjang candle; ekor atas ${((b.h-Math.max(b.o,b.c))/rg*100).toFixed(0)}%, ekor bawah ${((Math.min(b.o,b.c)-b.l)/rg*100).toFixed(0)}%.`;
+  const same=a.candles.filter(o=>o.i===c.i&&o.name!==c.name);
+  x.care=`Pola candle sendirian lemah — artinya bergantung lokasi (di support/resistance) dan makin kuat di timeframe besar. Di 1m–5m banyak noise.${same.length?` Di candle yang sama juga terdeteksi <b>${same.map(o=>esc(o.name)).join(', ')}</b> — sinyal yang bertentangan, jadi bobotnya kecil.`:''}${(c.kind==='bull'&&bear)||(c.kind==='bear'&&bull)?' Pola ini <b>melawan bias keseluruhan</b>, jadi lebih mungkin hanya pantulan sementara.':''}`;
+  x.focus={i0:c.i-25,i1:Math.min(n-1,c.i+5),pts:[{i:c.i,p:c.kind==='bear'?b.h:b.l}]}}
+ else if(k==='zone'){const s=c.kind==='S',dist=s?(last.c-c.hi)/A:(c.lo-last.c)/A;x.what='Zona support/resistance = area harga yang berkali-kali menahan pergerakan. Dihitung dari puncak/lembah yang jaraknya berdekatan (≤ 0,35 ATR).';
+  x.why=`Zona ${XP(c.lo)} – ${XP(c.hi)}, disentuh ${c.n}× (pertama ${XD(c.first)}, terakhir ${XD(c.last)}). Jarak harga sekarang ke zona: ${dist.toFixed(1)} ATR.`;
+  x.how=s?'Dekat support = area LONG dengan risiko kecil (SL sedikit di bawah zona). Bila zona ditembus dengan close, zona sering berubah menjadi resistance.':'Dekat resistance = area ambil profit LONG atau SHORT dengan risiko kecil (SL sedikit di atas zona). Bila ditembus dengan close, zona sering berubah menjadi support.';
+  x.care='Makin sering disentuh, zona justru bisa makin rapuh karena order di sana sudah banyak terpakai.';x.focus={i0:c.first-5,i1:n-1,pts:[],zone:[c.lo,c.hi]}}
+ else if(k==='rsi'){const ob=c.v>50;x.what='RSI (0–100) membandingkan kekuatan candle naik vs turun selama 14 candle. Di atas 70 = <b>overbought</b> (sudah naik banyak), di bawah 30 = <b>oversold</b> (sudah turun banyak).';
+  x.why=`RSI candle terakhir ${c.v.toFixed(1)}. Bias keseluruhan saat ini: <b>${a.bias.label}</b>.`;
+  x.how=!ob?(bear?'Di tren turun, oversold artinya penurunan sedang sangat kuat — <b>bukan sinyal beli</b>. Gunakan sebagai alasan untuk <b>tidak mengejar SHORT</b> di harga bawah; tunggu pantulan ke resistance/EMA untuk SHORT yang lebih aman.':'Di tren naik atau sideways, oversold sering menjadi peluang beli pullback — tetap tunggu konfirmasi candle.'):(bull?'Di tren naik, overbought artinya kenaikan sangat kuat — <b>bukan sinyal jual</b>. Gunakan sebagai alasan untuk tidak mengejar LONG; tunggu pullback.':'Di tren turun atau sideways, overbought sering menjadi peluang SHORT di resistance — tetap tunggu konfirmasi.');
+  x.care='Saat tren kuat, RSI bisa bertahan lama di area ekstrem. Bobotnya sengaja kecil (±0,5).';x.focus={i0:Math.max(0,n-60),i1:n-1,pts:[],rsi:true}}
+ return x}
+function xHTML(it,ix){const x=explain(it),w=it.v;return `<div class="xp">${w!=null?`<p class="small mute" style="margin:0 0 6px">Bobot ke skor bias: <b class="${w>0?'up':w<0?'dn':''}">${w>0?'+':''}${w}</b> ${w>0?'(mendukung bullish)':w<0?'(mendukung bearish)':'(netral)'}</p>`:''}
+ <h4>Artinya</h4><p>${x.what}</p><h4>Kenapa terdeteksi sekarang</h4><p>${x.why}</p><h4>Cara memakainya</h4><p>${x.how}</p>${x.care?`<h4>Hati-hati</h4><p>${x.care}</p>`:''}${x.focus?`<button class="sm" data-xf="${ix}">Tunjukkan di chart</button>`:''}</div>`}
+function chFocus(f){const n=CH.bars.length,i0=Math.max(0,f.i0),i1=Math.min(n-1,f.i1),span=Math.max(10,i1-i0);CH.n=Math.max(30,Math.min(800,span*1.35+12));CH.end=Math.min(n-1+CH.n*.2,i1+(CH.n-span)/2);
+ CH.hl={...f,i0,i1,until:Date.now()+6000};chKick();const step=()=>{chKick();if(CH.hl&&Date.now()<CH.hl.until)setTimeout(step,120);else{CH.hl=null;chKick()}};setTimeout(step,120);
+ const r=$('.chmain').getBoundingClientRect();if(r.top<70||r.bottom>innerHeight)$('.chmain').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'})}
+function drawHL(x,g,K){const h=CH.hl;if(!h||Date.now()>h.until)return;const t=(h.until-Date.now())/6000,al=Math.min(1,t*2);
+ x.fillStyle=alpha(K.ink,.06*al);x.fillRect(g.x(h.i0)-g.bw/2,0,g.x(h.i1)-g.x(h.i0)+g.bw,g.mainH);
+ if(h.zone){const y1=g.y(h.zone[1]),y2=g.y(h.zone[0]);x.strokeStyle=alpha(K.ink,al);x.lineWidth=2;x.setLineDash([6,4]);x.strokeRect(g.x(h.i0),y1,g.pw-g.x(h.i0),y2-y1);x.setLineDash([])}
+ for(const L of [h.line,h.line2]){if(!L)continue;const[a1,b1]=L,ie=CH.bars.length+5,pe=a1.p+(b1.p-a1.p)*(ie-a1.i)/((b1.i-a1.i)||1);x.strokeStyle=alpha(K.ink,al);x.lineWidth=3;x.beginPath();x.moveTo(g.x(a1.i),g.y(a1.p));x.lineTo(g.x(ie),g.y(pe));x.stroke()}
+ for(const p of h.hl||[]){const y=g.y(p);x.strokeStyle=alpha(K.ink,al);x.lineWidth=2;x.setLineDash([6,4]);x.beginPath();x.moveTo(g.x(h.i0),y);x.lineTo(g.pw,y);x.stroke();x.setLineDash([])}
+ const pulse=6+4*Math.sin(Date.now()/150);for(const p of h.pts||[]){x.strokeStyle=alpha(K.ink,al);x.lineWidth=2.5;x.beginPath();x.arc(g.x(p.i),g.y(p.p),pulse+4,0,7);x.stroke()}x.lineWidth=1}
+
 /* ========== router & wiring ========== */
 const VIEWS={dashboard:renderDash,jurnal:renderJournal,planner:()=>{renderPlannerForm();renderPlanner()},analitik:renderAnalytics,kalender:renderCal,pasar:renderMarket,advisor:renderAdvisorView,chart:renderChart,'risk-lab':runMC,pengaturan:renderSettings};
 function route(){let v=location.hash.slice(1);if(!VIEWS[v])v='dashboard';if(v!=='pasar'&&v!=='advisor')mkStop();if(v!=='chart')chStopWS();$$('section.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
@@ -1807,7 +1889,7 @@ const rerender=()=>{const v=location.hash.slice(1)||'dashboard';if(['dashboard',
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',rerender);
 new MutationObserver(rerender).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 route();
-window.__JFP={DB:()=>DB,calc,stats,plan:()=>plan(),CH:()=>CH};
+window.__JFP={DB:()=>DB,calc,stats,plan:()=>plan(),CH:()=>CH,X:{chCalc,chAnalyze,explain}};
 }
 </script>
 </body>
