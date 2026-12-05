@@ -35,7 +35,7 @@ a{color:inherit}
 .small{font-size:13px}
 /* top bar */
 header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.topin{max-width:1280px;margin:0 auto;padding:10px max(3vw,14px);display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.topin{max-width:1440px;margin:0 auto;padding:10px max(3vw,14px);display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;font:700 17px 'Space Grotesk',sans-serif;white-space:nowrap}
 .brand i{width:26px;height:26px;border-radius:7px;background:var(--up);display:grid;place-items:center}
 .brand i svg{width:16px;height:16px}
@@ -43,8 +43,8 @@ nav.tabs{display:flex;gap:2px;overflow-x:auto;flex:1 1 auto;scrollbar-width:none
 nav.tabs a{flex:none;text-decoration:none;padding:8px 9px;font-size:14.5px;border-radius:8px;color:var(--mute);font-weight:500;white-space:nowrap}
 nav.tabs a:hover{color:var(--ink);background:var(--bg2)}
 nav.tabs a[aria-current=page]{color:var(--ink);background:var(--bg2);box-shadow:inset 0 -2px 0 var(--up)}
-.topbtn{margin-left:auto}
-@media(max-width:760px){.topin{gap:8px 12px}.topbtn{order:2}nav.tabs{order:3;flex-basis:100%;margin:0 -6px}}
+.hbtns{margin-left:auto;display:flex;gap:4px;align-items:center}.hb{min-height:40px;width:40px;padding:0;justify-content:center;color:var(--mute)}.hb:hover{color:var(--ink)}
+@media(max-width:760px){.topin{gap:8px 12px}.hbtns{order:2}nav.tabs{order:3;flex-basis:100%;margin:0 -6px}}
 main{max-width:1280px;margin:0 auto;padding:22px max(3vw,14px) 80px}
 section.view{display:none}section.view.on{display:block;animation:fade .25s ease}
 @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1}}
@@ -197,6 +197,22 @@ button.sm{min-height:32px;padding:0 10px;font-size:13px}
 .xp{margin:8px 0 4px;padding:10px 12px;background:var(--bg2);border-radius:10px;font-size:13.5px;line-height:1.5}
 .xp h4{font:600 12px Inter,sans-serif;color:var(--mute);margin:10px 0 2px}.xp h4:first-of-type{margin-top:0}.xp p{margin:0}.xp button{margin-top:10px}
 .pdfth{width:76px;height:110px;flex:none;border-radius:8px;border:1px solid var(--line);display:grid;place-items:center;font:700 16px 'Space Grotesk',sans-serif;color:var(--dn);background:var(--rose)}
+.alertbar{background:#c81e2c;color:#fff}
+.alertbar .topin{padding:8px max(3vw,14px);gap:6px 14px;flex-wrap:wrap}.alertbar b{font:700 14px 'Space Grotesk',sans-serif;letter-spacing:.02em}.alertbar span{font-size:13.5px;flex:1;min-width:220px}
+.alertbar button{background:#fff;color:#c81e2c;border-color:#fff}
+body.alert header.top{box-shadow:inset 0 -3px 0 #c81e2c}
+body.disg{overflow:hidden}
+#disguise{position:fixed;inset:0;z-index:2000;background:#fff;color:#222;font:13px Calibri,'Segoe UI',Arial,sans-serif;display:flex;flex-direction:column;color-scheme:light}
+#disguise .xl-top{background:#217346;color:#fff}.xl-title{padding:8px 14px;font-size:13px;text-align:center}.xl-menu{display:flex;gap:18px;padding:6px 14px;background:#f3f3f3;color:#333;border-bottom:1px solid #ddd;overflow:hidden;white-space:nowrap}
+.xl-fx{display:flex;gap:10px;align-items:center;padding:4px 10px;background:#fff;color:#333;border-bottom:1px solid #d4d4d4}.xl-cell{border:1px solid #ccc;padding:1px 8px;min-width:50px}.xl-fxi{color:#888;font-style:italic}
+.xl-grid{flex:1;overflow:auto;background:#fff}.xl-grid table{border-collapse:collapse;font-variant-numeric:normal;width:auto}.xl-grid th,.xl-grid td{border:1px solid #e1e1e1;padding:2px 8px;height:21px;min-width:96px;font-size:13px;text-align:left;position:static;background:#fff;color:#222;white-space:nowrap}
+.xl-grid th{background:#f3f3f3;color:#555;text-align:center;font-weight:400}.xl-grid td.rn{background:#f3f3f3;color:#555;text-align:center;min-width:36px}.xl-grid td.h{font-weight:700}.xl-grid tr td:nth-child(2){min-width:190px}
+.xl-tabs{display:flex;gap:2px;background:#f3f3f3;border-top:1px solid #d4d4d4;padding:0 10px;color:#444}.xl-tabs span{padding:5px 14px;cursor:default}.xl-tabs span.on{background:#fff;color:#217346;border-bottom:2px solid #217346}
+body.blurnum .num,body.blurnum .mono,body.blurnum .kpi b,body.blurnum td.r,body.blurnum .balbar b,body.blurnum canvas,body.blurnum .calc b,body.blurnum dd,body.blurnum h1{filter:blur(7px);transition:filter .15s}
+body.blurnum .num:hover,body.blurnum .mono:hover,body.blurnum td.r:hover,body.blurnum dd:hover{filter:none}
+.aik{background:var(--bg2);border-radius:10px;padding:10px 12px;margin-top:8px}
+@media(max-width:1520px) and (min-width:761px){.brand .bt{display:none}}
+.balbar small b{font:inherit;font-weight:700}
 /* modal */
 dialog{border:0;padding:0;border-radius:16px;background:var(--bg);color:var(--ink);width:min(980px,96vw);max-height:92vh;max-height:92dvh;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.35)}
 dialog[open]{display:flex;flex-direction:column}
@@ -229,7 +245,7 @@ details.how summary{cursor:pointer;font-weight:600}
 </head>
 <body>
 <header class="top"><div class="topin">
- <div class="brand"><i><svg viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 12 6 7.5l3 3 5.5-6"/><path d="M10.5 4.5h4v4"/></svg></i>Jurnal Futures Pro</div>
+ <div class="brand"><i><svg viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 12 6 7.5l3 3 5.5-6"/><path d="M10.5 4.5h4v4"/></svg></i><span class="bt">Jurnal Futures Pro</span></div>
  <nav class="tabs" id="tabs">
   <a href="#dashboard">Dashboard</a>
   <a href="#jurnal">Jurnal</a>
@@ -242,8 +258,10 @@ details.how summary{cursor:pointer;font-weight:600}
   <a href="#risk-lab">Risk Lab</a>
   <a href="#pengaturan">Pengaturan</a>
  </nav>
- <button class="pri topbtn" id="btnNew" title="Tambah trade (tombol N)">+ Trade baru</button>
+ <div class="hbtns"><button class="ghost hb" id="btnHide" title="Mode kantor: layar samaran (tombol `)" aria-label="Mode kantor"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c5 0 9 5 9 7a11 11 0 0 1-2.4 3.4M6.3 6.3C4 7.8 3 10.6 3 12c0 2 4 7 9 7a9 9 0 0 0 4.2-1"/></svg></button><button class="ghost hb" id="btnTheme"></button><button class="pri topbtn" id="btnNew" title="Tambah trade baru (tombol N)">+ Trade</button></div>
 </div></header>
+<div id="alertBar" class="alertbar" hidden></div>
+<div id="disguise" hidden></div>
 
 <main>
 <!-- DASHBOARD -->
@@ -406,12 +424,13 @@ details.how summary{cursor:pointer;font-weight:600}
    </div>
    <p class="hint" id="sInfo"></p>
   </div>
+  <div class="stackgap"><div class="card" id="sAI"></div><div class="card stackgap"><h2>Privasi & tampilan</h2><label class="small" style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="sBlur"> Blur semua angka (arahkan kursor untuk melihat)</label><p class="hint" style="margin:0">Layar samaran: tekan tombol <b>`</b> (di bawah Esc) atau ikon mata-coret di kanan atas. Untuk kembali: tekan <b>`</b> lagi, atau klik tab <b>Data</b> di bawah spreadsheet.</p></div>
   <div class="card stackgap">
    <h2>Daftar dropdown</h2><p class="hint">Satu pilihan per baris. Sama seperti sheet Referensi_Dropdown — bebas ditambah/diubah.</p>
    <label class="f"><span>Pilih daftar</span><select id="sList"></select></label>
    <textarea id="sListTxt" style="min-height:260px"></textarea>
    <button id="sListSave" class="pri">Simpan daftar</button>
-  </div>
+  </div></div>
  </div>
 </section>
 </main>
@@ -468,7 +487,7 @@ const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 const sum=a=>a.reduce((s,x)=>s+x,0);
 const DAYS=['Min','Sen','Sel','Rab','Kam','Jum','Sab'];
 const MONTHS=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
-function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2400)}
+function toast(t){if(document.body.classList.contains('disg'))return;const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2400)}
 
 /* ========== data ========== */
 const SEED=[{"entryAt": "2026-11-16 20:15", "exitAt": "2026-11-16 23:40", "session": "NY Open / Overlap (19:00-00:00 WIB)", "contract": "USDⓈ-M Perpetual", "marginAsset": "USDT", "pair": "BTCUSDT", "marginMode": "Isolated", "posMode": "One-Way Mode", "side": "LONG", "lev": 10, "orderIn": "Limit (Maker)", "orderOut": "Take Profit Limit (Maker)", "tf": "1h", "strategy": "Breakout & Retest", "macro": "Tidak Ada News Besar (Normal Market)", "tone": "Netral / Sesuai Ekspektasi (In-Line)", "grade": "A+ Setup (High Conviction)", "balance": 1000, "margin": 100, "entry": 89500, "sl": 88600, "tp": 91800, "exit": 91800, "gross": 25.7, "fee": 0.4, "funding": 0, "status": "WIN", "psych": "Disiplin 100% Sesuai Plan", "link": "https://tradingview.com/x/contoh1", "notes": "Retest H1 valid, tidak ada jadwal news, order maker masuk mulus."}, {"entryAt": "2026-11-17 15:30", "exitAt": "2026-11-17 17:10", "session": "London / Europe (14:00-19:00 WIB)", "contract": "USDⓈ-M Perpetual", "marginAsset": "USDT", "pair": "SOLUSDT", "marginMode": "Isolated", "posMode": "One-Way Mode", "side": "SHORT", "lev": 15, "orderIn": "Market (Taker)", "orderOut": "Stop Loss Market (Taker)", "tf": "15m", "strategy": "Liquidity Sweep / Stop Hunt", "macro": "Pidato Jerome Powell / Pejabat The Fed", "tone": "DOVISH (Suku Bunga Turun / Likuiditas Longgar -> Bullish Crypto)", "grade": "B Setup (Half Risk)", "balance": 1025.3, "margin": 80, "entry": 215.5, "sl": 218, "tp": 209, "exit": 218, "gross": -13.92, "fee": 1.2, "funding": -0.15, "status": "LOSS", "psych": "Tenang - Eksekusi Objektif", "link": "https://tradingview.com/x/contoh2", "notes": "Pidato pejabat Fed bernada Dovish bikin altcoin rebound, untung pakai half risk."}, {"entryAt": "2026-11-18 02:15", "exitAt": "2026-11-18 06:30", "session": "US Late / FOMC Window (00:00-07:00 WIB)", "contract": "USDⓈ-M Perpetual", "marginAsset": "BNB (Fee Discount 10%)", "pair": "ETHUSDT", "marginMode": "Cross", "posMode": "Hedge Mode", "side": "LONG", "lev": 10, "orderIn": "Post Only (Maker)", "orderOut": "Partial TP + BE", "tf": "4h", "strategy": "Post-FOMC / CPI Reaction Play", "macro": "FOMC Rate Decision & Press Conference (The Fed)", "tone": "DOVISH (Suku Bunga Turun / Likuiditas Longgar -> Bullish Crypto)", "grade": "A+ Setup (High Conviction)", "balance": 1010.33, "margin": 150, "entry": 3120, "sl": 3060, "tp": 3270, "exit": 3250, "gross": 62.5, "fee": 0.54, "funding": 0.36, "status": "PARTIAL WIN + BE", "psych": "Disiplin 100% Sesuai Plan", "link": "https://tradingview.com/x/contoh3", "notes": "Tunggu 45 menit pasca FOMC Dovish baru entry retest FVG, hasil bersih."}, {"entryAt": "2026-11-20 20:28", "exitAt": "2026-11-20 20:35", "session": "NY Open / Overlap (19:00-00:00 WIB)", "contract": "USDⓈ-M Perpetual", "marginAsset": "USDT", "pair": "DOGEUSDT", "marginMode": "Isolated", "posMode": "One-Way Mode", "side": "LONG", "lev": 25, "orderIn": "Market (Taker)", "orderOut": "Stop Loss Market (Taker)", "tf": "5m", "strategy": "Post-FOMC / CPI Reaction Play", "macro": "US CPI / Core CPI (Data Inflasi)", "tone": "HAWKISH (Suku Bunga Tinggi / Ketat -> Bearish Crypto)", "grade": "C Setup (NO TRADE / SKIP)", "balance": 1071.93, "margin": 60, "entry": 0.395, "sl": 0.386, "tp": 0.42, "exit": 0.386, "gross": -34.18, "fee": 1.5, "funding": 0, "status": "LOSS", "psych": "Entry Sebelum News / FOMC Rilis (Gamble)", "link": "https://tradingview.com/x/contoh4", "notes": "Entry 2 menit sebelum rilis CPI, data panas (Hawkish), langsung kena whipsaw SL!"}];
@@ -633,7 +652,7 @@ function renderDash(){
   <div class="meter ${used>=1?'hot':used>.6?'mid':''}"><i style="width:${Math.min(100,used*100)}%"></i></div>
   <div class="small">Trade dibuka hari ini <b class="num">${cnt}</b> / ${st.maxTrades}</div>
   <div class="meter ${cnt>=st.maxTrades?'hot':cnt/st.maxTrades>.6?'mid':''}"><i style="width:${Math.min(100,cnt/st.maxTrades*100)}%"></i></div>
-  <p style="margin:10px 0 0;font-weight:600" class="${stop?'dn':'up'}">${stop?'STOP — kuota hari ini habis. Tutup platform.':'Masih dalam batas. PnL hari ini '+money(tNet)}</p>`;
+  <p style="margin:10px 0 0;font-weight:600" class="${stop&&!isAlert()?'dn':isAlert()?'warn':'up'}">${isAlert()?'MODE WASPADA aktif — risiko dipotong 50%.':stop?'STOP — kuota hari ini habis. Tutup platform.':'Masih dalam batas. PnL hari ini '+money(tNet)}</p>${stop&&!isAlert()?'<button class="sm bad" data-override="1" style="margin-top:8px">Tetap gaskan (mode waspada)</button>':isAlert()?'<button class="sm" data-override="0" style="margin-top:8px">Matikan mode waspada</button>':''}`;
  $('#dStreak').innerHTML=`<h2>Ritme</h2><dl class="kv" style="margin-top:10px">
   <dt>Streak sekarang</dt><dd class="${s.cur>0?'up':s.cur<0?'dn':''}">${s.cur>0?s.cur+' menang':s.cur<0?(-s.cur)+' kalah':'—'}</dd>
   <dt>Streak menang terpanjang</dt><dd>${s.maxW}</dd><dt>Streak kalah terpanjang</dt><dd>${s.maxL}</dd>
@@ -789,7 +808,7 @@ function plan(){
  const today=dayKey(new Date());const tNet=sum(DB.trades.filter(t=>!C(t).open&&closeDate(t)&&dayKey(closeDate(t))===today).map(t=>C(t).net||0));
  const lossToday=isN(P.lossToday)?P.lossToday:Math.max(0,-tNet);
  const cR=/^CUSTOM/.test(P.riskMode);
- const riskPct=cR&&P.riskC>0?P.riskC/100:cfg.risk, daily=cR&&P.dailyC>0?P.dailyC/100:cfg.daily;
+ const alP=isAlert(),riskPct=(cR&&P.riskC>0?P.riskC/100:cfg.risk)*(alP?.5:1), daily=cR&&P.dailyC>0?P.dailyC/100:cfg.daily;
  const long=P.side!=='SHORT',dir=long?1:-1,lev=P.lev||1,e1=P.e1||0,slp=(P.slPct||0)/100,cP=/^CUSTOM/.test(P.priceMode);
  const w1=/^Single/.test(P.split)?1:/60%/.test(P.split)?.6:/Seimbang/.test(P.split)?.5:.4;
  const e2=cP&&P.e2C>0?P.e2C:w1===1?e1:e1*(1-dir*slp*.5);
@@ -824,13 +843,14 @@ function plan(){
   [danger?(agg?'w':'x'):'',danger?(agg?'Mode agresif lolos — waspada whipsaw news':'BAHAYA NEWS: tahan entry saat rilis data'):'Di luar detik-detik whipsaw news'],
   [netRR>=cfg.rr?'':'w',`Net R:R ${nf(netRR,2)}R ${netRR>=cfg.rr?'≥':'<'} target mode ${cfg.rr}R`],
   [margin>bal?'x':slLoss>maxRisk*1.01?'w':'',margin>bal?'BAHAYA: margin melebihi saldo wallet':slLoss>maxRisk*1.01?`OVER-SIZE: rugi SL ${money(slLoss,false)} > plafon mode ${money(maxRisk,false)}`:'Risiko margin sesuai plafon mode'],
-  [dailyLeft>=slLoss?'':'x',dailyLeft>=slLoss?`Sisa kuota daily loss ${money(dailyLeft,false)} mencukupi`:`STOP: rugi SL melebihi sisa daily loss (${money(dailyLeft,false)})`]];
+  [dailyLeft>=slLoss?'':alP?'w':'x',dailyLeft>=slLoss?`Sisa kuota daily loss ${money(dailyLeft,false)} mencukupi`:alP?`MODE WASPADA: kuota daily loss terlewati (${money(dailyLeft,false)}) — risiko dipotong 50%`:`STOP: rugi SL melebihi sisa daily loss (${money(dailyLeft,false)})`]];
  let v,vc='';
- if(!slSafe||margin>bal||dailyLeft<slLoss){v='NO-GO MUTLAK';vc='no';var vd='Cek likuidasi, saldo wallet, atau sisa kuota daily loss.'}
+ if(!slSafe||margin>bal||(dailyLeft<slLoss&&!alP)){v='NO-GO MUTLAK';vc='no';var vd='Cek likuidasi, saldo wallet, atau sisa kuota daily loss.'}
  else if(!agg&&danger){v='NO-GO';vc='no';vd='Mode santai/normal: tahan entry saat detik-detik news, atau ganti ke mode High Risk.'}
  else if(!agg&&slLoss>maxRisk*1.01){v='NO-GO (OVER-SIZE)';vc='no';vd='Margin terlalu besar untuk mode ini. Kecilkan margin atau ganti mode.'}
  else if(score>=cfg.score){v=agg?'GO — MODE AGRESIF':'GO FOR ENTRY';vc=agg?'mid':'';vd=`Margin ${money(margin,false)} · risiko ${pct(slLoss/bal)} saldo · skor ${score}/100${agg?' · wajib hard SL':''}`}
  else{v='NO-GO';vc='no';vd=`Skor setup ${score}/100 belum mencapai syarat mode (${cfg.score}).`}
+ if(alP&&/^GO/.test(v)){v='GO — MODE WASPADA';vc='mid';vd+=' · risiko sudah dipotong 50% (kuota harian terlewati)'}
  const grade=score>=85?'A+ Setup (High Conviction)':score>=70?'A Setup (Standard Plan)':score>=50?'B Setup (Half Risk)':'C Setup (NO TRADE / SKIP)';
  return{crossP,cfg,bal,lossToday,riskPct,daily,long,e1,e2,w1,SL,avg,slDist,maxRisk,margin,notional,qty,dailyLeft,slLoss,liq,fees,fund,tps,por,avgExit,gross,net,netLoss,grossRR,netRR,roe:margin?net/margin:0,align,vol,proto,parts,score,chk,v,vc,vd,grade,slSafe}
 }
@@ -970,7 +990,7 @@ $('#mcRun').onclick=runMC;$('#mcSynth').onchange=()=>{$('#mcSynthBox').style.dis
 /* ========== SETTINGS ========== */
 const SF=[['initial','Modal awal (USDT)','n'],['style','Mode gaya trading default','sel'],['maxTrades','Maks. trade per hari','n'],['dailyCustom','Daily loss custom (%) — kosong = ikut mode','n'],['maker','Maker fee (%)','n'],['taker','Taker fee (%)','n'],['mmr','Maintenance margin rate (%)','n'],['bnb','Diskon fee BNB 10%','chk']];
 function renderSettings(){
- const s=DB.settings;
+ const s=DB.settings;renderAISet();$('#sBlur').checked=!!s.blurNum;$('#sBlur').onchange=e=>{s.blurNum=e.target.checked;save();applyPrivacy()};
  $('#sAcc').innerHTML=SF.map(([k,l,t])=>t==='sel'?`<label class="f" style="grid-column:1/-1"><span>${l}</span><select data-s="${k}">${L('style').map(o=>`<option ${o===s[k]?'selected':''}>${esc(o)}</option>`).join('')}</select></label>`:t==='chk'?`<label class="small" style="display:flex;gap:8px;align-items:center"><input type="checkbox" data-s="${k}" ${s[k]?'checked':''}> ${l}</label>`:`<label class="f"><span>${l}</span><input type="number" step="any" data-s="${k}" value="${s[k]??''}"></label>`).join('');
  $('#sAcc').onchange=e=>{const k=e.target.dataset.s;if(!k)return;s[k]=e.target.type==='checkbox'?e.target.checked:e.target.type==='number'?(e.target.value===''?'':+e.target.value):e.target.value;commit();toast('Pengaturan disimpan')};
  const sl=$('#sList');if(!sl.options.length)sl.innerHTML=Object.entries(LIST_MAP).map(([k,l])=>`<option value="${k}">${esc(l)}</option>`).join('');
@@ -1454,7 +1474,7 @@ function sizePlan(a,st){
  if(Math.abs(entry-sl)>3*i.atr)sl=entry-dir*3*i.atr;
  const rd=Math.abs(entry-sl),slPct=rd/entry,mult=cfg.k==='Santai'?[2,3,4.5]:[1.5,2.5,4];
  const tps=mult.map(m=>entry+dir*rd*m);const gf=g==='A+'||g==='A'?1:g==='B'?.5:0;
- const riskUSD=bal*cfg.risk*gf,qty=rd?riskUSD/rd:0,notional=qty*entry,mmr=(num(DB.settings.mmr)??.5)/100;
+ const riskUSD=bal*cfg.risk*gf*(isAlert()?.5:1),qty=rd?riskUSD/rd:0,notional=qty*entry,mmr=(num(DB.settings.mmr)??.5)/100;
  const lev=Math.max(1,Math.min(levCap(st),Math.floor(1/(2*slPct+mmr))));const margin=notional/lev,liq=dir>0?entry*(1-1/lev+mmr):entry*(1+1/lev-mmr);
  const fee=notional*((DB.settings.maker+DB.settings.taker)/100)*(DB.settings.bnb?.9:1);
  return{entry,lim,sl,tps,rd,slPct,riskUSD,qty,notional,lev,margin,liq,fee,grade:g,netR1:(qty*rd*mult[0]-fee)/(riskUSD+fee),bal}}
@@ -1509,9 +1529,9 @@ function renderAdvisor(){
  const st=DB.settings.style,g=guard(),S=AV.scan;
  $('#avMode').innerHTML=L('style').map(o=>`<option ${o===st?'selected':''}>${esc(o)}</option>`).join('');
  const held=new Set(DB.trades.filter(t=>C(t).open).map(t=>t.pair));const picks=S?S.list.filter(a=>gradeOf(a.score)!=='C'&&!held.has(a.sym)).slice(0,6):[];
- $('#avTitle').textContent=!S?'Robot advisor':g.stop?'Robot: STOP — kuota hari ini habis':`Robot: ${picks.length} setup layak · pasar ${S.regime[0]}`;
+ const al=isAlert();$('#avTitle').textContent=!S?'Robot advisor':g.stop&&!al?'Robot: STOP — kuota hari ini habis':`Robot${al?' (WASPADA)':''}: ${picks.length} setup layak · pasar ${S.regime[0]}${al?' · risiko 50%':''}`;
  $('#avAt').textContent=S?'Scan '+new Date(S.at).toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'}):'';
- $('#avGuard').innerHTML=g.stop?`<div class="verdict no"><b>Robot tidak menyarankan entry baru hari ini</b><p>Rugi hari ini ${money(g.loss,false)} dari batas ${money(g.lim,false)} · ${g.cnt}/${g.max} trade. Fokus kelola posisi yang berjalan.</p></div>`:'';
+ $('#avGuard').innerHTML=g.stop&&!al?`<div class="verdict no" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><div style="flex:1;min-width:240px"><b>Robot tidak menyarankan entry baru hari ini</b><p>Rugi hari ini ${money(g.loss,false)} dari batas ${money(g.lim,false)} · ${g.cnt}/${g.max} trade. Fokus kelola posisi yang berjalan.</p></div><button data-override="1" style="background:#fff;color:#c81e2c;border-color:#fff">Tetap gaskan (mode waspada)</button></div>`:al?`<div class="verdict mid" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><div style="flex:1;min-width:240px"><b>MODE WASPADA aktif</b><p>${g.stop?`Kuota terlewati (rugi ${money(g.loss,false)} / batas ${money(g.lim,false)} · ${g.cnt}/${g.max} trade). `:''}Ukuran posisi di semua saran dipotong 50%. Disiplin SL lebih penting dari biasanya.</p></div><button data-override="0" style="background:#fff;color:#b26a00;border-color:#fff">Matikan</button></div>`:'';
  $('#avRegime').innerHTML=S?`<h2>Kondisi pasar</h2><div class="verdict ${S.regime[2]==='b'?'no':S.regime[2]==='w'?'mid':''}" style="margin-top:10px"><b>${S.regime[0]}</b><p>${esc(S.regime[1])}</p></div>
   <dl class="kv" style="margin-top:12px"><dt>BTC tren 4 jam / 1 jam</dt><dd>${['Turun','Netral','Naik'][S.bt+1]} / ${['Turun','Netral','Naik'][S.b1+1]}</dd><dt>BTC RSI 1 jam</dt><dd>${S.btc?S.btc.i1.rsi.toFixed(0):'—'}</dd><dt>Breadth 24 jam</dt><dd>${S.up} naik · ${S.dn} turun</dd><dt>Rata-rata funding</dt><dd>${(S.avgF*100).toFixed(4)}%</dd></dl>`:`<h2>Kondisi pasar</h2><p class="hint">Klik <b>Pindai sekarang</b> untuk membaca pasar.</p>`;
  const cfg=modeCfg(st),bal=stats(DB.trades).eq||DB.settings.initial;
@@ -1519,12 +1539,12 @@ function renderAdvisor(){
  // planner check
  const pc=planCheck();$('#avPlan').innerHTML=`<h2>Cek rencana di Planner</h2>${pc?`<p class="hint">${esc(P.pair)} ${esc(P.side)} · entry ${price(P.e1)} · skor ${pc.score}/100</p><div class="verdict ${pc.c}" style="margin-top:8px"><b>${esc(pc.v)}</b><p>RSI 1j ${pc.i.rsi.toFixed(0)} · jarak dari EMA20 ${((pc.i.c-pc.i.e20)/pc.i.atr).toFixed(1)} ATR</p></div><ul class="checks" style="margin-top:8px">${pc.why.map(w=>`<li>${esc(w)}</li>`).join('')}${pc.warn.map(w=>`<li class="x">${esc(w)}</li>`).join('')}</ul><button style="margin-top:10px" onclick="location.hash='planner'">Buka Planner</button>`:`<p class="hint">Pair di Planner (${esc(P.pair)}) belum ada di hasil scan. Klik Pindai sekarang, atau pilih pair dengan volume besar.</p>`}`;
  // picks
- $('#avPicks').innerHTML=!S?'<div class="empty">Belum ada scan.</div>':g.stop?'<div class="empty">Disembunyikan karena kuota harian habis.</div>':picks.length?picks.map((a,ix)=>{const p=sizePlan(a,st),L_=a.dir>0;
+ $('#avPicks').innerHTML=!S?'<div class="empty">Belum ada scan.</div>':g.stop&&!al?'<div class="empty">Disembunyikan karena kuota harian habis.</div>':picks.length?picks.map((a,ix)=>{const p=sizePlan(a,st),L_=a.dir>0;
   return `<article class="card pick"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><div><h3 style="font-size:18px">${esc(a.sym)} <span class="pill ${L_?'long':'short'}">${L_?'LONG':'SHORT'}</span></h3><span class="small mute">${esc(a.setup)} · grade ${p.grade}</span></div><div class="score" style="text-align:right"><b class="num" style="font-size:30px">${a.score}</b></div></div>
   ${spark(a.i1,p,a.dir)}
   <dl class="kv small"><dt>${p.lim?'Entry limit':'Entry (market)'}</dt><dd class="mono">${price(p.entry)}</dd><dt>Stop loss</dt><dd class="mono dn">${price(p.sl)} (${pct(p.slPct,2)})</dd><dt>TP1 / TP2 / TP3</dt><dd class="mono up">${p.tps.map(price).join(' / ')}</dd>
   <dt>Leverage · margin</dt><dd><b>${p.lev}x · ${money(p.margin,false)}</b></dd><dt>Qty · notional</dt><dd>${nf(p.qty,p.qty<1?5:3)} · ${money(p.notional,false)}</dd><dt>Risiko jika SL</dt><dd class="dn">${money(-p.riskUSD)} (${pct(p.riskUSD/p.bal,2)})</dd><dt>Est. likuidasi</dt><dd class="mono">${price(p.liq)}</dd></dl>
-  <ul class="checks">${a.why.slice(0,4).map(w=>`<li>${esc(w)}</li>`).join('')}${a.warn.map(w=>`<li class="w">${esc(w)}</li>`).join('')}</ul>
+  <ul class="checks">${a.why.slice(0,4).map(w=>`<li>${esc(w)}</li>`).join('')}${a.warn.map(w=>`<li class="w">${esc(w)}</li>`).join('')}${al?'<li class="x">MODE WASPADA: kuota harian terlewati — ukuran sudah dipotong 50%</li>':''}</ul>
   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:auto"><button class="sm ghost" data-chart="${esc(a.sym)}">Chart</button><button class="sm" data-avp="${ix}">Kirim ke Planner</button><button class="sm pri" data-avo="${ix}">Catat OPEN</button></div></article>`}).join(''):'<div class="empty">Tidak ada setup grade B ke atas saat ini — robot menyarankan menunggu.</div>';
  AV.picks=picks;
  $('#avAll').innerHTML=S?`<table class="stack"><thead><tr><th>Pair</th><th>Arah terbaik</th><th class="r">Skor</th><th class="r">Lawan</th><th class="r">RSI 1j</th><th class="r">Jarak EMA20</th><th>Setup</th></tr></thead><tbody>${S.list.map(a=>`<tr><td><b>${esc(a.sym)}</b></td><td><span class="pill ${a.dir>0?'long':'short'}">${a.dir>0?'LONG':'SHORT'}</span></td><td class="r"><b>${a.score}</b> <span class="small mute">${gradeOf(a.score)}</span></td><td class="r mute">${a.alt}</td><td class="r">${a.i1.rsi.toFixed(0)}</td><td class="r">${(a.dist*a.dir).toFixed(1)} ATR</td><td>${esc(a.setup)}${held.has(a.sym)?' <span class="pill open">sudah ada posisi</span>':''}</td></tr>`).join('')}</tbody></table>`:'';
@@ -1542,8 +1562,8 @@ function renderExits(){const box=$('#avExits');if(!box)return;const open=DB.trad
    ${pos!=null?`<div class="slbar"><i style="left:${pe*100}%" class="en"></i><i style="left:${pos*100}%" class="px ${cls(a.R)}"></i></div><div class="small mute" style="display:flex;justify-content:space-between"><span>${isN(sl)?'SL '+price(sl):'tanpa SL'}</span><span>${isN(tp)?'TP '+price(tp):''}</span></div>`:''}
    <ul class="checks" style="margin-top:8px">${a.out.map(([l,txt])=>`<li class="${l>=3?'x':l>=1?'w':''}">${esc(txt)}</li>`).join('')}</ul>
    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">${isN(px)?`<button class="sm ${a.lv>=3?'bad':''}" data-avx="${esc(t.id)}">Tutup di ${price(px)}</button>`:''}${a.trail?`<button class="sm" data-avt="${esc(t.id)}" data-v="${a.trail}">Pakai trailing SL ${price(a.trail)}</button>`:''}${isN(a.R)&&a.R>=1&&isN(sl)&&(c.dir>0?sl<en:sl>en)?`<button class="sm" data-avt="${esc(t.id)}" data-v="${en}">SL ke BE</button>`:''}<button class="sm ghost" data-ave="${esc(t.id)}">Edit</button></div></article>`}).join('')}
-function notify(title,body){toast(title);try{if(window.Notification&&Notification.permission==='granted')new Notification(title,{body})}catch(e){}}
-async function avAI(){const cfg=aiCfg();const out=$('#avAIout');if(!cfg.key){out.innerHTML='<p class="warn">Isi API key Claude dulu: Jurnal → Upload screenshot Binance → AI Claude → Simpan key.</p>';return}
+function notify(title,body){if(document.body.classList.contains('disg'))return;toast(title);try{if(window.Notification&&Notification.permission==='granted')new Notification(title,{body})}catch(e){}}
+async function avAI(){const cfg=aiCfg();const out=$('#avAIout');if(!cfg.key){out.innerHTML=aiKeyHTML();return}
  if(!AV.scan){out.innerHTML='<p class="warn">Jalankan scan dulu.</p>';return}
  out.innerHTML='<p class="mute">Claude sedang menganalisis…</p>';
  const st=DB.settings.style,snap={waktu:new Date().toString(),mode:st,anggaran:guard(),ekuitas:stats(DB.trades).eq,pasar:{regime:AV.scan.regime[0],btc_tren_4j:AV.scan.bt,btc_tren_1j:AV.scan.b1,naik:AV.scan.up,turun:AV.scan.dn,funding_rata2:AV.scan.avgF},
@@ -1810,7 +1830,7 @@ function renderChSide(){const box=$('#chSide');if(!box)return;const a=CH.an;
  const tp=$('#chToPlan');if(tp)tp.onclick=()=>{Object.assign(P,{pair:CH.sym,side:pl.side,e1:+pl.entry.toPrecision(8),priceMode:L('priceMode').find(x=>/^CUSTOM/.test(x))||P.priceMode,split:L('split')[0],slC:+pl.sl.toPrecision(8),tp1C:+pl.tp1.toPrecision(8),tp2C:+pl.tp2.toPrecision(8),tp3C:+(pl.tp2+(pl.tp2-pl.entry)*.5).toPrecision(8),tf:CH.tf});try{localStorage.setItem(KEY+'.planner',JSON.stringify(P))}catch(_){}location.hash='planner';toast('Rencana dari chart dikirim ke Planner')};
  $('#chClaude').onclick=chClaude}
 function clHTML(){const c=CH.cl;return `${c.bias?`<p><b>Bias Claude: ${esc(c.bias)}</b></p>`:''}${String(c.analysis||'').split(/\n{2,}/).map(p=>`<p>${esc(p).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>')}</p>`).join('')}<p class="hint">${(c.drawings||[]).length} gambar dari Claude · ${esc(c.at||'')}</p>`}
-async function chClaude(){const cfg=aiCfg(),out=$('#chClOut');if(!cfg.key){out.innerHTML='<p class="warn">Isi API key Claude dulu: Jurnal → Upload screenshot Binance → AI Claude → Simpan key.</p>';return}if(!CH.bars.length)return;
+async function chClaude(){const cfg=aiCfg(),out=$('#chClOut');if(!cfg.key){out.innerHTML=aiKeyHTML();return}if(!CH.bars.length)return;
  out.innerHTML='<p class="mute">Claude sedang membaca chart…</p>';
  try{const img=CH.cv.toDataURL('image/png').split(',')[1],a=CH.an,B=CH.bars.slice(-120).map(b=>[localStr(new Date(b.t)).replace('T',' '),+b.o.toPrecision(7),+b.h.toPrecision(7),+b.l.toPrecision(7),+b.c.toPrecision(7)]);
   const data={pair:CH.sym,timeframe:CH.tf,harga:CH.bars[CH.bars.length-1].c,atr:a&&a.A,deteksi_lokal:a&&{bias:a.bias.label,skor:a.bias.score,pola:a.patterns.map(p=>p.name+': '+p.note),zona:a.zones.map(z=>({tipe:z.kind==='S'?'support':'resistance',dari:z.lo,ke:z.hi,sentuh:z.n})),candle:a.candles.map(c=>c.name)},ohlc_120_terakhir:B};
@@ -1959,9 +1979,58 @@ function drawHL(x,g,K){const h=CH.hl;if(!h||Date.now()>h.until)return;const t=(h
  for(const p of h.hl||[]){const y=g.y(p);x.strokeStyle=alpha(K.ink,al);x.lineWidth=2;x.setLineDash([6,4]);x.beginPath();x.moveTo(g.x(h.i0),y);x.lineTo(g.pw,y);x.stroke();x.setLineDash([])}
  const pulse=6+4*Math.sin(Date.now()/150);for(const p of h.pts||[]){x.strokeStyle=alpha(K.ink,al);x.lineWidth=2.5;x.beginPath();x.arc(g.x(p.i),g.y(p.p),pulse+4,0,7);x.stroke()}x.lineWidth=1}
 
+/* ========== MODE WASPADA (override kuota harian) ========== */
+const isAlert=()=>DB.settings.override===dayKey(new Date());
+function setOverride(on){DB.settings.override=on?dayKey(new Date()):'';save();renderAlertBar();route();toast(on?'MODE WASPADA aktif — risiko per trade dipotong 50% sampai akhir hari':'Mode waspada dimatikan')}
+function renderAlertBar(){const el=$('#alertBar');if(!el)return;const on=isAlert();el.hidden=!on;document.body.classList.toggle('alert',on);
+ el.innerHTML=on?`<div class="topin"><b>MODE WASPADA</b><span>Kuota harian sudah terlewati dan Anda memilih tetap trading. Risiko per trade otomatis dipotong 50% · pasang SL di setiap posisi · berlaku sampai akhir hari.</span><button class="sm" data-override="0">Matikan</button></div>`:''}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-override]');if(b)setOverride(b.dataset.override==='1')});
+
+/* ========== TEMA ========== */
+const THEMES=[['auto','Tema: otomatis','<circle cx="12" cy="12" r="8"/><path d="M12 4v16" /><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/>'],['light','Tema: terang','<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'],['dark','Tema: gelap','<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>']];
+function applyTheme(){const t=DB.settings.theme||'auto',th=THEMES.find(x=>x[0]===t)||THEMES[0];if(t==='auto')document.documentElement.removeAttribute('data-theme');else document.documentElement.dataset.theme=t;
+ const b=$('#btnTheme');if(b){b.title=th[1]+' (klik untuk ganti)';b.setAttribute('aria-label',th[1]);b.innerHTML=`<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">${th[2]}</svg>`}}
+$('#btnTheme').onclick=()=>{const i=THEMES.findIndex(x=>x[0]===(DB.settings.theme||'auto'));DB.settings.theme=THEMES[(i+1)%3][0];save();applyTheme();toast(THEMES[(i+1)%3][1])};
+
+/* ========== MODE KANTOR (samaran & privasi) ========== */
+const FAV_APP="data:image/svg+xml,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#00a862"/><path d="M5 22l8-8 5 5 9-10" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+const FAV_DOC="data:image/svg+xml,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="5" fill="#1d6f42"/><path d="M8 9h16M8 15h16M8 21h16M14 6v20" stroke="#fff" stroke-width="2.4"/></svg>');
+function setFav(u){let l=document.querySelector('link[rel=icon]');if(!l){l=document.createElement('link');l.rel='icon';document.head.appendChild(l)}l.href=u}
+setFav(FAV_APP);
+const APP_TITLE=document.title;
+function disguise(on){const d=$('#disguise');if(on===undefined)on=d.hidden;d.hidden=!on;document.body.classList.toggle('disg',on);document.title=on?'Rekap Anggaran Operasional Q4 2026.xlsx':APP_TITLE;setFav(on?FAV_DOC:FAV_APP);
+ if(on){if(!d.innerHTML)d.innerHTML=sheetHTML();try{document.activeElement.blur()}catch(e){}}}
+function sheetHTML(){const rows=[['Divisi','Anggaran','Realisasi','Selisih','Serapan'],['Operasional Kantor',184500000,171230000],['Pemasaran Digital',96000000,88410000],['Pengembangan SDM',72500000,69900000],['Teknologi Informasi',158000000,149320000],['Perjalanan Dinas',45000000,38760000],['Pemeliharaan Gedung',63200000,61050000],['Logistik & Distribusi',121800000,117440000],['Administrasi Umum',39400000,36120000],['Riset & Pengembangan',88000000,74300000],['Hubungan Masyarakat',27600000,25980000]];
+ const f=n=>n.toLocaleString('id-ID');let tb=0,tr=0;const body=rows.slice(1).map((r,i)=>{tb+=r[1];tr+=r[2];return `<tr><td class="rn">${i+2}</td><td>${r[0]}</td><td>${f(r[1])}</td><td>${f(r[2])}</td><td>${f(r[1]-r[2])}</td><td>${(r[2]/r[1]*100).toFixed(1).replace('.',',')}%</td><td></td><td></td></tr>`}).join('');
+ const empty=Array.from({length:14},(_,i)=>`<tr><td class="rn">${i+14}</td>${'<td></td>'.repeat(7)}</tr>`).join('');
+ return `<div class="xl-top"><div class="xl-title">Rekap Anggaran Operasional Q4 2026.xlsx</div><div class="xl-menu"><span>File</span><span>Beranda</span><span>Sisipkan</span><span>Tata Letak</span><span>Rumus</span><span>Data</span><span>Tinjau</span><span>Tampilan</span></div>
+ <div class="xl-fx"><span class="xl-cell">F7</span><span class="xl-fxi">fx</span><span>=D7/C7</span></div></div>
+ <div class="xl-grid"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th></tr></thead><tbody><tr><td class="rn">1</td>${rows[0].map(h=>`<td class="h">${h}</td>`).join('')}<td></td><td></td></tr>${body}
+ <tr><td class="rn">12</td><td class="h">Total</td><td class="h">${f(tb)}</td><td class="h">${f(tr)}</td><td class="h">${f(tb-tr)}</td><td class="h">${(tr/tb*100).toFixed(1).replace('.',',')}%</td><td></td><td></td></tr><tr><td class="rn">13</td>${'<td></td>'.repeat(7)}</tr>${empty}</tbody></table></div>
+ <div class="xl-tabs"><span class="on">Rekap</span><span>Rincian</span><span data-unhide title="">Data</span><span style="margin-left:auto">Siap</span></div>`}
+document.addEventListener('keydown',e=>{if(e.key!=='`'||e.ctrlKey||e.metaKey||e.altKey)return;if(!$('#disguise').hidden){e.preventDefault();disguise(false);return}if(e.target.closest('input,textarea,select'))return;e.preventDefault();disguise(true)});
+document.addEventListener('click',e=>{if(e.target.closest('[data-unhide]')){disguise(false)}});
+$('#btnHide').onclick=()=>disguise(true);
+function applyPrivacy(){document.body.classList.toggle('blurnum',!!DB.settings.blurNum)}
+
+/* ========== API KEY CLAUDE (inline) ========== */
+function aiKeyHTML(){return `<div class="aik"><p class="small" style="margin:0 0 8px">Fitur ini memakai <b>API key Anthropic</b> — bukan login Claude biasa. Buat di <a href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener">console.anthropic.com</a> → API Keys. Biaya API ditagih terpisah sesuai pemakaian. Key hanya disimpan di browser ini.</p>
+ <div style="display:flex;gap:8px;flex-wrap:wrap"><input type="password" data-aik placeholder="sk-ant-..." autocomplete="off" style="flex:1;min-width:200px"><button class="sm pri" data-aisave>Simpan &amp; tes</button></div><p class="small" data-aires style="margin:6px 0 0"></p></div>`}
+async function aiTest(key,model){const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'content-type':'application/json','x-api-key':key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},body:JSON.stringify({model:model||'claude-sonnet-5-5',max_tokens:8,messages:[{role:'user',content:'Balas: ok'}]})});
+ const j=await r.json().catch(()=>({}));if(!r.ok){const m=(j.error&&j.error.message)||('HTTP '+r.status);throw new Error(/credit|balance/i.test(m)?'Saldo kredit API habis — isi di console.anthropic.com → Billing.':/auth|invalid.*key|x-api-key/i.test(m)?'API key tidak valid.':/model/i.test(m)?'Nama model tidak dikenali: '+m:m)}return true}
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-aisave]');if(!b)return;const box=b.closest('.aik,.card'),inp=box.querySelector('[data-aik]'),res=box.querySelector('[data-aires]'),mi=box.querySelector('[data-aimodel]');
+ const key=(inp.value||'').trim(),cur=aiCfg(),model=(mi&&mi.value.trim())||cur.model||'claude-sonnet-5-5';if(!key&&!cur.key){res.innerHTML='<span class="dn">Masukkan API key dulu.</span>';return}
+ res.textContent='Mengetes key…';try{await aiTest(key||cur.key,model);localStorage.setItem(AIK,JSON.stringify({key:key||cur.key,model}));res.innerHTML='<span class="up"><b>Key aktif.</b> Silakan klik tombol analisis lagi.</span>';inp.value='';renderAISet()}
+ catch(err){res.innerHTML=`<span class="dn">${esc(err.message==='Failed to fetch'?'Tidak bisa menghubungi api.anthropic.com (cek koneksi / pemblokir).':err.message)}</span>`}});
+function renderAISet(){const el=$('#sAI');if(!el)return;const c=aiCfg();el.innerHTML=`<h2>AI Claude</h2><p class="hint">Dipakai untuk baca screenshot mode AI, Analisis AI Advisor, dan Claude vision di Chart. Status: ${c.key?`<b class="up">key tersimpan (…${esc(c.key.slice(-4))})</b>`:'<b class="dn">belum ada key</b>'}</p>
+ <div class="grid g2"><label class="f"><span>API key Anthropic</span><input type="password" data-aik placeholder="${c.key?'(tersimpan — isi untuk mengganti)':'sk-ant-...'}" autocomplete="off"></label><label class="f"><span>Model</span><input data-aimodel value="${esc(c.model||'claude-sonnet-5-5')}"></label></div>
+ <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="pri" data-aisave>Simpan &amp; tes</button>${c.key?'<button class="ghost bad" id="aiDel">Hapus key</button>':''}<a class="btn ghost" href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener">Buat key ↗</a></div><p class="small" data-aires style="margin:6px 0 0"></p>`;
+ const d=$('#aiDel');if(d)d.onclick=()=>{localStorage.removeItem(AIK);renderAISet();toast('API key dihapus dari browser ini')}}
+
+applyTheme();applyPrivacy();
 /* ========== router & wiring ========== */
 const VIEWS={dashboard:renderDash,jurnal:renderJournal,planner:()=>{renderPlannerForm();renderPlanner()},analitik:renderAnalytics,kalender:renderCal,pasar:renderMarket,advisor:renderAdvisorView,chart:renderChart,'risk-lab':runMC,pengaturan:renderSettings};
-function route(){let v=location.hash.slice(1);if(!VIEWS[v])v='dashboard';if(v!=='pasar'&&v!=='advisor'&&!((v==='dashboard'||v==='jurnal')&&needLive()))mkStop();if(v!=='chart')chStopWS();$$('section.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
+function route(){renderAlertBar();let v=location.hash.slice(1);if(!VIEWS[v])v='dashboard';if(v!=='pasar'&&v!=='advisor'&&!((v==='dashboard'||v==='jurnal')&&needLive()))mkStop();if(v!=='chart')chStopWS();$$('section.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
  $$('#tabs a').forEach(a=>{if(a.hash==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  try{VIEWS[v]()}catch(e){console.error(e)}window.scrollTo(0,0)}
 function commit(){CACHE=new Map();save();route()}
@@ -1974,7 +2043,7 @@ document.addEventListener('click',e=>{const th=e.target.closest('th[data-sort]')
  const tr=e.target.closest('tr[data-id]');if(tr){const t=DB.trades.find(x=>x.id===tr.dataset.id);if(t)openTrade(t)}});
 $('#btnNew').onclick=()=>openTrade(null);
 document.addEventListener('keydown',e=>{if(e.key==='n'&&!e.target.closest('input,textarea,select')&&!document.querySelector('dialog[open]')){e.preventDefault();openTrade(null)}});
-const rerender=()=>{const v=location.hash.slice(1)||'dashboard';if(['dashboard','analitik','risk-lab'].includes(v))route()};
+const rerender=()=>{const v=location.hash.slice(1)||'dashboard';if(['dashboard','analitik','risk-lab'].includes(v))route();if(v==='chart')chKick()};
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',rerender);
 new MutationObserver(rerender).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 route();

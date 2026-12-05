@@ -19,6 +19,11 @@ Web app jurnal trading Binance Futures (USDⓈ-M & COIN-M), versi web dari *Jurn
 - **Risk Lab**: simulasi Monte Carlo dari R-multiple Anda (median/P5/P95, peluang drawdown, risk of ruin, loss streak, Kelly & ¼ Kelly).
 - **Data**: import langsung dari file Excel v10, export CSV, backup/restore JSON, daftar dropdown bisa diedit, data demo 80 trade.
 
+- **Mode waspada**: saat kuota rugi/trade harian habis, tombol **Tetap gaskan** membuka lagi saran robot & Planner dengan bar merah MODE WASPADA, risiko per trade otomatis dipotong 50%, berlaku sampai akhir hari.
+- **Tema** otomatis / terang / gelap (ikon di kanan atas).
+- **Mode kantor**: tombol **`** (backtick) atau ikon mata-coret menampilkan layar samaran berupa spreadsheet anggaran + judul tab & ikon netral; tekan **`** lagi atau klik tab **Data** untuk kembali. Opsi *blur semua angka* di Pengaturan.
+- **API key Claude** bisa diisi & dites langsung di kartu Claude vision, Analisis AI Advisor, atau Pengaturan → AI Claude (key dari console.anthropic.com, ditagih terpisah dari langganan Claude).
+
 ## Publikasi ke GitHub Pages
 
 1. Buat repository baru di GitHub (misalnya `jurnal-futures`).
