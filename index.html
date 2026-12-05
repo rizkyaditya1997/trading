@@ -328,7 +328,7 @@ details.how summary{cursor:pointer;font-weight:600}
 <section class="view" id="v-advisor">
  <div class="vhead"><div><h1 id="avTitle">Robot advisor</h1><p>Robot membaca candle 1 jam & 4 jam ±40 coin teramai, tren BTC, funding, dan jurnal Anda — lalu menyarankan coin, arah, entry, SL/TP, leverage & margin sesuai mode risiko, serta memantau posisi berjalan untuk saran exit secara real-time.</p></div>
   <div class="acts" style="align-items:flex-end"><label class="f" style="min-width:240px"><span>Mode risiko robot</span><select id="avMode"></select></label><button id="avScan" class="pri">Pindai sekarang</button></div></div>
- <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:-6px 0 14px"><span id="avAt" class="small mute"></span><span id="avStatus" class="small mute"></span>
+ <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:-6px 0 14px"><span id="avAt" class="small mute"></span><span id="avStatus" class="small mute"></span><span class="small mute netcd"></span><button class="sm ghost" data-netdiag>Cek koneksi</button>
   <label class="small" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="avAuto"> Pindai otomatis tiap 5 menit</label><button id="avNotif" class="sm ghost">Aktifkan notifikasi exit</button></div>
  <div id="avGuard"></div>
  <h2 style="margin:6px 0 10px">Posisi berjalan — saran exit (live)</h2>
@@ -392,7 +392,7 @@ details.how summary{cursor:pointer;font-weight:600}
    <h2>Backup & data</h2>
    <div style="display:flex;gap:8px;flex-wrap:wrap">
     <button id="sExport">Backup JSON</button><button id="sImport">Restore JSON</button><button id="sImportX">Import Excel v10</button>
-    <button id="sDemo">Muat 80 trade demo</button><button id="sWipe" class="bad">Hapus semua data</button>
+    <button data-netdiag>Cek koneksi Binance</button><button id="sDemo">Muat 80 trade demo</button><button id="sWipe" class="bad">Hapus semua data</button>
    </div>
    <p class="hint" id="sInfo"></p>
   </div>
@@ -1038,7 +1038,7 @@ function mkPoll(){if(MK.poll)return;MK.state='poll';mkStatus();MK.poll=setInterv
 async function mkStart(){
  if(MK.state==='live'||MK.state==='poll'||MK.state==='loading'){mkRender();return}
  MK.state='loading';mkStatus();mkRender();
- try{await mkLoad();if(MK.state!=='loading')return;MK.state='rest';mkSortRows();mkRender();mkWS()}catch(e){MK.state='off';mkStatus();mkRender();return}
+ try{await mkLoad();if(MK.state!=='loading')return;netOk();MK.state='rest';mkSortRows();mkRender();mkWS()}catch(e){if(MK.state!=='loading')return;MK.state='off';netSchedule();mkStatus();mkRender();return}
  clearInterval(MK.tick);MK.tick=setInterval(()=>{if(MK.dirty){MK.dirty=false;mkTick()}mkCountdown();MK.tps=MK.ticks;MK.ticks=0;mkStatus()},1000)}
 function mkStop(){if(MK.state==='idle'||MK.state==='off'){MK.state='idle';return}MK.state='stopped';const w=MK.ws,w2=MK.ws2;MK.ws=null;MK.ws2=null;MK.rt=false;MK.subs.clear();try{w?.close()}catch(_){}try{w2?.close()}catch(_){}clearInterval(MK.poll);MK.poll=null;clearInterval(MK.tick);cancelAnimationFrame(MK.raf);MK.raf=0;MK.state='idle'}
 function mkStatus(){const e=$('#mkStatus');if(!e)return;const m={loading:['open','Memuat…'],rest:['open','Menyambung live…'],live:MK.rt?['win',`● Real-time · ${MK.tps} tick/dtk`]:['win','● Live · tiap 1 detik'],poll:['open','Cadangan · update tiap 3 detik'],off:['loss','Offline'],idle:['','—'],stopped:['','—']}[MK.state]||['',''];e.className='pill '+m[0];e.textContent=m[1]}
@@ -1048,7 +1048,7 @@ function mkFiltered(){
 function mkSortRows(){const k=MK.sort,d=MK.dir;MK.order=[...MK.rows.keys()].sort((a,b)=>{const x=MK.rows.get(a),y=MK.rows.get(b);if(k==='s')return a.localeCompare(b)*d;const vx=x[k]??-1e18,vy=y[k]??-1e18;return (vx>vy?1:vx<vy?-1:0)*d})}
 function mkRender(){
  const box=$('#mkTable');if(!box)return;mkStatus();
- if(MK.state==='off'){box.innerHTML=`<div class="empty" style="margin:16px">Data pasar tidak bisa diambil dari halaman ini.<br>Di preview Claude koneksi ke Binance memang diblokir; setelah dipasang di GitHub Pages, tab ini langsung live.<br><span class="small">Jika tetap offline di GitHub Pages, kemungkinan jaringan/ISP Anda memblokir fapi.binance.com — coba jaringan lain atau VPN.</span><br><button id="mkRetry" style="margin-top:12px">Coba lagi</button></div>`;$('#mkRetry').onclick=()=>{MK.state='idle';mkStart()};mkSummary();mkPositions();return}
+ if(MK.state==='off'){box.innerHTML=`<div class="empty" style="margin:16px"><b>Belum tersambung ke Binance.</b><br>Biasanya karena internet baru menyala (mis. setelah laptop dinyalakan / bangun dari sleep), jaringan/DNS/ISP memblokir Binance, atau halaman ini adalah preview Claude.${netHelp()} <button id="mkRetry" class="sm" style="margin-top:10px">Coba lagi sekarang</button></div>`;$('#mkRetry').onclick=()=>{netOk();MK.state='idle';mkStart()};mkSummary();mkPositions();return}
  if(!MK.rows.size){box.innerHTML='<div class="empty" style="margin:16px">Memuat harga pasar…</div>';return}
  const rows=mkFiltered(),show=rows.slice(0,MK.limit);
  const th=(k,l,c='')=>`<th class="${c}" data-mk="${k}">${l}${MK.sort===k?(MK.dir>0?' ↑':' ↓'):''}</th>`;
@@ -1371,7 +1371,7 @@ function guard(){const st=DB.settings,cfg=modeCfg(st.style),bal=stats(DB.trades)
  return{lim,loss,left:lim-loss,cnt,open,stop:loss>=lim||cnt>=st.maxTrades,max:st.maxTrades}}
 async function avScan(){
  if(AV.busy)return;AV.busy=true;avStatus('Memindai pasar…');
- try{if(!MK.rows.size)await mkLoad();
+ try{if(!MK.rows.size)await mkLoad();AV.err=false;
   const cand=[...MK.rows.values()].filter(r=>r.s.endsWith('USDT')&&r.q>2e7).sort((a,b)=>b.q-a.q).slice(0,40).map(r=>r.s);
   if(!cand.includes('BTCUSDT'))cand.unshift('BTCUSDT');
   let done=0;const res=await pool(cand,6,async s=>{const[k1,k4]=await Promise.all([klines(s,'1h'),klines(s,'4h')]);done++;avStatus(`Memindai ${done}/${cand.length}…`);return{s,i1:ind(k1),i4:ind(k4)}});
@@ -1382,8 +1382,8 @@ async function avScan(){
   const bt=btc?.i4?.trend||0,b1=btc?.i1?.trend||0;
   const regime=bt===1&&up>=dn?['RISK-ON','Pasar condong naik — prioritaskan LONG di pullback','g']:bt===-1&&dn>=up?['RISK-OFF','Pasar condong turun — prioritaskan SHORT, kecilkan ukuran LONG','b']:['CHOPPY','Arah pasar campur — kurangi ukuran & ambil profit lebih cepat','w'];
   AV.scan={at:Date.now(),btc:btc&&{i1:btc.i1,i4:btc.i4},bt,b1,up,dn,avgF,regime,list:ok.map(x=>score(x.s,x.i1,x.i4,{fr:MK.rows.get(x.s)?.r,btc:bt})).sort((a,b)=>b.score-a.score)};
-  AV.scanAt=Date.now();avStatus('')}
- catch(e){avStatus('Gagal memindai: '+(e.message||'koneksi ke Binance diblokir')+'. Di preview Claude ini normal; di GitHub Pages berjalan.',true)}
+  AV.scanAt=Date.now();AV.err=false;netOk();avStatus('')}
+ catch(e){AV.err=true;netSchedule();avStatus('Belum tersambung ke Binance ('+(e.message||'diblokir')+'). Menyambung ulang otomatis…',true)}
  finally{AV.busy=false;renderAdvisor()}}
 function avStatus(t,bad){const e=$('#avStatus');if(e){e.textContent=t;e.className='small '+(bad?'dn':'mute')}}
 async function exitInd(t){const iv=['1m','3m','5m','15m','30m','1h'].includes(t.tf)?t.tf:'15m';const[a,b]=await Promise.all([klines(t.pair,iv,120).catch(()=>null),klines(t.pair,'1h',120).catch(()=>null)]);return{iv,lo:ind(a),hi:ind(b)}}
@@ -1568,14 +1568,14 @@ function chCalc(){const b=CH.bars,c=b.map(x=>x.c);CH.ind={e20:PAT.ema(c,20),e50:
 function chAnalyze(){if(CH.bars.length<60){CH.an=null;return}CH.an=PAT.detect(CH.bars);CH.anAt=Date.now();renderChSide()}
 async function chLoad(){
  chStopWS();CH.err='';CH.bars=[];CH.an=null;CH.cl=null;CH.noOlder=false;loadDraws();chUI();chDraw();
- try{CH.bars=await chFetch();chCalc();CH.n=Math.min(140,CH.bars.length);CH.end=CH.bars.length-1+6;chAnalyze();chWS()}
- catch(e){CH.err='Data candle tidak bisa diambil dari Binance di halaman ini. Di preview Claude ini normal — di GitHub Pages chart langsung jalan.'}
+ try{CH.bars=await chFetch();netOk();chCalc();CH.n=Math.min(140,CH.bars.length);CH.end=CH.bars.length-1+6;chAnalyze();chWS()}
+ catch(e){CH.err='Belum tersambung ke Binance — data candle tidak bisa diambil. Menyambung ulang otomatis.';netSchedule()}
  renderChSide();chDraw()}
 async function chOlder(){if(CH.loadingOld||CH.noOlder||!CH.bars.length)return;CH.loadingOld=true;
  try{const old=(await chFetch(CH.bars[0].t-1)).filter(x=>x.t<CH.bars[0].t);if(!old.length)CH.noOlder=true;else{CH.bars=old.concat(CH.bars);CH.end+=old.length;chCalc();chAnalyze()}}catch(e){CH.noOlder=true}
  CH.loadingOld=false;chDraw()}
-function chWS(){chStopWS();try{const ws=new WebSocket(`${FWS}?streams=${CH.sym.toLowerCase()}@kline_${CH.tf}`);CH.ws=ws;
- ws.onmessage=e=>{const d=JSON.parse(e.data).data;if(!d||!d.k)return;const k=d.k,bar={t:+k.t,o:+k.o,h:+k.h,l:+k.l,c:+k.c,v:+k.q},B=CH.bars,L_=B[B.length-1];if(!L_)return;
+function chWS(){chStopWS();CH.lastMsg=Date.now();try{const ws=new WebSocket(`${FWS}?streams=${CH.sym.toLowerCase()}@kline_${CH.tf}`);CH.ws=ws;
+ ws.onmessage=e=>{CH.lastMsg=Date.now();const d=JSON.parse(e.data).data;if(!d||!d.k)return;const k=d.k,bar={t:+k.t,o:+k.o,h:+k.h,l:+k.l,c:+k.c,v:+k.q},B=CH.bars,L_=B[B.length-1];if(!L_)return;
   if(bar.t===L_.t)B[B.length-1]=bar;else if(bar.t>L_.t){B.push(bar);if(CH.end>=B.length-8)CH.end++}
   chCalc();if(k.x||Date.now()-CH.anAt>30000)chAnalyze();$('#chLive').textContent='● Live';$('#chLive').className='pill win';chKick()};
  ws.onclose=()=>{if(CH.ws!==ws)return;CH.ws=null;$('#chLive').textContent='Live terputus — mencoba lagi';$('#chLive').className='pill open';setTimeout(()=>{if(location.hash.slice(1)==='chart'&&!CH.ws)chWS()},4000)};
@@ -1703,7 +1703,7 @@ function chBind(){const cv=CH.cv;
  CH.ro=new ResizeObserver(()=>chKick());CH.ro.observe(cv)}
 /* ---------- side panel ---------- */
 function renderChSide(){const box=$('#chSide');if(!box)return;const a=CH.an;
- if(!a){box.innerHTML=`<div class="card"><h2>Analisis AI</h2><p class="hint">${CH.err?esc(CH.err):'Menunggu data candle…'}</p></div>`;return}
+ if(!a){box.innerHTML=`<div class="card"><h2>Analisis AI</h2><p class="hint">${CH.err?esc(CH.err):'Menunggu data candle…'}</p>${CH.err?netHelp():''}</div>`;return}
  const b=a.bias,cc=b.label==='BULLISH'?'':b.label==='BEARISH'?'no':'mid',pl=a.plan,last=CH.bars[CH.bars.length-1];
  box.innerHTML=`<div class="verdict ${cc}"><b>${b.label} · ${b.conf}% yakin</b><p>Skor ${b.score>0?'+':''}${b.score} dari ${b.why.length} sinyal · ${esc(CH.sym)} ${esc(CH.tf)}</p></div>
  <div class="card"><h3>Yang terdeteksi</h3><ul class="checks" style="margin-top:6px">${b.why.map(([v,t])=>`<li class="${v>0?'':v<0?'x':'w'}"><span style="display:flex;justify-content:space-between;gap:8px"><span>${esc(t)}</span><b class="num ${v>0?'up':v<0?'dn':''}">${v>0?'+':''}${v}</b></span></li>`).join('')||'<li class="w">Tidak ada sinyal kuat.</li>'}</ul>
@@ -1746,6 +1746,47 @@ $('#chTV').onclick=()=>{const box=$('#tvBox'),on=box.hidden;box.hidden=!on;$('#c
  box.innerHTML='<div id="tvInner" style="height:100%"></div>';const mk=()=>{try{new TradingView.widget({autosize:true,symbol:'BINANCE:'+CH.sym+'.P',interval:({'1m':'1','3m':'3','5m':'5','15m':'15','30m':'30','1h':'60','2h':'120','4h':'240','1d':'D'})[CH.tf],timezone:'Asia/Jakarta',theme:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light',style:'1',locale:'id',allow_symbol_change:true,hide_side_toolbar:false,withdateranges:true,container_id:'tvInner'})}catch(e){box.innerHTML='<div class="empty">TradingView tidak bisa dimuat di sini (aktif di GitHub Pages).</div>'}};
  if(window.TradingView)mk();else{const s=document.createElement('script');s.src='https://s3.tradingview.com/tv.js';s.onload=mk;s.onerror=()=>{box.innerHTML='<div class="empty">TradingView tidak bisa dimuat di sini (aktif di GitHub Pages).</div>'};document.head.appendChild(s)}};
 document.addEventListener('click',e=>{const c=e.target.closest('[data-chart]');if(c){e.preventDefault();openChart(c.dataset.chart)}});
+
+/* ========== NET: auto-reconnect & diagnosis ========== */
+const NET={fails:0,timer:null,next:0,beat:Date.now()};
+const netView=()=>location.hash.slice(1)||'dashboard';
+function netOk(){NET.fails=0;NET.next=0;clearTimeout(NET.timer)}
+function netSchedule(){NET.fails++;const d=Math.min(30,5*2**(NET.fails-1));NET.next=Date.now()+d*1000;clearTimeout(NET.timer);NET.timer=setTimeout(()=>netRecover('retry'),d*1000)}
+function mkRestart(){mkStop();MK.state='idle';mkStart()}
+function netRecover(why){const v=netView();
+ if(v==='pasar'||v==='advisor'){if(MK.state==='off'||MK.state==='idle'){MK.state='idle';mkStart()}else if((MK.state==='live'||MK.state==='poll')&&Date.now()-MK.last>20000)mkRestart()}
+ if(v==='advisor'){if((AV.err||!AV.scan)&&!AV.busy)avScan();refreshExitInd()}
+ if(v==='chart'){if(CH.err||!CH.bars.length){CH.loadedKey=null;renderChart()}else if(!CH.ws||(CH.lastMsg&&Date.now()-CH.lastMsg>90000))chWS()}}
+addEventListener('online',()=>{toast('Internet tersambung lagi — menyambung ke Binance…');netOk();netRecover('online')});
+addEventListener('offline',()=>toast('Internet terputus — akan menyambung ulang otomatis'));
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)netRecover('visible')});
+addEventListener('pageshow',e=>{if(e.persisted)netRecover('bfcache')});
+setInterval(()=>{const now=Date.now(),gap=now-NET.beat;NET.beat=now;if(gap>15000){netOk();netRecover('wake');return}
+ for(const e of $$('.netcd')){const s=Math.max(0,Math.ceil((NET.next-now)/1000));e.textContent=NET.next?(s?`Mencoba lagi otomatis dalam ${s} detik…`:'Mencoba menyambung…'):''}
+ if(document.hidden)return;const v=netView();
+ if((v==='pasar'||v==='advisor')&&MK.state==='live'&&MK.last&&now-MK.last>20000)mkRestart();
+ if(v==='chart'&&CH.ws&&CH.lastMsg&&now-CH.lastMsg>90000)chWS()},1000);
+function netHelp(){return `<div class="small netcd" style="margin-top:8px"></div><button class="sm" data-netdiag style="margin-top:10px">Cek koneksi</button>`}
+async function netDiag(){const d=$('#dlgMsg');$('#mTitle').textContent='Cek koneksi ke Binance';
+ const rows=[['Lokasi halaman','…'],['Internet perangkat','…'],['API Binance Futures (fapi.binance.com)','…'],['WebSocket live (fstream.binance.com)','…']],res=[];
+ const paint=concl=>{$('#mBody').innerHTML=`<ul class="checks">${rows.map((r,i)=>`<li class="${res[i]===false?'x':res[i]==='w'?'w':res[i]?'':'w'}"><span><b>${esc(r[0])}</b><br><span class="small">${r[1]}</span></span></li>`).join('')}</ul>${concl?`<div class="card" style="margin-top:12px">${concl}</div>`:''}`};
+ $('#mFoot').innerHTML='<span style="flex:1"></span><button id="ndRe">Sambung ulang sekarang</button><button class="pri" data-close>Tutup</button>';$('#ndRe').onclick=()=>{d.close();netOk();netRecover('manual');toast('Menyambung ulang…')};
+ paint();if(!d.open)d.showModal();
+ const host=location.hostname,gh=/github\.io$/i.test(host),file=location.protocol==='file:',framed=(()=>{try{return window.top!==window}catch(e){return true}})();
+ if(gh){rows[0][1]='GitHub Pages ('+esc(host)+')';res[0]=true}else if(file){rows[0][1]='File lokal di komputer';res[0]=true}else if(framed){rows[0][1]='Preview / tertanam di halaman lain ('+esc(host||'—')+'). Di preview Claude, koneksi ke Binance memang diblokir.';res[0]='w'}else{rows[0][1]=esc(host);res[0]=true}
+ rows[1][1]=navigator.onLine?'Online':'Offline — sambungkan Wi-Fi / data dulu';res[1]=navigator.onLine;paint();
+ const t0=performance.now();try{const ac=new AbortController(),to=setTimeout(()=>ac.abort(),8000);const r=await fetch(FAPI.replace('/fapi/v1/','/fapi/v1/ping'),{signal:ac.signal,cache:'no-store'});clearTimeout(to);if(!r.ok)throw new Error('HTTP '+r.status);await r.json();rows[2][1]=`Terhubung · ${Math.round(performance.now()-t0)} ms`;res[2]=true}
+ catch(e){rows[2][1]=`Gagal: ${esc(e.name==='AbortError'?'timeout 8 detik':e.message)}`;res[2]=false}paint();
+ res[3]=await new Promise(ok=>{let done=false;const fin=(v,txt)=>{if(done)return;done=true;rows[3][1]=txt;try{ws.close()}catch(_){}ok(v)};let ws;try{ws=new WebSocket(FWS+'?streams=btcusdt@markPrice@1s')}catch(e){return fin(false,'Gagal membuka WebSocket')}
+  const to=setTimeout(()=>fin(false,'Tidak ada data dalam 8 detik (diblokir / timeout)'),8000);ws.onmessage=()=>{clearTimeout(to);fin(true,'Data live masuk')};ws.onerror=()=>{clearTimeout(to);fin(false,'Koneksi ditolak / diblokir')}});
+ let c;if(res[2]&&res[3])c='<b class="up">Semua aman.</b> Klik <b>Sambung ulang sekarang</b> — data akan langsung jalan.';
+ else if(res[0]==='w')c='<b>Halaman ini adalah preview.</b> Buka versi GitHub Pages Anda (https://username.github.io/nama-repo/) untuk data live.';
+ else if(!res[1])c='<b class="dn">Perangkat sedang offline.</b> Web akan menyambung sendiri begitu internet kembali.';
+ else if(!res[2]&&!res[3])c='<b class="dn">Jaringan ini memblokir Binance.</b> Biasanya karena DNS/ISP atau VPN yang mati setelah restart. Coba: nyalakan lagi VPN / Cloudflare WARP, ganti DNS ke 1.1.1.1 atau 8.8.8.8, atau pakai jaringan lain. Cek manual: buka <a href="https://fapi.binance.com/fapi/v1/ping" target="_blank" rel="noopener">fapi.binance.com/fapi/v1/ping</a> — harus tampil <code>{}</code>.';
+ else if(res[2]&&!res[3])c='<b class="warn">API bisa, WebSocket diblokir.</b> Harga tetap jalan lewat mode cadangan (update tiap 3 detik). Untuk real-time, coba VPN / jaringan lain.';
+ else c='<b class="warn">WebSocket bisa, tapi API diblokir.</b> Coba ganti DNS atau VPN.';
+ paint(c)}
+document.addEventListener('click',e=>{if(e.target.closest('[data-netdiag]')){e.preventDefault();netDiag()}});
 
 /* ========== router & wiring ========== */
 const VIEWS={dashboard:renderDash,jurnal:renderJournal,planner:()=>{renderPlannerForm();renderPlanner()},analitik:renderAnalytics,kalender:renderCal,pasar:renderMarket,advisor:renderAdvisorView,chart:renderChart,'risk-lab':runMC,pengaturan:renderSettings};

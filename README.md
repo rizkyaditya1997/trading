@@ -24,6 +24,10 @@ Web app jurnal trading Binance Futures (USDⓈ-M & COIN-M), versi web dari *Jurn
 3. Buka **Settings → Pages**, pilih **Deploy from a branch**, branch `main`, folder `/ (root)`, lalu **Save**.
 4. Setelah ±1 menit, web aktif di `https://<username>.github.io/jurnal-futures/`.
 
+## Kalau data live tidak muncul
+
+Web menyambung ulang otomatis ke Binance (5 → 10 → 20 → 30 detik), langsung saat internet kembali, setelah laptop bangun dari sleep, dan saat tab dibuka lagi. Tombol **Cek koneksi** (di Pasar, AI Advisor, Chart, dan Pengaturan) memeriksa lokasi halaman, internet, API, dan WebSocket Binance lalu memberi kesimpulan. Bila jaringan memblokir Binance: nyalakan VPN / Cloudflare WARP, ganti DNS ke 1.1.1.1 atau 8.8.8.8, atau pakai jaringan lain. Cek manual: https://fapi.binance.com/fapi/v1/ping harus menampilkan `{}`.
+
 ## Catatan penting
 
 - **Data tersimpan di browser** (localStorage) perangkat yang Anda pakai, bukan di GitHub. Data tidak otomatis pindah ke HP/laptop lain — gunakan **Pengaturan → Backup JSON** lalu **Restore JSON** di perangkat lain, dan backup secara rutin.
