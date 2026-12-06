@@ -1,6 +1,6 @@
 {
  "cryptocraft_html": {
-  "panjang": 183694,
+  "panjang": 183703,
   "judul": "Calendar | Crypto Craft",
   "ada_state": true,
   "cuplikan_state": "calendarComponentStates === 'undefined') { window.calendarComponentStates = {} }\nwindow.calendarComponentStates[1] = {\ndays: [{\"date\":\"Sun <span>Nov 29<\\/span>\",\"dateline\":1795928400,\"add\":\"\",\"events\":[{\"id\":157105,\"ebaseId\":632,\"name\":\"SP Parliamentary Election\",\"prefixedName\":\"SP Parliamentary Election\",\"trimmedPrefixedName\":\"SP Parliamentary Election\",\"soloTitle\":\"SP Parliamentary Election\",\"soloTitleFull\":\"SP Parliamentary Election\",\"soloTitleShort\":\"SP Parliamentary Election\",\"notice\":\"For historical accuracy, this event was added to the calendar \\tafter its release time;\",\"dateline\":1795"
@@ -350,5 +350,5 @@
   "United Kingdom",
   "United States"
  ],
- "waktu": "2026-12-06T02:36:07.964291+00:00"
+ "waktu": "2026-12-06T03:37:35.488170+00:00"
 }
