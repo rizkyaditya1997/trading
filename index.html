@@ -2086,15 +2086,21 @@ const DML=()=>Array.isArray(DB.demo)?DB.demo:(DB.demo=[]);
 const DM={busy:false,exp:8*36e5,max:72*36e5};
 const dmActive=()=>DML().filter(d=>d.st==='pending'||d.st==='open');
 const dmFee=(n,maker)=>n*((maker?DB.settings.maker:DB.settings.taker)/100)*(DB.settings.bnb?.9:1);
+const dmBal=()=>{const v=num(DB.settings.demoBal);return v>0?v:1000};
+const dmRisk=(mode,grade,alert)=>{const c=modeCfg(mode||DB.settings.style),gf=grade==='A+'||grade==='A'?1:grade==='B'?.5:.25;return dmBal()*c.risk*gf*(alert?.5:1)};
+function dmFix(){let ch=false;for(const d of DML()){if(d.risk>0.01&&d.v2)continue;if(d.v2&&d.risk>0.01)continue;
+ const r=dmRisk(d.mode,d.grade,d.alert);if(!(d.rd>0))continue;d.risk=r;d.qty=r/d.rd;d.margin=d.qty*d.entry/(d.lev||1);d.v2=1;
+ if(d.st==='closed'&&isN(d.exit)){const fee=dmFee(d.qty*d.entry,d.lim)+dmFee(d.qty*d.exit,d.res==='TP');d.fee=fee;d.pnl=d.qty*(d.exit-d.entry)*d.dir-fee;d.R=d.pnl/d.risk}ch=true}
+ if(ch)save();return ch}
 const dmHas=a=>DML().some(d=>(d.st==='pending'||d.st==='open')&&d.sym===a.sym&&d.dir===a.dir);
 function dmCreate(a,{silent=false}={}){
  if(dmHas(a)){if(!silent)toast(`Demo ${a.sym} ${a.dir>0?'LONG':'SHORT'} sudah berjalan`);return null}
  const p=sizePlan(a,DB.settings.style),live=MK.rows.get(a.sym)?.c,dir=a.dir,entry=p.lim||!isN(live)?p.entry:live;
  if((entry-p.sl)*dir<=0){if(!silent)toast(`${a.sym}: harga sudah melewati SL rencana — demo dibatalkan`);return null}
- const rd=Math.abs(entry-p.sl),risk=p.riskUSD>0?p.riskUSD:p.bal*.01*.5,qty=risk/rd,now=Date.now();
+ const rd=Math.abs(entry-p.sl),risk=dmRisk(DB.settings.style,p.grade,isAlert()),qty=risk/rd,now=Date.now();
  const d={id:uid(),sym:a.sym,dir,score:a.score,grade:p.grade,setup:a.setup,mode:modeCfg(DB.settings.style).k,alert:isAlert(),auto:silent,at:now,chk:now,
   lim:p.lim,st:p.lim?'pending':'open',fill:p.lim?null:now,entry,sl0:p.sl,rd,tp1:entry+dir*rd*(p.tps[0]-p.entry)*dir/p.rd,tp2:entry+dir*rd*(p.tps[1]-p.entry)*dir/p.rd,tp3:entry+dir*rd*(p.tps[2]-p.entry)*dir/p.rd,
-  qty,risk,lev:p.lev,margin:qty*entry/p.lev,be:DB.settings.demoBE!==false,beAt:null,mfe:0,mae:0,tp1Hit:false,why:a.why.slice(0,4),warn:a.warn.slice(0,4),der:a.der||null};
+  qty,risk,v2:1,lev:p.lev,margin:qty*entry/p.lev,be:DB.settings.demoBE!==false,beAt:null,mfe:0,mae:0,tp1Hit:false,why:a.why.slice(0,4),warn:a.warn.slice(0,4),der:a.der||null};
  DML().push(d);save();mkSync();if(!silent)toast(`Demo ${a.sym} ${dir>0?'LONG':'SHORT'} ${d.lim?'menunggu limit di '+price(entry):'dibuka di '+price(entry)} — tanpa uang asli`);return d}
 function dmClose(d,px,t,res){const fee=dmFee(d.qty*d.entry,d.lim)+dmFee(d.qty*px,res==='TP');
  Object.assign(d,{st:'closed',res,exit:px,exitAt:t,fee,pnl:d.qty*(px-d.entry)*d.dir-fee});d.R=d.pnl/d.risk;
@@ -2131,11 +2137,11 @@ function dmGroup(list,f){const m=new Map();for(const d of list.filter(d=>d.st===
 function renderDemoAct(){const box=$('#dmAct');if(!box)return;const act=dmActive();
  box.innerHTML=act.length?`<table class="stack"><thead><tr><th>Pair</th><th>Status</th><th class="r">Entry</th><th class="r">Harga</th><th class="r">SL / TP2</th><th class="r">R live</th><th class="r">PnL live</th><th class="r">Umur</th><th></th></tr></thead><tbody>${act.map(d=>{const px=MK.rows.get(d.sym)?.c,R=isN(px)&&d.st==='open'?(px-d.entry)*d.dir/d.rd:null,u=isN(R)?d.qty*(px-d.entry)*d.dir:null,sl=d.beAt!=null?d.entry:d.sl0;
   return `<tr><td><b>${esc(d.sym)}</b> <span class="pill ${d.dir>0?'long':'short'}">${d.dir>0?'LONG':'SHORT'}</span><br><span class="small mute">skor ${d.score} · ${esc(d.grade)}${d.auto?' · auto':''}</span></td><td>${d.st==='pending'?'<span class="pill open">menunggu limit</span>':`<span class="pill win">berjalan</span>${d.beAt!=null?' <span class="small mute">SL di BE</span>':''}`}</td><td class="r mono">${price(d.entry)}</td><td class="r mono">${price(px)}</td><td class="r mono"><span class="dn">${price(sl)}</span><br><span class="up">${price(d.tp2)}</span></td><td class="r ${cls(R)}"><b>${rfmt(R)}</b></td><td class="r ${cls(u)}">${money(u)}</td><td class="r small">${dur((Date.now()-d.at)/6e4)}</td><td class="r"><button class="sm ghost" data-dmx="${d.id}">${d.st==='pending'?'Batal':'Tutup'}</button></td></tr>`}).join('')}</tbody></table>`:'<div class="empty">Belum ada demo berjalan. Klik <b>Test demo</b> di kartu pilihan robot.</div>'}
-function renderDemo(){const el=$('#dmLab');if(!el)return;const all=DML(),s=dmStats(all),v=dmVerdict(s),cl=all.filter(d=>d.st==='closed').sort((a,b)=>b.exitAt-a.exitAt);
+function renderDemo(){const el=$('#dmLab');if(!el)return;dmFix();const all=DML(),s=dmStats(all),v=dmVerdict(s),cl=all.filter(d=>d.st==='closed').sort((a,b)=>b.exitAt-a.exitAt);
  const grp=(t,f)=>{const g=dmGroup(all,f);return g.length?`<div><h3 style="font-size:14px;margin:0 0 6px">${t}</h3><table class="stack"><thead><tr><th>Kelompok</th><th class="r">N</th><th class="r">Win</th><th class="r">Rata R</th><th class="r">Total R</th></tr></thead><tbody>${g.map(([k,x])=>`<tr><td>${esc(k)}</td><td class="r">${x.n}</td><td class="r">${pct(x.wr,0)}</td><td class="r ${cls(x.exp)}"><b>${rfmt(x.exp)}</b></td><td class="r ${cls(x.totR)}">${rfmt(x.totR)}</td></tr>`).join('')}</tbody></table></div>`:''};
  el.innerHTML=`<div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><div><h2>Lab demo — uji validitas advice robot</h2><p class="hint" style="margin:2px 0 0">Paper trade dengan harga Binance asli, tanpa uang. Entry/SL/TP persis seperti saran robot; dicek per candle 1 menit (tetap terhitung walau laptop mati). Jika SL & TP tersentuh di menit yang sama, dihitung SL (konservatif). Fee maker/taker ikut dihitung.</p></div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><button class="sm pri" data-dmall>Test demo semua pick</button><button class="sm ghost" data-dmsync>Sinkron</button><button class="sm ghost bad" data-dmreset>Reset</button></div></div>
- <div style="display:flex;gap:16px;flex-wrap:wrap;margin:10px 0"><label class="small" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="dmAuto" ${DB.settings.demoAuto?'checked':''}> Auto-demo: setiap pick hasil scan langsung diuji</label><label class="small" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="dmBE" ${DB.settings.demoBE!==false?'checked':''}> Ikuti manajemen robot (SL ke BE setelah +1R)</label></div>
+ <div style="display:flex;gap:16px;flex-wrap:wrap;margin:10px 0"><label class="small" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="dmAuto" ${DB.settings.demoAuto?'checked':''}> Auto-demo: setiap pick hasil scan langsung diuji</label><label class="small" style="display:flex;gap:6px;align-items:center">Saldo virtual demo $<input id="dmBal" type="number" min="10" step="100" inputmode="decimal" value="${dmBal()}" style="width:100px;min-height:30px"></label><span class="small mute">→ sekarang <b class="${cls(s.pnl)}">${money(dmBal()+(s.n?s.pnl:0),false)}</b>${rp(dmBal()+(s.n?s.pnl:0))} · risiko/trade ${money(dmRisk(DB.settings.style,'A',false),false)} (grade A, mode ${esc(modeCfg(DB.settings.style).k)})</span><label class="small" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="dmBE" ${DB.settings.demoBE!==false?'checked':''}> Ikuti manajemen robot (SL ke BE setelah +1R)</label></div>
  <div class="verdict ${v[0]}"><b>${esc(v[1])}</b><p>${esc(v[2])}</p></div>
  <div class="kpis" style="margin-top:12px"><div class="kpi"><span>Demo selesai</span><b>${s.n}</b></div><div class="kpi"><span>Win rate</span><b>${pct(s.wr,0)}</b></div><div class="kpi"><span>Rata-rata R</span><b class="${cls(s.exp)}">${rfmt(s.exp)}</b></div><div class="kpi"><span>Total R</span><b class="${cls(s.totR)}">${rfmt(s.totR)}</b></div><div class="kpi"><span>PnL demo</span><b class="${cls(s.pnl)}">${money(s.n?s.pnl:null)}</b>${s.n?rp(s.pnl):""}</div><div class="kpi"><span>Profit factor</span><b>${s.pf===Infinity?'∞':isN(s.pf)?s.pf.toFixed(2):'—'}</b></div><div class="kpi"><span>Sentuh TP1</span><b>${pct(s.tp1,0)}</b></div><div class="kpi"><span>Limit terisi</span><b>${pct(s.fill,0)}</b></div></div>
  <h3 style="font-size:15px;margin:16px 0 8px">Demo berjalan</h3><div id="dmAct"></div>
@@ -2144,7 +2150,8 @@ function renderDemo(){const el=$('#dmLab');if(!el)return;const all=DML(),s=dmSta
  ${s.exp_n?`<p class="hint">${s.exp_n} limit order kedaluwarsa (tidak tersentuh dalam 8 jam) — tidak dihitung sebagai trade.</p>`:''}`;
  renderDemoAct();
  $('#dmAuto').onchange=e=>{DB.settings.demoAuto=e.target.checked;save();if(e.target.checked&&AV.picks?.length){AV.picks.forEach(a=>dmCreate(a,{silent:true}));renderDemo();renderAdvisor()}};
- $('#dmBE').onchange=e=>{DB.settings.demoBE=e.target.checked;save()}}
+ $('#dmBE').onchange=e=>{DB.settings.demoBE=e.target.checked;save()};
+ $('#dmBal').onchange=e=>{const v=num(e.target.value);if(!(v>=10)){toast('Saldo demo minimal $10');return}DB.settings.demoBal=v;for(const d of DML())d.v2=0;dmFix();renderDemo();toast('Saldo demo '+money(v,false)+' — semua demo dihitung ulang')}}
 document.addEventListener('click',async e=>{
  const b=e.target.closest('[data-avd]');if(b){const a=AV.picks?.[+b.dataset.avd];if(a&&dmCreate(a)){renderAdvisor();renderDemo()}return}
  if(e.target.closest('[data-dmall]')){let n=0;for(const a of AV.picks||[])if(dmCreate(a,{silent:true}))n++;toast(n?`${n} demo dibuka`:'Semua pick sudah diuji / belum ada pick');renderAdvisor();renderDemo();return}
@@ -2152,7 +2159,7 @@ document.addEventListener('click',async e=>{
  const x=e.target.closest('[data-dmx]');if(x){const d=DML().find(y=>y.id===x.dataset.dmx);if(!d)return;if(d.st==='pending'){DB.demo=DML().filter(y=>y!==d)}else{const px=MK.rows.get(d.sym)?.c;dmClose(d,isN(px)?px:d.entry,Date.now(),'MANUAL')}save();renderDemo();return}
  const dl=e.target.closest('[data-dmdel]');if(dl){DB.demo=DML().filter(y=>y.id!==dl.dataset.dmdel);save();renderDemo();return}
  if(e.target.closest('[data-dmreset]')){if(await ask('Reset data demo?',`Semua <b>${DML().length}</b> demo (berjalan & riwayat) dihapus. Jurnal asli tidak tersentuh.`,['Reset','bad'])){DB.demo=[];save();renderDemo();renderAdvisor()}}});
-setInterval(()=>{if(dmActive().length&&!document.hidden)dmSync()},45e3);setTimeout(()=>dmSync(),4000);
+setTimeout(()=>dmFix(),500);setInterval(()=>{if(dmActive().length&&!document.hidden)dmSync()},45e3);setTimeout(()=>dmSync(),4000);
 addEventListener('online',()=>setTimeout(()=>dmSync(),1500));document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(()=>dmSync(),800)});
 
 /* ========== BERITA (Crypto Craft + headline) ========== */
