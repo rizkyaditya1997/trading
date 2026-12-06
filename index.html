@@ -173,6 +173,7 @@ button.sm{min-height:32px;padding:0 10px;font-size:13px}
 .nwitem>a{color:inherit;text-decoration:none}.nwitem>div>button{margin-top:4px}.nibox{background:color-mix(in srgb,var(--ink) 5%,transparent);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:6px;white-space:normal}.nilist{margin:8px 0 0;padding-left:18px}.nilist li{margin:4px 0;line-height:1.45}.niact{margin-top:10px;padding:8px 10px;border-left:3px solid var(--ink);background:color-mix(in srgb,var(--ink) 4%,transparent);border-radius:6px;line-height:1.5}.nidet>td{padding:6px 0 12px!important}.aiout p{margin:6px 0}
 .rp{display:block;font-style:normal;font-size:12px;color:var(--mute);line-height:1.3;white-space:nowrap}dd .rp,.kpi .rp{display:block}.rpi{font-size:11.5px;color:var(--mute)}
 .mtft{width:100%;border-collapse:collapse}.mtft td{padding:7px 4px;border-bottom:1px solid var(--line);vertical-align:middle}.mtft tr{cursor:pointer}.mtft tr:hover td,.mtft tr.on td{background:color-mix(in srgb,var(--ink) 6%,transparent)}.mtft td:last-child{max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sugfix{position:fixed;right:auto;z-index:1000}.sugwrap{position:relative;flex:1;min-width:0}.sugwrap input{width:100%}.sug{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:60;background:var(--card,var(--bg));border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.25);max-height:360px;overflow:auto;padding:4px}.sugi{display:grid;grid-template-columns:1fr auto 70px;gap:10px;align-items:center;padding:8px 10px;border-radius:8px;cursor:pointer}.sugi .small{text-align:right}.sugi:hover,.sugi.on{background:color-mix(in srgb,var(--ink) 9%,transparent)}
 .avgrid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
 .pick{display:flex;flex-direction:column;gap:10px}
 .xk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0 6px;padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -407,7 +408,7 @@ details.how summary{cursor:pointer;font-weight:600}
  <div class="vhead"><div><h1 id="chTitle">Chart</h1><p>Scroll / cubit untuk zoom, seret untuk geser, klik dua kali untuk reset. AI menggambar support/resistance, trendline, pola chart & candle, divergensi, Fibonacci, dan rencana entry otomatis.</p></div>
   <div class="acts" style="align-items:center"><span class="pill" id="chLive">—</span><button id="chRe" class="sm">Analisis ulang</button><button id="chTV" class="sm">TradingView penuh</button></div></div>
  <div class="chbar">
-  <div style="display:flex;gap:6px;min-width:220px;flex:1 1 220px"><input id="chSym" list="chSymList" placeholder="BTCUSDT" style="text-transform:uppercase" aria-label="Pair"><datalist id="chSymList"></datalist><button id="chGo">Buka</button></div>
+  <div style="display:flex;gap:6px;min-width:220px;flex:1 1 220px"><div class="sugwrap"><input id="chSym" placeholder="Cari coin… mis. BTC" autocomplete="off" spellcheck="false" style="text-transform:uppercase" aria-label="Pair" role="combobox" aria-expanded="false" aria-controls="chSug"><div id="chSug" class="sug" role="listbox" hidden></div></div><button id="chGo">Buka</button></div>
   <div class="seg" id="chTf"><button data-tf="1m">1m</button><button data-tf="5m">5m</button><button data-tf="15m">15m</button><button data-tf="1h">1j</button><button data-tf="4h">4j</button><button data-tf="1d">1H</button></div>
   <div class="seg" id="chTools" aria-label="Alat gambar"><button data-t="cursor" title="Geser & zoom">Kursor</button><button data-t="h" title="Garis horizontal (1 klik)">Garis H</button><button data-t="t" title="Trendline (2 klik)">Trendline</button><button data-t="z" title="Zona (2 klik)">Zona</button><button data-t="f" title="Fibonacci (2 klik)">Fib</button><button data-t="erase" title="Klik gambar untuk menghapus">Hapus</button><button data-t="clear" title="Hapus semua gambar">Bersihkan</button></div>
  </div>
@@ -764,7 +765,7 @@ function openTrade(t,dup,opts={}){
  $('#tfTitle').textContent=editing?`Edit trade · ${d.pair||''}`:'Trade baru';$('#tfDel').hidden=!editing;$('#tfDup').hidden=!editing;
  $('#tfFields').innerHTML=FIELDS.map(([g,fs])=>`<fieldset><legend>${g}</legend><div class="grid g3">${fs.map(([k,l,ty])=>{const v=esc(d[k]??'');
   if(ty==='sel'){const opts=[...new Set([...(L(k)),...(d[k]?[d[k]]:[])])];return `<label class="f"><span>${l}</span><select name="${k}"><option value=""></option>${opts.map(o=>`<option ${o===d[k]?'selected':''}>${esc(o)}</option>`).join('')}</select></label>`}
-  if(ty==='pair')return `<label class="f"><span>${l}<a href="#" class="small" id="tfLive" title="Isi harga entry dari Binance">harga live</a></span><input name="pair" list="dlPair" value="${v}" autocomplete="off" style="text-transform:uppercase"><datalist id="dlPair">${L('pair').map(o=>`<option value="${esc(o)}">`).join('')}</datalist></label>`;
+  if(ty==='pair')return `<label class="f"><span>${l}<a href="#" class="small" id="tfLive" title="Isi harga entry dari Binance">harga live</a></span><input name="pair" data-coin value="${v}" autocomplete="off" spellcheck="false" style="text-transform:uppercase"><datalist id="dlPair">${L('pair').map(o=>`<option value="${esc(o)}">`).join('')}</datalist></label>`;
   if(ty==='dt')return `<label class="f"><span>${l}${k==='exitAt'?'<a href="#" class="small" id="tfNow">sekarang</a>':''}</span><input type="datetime-local" name="${k}" value="${v}"></label>`;
   if(ty==='liqfee')return `<label class="f"><span>${l}<a href="#" class="small" id="tfLiq">hitung otomatis</a></span><input name="liqfee" type="number" step="any" value="${v}" placeholder="hanya bila terlikuidasi"></label>`;
   if(ty==='fee')return `<label class="f"><span>${l}<a href="#" class="small" id="tfFee">estimasi</a></span><input name="fee" type="number" step="any" value="${v}"></label>`;
@@ -828,7 +829,7 @@ const PF=[
 function renderPlannerForm(){
  $('#pForm').innerHTML=PF.map(([g,fs])=>`<fieldset><legend>${g}</legend><div class="grid g2">${fs.map(([k,l,ty,lk,opts])=>{
   if(ty==='sel'){const o=opts||L(lk);return `<label class="f"><span>${l}</span><select data-p="${k}">${o.map(x=>`<option ${x===P[k]?'selected':''}>${esc(x)}</option>`).join('')}</select></label>`}
-  if(ty==='pair')return `<label class="f"><span>${l}<a href="#" class="small" id="pLive">harga live</a></span><input data-p="pair" list="dlPair2" value="${esc(P.pair)}" style="text-transform:uppercase"><datalist id="dlPair2">${L('pair').map(o=>`<option value="${esc(o)}">`).join('')}</datalist></label>`;
+  if(ty==='pair')return `<label class="f"><span>${l}<a href="#" class="small" id="pLive">harga live</a></span><input data-p="pair" data-coin value="${esc(P.pair)}" autocomplete="off" spellcheck="false" style="text-transform:uppercase"><datalist id="dlPair2">${L('pair').map(o=>`<option value="${esc(o)}">`).join('')}</datalist></label>`;
   return `<label class="f"><span>${l}</span><input data-p="${k}" type="number" step="any" value="${P[k]??''}" ${k==='balance'||k==='lossToday'?'placeholder="otomatis"':''}></label>`}).join('')}</div></fieldset>`).join('');
  $('#pForm').oninput=e=>{const k=e.target.dataset.p;if(!k)return;P[k]=e.target.type==='number'?(e.target.value===''?null:+e.target.value):(k==='pair'?e.target.value.toUpperCase():e.target.value);try{localStorage.setItem(KEY+'.planner',JSON.stringify(P))}catch(_){}renderPlanner()};
  $('#pLive').onclick=async e=>{e.preventDefault();const r=await live(P.pair);if(r){P.e1=r.price;P.fr=+(r.fr*100).toFixed(4);renderPlannerForm();renderPlanner();toast(`Mark ${price(r.price)} · funding ${pct(r.fr,4)}`)}};
@@ -1887,17 +1888,42 @@ Maks 8 drawings. Waktu trendline harus dari kolom waktu OHLC. Gunakan harga yang
   o.at=new Date().toLocaleTimeString('id-ID');CH.cl=o;CH.show.claude=true;$('#chShow [data-k=claude]').checked=true;out.innerHTML=clHTML();chKick()}
  catch(e){out.innerHTML=`<p class="dn">Gagal: ${esc(e.message)}</p>`}}
 /* ---------- toolbar ---------- */
-function chUI(){$('#chSym').value=CH.sym;$$('#chTf button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tf===CH.tf));$$('#chTools button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===CH.tool));
+function chUI(){{const i=$('#chSym');if(i&&document.activeElement!==i)i.value=CH.sym};$$('#chTf button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tf===CH.tf));$$('#chTools button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===CH.tool));
  for(const i of $$('#chShow input'))i.checked=!!CH.show[i.dataset.k];$('#chTitle').textContent=`${CH.sym} · ${CH.tf}`;$('#chLive').textContent=CH.ws?'● Live':'—';$('#chLive').className='pill';
- const dl=$('#chSymList');if(dl&&!dl.options.length)dl.innerHTML=[...new Set([...L('pair'),...MK.rows.keys()])].filter(s=>/USDT$|USDC$/.test(s)).map(s=>`<option value="${esc(s)}">`).join('')}
+}
 function openChart(sym){if(sym){CH.sym=sym.toUpperCase();chSave()}if(location.hash.slice(1)!=='chart')location.hash='chart';else renderChart()}
 let chBound=false;
 function renderChart(){whStart();if(!chBound){CH.cv=$('#chCv');chBind();chBound=true}chUI();if(!CH.bars.length||CH.loadedKey!==CH.sym+CH.tf){CH.loadedKey=CH.sym+CH.tf;chLoad()}else{chDraw();renderChSide();if(!CH.ws)chWS()}}
 $('#chTf').onclick=e=>{const b=e.target.closest('button[data-tf]');if(!b)return;CH.tf=b.dataset.tf;chSave();renderChart()};
 $('#chTools').onclick=e=>{const b=e.target.closest('button[data-t]');if(!b)return;if(b.dataset.t==='clear'){if(CH.draws.length){CH.draws=[];saveDraws();toast('Semua gambar dihapus')}chKick();return}CH.tool=b.dataset.t;CH.tmp=null;chUI();CH.cv.style.cursor=CH.tool==='cursor'?'grab':CH.tool==='erase'?'not-allowed':'crosshair'};
 $('#chShow').onchange=e=>{const k=e.target.dataset.k;if(!k)return;CH.show[k]=e.target.checked;chSave();chKick()};
-$('#chGo').onclick=()=>{const s=$('#chSym').value.trim().toUpperCase();if(s){CH.sym=s;chSave();renderChart()}};
-$('#chSym').addEventListener('keydown',e=>{if(e.key==='Enter')$('#chGo').click()});
+const SUG={i:-1,list:[]};
+function sugSyms(){return[...new Set([...MK.rows.keys(),...L('pair')])].filter(s=>/^[A-Z0-9]+(USDT|USDC)$/.test(s))}
+function sugFind(q){q=q.trim().toUpperCase().replace(/[^A-Z0-9]/g,'');if(!q)return[];return sugSyms().map(s=>{const b=s.replace(/(USDT|USDC)$/,''),bb=b.replace(/^1000+/,'');const r=s===q||b===q||bb===q?0:b.startsWith(q)||bb.startsWith(q)?1:s.startsWith(q)?2:s.includes(q)?3:9;return{s,r,q:MK.rows.get(s)?.q||0}}).filter(x=>x.r<9).sort((a,b)=>a.r-b.r||b.q-a.q).slice(0,12).map(x=>x.s)}
+function sugRow(s,on){const r=MK.rows.get(s),b=s.replace(/(USDT|USDC)$/,'');return`<div class="sugi${on?' on':''}" role="option" data-sug="${esc(s)}"><span><b>${esc(b)}</b><span class="mute">${esc(s.slice(b.length))}</span></span><span class="mono small">${r?price(r.c):''}</span><span class="small ${r?cls(r.P):''}">${r&&isN(r.P)?(r.P>0?'+':'')+r.P.toFixed(2)+'%':''}</span></div>`}
+/* saran coin generik untuk input[data-coin] (form trade, Planner) */
+const CS={inp:null,list:[],i:-1,el:null,mute:false};
+function csEl(){if(!CS.el){CS.el=document.createElement('div');CS.el.className='sug sugfix';CS.el.hidden=true;CS.el.setAttribute('role','listbox');document.body.appendChild(CS.el);CS.el.addEventListener('mousedown',e=>{const o=e.target.closest('[data-sug]');if(o){e.preventDefault();csPick(o.dataset.sug)}})}return CS.el}
+function csCur(){if(CS.inp&&CS.inp.isConnected)return CS.inp;const a=document.activeElement;if(a&&a.matches&&a.matches('input[data-coin]')){CS.inp=a;return a}return null}
+function csRender(){const el=csEl(),inp=csCur();if(!inp||!CS.list.length||document.activeElement!==inp){el.hidden=true;return}const host=inp.closest('dialog')||document.body;if(el.parentNode!==host)host.appendChild(el);const r=inp.getBoundingClientRect();el.style.left=r.left+'px';el.style.top=(r.bottom+4)+'px';el.style.width=Math.max(r.width,280)+'px';el.innerHTML=CS.list.map((s,i)=>sugRow(s,i===CS.i)).join('');el.hidden=false;const er=el.getBoundingClientRect(),dx=r.left-er.left,dy=r.bottom+4-er.top;if(Math.abs(dx)>1||Math.abs(dy)>1){el.style.left=(r.left+dx)+'px';el.style.top=(r.bottom+4+dy)+'px'}}
+function csPick(sym){const i=csCur();CS.list=[];CS.i=-1;csRender();if(!i||!sym)return;i.value=sym;CS.mute=true;i.dispatchEvent(new Event('input',{bubbles:true}));i.dispatchEvent(new Event('change',{bubbles:true}));CS.mute=false}
+document.addEventListener('input',e=>{const i=e.target;if(CS.mute||!i.matches||!i.matches('input[data-coin]'))return;CS.inp=i;if(!MK.rows.size&&!SUG.loading){SUG.loading=true;const key=i.name?`input[data-coin][name="${i.name}"]`:i.dataset.p?`input[data-coin][data-p="${i.dataset.p}"]`:null;mkLoad().catch(()=>{}).finally(()=>{SUG.loading=false;let j=i;if(!i.isConnected&&key){j=document.querySelector(key);if(j){const v=i.value;if(!j.value)j.value=v;j.focus();try{j.setSelectionRange(j.value.length,j.value.length)}catch(_){}CS.inp=j}}if(j&&CS.inp===j){CS.list=sugFind(j.value);CS.i=CS.list.length?0:-1;csRender()}})}CS.list=sugFind(i.value);CS.i=CS.list.length?0:-1;csRender()});
+document.addEventListener('keydown',e=>{const i=e.target;if(!i.matches||!i.matches('input[data-coin]')||!CS.list.length)return;if(CS.inp!==i){if(CS.inp&&CS.inp.isConnected)return;CS.inp=i}const n=CS.list.length;
+ if(e.key==='ArrowDown'){e.preventDefault();CS.i=(CS.i+1)%n;csRender()}else if(e.key==='ArrowUp'){e.preventDefault();CS.i=(CS.i-1+n)%n;csRender()}else if(e.key==='Enter'&&CS.i>=0){e.preventDefault();csPick(CS.list[CS.i])}else if(e.key==='Escape'){e.stopPropagation();CS.list=[];csRender()}},true);
+document.addEventListener('focusout',e=>{if(e.target===CS.inp)setTimeout(()=>{if(!csCur()||document.activeElement!==csCur()){CS.list=[];csRender()}},150)});
+addEventListener('scroll',()=>{if(CS.list.length)csRender()},true);addEventListener('resize',()=>{if(CS.list.length)csRender()});
+function sugRender(){const box=$('#chSug'),inp=$('#chSym');if(!box)return;const L_=SUG.list;if(!L_.length||document.activeElement!==inp){box.hidden=true;inp.setAttribute('aria-expanded','false');return}
+ box.innerHTML=L_.map((s,i)=>sugRow(s,i===SUG.i)).join('');box.hidden=false;inp.setAttribute('aria-expanded','true')}
+function sugOpen(sym){const inp=$('#chSym');SUG.list=[];SUG.i=-1;sugRender();if(!sym)return;inp.value=sym;inp.blur();CH.sym=sym;chSave();renderChart()}
+function sugResolve(v){v=v.trim().toUpperCase().replace(/[^A-Z0-9]/g,'');if(!v)return null;const all=new Set(sugSyms());if(all.has(v))return v;if(all.has(v+'USDT'))return v+'USDT';const f=sugFind(v);return f[0]||(/(USDT|USDC)$/.test(v)?v:v+'USDT')}
+$('#chSym').addEventListener('input',async e=>{if(!MK.rows.size&&!SUG.loading){SUG.loading=true;try{await mkLoad()}catch(_){}SUG.loading=false}SUG.list=sugFind(e.target.value);SUG.i=SUG.list.length?0:-1;sugRender()});
+$('#chSym').addEventListener('focus',e=>{e.target.select();if(!MK.rows.size&&!SUG.loading){SUG.loading=true;mkLoad().catch(()=>{}).finally(()=>{SUG.loading=false})}});
+$('#chSym').addEventListener('blur',()=>setTimeout(()=>{SUG.list=[];sugRender();const i=$('#chSym');if(document.activeElement!==i)i.value=CH.sym},150));
+$('#chSym').addEventListener('keydown',e=>{const n=SUG.list.length;
+ if(e.key==='ArrowDown'&&n){e.preventDefault();SUG.i=(SUG.i+1)%n;sugRender()}else if(e.key==='ArrowUp'&&n){e.preventDefault();SUG.i=(SUG.i-1+n)%n;sugRender()}
+ else if(e.key==='Enter'){e.preventDefault();sugOpen(SUG.i>=0&&SUG.list[SUG.i]?SUG.list[SUG.i]:sugResolve(e.target.value))}else if(e.key==='Escape'){SUG.list=[];sugRender()}});
+$('#chSug').addEventListener('mousedown',e=>{const o=e.target.closest('[data-sug]');if(o){e.preventDefault();sugOpen(o.dataset.sug)}});
+$('#chGo').onclick=()=>sugOpen(sugResolve($('#chSym').value));
 $('#chRe').onclick=()=>{chAnalyze();chKick();toast('Analisis pola diperbarui')};
 $('#chTV').onclick=()=>{const box=$('#tvBox'),on=box.hidden;box.hidden=!on;$('#chTV').textContent=on?'Tutup TradingView':'TradingView penuh';if(!on){box.innerHTML='';return}
  box.innerHTML='<div id="tvInner" style="height:100%"></div>';const mk=()=>{try{new TradingView.widget({autosize:true,symbol:'BINANCE:'+CH.sym+'.P',interval:({'1m':'1','3m':'3','5m':'5','15m':'15','30m':'30','1h':'60','2h':'120','4h':'240','1d':'D'})[CH.tf],timezone:'Asia/Jakarta',theme:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light',style:'1',locale:'id',allow_symbol_change:true,hide_side_toolbar:false,withdateranges:true,container_id:'tvInner'})}catch(e){box.innerHTML='<div class="empty">TradingView tidak bisa dimuat di sini (aktif di GitHub Pages).</div>'}};
@@ -2399,7 +2425,7 @@ async function kursLoad(force){if(KURS.busy)return;if(!force&&KURS.v&&Date.now()
   ['https://open.er-api.com/v6/latest/USD',j=>j.rates&&j.rates.IDR,'ExchangeRate-API']];
  try{for(const[u,f,src]of tries){try{const v=+f(JSON.parse(await getText(u,8000)));if(v>1000&&v<1e6){Object.assign(KURS,{v,at:Date.now(),src});try{localStorage.setItem(KEY+'.kurs',JSON.stringify({v,at:KURS.at,src}))}catch(_){}break}}catch(_){}}}
  finally{KURS.busy=false}
- const h=location.hash.slice(1)||'dashboard';if(['dashboard','planner','advisor'].includes(h))route();renderIDRSet()}
+ if(KURS.v===KURS.lastShown)return;KURS.lastShown=KURS.v;const h=location.hash.slice(1)||'dashboard';if(h==='dashboard')renderDash();else if(h==='planner')renderPlanner();else if(h==='advisor')renderAdvisor();renderIDRSet()}
 function renderIDRSet(){const el=$('#sIDR');if(!el)return;const s=DB.settings;
  el.innerHTML=`<h2>Rupiah</h2><p class="hint">Tampilkan perkiraan Rupiah di angka penting (saldo, PnL, margin, risiko). USDT dianggap = 1 USD.</p>
  <label class="small" style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="idrOn" ${s.idr!==false?'checked':''}> Tampilkan Rupiah</label>
@@ -2552,7 +2578,7 @@ setInterval(()=>{if((location.hash.slice(1)||'')==='chart'&&!document.hidden)mtf
 
 applyTheme();applyPrivacy();
 /* ========== router & wiring ========== */
-const VIEWS={dashboard:renderDash,jurnal:renderJournal,planner:()=>{renderPlannerForm();renderPlanner()},analitik:renderAnalytics,kalender:renderCal,pasar:renderMarket,berita:renderNewsView,advisor:renderAdvisorView,chart:renderChart,'risk-lab':runMC,pengaturan:renderSettings};
+const VIEWS={dashboard:renderDash,jurnal:renderJournal,planner:()=>{const f=$('#pForm');if(!f||!f.contains(document.activeElement)||!f.innerHTML)renderPlannerForm();renderPlanner()},analitik:renderAnalytics,kalender:renderCal,pasar:renderMarket,berita:renderNewsView,advisor:renderAdvisorView,chart:renderChart,'risk-lab':runMC,pengaturan:renderSettings};
 function route(){renderAlertBar();let v=location.hash.slice(1);if(!VIEWS[v])v='dashboard';if(v!=='pasar'&&v!=='advisor'&&!((v==='dashboard'||v==='jurnal')&&needLive()))mkStop();if(v!=='chart')chStopWS();$$('section.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
  $$('#tabs a').forEach(a=>{if(a.hash==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  try{VIEWS[v]()}catch(e){console.error(e)}window.scrollTo(0,0)}
