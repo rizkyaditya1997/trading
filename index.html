@@ -393,6 +393,7 @@ details.how summary{cursor:pointer;font-weight:600}
  <div class="card" id="avPlan" style="margin-top:16px"></div>
  <h2 style="margin:22px 0 10px">Pilihan robot</h2>
  <div class="avgrid" id="avPicks"></div>
+ <div class="card" id="btLab" style="margin-top:16px"></div>
  <div class="card" id="dmLab" style="margin-top:16px"></div>
  <details class="card" style="margin-top:16px"><summary style="cursor:pointer;font-weight:600">Semua hasil scan</summary><div class="scroll" id="avAll" style="margin-top:10px"></div></details>
  <div class="card" style="margin-top:16px"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center"><h2>Analisis AI Claude</h2><button id="avAIbtn">Minta analisis</button></div>
@@ -1491,19 +1492,22 @@ function score(sym,i1,i4,ctx){
   const R=i1.rsi;if(L?(R>=45&&R<=65):(R>=35&&R<=55)){sc+=10;why.push(`RSI ${R.toFixed(0)} sehat`)}else if(L?R>72:R<28){sc-=12;warn.push(`RSI ${R.toFixed(0)} ${L?'overbought':'oversold'}`)}else if(L?R<38:R>62)sc-=6;
   const fr=ctx.fr;if(isN(fr)){if(fr*dir>0.0005){sc-=10;warn.push(`Funding ${(fr*100).toFixed(3)}% — ${L?'long':'short'} sudah ramai`)}else if(fr*dir<0){sc+=5;why.push(`Funding ${(fr*100).toFixed(3)}% menguntungkan posisi ${L?'long':'short'}`)}}
   if(sym!=='BTCUSDT'&&ctx.btc){if(ctx.btc===dir){sc+=10;why.push(`BTC 4 jam searah`)}else if(ctx.btc===-dir){sc-=10;warn.push('BTC 4 jam berlawanan')}}
-  const ed=pairEdge(sym);if(ed){if(ed.net>0&&ed.wr>=.5){sc+=5;why.push(`Riwayat Anda di ${sym}: WR ${pct(ed.wr,0)}, ${money(ed.net)}`)}else if(ed.net<0){sc-=5;warn.push(`Riwayat Anda di ${sym} negatif (${money(ed.net)})`)}}
-  sc+=derScore(ctx.der,i1,dir,why,warn);sc+=whScore(sym,dir,why,warn);
+  const ed=ctx.bt?null:pairEdge(sym);if(ed){if(ed.net>0&&ed.wr>=.5){sc+=5;why.push(`Riwayat Anda di ${sym}: WR ${pct(ed.wr,0)}, ${money(ed.net)}`)}else if(ed.net<0){sc-=5;warn.push(`Riwayat Anda di ${sym} negatif (${money(ed.net)})`)}}
+  if(!ctx.bt){sc+=derScore(ctx.der,i1,dir,why,warn);sc+=whScore(sym,dir,why,warn)}
+  if(ctx.v!==1){if(!(L?i1.green:!i1.green)){sc-=8;warn.push(`Candle 1 jam terakhir belum ${L?'hijau':'merah'} — tunggu konfirmasi`)}
+   const d50=(i1.c-i1.e50)/i1.atr*dir;if(d50>4){sc-=8;warn.push(`Sudah ${d50.toFixed(1)} ATR dari EMA50 — gerak sudah panjang, rawan pantulan`)}
+   if(sym!=='BTCUSDT'&&ctx.b1===-dir){sc-=8;warn.push('BTC 1 jam berlawanan arah')}
+   if(!ctx.bt){sc+=dmFeedback(dir,warn);sc+=btEdgeAdj(setup,dir,sc,why,warn)}}
   sides[dir]={score:Math.max(0,Math.min(100,Math.round(sc))),why,warn,setup,dist}}
- const d=sides[1].score>=sides[-1].score?1:-1;return{sym,dir:d,...sides[d],alt:sides[-d].score,i1,i4,der:ctx.der||null}}
+ const d=sides[1].score>=sides[-1].score?1:-1;return{sym,dir:d,...sides[d],alt:sides[-d].score,i1,i4,der:ctx.der||null,v:ctx.v||2}}
 const gradeOf=s=>s>=80?'A+':s>=70?'A':s>=55?'B':'C';
 const levCap=st=>({Santai:10,Normal:20,High:50,Ultra:75})[modeCfg(st).k];
+function lv(a,st){const cfg=modeCfg(st),i=a.i1,dir=a.dir;let entry=i.c,lim=false;if(a.dist>0.6&&a.setup==='Trend pullback'){entry=i.e20+dir*0.2*i.atr;lim=true}
+ const m=a.v===1?1:1.5;let sl=dir>0?Math.min(i.swLo-0.2*i.atr,entry-m*i.atr):Math.max(i.swHi+0.2*i.atr,entry+m*i.atr);if(Math.abs(entry-sl)>3*i.atr)sl=entry-dir*3*i.atr;
+ const rd=Math.abs(entry-sl),mult=cfg.k==='Santai'?[2,3,4.5]:[1.5,2.5,4];return{entry,lim,sl,rd,mult,tps:mult.map(x=>entry+dir*rd*x)}}
 function sizePlan(a,st){
- const cfg=modeCfg(st),i=a.i1,dir=a.dir,all=stats(DB.trades),bal=all.eq||DB.settings.initial,g=gradeOf(a.score);
- let entry=i.c,lim=false;if(a.dist>0.6&&a.setup==='Trend pullback'){entry=i.e20+dir*0.2*i.atr;lim=true}
- let sl=dir>0?Math.min(i.swLo-0.2*i.atr,entry-1*i.atr):Math.max(i.swHi+0.2*i.atr,entry+1*i.atr);
- if(Math.abs(entry-sl)>3*i.atr)sl=entry-dir*3*i.atr;
- const rd=Math.abs(entry-sl),slPct=rd/entry,mult=cfg.k==='Santai'?[2,3,4.5]:[1.5,2.5,4];
- const tps=mult.map(m=>entry+dir*rd*m);const gf=g==='A+'||g==='A'?1:g==='B'?.5:0;
+ const cfg=modeCfg(st),dir=a.dir,all=stats(DB.trades),bal=all.eq||DB.settings.initial,g=gradeOf(a.score);
+ const{entry,lim,sl,rd,mult,tps}=lv(a,st),slPct=rd/entry;const gf=g==='A+'||g==='A'?1:g==='B'?.5:0;
  const riskUSD=bal*cfg.risk*gf*(isAlert()?.5:1),qty=rd?riskUSD/rd:0,notional=qty*entry,mmr=(num(DB.settings.mmr)??.5)/100;
  const lev=Math.max(1,Math.min(levCap(st),Math.floor(1/(2*slPct+mmr))));const margin=notional/lev,liq=dir>0?entry*(1-1/lev+mmr):entry*(1+1/lev-mmr);
  const fee=notional*((DB.settings.maker+DB.settings.taker)/100)*(DB.settings.bnb?.9:1);
@@ -1517,16 +1521,16 @@ async function avScan(){
  try{if(!MK.rows.size)await mkLoad();AV.err=false;
   const cand=[...MK.rows.values()].filter(r=>r.s.endsWith('USDT')&&r.q>2e7).sort((a,b)=>b.q-a.q).slice(0,40).map(r=>r.s);
   if(!cand.includes('BTCUSDT'))cand.unshift('BTCUSDT');
-  let done=0;const res=await pool(cand,6,async s=>{const[k1,k4]=await Promise.all([klines(s,'1h'),klines(s,'4h')]);done++;avStatus(`Memindai ${done}/${cand.length}…`);return{s,i1:ind(k1),i4:ind(k4)}});
+  let done=0;const res=await pool(cand,6,async s=>{const[k1,k4]=await Promise.all([klines(s,'1h'),klines(s,'4h')]);done++;avStatus(`Memindai ${done}/${cand.length}…`);return{s,i1:ind(k1.slice(0,-1)),i4:ind(k4.slice(0,-1))}});
   const ok=res.filter(x=>x&&x.i1);if(!ok.length)throw new Error('Data candle tidak didapat');
   const btc=ok.find(x=>x.s==='BTCUSDT');for(const x of ok)AV.ind.set(x.s,x);
   const up=[...MK.rows.values()].filter(r=>r.s.endsWith('USDT')&&r.P>0).length,dn=[...MK.rows.values()].filter(r=>r.s.endsWith('USDT')&&r.P<0).length;
   const frs=[...MK.rows.values()].filter(r=>r.s.endsWith('USDT')&&isN(r.r)).map(r=>r.r),avgF=frs.length?sum(frs)/frs.length:0;
   const bt=btc?.i4?.trend||0,b1=btc?.i1?.trend||0;
   const regime=bt===1&&up>=dn?['RISK-ON','Pasar condong naik — prioritaskan LONG di pullback','g']:bt===-1&&dn>=up?['RISK-OFF','Pasar condong turun — prioritaskan SHORT, kecilkan ukuran LONG','b']:['CHOPPY','Arah pasar campur — kurangi ukuran & ambil profit lebih cepat','w'];
-  AV.scan={at:Date.now(),btc:btc&&{i1:btc.i1,i4:btc.i4},bt,b1,up,dn,avgF,regime,list:ok.map(x=>score(x.s,x.i1,x.i4,{fr:MK.rows.get(x.s)?.r,btc:bt})).sort((a,b)=>b.score-a.score)};
-  try{avStatus('Membaca open interest & rasio long/short…');await pool(AV.scan.list.slice(0,12).map(a=>a.sym),4,derGet);AV.scan.list=AV.scan.list.map(a=>{const D=DER.get(a.sym)?.d;return D?score(a.sym,a.i1,a.i4,{fr:MK.rows.get(a.sym)?.r,btc:bt,der:D}):a}).sort((a,b)=>b.score-a.score)}catch(_){}
-  AV.scanAt=Date.now();AV.err=false;netOk();avStatus('')}
+  AV.scan={at:Date.now(),btc:btc&&{i1:btc.i1,i4:btc.i4},bt,b1,up,dn,avgF,regime,list:ok.map(x=>score(x.s,x.i1,x.i4,{fr:MK.rows.get(x.s)?.r,btc:bt,b1})).sort((a,b)=>b.score-a.score)};
+  try{avStatus('Membaca open interest & rasio long/short…');await pool(AV.scan.list.slice(0,12).map(a=>a.sym),4,derGet);AV.scan.list=AV.scan.list.map(a=>{const D=DER.get(a.sym)?.d;return D?score(a.sym,a.i1,a.i4,{fr:MK.rows.get(a.sym)?.r,btc:bt,b1,der:D}):a}).sort((a,b)=>b.score-a.score)}catch(_){}
+  AV.scanAt=Date.now();AV.err=false;netOk();avStatus('');if(!BT.busy&&Date.now()-(BT.tried||0)>30*6e4&&(!BT.res||Date.now()-BT.res.at>7*864e5||BT.res.mode!==modeCfg(DB.settings.style).k))setTimeout(btRun,1500)}
  catch(e){AV.err=true;netSchedule();avStatus('Belum tersambung ke Binance ('+(e.message||'diblokir')+'). Menyambung ulang otomatis…',true)}
  finally{AV.busy=false;renderAdvisor();if(DB.settings.demoAuto&&!AV.err&&AV.picks?.length){let n=0;for(const a of AV.picks)if(dmCreate(a,{silent:true}))n++;if(n){renderAdvisor();toast(`Auto-demo: ${n} pick baru diuji`)}}}}
 function avStatus(t,bad){const e=$('#avStatus');if(e){e.textContent=t;e.className='small '+(bad?'dn':'mute')}}
@@ -1550,7 +1554,7 @@ function exitAdvice(t,X,px){
  if(lo&&!out.some(o=>o[0]>=1)){add(0,`Struktur ${X.iv} masih ${lo.trend===dir?'searah':'netral'} — tetap ikuti rencana.`)}
  const label=['HOLD','HOLD · catatan','KETATKAN RISIKO','AMBIL PROFIT / EXIT SEBAGIAN','EXIT SEKARANG'][lv];
  return{lv,label,out:out.sort((a,b)=>b[0]-a[0]),R,up,liqD,trail}}
-function planCheck(){const a=AV.ind.get(P.pair);if(!a)return null;const dir=P.side==='SHORT'?-1:1,sc=score(P.pair,a.i1,a.i4,{fr:MK.rows.get(P.pair)?.r,btc:AV.scan?.bt||0,der:DER.get(P.pair)?.d}),mine=sc.dir===dir?sc:{...sc,score:sc.alt,dir};
+function planCheck(){const a=AV.ind.get(P.pair);if(!a)return null;const dir=P.side==='SHORT'?-1:1,sc=score(P.pair,a.i1,a.i4,{fr:MK.rows.get(P.pair)?.r,btc:AV.scan?.bt||0,b1:AV.scan?.b1||0,der:DER.get(P.pair)?.d}),mine=sc.dir===dir?sc:{...sc,score:sc.alt,dir};
  const dist=(a.i1.c-a.i1.e20)/a.i1.atr*dir;let v,c;
  if(a.i4&&a.i4.trend===-dir&&a.i1.trend===-dir){v='HINDARI';c='no';}else if(dist>2){v=`TUNGGU PULLBACK ke ±${price(a.i1.e20+dir*0.2*a.i1.atr)}`;c='mid'}else if(mine.score>=55){v='ENTRY SEKARANG LAYAK';c=''}else{v='LEMAH — KURANGI UKURAN / TUNGGU';c='mid'}
  return{v,c,score:sc.dir===dir?sc.score:sc.alt,why:sc.dir===dir?sc.why:[],warn:sc.dir===dir?sc.warn:['Arah rencana berlawanan dengan arah terbaik robot ('+(sc.dir>0?'LONG':'SHORT')+' skor '+sc.score+')'],i:a.i1}}
@@ -1560,8 +1564,8 @@ function spark(i,p,dir){const cs=i.closes,W=220,H=56,vals=[...cs,p.sl,p.tps[1]];
 function renderAdvisor(){
  const st=DB.settings.style,g=guard(),S=AV.scan;
  $('#avMode').innerHTML=L('style').map(o=>`<option ${o===st?'selected':''}>${esc(o)}</option>`).join('');
- const held=new Set(DB.trades.filter(t=>C(t).open).map(t=>t.pair));const picks=S?S.list.filter(a=>gradeOf(a.score)!=='C'&&!held.has(a.sym)).slice(0,6):[];
- const al=isAlert();$('#avTitle').textContent=!S?'Robot advisor':g.stop&&!al?'Robot: STOP — kuota hari ini habis':`Robot${al?' (WASPADA)':''}: ${picks.length} setup layak · pasar ${S.regime[0]}${al?' · risiko 50%':''}`;
+ const held=new Set(DB.trades.filter(t=>C(t).open).map(t=>t.pair));const pc0=S?S.list.filter(a=>gradeOf(a.score)!=='C'&&!held.has(a.sym)):[],dc={1:0,'-1':0},picks=pc0.filter(a=>dc[a.dir]++<2).slice(0,6),hidCorr=pc0.length-picks.length;
+ const al=isAlert();$('#avTitle').textContent=!S?'Robot advisor':g.stop&&!al?'Robot: STOP — kuota hari ini habis':`Robot${al?' (WASPADA)':''}: ${picks.length} setup layak · pasar ${S.regime[0]}${al?' · risiko 50%':''}${hidCorr>0?` · ${hidCorr} setup searah disembunyikan (maks. 2 per arah)`:''}${BT.res?'':' · BELUM DIKALIBRASI'}`;
  $('#avAt').textContent=S?'Scan '+new Date(S.at).toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'}):'';
  $('#avGuard').innerHTML=newsWarnHTML()+(g.stop&&!al?`<div class="verdict no" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><div style="flex:1;min-width:240px"><b>Robot tidak menyarankan entry baru hari ini</b><p>Rugi hari ini ${money(g.loss,false)} dari batas ${money(g.lim,false)} · ${g.cnt}/${g.max} trade. Fokus kelola posisi yang berjalan.</p></div><button data-override="1" style="background:#fff;color:#c81e2c;border-color:#fff">Tetap gaskan (mode waspada)</button></div>`:al?`<div class="verdict mid" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><div style="flex:1;min-width:240px"><b>MODE WASPADA aktif</b><p>${g.stop?`Kuota terlewati (rugi ${money(g.loss,false)} / batas ${money(g.lim,false)} · ${g.cnt}/${g.max} trade). `:''}Ukuran posisi di semua saran dipotong 50%. Disiplin SL lebih penting dari biasanya.</p></div><button data-override="0" style="background:#fff;color:#b26a00;border-color:#fff">Matikan</button></div>`:'');
  $('#avRegime').innerHTML=S?`<h2>Kondisi pasar</h2><div class="verdict ${S.regime[2]==='b'?'no':S.regime[2]==='w'?'mid':''}" style="margin-top:10px"><b>${S.regime[0]}</b><p>${esc(S.regime[1])}</p></div>
@@ -1579,7 +1583,7 @@ function renderAdvisor(){
   <dt>Leverage · margin</dt><dd><b>${p.lev}x · ${money(p.margin,false)}</b>${rp(p.margin)}</dd><dt>Qty · notional</dt><dd>${nf(p.qty,p.qty<1?5:3)} · ${money(p.notional,false)}</dd><dt>Risiko jika SL</dt><dd class="dn">${money(-p.riskUSD)}${rp(-p.riskUSD)} (${pct(p.riskUSD/p.bal,2)})</dd><dt>Est. likuidasi</dt><dd class="mono">${price(p.liq)}</dd></dl>
   <ul class="checks">${a.why.slice(0,4).map(w=>`<li>${esc(w)}</li>`).join('')}${a.warn.map(w=>`<li class="w">${esc(w)}</li>`).join('')}${al?'<li class="x">MODE WASPADA: kuota harian terlewati — ukuran sudah dipotong 50%</li>':''}${newsSoon().length?'<li class="x">Ada rilis berita HIGH IMPACT ≤60 menit — tunda entry atau kecilkan ukuran</li>':''}</ul>
   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:auto"><button class="sm ghost" data-chart="${esc(a.sym)}">Chart</button><button class="sm" data-avp="${ix}">Kirim ke Planner</button><button class="sm ${dmHas(a)?'ghost':''}" data-avd="${ix}" title="Paper trade tanpa uang asli untuk menguji saran ini">${dmHas(a)?'Demo berjalan ✓':'Test demo'}</button><button class="sm pri" data-avo="${ix}">Catat OPEN</button></div></article>`}).join(''):'<div class="empty">Tidak ada setup grade B ke atas saat ini — robot menyarankan menunggu.</div>';
- AV.picks=picks;renderDemo();
+ AV.picks=picks;renderBT();renderDemo();
  $('#avAll').innerHTML=S?`<table class="stack"><thead><tr><th>Pair</th><th>Arah terbaik</th><th class="r">Skor</th><th class="r">Lawan</th><th class="r">RSI 1j</th><th class="r">Jarak EMA20</th><th>Setup</th></tr></thead><tbody>${S.list.map(a=>`<tr><td><b>${esc(a.sym)}</b></td><td><span class="pill ${a.dir>0?'long':'short'}">${a.dir>0?'LONG':'SHORT'}</span></td><td class="r"><b>${a.score}</b> <span class="small mute">${gradeOf(a.score)}</span></td><td class="r mute">${a.alt}</td><td class="r">${a.i1.rsi.toFixed(0)}</td><td class="r">${(a.dist*a.dir).toFixed(1)} ATR</td><td>${esc(a.setup)}${held.has(a.sym)?' <span class="pill open">sudah ada posisi</span>':''}</td></tr>`).join('')}</tbody></table>`:'';
  renderExits();
 }
@@ -2094,6 +2098,7 @@ function dmFix(){let ch=false;for(const d of DML()){if(d.risk>0.01&&d.v2)continu
  if(ch)save();return ch}
 const dmHas=a=>DML().some(d=>(d.st==='pending'||d.st==='open')&&d.sym===a.sym&&d.dir===a.dir);
 function dmCreate(a,{silent=false}={}){
+ if(silent&&dmActive().filter(d=>d.dir===a.dir).length>=3)return null;
  if(dmHas(a)){if(!silent)toast(`Demo ${a.sym} ${a.dir>0?'LONG':'SHORT'} sudah berjalan`);return null}
  const p=sizePlan(a,DB.settings.style),live=MK.rows.get(a.sym)?.c,dir=a.dir,entry=p.lim||!isN(live)?p.entry:live;
  if((entry-p.sl)*dir<=0){if(!silent)toast(`${a.sym}: harga sudah melewati SL rencana — demo dibatalkan`);return null}
@@ -2399,6 +2404,83 @@ function renderIDRSet(){const el=$('#sIDR');if(!el)return;const s=DB.settings;
  $('#idrRe').onclick=()=>{toast('Mengambil kurs…');kursLoad(true)}}
 setTimeout(()=>kursLoad(false),1500);setInterval(()=>kursLoad(false),36e5);
 
+/* ========== BACKTEST & KALIBRASI ROBOT ========== */
+const BT={busy:false,res:null,msg:''};
+try{BT.res=JSON.parse(localStorage.getItem(KEY+'.bt')||'null')}catch(_){}
+const btBucket=s=>s>=80?'80+':s>=70?'70–79':'55–69';
+function btEdgeAdj(setup,dir,sc,why,warn){const R=BT.res;if(!R||!R.edge)return 0;const b=btBucket(sc),L=dir>0,nm=`${setup} ${L?'LONG':'SHORT'}`;
+ let e=R.edge[`${setup}|${dir}|${b}`],lab=`${nm} skor ${b}`;if(!e||e.n<20){e=R.edge[`${setup}|${dir}`];lab=nm}if(!e||e.n<20)return 0;
+ const d=`Backtest ${R.days} hari: ${lab} → ${rfmt(e.exp)}/trade, WR ${pct(e.wr,0)} (n=${e.n})`;
+ if(e.exp>=0.15){why.unshift(d+' — terbukti positif');return 6}
+ if(e.exp<0){warn.unshift(d+' — pola ini RUGI, diblokir');return -25}
+ warn.unshift(d+' — edge tipis');return -4}
+function dmFeedback(dir,warn){const L=DML().filter(d=>d.st==='closed'&&d.dir===dir&&isN(d.R)&&Date.now()-d.exitAt<48*36e5).sort((a,b)=>b.exitAt-a.exitAt).slice(0,8);
+ if(L.length<4)return 0;const avg=sum(L.map(d=>d.R))/L.length;if(avg<-0.5){warn.push(`Demo ${dir>0?'LONG':'SHORT'} 48 jam terakhir: ${L.length} trade, rata-rata ${rfmt(avg)} — prioritas arah ini diturunkan`);return -10}return 0}
+async function kRaw(sym,iv,lim){if(NET.ban>Date.now())throw new Error('dibatasi Binance');const r=await fetch(`${FAPI}klines?symbol=${sym}&interval=${iv}&limit=${lim}`);
+ if(r.status===418||r.status===429){NET.ban=Date.now()+((+r.headers.get('Retry-After'))||120)*1000;throw new Error('dibatasi Binance')}if(!r.ok)throw new Error('klines '+r.status);
+ return(await r.json()).map(x=>({t:+x[0],o:+x[1],h:+x[2],l:+x[3],c:+x[4],v:+x[7]}))}
+function btTrade(k,t,a,L,feeRate,beOn){const dir=a.dir;let e,fi;
+ if(L.lim){for(let j=t+1;j<=Math.min(k.length-1,t+8);j++){if(dir>0?k[j].l<=L.entry:k[j].h>=L.entry){e=L.entry;fi=j;break}}if(fi==null)return{expired:true,end:Math.min(k.length-1,t+8)}}
+ else{if(t+1>=k.length)return null;e=k[t+1].o;fi=t+1}
+ if((e-L.sl)*dir<=0)return null;const rd=Math.abs(e-L.sl),tp2=e+dir*rd*L.mult[1],feeR=e*feeRate/rd;let mfe=0,beAt=-1;
+ for(let j=fi;j<k.length;j++){const b=k[j],sl=beAt>=0&&j>beAt?e:L.sl;
+  if(dir>0?b.l<=sl:b.h>=sl)return{R:(sl-e)*dir/rd-feeR,res:sl===e?'BE':'SL',end:j,mfe,hold:j-fi+1};
+  mfe=Math.max(mfe,(dir>0?b.h-e:e-b.l)/rd);
+  if(!(L.lim&&j===fi)&&(dir>0?b.h>=tp2:b.l<=tp2))return{R:L.mult[1]-feeR,res:'TP',end:j,mfe,hold:j-fi+1};
+  if(beOn&&beAt<0&&mfe>=1)beAt=j;
+  if(j-fi>=72)return{R:(b.c-e)*dir/rd-feeR,res:'WAKTU',end:j,mfe,hold:j-fi+1}}
+ return null}
+function btSum(T){T=[...T].sort((a,b)=>a.t-b.t);const n=T.length;if(!n)return{n:0};const R=T.map(x=>x.R),w=R.filter(r=>r>0),l=R.filter(r=>r<=0);let cum=0,pk=0,dd=0;for(const r of R){cum+=r;pk=Math.max(pk,cum);dd=Math.min(dd,cum-pk)}
+ const gl=-sum(l);return{n,wr:w.length/n,exp:sum(R)/n,tot:sum(R),pf:gl>0?sum(w)/gl:null,dd,mfe:sum(T.map(x=>x.mfe))/n,hold:sum(T.map(x=>x.hold))/n}}
+async function btRun(){if(BT.busy)return;BT.busy=true;BT.tried=Date.now();const st=DB.settings.style,cfg=modeCfg(st),thr=cfg.score,feeRate=(DB.settings.taker/100)*2*(DB.settings.bnb?.9:1),beOn=DB.settings.demoBE!==false;
+ const prog=m=>{BT.msg=m;const e=$('#btMsg');if(e)e.textContent=m};renderBT();
+ try{if(!MK.rows.size)await mkLoad();
+  const coins=[...MK.rows.values()].filter(r=>r.s.endsWith('USDT')&&r.q>2e7).sort((a,b)=>b.q-a.q).slice(0,20).map(r=>r.s);if(!coins.includes('BTCUSDT'))coins.unshift('BTCUSDT');
+  let n=0;const data=await pool(coins,3,async s=>{const[k1,k4]=await Promise.all([kRaw(s,'1h',1500),kRaw(s,'4h',500)]);prog(`Mengambil data historis ${++n}/${coins.length}…`);return{s,k1,k4}});
+  const ok=data.filter(x=>x&&x.k1.length>400&&x.k4.length>100);const B=ok.find(x=>x.s==='BTCUSDT');if(!B)throw new Error('data BTC tidak didapat');
+  const bIdx=new Map(B.k1.map((x,i)=>[x.t,i])),b1c=new Map(),b4c=new Map();
+  const b1At=i=>{if(i<259)return 0;if(!b1c.has(i))b1c.set(i,ind(B.k1.slice(i-259,i+1))?.trend||0);return b1c.get(i)};
+  const b4At=tc=>{let j=-1;for(let q=B.k4.length-1;q>=0;q--)if(B.k4[q].t+144e5<=tc){j=q;break}if(j<60)return 0;if(!b4c.has(j))b4c.set(j,ind(B.k4.slice(Math.max(0,j-199),j+1))?.trend||0);return b4c.get(j)};
+  const tracks={old:[],neu:[],all:[]};let cnt=0;
+  for(const c of ok){prog(`Menguji ${c.s} (${++cnt}/${ok.length})…`);await new Promise(r=>setTimeout(r,0));
+   const k1=c.k1,k4=c.k4,i4c=new Map();let j4=-1;const busy={old:-1,neu:-1,all:-1};
+   for(let t=260;t<k1.length-2;t++){const tc=k1[t].t+36e5;while(j4+1<k4.length&&k4[j4+1].t+144e5<=tc)j4++;if(j4<60)continue;
+    if(!i4c.has(j4))i4c.set(j4,ind(k4.slice(Math.max(0,j4-199),j4+1)));const i4=i4c.get(j4),i1=ind(k1.slice(t-259,t+1));if(!i1||!i4)continue;
+    const bi=bIdx.get(k1[t].t),bt=b4At(tc),b1=bi!=null?b1At(bi):0;
+    for(const[key,v,th]of[['old',1,thr],['neu',2,thr],['all',2,55]]){if(busy[key]>=t)continue;
+     const a=score(c.s,i1,i4,{btc:bt,b1:v===1?null:b1,v,bt:true});if(a.score<th)continue;
+     const L=lv({...a,v},st),r=btTrade(k1,t,a,L,feeRate,beOn);if(!r)continue;busy[key]=r.end;if(r.expired)continue;
+     tracks[key].push({t:k1[t].t,s:c.s,dir:a.dir,score:a.score,setup:a.setup,btcAl:bt===a.dir,...r})}}}
+  const edge={};for(const x of tracks.all){for(const k of[`${x.setup}|${x.dir}|${btBucket(x.score)}`,`${x.setup}|${x.dir}`]){(edge[k]=edge[k]||[]).push(x)}}
+  for(const k in edge){const s=btSum(edge[k]);edge[k]={n:s.n,wr:s.wr,exp:s.exp}}
+  const grp=(T,f)=>{const m={};for(const x of T){const k=f(x);(m[k]=m[k]||[]).push(x)}return Object.entries(m).map(([k,v])=>[k,btSum(v)]).sort((a,b)=>b[1].n-a[1].n)};
+  const days=Math.round((B.k1[B.k1.length-1].t-B.k1[260].t)/864e5);
+  BT.res={at:Date.now(),days,coins:ok.length,mode:cfg.k,thr,old:btSum(tracks.old),neu:btSum(tracks.neu),edge,
+   bySetup:grp(tracks.all,x=>`${x.setup} ${x.dir>0?'LONG':'SHORT'}`),byScore:grp(tracks.all,x=>btBucket(x.score)),byBtc:grp(tracks.all,x=>x.btcAl?'Searah BTC 4j':'Tidak searah BTC 4j'),byCoin:grp(tracks.neu,x=>x.s).slice(0,10)};
+  try{localStorage.setItem(KEY+'.bt',JSON.stringify(BT.res))}catch(_){}
+  prog('');toast(`Backtest selesai: aturan baru ${rfmt(BT.res.neu.exp)}/trade vs lama ${rfmt(BT.res.old.exp)}/trade`);
+  if(AV.scan)avScan()}
+ catch(e){prog('Backtest gagal: '+(e.message||e))}
+ finally{BT.busy=false;renderBT();renderAdvisor()}}
+function renderBT(){const el=$('#btLab');if(!el)return;const R=BT.res;
+ const row=(lab,s)=>s&&s.n?`<tr><td>${lab}</td><td class="r">${s.n}</td><td class="r">${pct(s.wr,0)}</td><td class="r ${cls(s.exp)}"><b>${rfmt(s.exp)}</b></td><td class="r ${cls(s.tot)}">${rfmt(s.tot)}</td><td class="r">${isN(s.pf)?s.pf.toFixed(2):'—'}</td><td class="r dn">${rfmt(s.dd)}</td><td class="r">${rfmt(s.mfe)}</td></tr>`:`<tr><td>${lab}</td><td colspan="7" class="mute">tidak ada trade</td></tr>`;
+ const tbl=(rows)=>`<table class="stack"><thead><tr><th>Kelompok</th><th class="r">N</th><th class="r">Win</th><th class="r">Rata R</th><th class="r">Total R</th><th class="r">PF</th><th class="r">Max DD</th><th class="r">MFE</th></tr></thead><tbody>${rows}</tbody></table>`;
+ let v='';if(R&&R.neu.n){const e=R.neu.exp;v=e>0.1?['','Aturan baru TERBUKTI POSITIF di data historis',`Rata-rata ${rfmt(e)} per trade dari ${R.neu.n} trade (${R.days} hari, ${R.coins} coin). Pola yang rugi otomatis diblokir dari pick.`]:e>-0.05?['mid','Aturan baru mendekati impas di data historis',`Rata-rata ${rfmt(e)} per trade. Robot hanya menampilkan pola yang terbukti positif; jumlah pick akan lebih sedikit — itu disengaja.`]:['no','Bahkan aturan baru masih RUGI di data historis',`Rata-rata ${rfmt(e)} per trade. Kondisi pasar ${R.days} hari terakhir tidak cocok untuk strategi tren ini — robot memblokir pola yang rugi; pertimbangkan tidak trading atau pakai mode Santai.`]}
+ const blocked=R?Object.entries(R.edge).filter(([k,e])=>k.split('|').length===3&&e.n>=20&&e.exp<0).length:0,good=R?Object.entries(R.edge).filter(([k,e])=>k.split('|').length===3&&e.n>=20&&e.exp>=0.15).length:0;
+ el.innerHTML=`<div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><div><h2>Backtest & kalibrasi robot</h2><p class="hint" style="margin:2px 0 0">Aturan robot diuji candle per candle di ±60 hari data 1 jam, 20 coin teramai — entry/SL/TP/BE/fee sama persis dengan saran & demo. Hanya candle yang sudah close; jika SL & TP tersentuh di candle yang sama dihitung SL. Hasilnya dipakai untuk memblokir pola yang terbukti rugi.</p></div>
+  <div style="display:flex;gap:8px;align-items:center"><span class="small mute" id="btMsg">${esc(BT.msg)}</span><button class="sm pri" data-btrun ${BT.busy?'disabled':''}>${BT.busy?'Menghitung…':R?'Jalankan ulang':'Jalankan backtest'}</button></div></div>
+ ${!R?`<div class="verdict mid" style="margin-top:12px"><b>Robot belum dikalibrasi</b><p>Jalankan backtest (±20–40 detik) supaya robot tahu pola mana yang benar-benar menguntungkan. Sebelum itu, anggap semua skor belum teruji.</p></div>`:`
+ <div class="verdict ${v[0]}" style="margin-top:12px"><b>${esc(v[1])}</b><p>${esc(v[2])}</p></div>
+ <p class="small mute" style="margin:8px 0">Diuji ${new Date(R.at).toLocaleString('id-ID',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'})} · mode ${esc(R.mode)} · skor minimal ${R.thr} · <b>${blocked}</b> pola diblokir, <b>${good}</b> pola diprioritaskan</p>
+ ${tbl(row('Aturan LAMA (sebelum perbaikan)',R.old)+row('Aturan BARU (konfirmasi, anti-kejar, BTC 1j, SL ≥1,5 ATR)',R.neu))}
+ <details style="margin-top:12px"><summary style="cursor:pointer;font-weight:600">Rincian: pola mana yang untung / rugi</summary>
+  <h3 style="font-size:14px;margin:12px 0 6px">Per setup & arah (semua skor ≥55)</h3>${tbl(R.bySetup.map(([k,s])=>row(esc(k),s)).join(''))}
+  <h3 style="font-size:14px;margin:12px 0 6px">Per skor</h3>${tbl(R.byScore.map(([k,s])=>row(esc(k),s)).join(''))}
+  <h3 style="font-size:14px;margin:12px 0 6px">Searah BTC atau tidak</h3>${tbl(R.byBtc.map(([k,s])=>row(esc(k),s)).join(''))}
+  <h3 style="font-size:14px;margin:12px 0 6px">Per coin (aturan baru)</h3>${tbl(R.byCoin.map(([k,s])=>row(esc(k),s)).join(''))}
+ </details>`}`}
+document.addEventListener('click',e=>{if(e.target.closest('[data-btrun]'))btRun()});
+
 applyTheme();applyPrivacy();
 /* ========== router & wiring ========== */
 const VIEWS={dashboard:renderDash,jurnal:renderJournal,planner:()=>{renderPlannerForm();renderPlanner()},analitik:renderAnalytics,kalender:renderCal,pasar:renderMarket,berita:renderNewsView,advisor:renderAdvisorView,chart:renderChart,'risk-lab':runMC,pengaturan:renderSettings};
@@ -2419,7 +2501,7 @@ const rerender=()=>{const v=location.hash.slice(1)||'dashboard';if(['dashboard',
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',rerender);
 new MutationObserver(rerender).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 route();
-window.__JFP={DB:()=>DB,calc,stats,plan:()=>plan(),CH:()=>CH,X:{chCalc,chAnalyze,explain},DM:{dmCreate,dmSync,dmStats,list:()=>DML()},NEWS:()=>NEWS,NI:()=>NI,NLOG:()=>NLOG(),WH:()=>WH,whSum};
+window.__JFP={DB:()=>DB,calc,stats,plan:()=>plan(),CH:()=>CH,X:{chCalc,chAnalyze,explain},DM:{dmCreate,dmSync,dmStats,list:()=>DML()},NEWS:()=>NEWS,BT:()=>BT,btRun,NI:()=>NI,NLOG:()=>NLOG(),WH:()=>WH,whSum};
 }
 </script>
 </body>
