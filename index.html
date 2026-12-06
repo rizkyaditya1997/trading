@@ -540,9 +540,9 @@ const WIN=['WIN','PARTIAL WIN + BE'],LOSS=['LOSS','LIQUIDATED'];
 const isOpen=t=>/RUNNING|OPEN/i.test(t.status||'')||(!t.status&&!isN(num(t.exit))&&!isN(num(t.gross)));
 const isMaker=o=>/Maker|Manual Close \(Limit\)/.test(o||'');
 /* likuidasi: rumus Binance one-way. collateral = margin (isolated) atau wallet balance (cross) */
-function liqPx(dir,qty,ep,coll,mmr,tmm=0){if(!(qty>0)||!(ep>0)||!isN(coll))return null;const lp=(coll-tmm-dir*qty*ep)/(qty*mmr-dir*qty);return lp>0&&isFinite(lp)?lp:null}
+function liqPx(dir,qty,ep,coll,mmr,tmm=0){if(!(qty>0)||!(ep>0)||!isN(coll))return null;const lp=(coll-tmm-dir*qty*ep)/(qty*mmr-dir*qty);if(!(lp>0)||!isFinite(lp)||(dir>0?lp>=ep:lp<=ep))return null;return lp}
 function quickNet(t){const lev=num(t.lev),mg=num(t.margin),en=num(t.entry),ex=num(t.exit),dir=t.side==='SHORT'?-1:1;let g=num(t.gross);if(!isN(g)){if(isN(lev)&&isN(mg)&&en>0&&isN(ex))g=lev*mg/en*(ex-en)*dir;else return null}return g-(num(t.fee)||0)-(num(t.liqfee)||0)-(num(t.funding)||0)}
-function walletEq(){let s=num(DB.settings.initial)||0;for(const t of DB.trades){if(isOpen(t))continue;const n=quickNet(t);if(isN(n))s+=n}return s}
+function walletEq(){let s=(num(DB.settings.initial)||0)+cashSum();for(const t of DB.trades){if(isOpen(t))continue;const n=quickNet(t);if(isN(n))s+=n}return s}
 const isCross=t=>/^(cross|silang)/i.test(t.marginMode||'');
 function isoLocked(exceptId){return sum(DB.trades.filter(x=>x.id!==exceptId&&isOpen(x)&&!isCross(x)).map(x=>num(x.margin)||0))}
 function crossMM(exceptId,mmr){return sum(DB.trades.filter(x=>x.id!==exceptId&&isOpen(x)&&isCross(x)).map(x=>{const l=num(x.lev),m=num(x.margin);return isN(l)&&isN(m)?l*m*mmr:0}))}
@@ -551,7 +551,7 @@ function calc(t){
  const dir=t.side==='SHORT'?-1:1, mmr=(num(DB.settings.mmr)??0.5)/100;
  const notional=isN(lev)&&isN(mg)?lev*mg:null;
  const qty=isN(notional)&&en>0?notional/en:null;
- const cross=isCross(t)&&isOpen(t);const liq=!isN(qty)||!(en>0)?null:cross?liqPx(dir,qty,en,walletEq()-isoLocked(t.id),mmr,crossMM(t.id,mmr)):liqPx(dir,qty,en,mg,mmr);
+ const cross=isCross(t)&&isOpen(t);const liq=!isN(qty)||!(en>0)?null:cross?liqPx(dir,qty,en,Math.max(walletEq()-isoLocked(t.id),mg||0),mmr,crossMM(t.id,mmr)):liqPx(dir,qty,en,mg,mmr);
  const risk=isN(qty)&&isN(sl)?Math.abs(en-sl)*qty:null;
  const rr=isN(en)&&isN(sl)&&isN(tp)&&en!==sl?Math.abs(tp-en)/Math.abs(en-sl):null;
  const grossAuto=isN(qty)&&isN(ex)?qty*(ex-en)*dir:null;
@@ -575,9 +575,11 @@ function stats(list){
  const w=cl.filter(t=>WIN.includes(t.status)||(!t.status&&C(t).net>0)), l=cl.filter(t=>LOSS.includes(t.status)||(!t.status&&C(t).net<0));
  const pos=sum(nets.filter(x=>x>0)),neg=sum(nets.filter(x=>x<0));
  const winsN=nets.filter(x=>x>0),lossN=nets.filter(x=>x<0);
- const init=num(DB.settings.initial)||num(cl[0]?.balance)||0;
+ const init=(num(DB.settings.initial)||num(cl[0]?.balance)||0)+cashAdj();
  let eq=init,peak=init,mdd=0,mddPct=0;const curve=[{x:null,eq:init,dd:0}];
- for(const t of cl){eq+=C(t).net;peak=Math.max(peak,eq);const dd=eq-peak;mdd=Math.min(mdd,dd);const ddp=peak>0?dd/peak:0;mddPct=Math.min(mddPct,ddp);curve.push({x:closeDate(t),eq,dd:ddp,t})}
+ const flows=[...CASH()].filter(x=>x.type!=='adj').sort((a,b)=>new Date(a.at)-new Date(b.at));let fi=0;const flowTo=ts=>{while(fi<flows.length&&+new Date(flows[fi].at)<=ts){const v=cashAmt(flows[fi]);eq+=v;peak+=v;fi++}};
+ for(const t of cl){flowTo(closeDate(t)?+closeDate(t):Date.now());eq+=C(t).net;peak=Math.max(peak,eq);const dd=eq-peak;mdd=Math.min(mdd,dd);const ddp=peak>0?dd/peak:0;mddPct=Math.min(mddPct,ddp);curve.push({x:closeDate(t),eq,dd:ddp,t})}
+ flowTo(Date.now());if(curve[curve.length-1].eq!==eq)curve.push({x:new Date(),eq,dd:peak>0?(eq-peak)/peak:0});
  let cur=0,maxW=0,maxL=0,run=0;
  for(const x of nets){if(x>0){run=run>0?run+1:1;maxW=Math.max(maxW,run)}else if(x<0){run=run<0?run-1:-1;maxL=Math.min(maxL,run)}else run=0}
  cur=run;
@@ -586,7 +588,7 @@ function stats(list){
  const holdW=w.map(t=>C(t).hold).filter(isN),holdL=l.map(t=>C(t).hold).filter(isN);
  return{n:cl.length,open:list.filter(t=>C(t).open).length,wins:w.length,losses:l.length,be:cl.length-w.length-l.length,
   wr:(w.length+l.length)?w.length/(w.length+l.length):null,net:sum(nets),gross:sum(cl.map(t=>C(t).gross||0)),fee:sum(cl.map(t=>(num(t.fee)||0)+(num(t.liqfee)||0))),fund:sum(cl.map(t=>num(t.funding)||0)),
-  pf:neg?pos/Math.abs(neg):(pos>0?Infinity:null),exp:cl.length?sum(nets)/cl.length:null,avgW:winsN.length?sum(winsN)/winsN.length:null,avgL:lossN.length?sum(lossN)/lossN.length:null,
+  cash:cashSum(),pf:neg?pos/Math.abs(neg):(pos>0?Infinity:null),exp:cl.length?sum(nets)/cl.length:null,avgW:winsN.length?sum(winsN)/winsN.length:null,avgL:lossN.length?sum(lossN)/lossN.length:null,
   best:nets.length?Math.max(...nets):null,worst:nets.length?Math.min(...nets):null,mR,sdR,sqn:sdR?Math.sqrt(Rs.length)*mR/sdR:null,Rs,
   mdd,mddPct,curve,init,eq,cur,maxW,maxL:-maxL,avgRoe:cl.length?sum(cl.map(t=>C(t).roe||0))/cl.length:null,
   holdW:holdW.length?sum(holdW)/holdW.length:null,holdL:holdL.length?sum(holdL)/holdL.length:null,cl}
@@ -614,7 +616,7 @@ function inRange(t,r){if(r==='all')return true;const d=closeDate(t);if(!d)return
 function autoLiqFee(x){const c=calc({...x,liqfee:0,id:x.id||'__new'});if(!isN(c.net))return null;
  if(isCross(x)){if(DB.trades.some(t=>t.id!==x.id&&isOpen(t)&&isCross(t)))return{fee:null,why:'Masih ada posisi Cross lain yang OPEN — biaya likuidasi tidak bisa dihitung otomatis. Isi manual dari Binance (Liquidation Details).'};
   const cx=closeDate(x);if(cx&&DB.trades.some(t=>t.id!==x.id&&!isOpen(t)&&closeDate(t)&&closeDate(t)>cx))return{fee:null,why:'Sudah ada trade lain yang ditutup setelah likuidasi ini — isi biaya likuidasi manual.'};
-  let w=num(DB.settings.initial)||0;for(const t of DB.trades){if(t.id===x.id||isOpen(t))continue;const n=quickNet(t);if(isN(n))w+=n}
+  let w=(num(DB.settings.initial)||0)+cashSum(cx?+cx:Date.now());for(const t of DB.trades){if(t.id===x.id||isOpen(t))continue;const n=quickNet(t);if(isN(n))w+=n}
   const lock=isoLocked(x.id),rest=w+c.net-lock,fee=Math.max(0,+rest.toFixed(4)),nt=isN(c.notional)?c.notional:0,mmr=(num(DB.settings.mmr)??.5)/100,est=+(nt*mmr*1.3).toFixed(2),plaus=fee<=Math.max(est*4,nt*.03,1);
   return{fee,est,plaus,why:plaus?`Cross: setelah kerugian, sisa ${money(fee,false)} diambil Binance sebagai clearance fee — wallet menjadi ${money(lock,false)}${lock?' (margin posisi Isolated lain yang masih terbuka)':''}.`:`Sisa wallet di jurnal setelah kerugian masih ${money(fee,false)} — jauh di atas perkiraan clearance fee (~${money(est,false)}). Posisi Cross baru terlikuidasi bila kerugian hampir menghabiskan wallet, jadi kemungkinan saldo jurnal belum sama dengan Binance.`}}
  const m=num(x.margin);if(!(m>0))return null;const rest=m+c.net;return{plaus:true,fee:Math.max(0,+rest.toFixed(4)),why:`Isolated: seluruh margin ${money(m,false)} hilang; sisa ${money(Math.max(0,rest),false)} setelah PnL & fee dicatat sebagai clearance fee.`}}
@@ -624,19 +626,19 @@ function renderLiqBanner(){const el=$('#dLiq');if(!el)return;const cand=DB.trade
   if(a&&a.fee>0.005){el.innerHTML=`<div class="card" style="margin-bottom:14px;background:var(--warnbg);border-color:transparent;display:flex;gap:12px;flex-wrap:wrap;align-items:center"><div style="flex:1;min-width:240px"><b>${esc(x.pair)} terlikuidasi (${fDate(x.exitAt)}) belum mencatat biaya likuidasi.</b><br><span class="small">${a.why} Biaya: <b class="dn">${money(-a.fee)}</b>.</span></div><button class="pri" id="liqApply">Terapkan ${money(a.fee,false)}</button><button class="ghost" id="liqSkip">Abaikan</button></div>`;
   $('#liqApply').onclick=()=>{x.liqfee=a.fee;CACHE.delete(x.id);commit();toast(`Biaya likuidasi ${money(a.fee,false)} dicatat — wallet ${money(stats(DB.trades).eq,false)}`)};$('#liqSkip').onclick=()=>{x.liqfee=0;commit()};return}}
  el.innerHTML=''}
-function livePx(pair){const r=typeof MK!=='undefined'&&MK.rows.get(pair);return r?(isN(r.m)&&r.m>0?r.m:isN(r.c)?r.c:null):null}
+function livePx(pair){const r=typeof MK!=='undefined'&&MK.rows.get(pair),q=typeof TT!=='undefined'&&TT.px.get(pair);const mp=r?(isN(r.m)&&r.m>0?r.m:isN(r.c)?r.c:null):null;if(q&&Date.now()-q.t<30e3&&(!isN(mp)||!(MK.state==='live'||MK.state==='rest')||(r.lt||0)<q.t))return q.p;return mp}
 function uPnl(t){const c=C(t),px=livePx(t.pair),en=num(t.entry);return isN(px)&&isN(c.qty)&&isN(en)?c.qty*(px-en)*c.dir:null}
 function renderBal(){const el=$('#dBal');if(!el)return;const a=stats(DB.trades),open=DB.trades.filter(t=>C(t).open),used=sum(open.map(t=>num(t.margin)||0)),wb=a.eq;
  const ups=open.map(uPnl),priced=ups.filter(isN).length,up=sum(ups.filter(isN)),mb=wb+up,free=mb-used;
  const today=dayKey(new Date()),rToday=sum(DB.trades.filter(t=>!C(t).open&&closeDate(t)&&dayKey(closeDate(t))===today).map(t=>C(t).net||0));
  const live=open.length?(priced===open.length?'<span class="pill win" style="font-size:11px">● live</span>':priced?`<span class="pill open" style="font-size:11px">${priced}/${open.length} live</span>`:'<span class="pill open" style="font-size:11px">menunggu harga</span>'):'';
- el.innerHTML=`<div><span>Wallet balance</span><b class="num">${money(wb,false)}</b>${rp(wb)}<small>PnL terealisasi hari ini <b class="${cls(rToday)}">${money(rToday)}</b>${idrOn()&&rToday?' <span class="rpi">'+rpFmt(rToday)+'</span>':''}</small></div>
+ el.innerHTML=`<div><span>Wallet balance</span><b class="num">${money(wb,false)}</b>${rp(wb)}<small>PnL terealisasi hari ini <b class="${cls(rToday)}">${money(rToday)}</b>${idrOn()&&rToday?' <span class="rpi">'+rpFmt(rToday)+'</span>':''}${a.cash?`<br>Deposit/withdraw bersih ${money(a.cash)}`:''}</small></div>
   <div><span>Unrealized PnL ${live}</span><b class="num ${cls(up)}">${open.length?money(up):'—'}</b>${priced?rp(up):''}<small>${open.length} posisi OPEN · mark price</small></div>
   <div><span>Margin balance</span><b class="num">${money(mb,false)}</b>${rp(mb)}<small>wallet + unrealized</small></div>
   <div><span>Margin terpakai</span><b class="num">${money(used,false)}</b>${rp(used)}<small>${mb>0?pct(used/mb,1)+' dari margin balance':''}</small></div>
   <div><span>Saldo tersedia</span><b class="num ${free<0?'dn':''}">${money(free,false)}</b>${rp(free)}<small>${free<0?'Margin melebihi saldo':'perkiraan untuk posisi baru'}</small></div>
-  <div class="bb"><button class="pri" id="btnBal">Atur saldo</button></div>`;
- $('#btnBal').onclick=editBal}
+  <div class="bb" style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><button class="pri" id="btnDep">+ Deposit</button><button id="btnWd">− Withdraw</button><button class="ghost" id="btnBal" title="Samakan saldo jurnal dengan Wallet Balance di Binance">Samakan saldo</button></div>`;
+ $('#btnDep').onclick=()=>cashDlg('dep');$('#btnWd').onclick=()=>cashDlg('wd');$('#btnBal').onclick=()=>cashDlg('adj')}
 function updUpnl(){for(const e of $$('[data-upnl]')){const t=DB.trades.find(x=>x.id===e.dataset.upnl);if(!t)continue;const u=uPnl(t),m=num(t.margin);e.className='r '+cls(u);e.innerHTML=isN(u)?`<b>${money(u)}</b><br><span class="small mute">live${m>0?' · '+pct(u/m,1,true):''}</span>`:'<span class="small mute">OPEN</span>'}}
 const needLive=()=>DB.trades.some(t=>C(t).open);
 async function editBal(){const a=stats(DB.trades);
@@ -850,7 +852,7 @@ function plan(){
  const margin=/^CUSTOM/.test(P.sizeMode)&&P.marginC>0?P.marginC:(slDist?(bal*riskPct/slDist)/lev:0);
  const notional=margin*lev, qty=avg?notional/avg:0, dailyLeft=bal*daily-lossToday;
  const slLoss=qty*Math.abs(avg-SL), mmr=(P.mmr||0)/100;
- const crossP=/^(Cross|Silang)/i.test(P.marginMode||'');const liq=crossP?liqPx(dir,qty,avg,bal-isoLocked(null),mmr,crossMM(null,mmr)):liqPx(dir,qty,avg,margin,mmr);
+ const crossP=/^(Cross|Silang)/i.test(P.marginMode||'');const liq=crossP?liqPx(dir,qty,avg,Math.max(bal-isoLocked(null),margin||0),mmr,crossMM(null,mmr)):liqPx(dir,qty,avg,margin,mmr);
  const bnbF=P.bnb==='YA'?.9:1, mk=(P.maker||0)/100, tk=(P.taker||0)/100;
  const eR=bnbF*(/^(Limit \(Maker\)|Post Only)/.test(P.orderIn)?mk:tk), xR=bnbF*(/^(Take Profit Limit|Manual Close \(Limit\))/.test(P.orderOut)?mk:tk);
  const fees=notional*(eR+xR), fund=notional*(P.fr||0)/100*(P.periods||0);
@@ -1544,8 +1546,13 @@ function exitAdvice(t,X,px){
  const rd=isN(sl)&&sl!==en?Math.abs(en-sl):null,R=rd?(px-en)*dir/rd:null,up=isN(c.qty)?c.qty*(px-en)*dir:null,liqD=isN(c.liq)?Math.abs(px-c.liq)/px:null,lo=X&&X.lo,hi=X&&X.hi;
  let trail=null;
  if(isN(sl)&&(dir>0?px<=sl:px>=sl))add(4,`Harga ${price(px)} sudah melewati SL ${price(sl)} — tutup sekarang, jangan geser SL.`);
- if(isN(liqD)&&liqD<.03)add(4,`Hanya ${pct(liqD,2)} dari harga likuidasi ${price(c.liq)}!`);
- if(!isN(sl)){add(2,'Posisi belum punya SL.');if(lo)out.push([0,`Saran SL: ${price(px-dir*1.5*lo.atr)} (1,5 ATR ${X.iv}).`])}
+ const lev=num(t.lev);
+ if(isCross(t)&&isN(num(t.margin))&&walletEq()-isoLocked(t.id)<num(t.margin))out.push([1,`Saldo wallet di jurnal (${money(walletEq(),false)}) lebih kecil dari margin posisi ini (${money(num(t.margin),false)}) — kemungkinan deposit baru belum dicatat. Harga likuidasi cross dihitung minimal dari margin posisi; perbarui saldo/modal di Dashboard supaya akurat.`]);
+ const slS=lo?px-dir*1.5*lo.atr:null,slBeyond=isN(slS)&&isN(c.liq)&&(dir>0?slS<=c.liq:slS>=c.liq);
+ if(isN(liqD)&&liqD<.03){add(4,`Hanya ${pct(liqD,2)} dari harga likuidasi ${price(c.liq)}!`);
+  out.push([0,`Ini soal LEVERAGE, bukan arah: ${isN(lev)?`di ${lev}x `:''}cukup gerak ${pct(liqD,2)} melawan posisi (satu wick biasa${lo?`; 1 ATR ${X.iv} ≈ ${pct(lo.atr/px,2)}`:''}) untuk likuidasi — walaupun bias timeframe besar mendukung ${dir>0?'LONG':'SHORT'}.`]);
+  out.push([0,`Pilihan selain tutup penuh: (1) tutup sebagian supaya jarak likuidasi menjauh, (2) tambah margin / turunkan leverage di Binance, (3) pasang SL ${isN(c.liq)?'sebelum '+price(c.liq):''} — rugi kecil lebih baik daripada likuidasi penuh + biaya likuidasi.`])}
+ if(!isN(sl)){add(2,'Posisi belum punya SL.');if(lo)out.push([0,slBeyond?`SL wajar (1,5 ATR ${X.iv}) = ${price(slS)} — tapi itu SUDAH melewati harga likuidasi ${price(c.liq)}. Dengan leverage ini, SL yang wajar tidak mungkin dipasang; kecilkan posisi atau tambah margin.`:`Saran SL: ${price(slS)} (1,5 ATR ${X.iv}).`])}
  if(isN(tp)&&(dir>0?px>=tp:px<=tp))add(3,`Target TP ${price(tp)} tercapai — amankan profit.`);
  if(lo&&isN(R)&&R>=2&&(dir>0?lo.rsi>75:lo.rsi<25))add(3,`Profit ${rfmt(R)} dan RSI ${X.iv} ${lo.rsi.toFixed(0)} ekstrem — ambil profit sebagian (50%).`);
  if(lo&&hi&&hi.trend===-dir&&(dir>0?lo.c<lo.e20:lo.c>lo.e20)){if(isN(R)&&R>0)add(3,`Tren 1 jam berbalik & harga tembus EMA20 ${X.iv} — kunci profit / exit.`);else if(isN(R)&&R<-0.5)add(2,`Momentum melawan posisi (tren 1 jam berbalik) — pertimbangkan cut sebelum SL penuh.`);else add(1,'Tren 1 jam mulai melawan posisi.')}
@@ -2576,6 +2583,53 @@ function mtfHTML(){const sym=CH.sym;if(!MTF.rows||MTF.sym!==sym)return`<div clas
 document.addEventListener('click',e=>{const r=e.target.closest('[data-mtftf]');if(r){const b=document.querySelector(`#chTf [data-tf="${r.dataset.mtftf}"]`);if(b)b.click();return}if(e.target.closest('[data-mtfre]'))mtfLoad(true)});
 setInterval(()=>{if((location.hash.slice(1)||'')==='chart'&&!document.hidden)mtfLoad(false)},6e4);
 
+/* ========== DEPOSIT / WITHDRAW (buku kas) ========== */
+const CASH=()=>Array.isArray(DB.cash)?DB.cash:(DB.cash=[]);
+const cashAmt=x=>x.type==='wd'?-Math.abs(num(x.amt)||0):x.type==='adj'?(num(x.amt)||0):Math.abs(num(x.amt)||0);
+function cashSum(until=Infinity){return sum(CASH().filter(x=>x.type==='adj'||+new Date(x.at)<=until).map(cashAmt))}
+const cashAdj=()=>sum(CASH().filter(x=>x.type==='adj').map(cashAmt));
+const CASHL={dep:['Deposit','win'],wd:['Withdraw','loss'],adj:['Penyesuaian','open']};
+function cashRows(){const L=[...CASH()].sort((a,b)=>new Date(b.at)-new Date(a.at));if(!L.length)return'<p class="small mute">Belum ada catatan deposit/withdraw.</p>';
+ return`<div class="scroll" style="max-height:240px"><table class="stack"><thead><tr><th>Tanggal</th><th>Jenis</th><th class="r">Jumlah</th><th>Catatan</th><th></th></tr></thead><tbody>${L.map(x=>{const v=cashAmt(x),[l,c]=CASHL[x.type]||['?',''];return`<tr><td class="small">${fDate(x.at)}</td><td><span class="pill ${c}">${l}</span></td><td class="r ${cls(v)}"><b>${money(v)}</b>${rp(v)}</td><td class="small">${esc(x.note||'')}</td><td class="r"><button class="sm ghost" data-cashdel="${x.id}" aria-label="Hapus">×</button></td></tr>`}).join('')}</tbody></table></div>`}
+async function cashDlg(type='dep'){const a=stats(DB.trades);
+ const p=ask('Deposit / Withdraw',`<div class="seg" id="cashT" role="tablist"><button data-t="dep">Deposit</button><button data-t="wd">Withdraw</button><button data-t="adj">Samakan dgn Binance</button></div>
+  <p class="hint" id="cashHint" style="margin:10px 0"></p>
+  <div class="grid g2"><label class="f"><span id="cashL">Jumlah (USDT)</span><input id="cashAmt" type="number" step="any" min="0" inputmode="decimal" placeholder="0.00"></label>
+  <label class="f"><span>Tanggal & jam</span><input id="cashAt" type="datetime-local" value="${localStr(new Date())}"></label></div>
+  <label class="f" style="margin-top:8px"><span>Catatan (opsional)</span><input id="cashNote" placeholder="mis. transfer dari Spot, P2P, tarik ke bank"></label>
+  <p class="small" id="cashPrev" style="margin:10px 0 0"></p>
+  <details style="margin-top:14px" ${CASH().length?'':'hidden'}><summary style="cursor:pointer;font-weight:600">Riwayat (${CASH().length}) · bersih ${money(cashSum())}</summary><div id="cashList" style="margin-top:8px">${cashRows()}</div></details>`,['Simpan','pri']);
+ let T=type;const set=t=>{T=t;$$('#cashT button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));
+  $('#cashL').textContent=t==='adj'?'Wallet Balance Futures di Binance sekarang (USDT)':'Jumlah (USDT)';
+  $('#cashHint').innerHTML=t==='dep'?'Uang <b>masuk</b> ke wallet Futures (transfer dari Spot/Funding, P2P, dsb.). Saldo bertambah, <b>tidak dihitung sebagai profit</b>.':t==='wd'?'Uang <b>keluar</b> dari wallet Futures (ke Spot, tarik ke bank, dsb.). Saldo berkurang, <b>tidak dihitung sebagai loss</b>.':`Isi saldo yang tertera di Binance → Futures → Wallet Balance. Selisih dengan jurnal (${money(a.eq,false)}) dicatat sebagai <b>penyesuaian</b> yang berlaku sejak awal (seperti modal awal) — dipakai kalau ada deposit/withdraw lama yang lupa dicatat. Untuk deposit baru, pakai tab Deposit agar tanggalnya tercatat.`;
+  const inp=$('#cashAmt');inp.placeholder=t==='adj'?a.eq.toFixed(2):'0.00';prev()};
+ const prev=()=>{const v=num($('#cashAmt').value),el=$('#cashPrev');if(!isN(v)){el.textContent='';return}const d=T==='dep'?Math.abs(v):T==='wd'?-Math.abs(v):v-a.eq;el.innerHTML=`Saldo wallet: ${money(a.eq,false)} → <b>${money(a.eq+d,false)}</b>${rp(a.eq+d)}${T==='adj'?` (selisih ${money(d)})`:''}${T==='wd'&&a.eq+d<0?' <span class="dn">— melebihi saldo!</span>':''}`};
+ $('#cashT').onclick=e=>{const b=e.target.closest('[data-t]');if(b)set(b.dataset.t)};$('#cashAmt').oninput=prev;set(type);setTimeout(()=>$('#cashAmt').focus(),50);
+ const ok=await p;if(!ok)return;const v=num($('#cashAmt').value);if(!isN(v)||(T!=='adj'&&!(v>0))){toast('Isi jumlah yang valid');return}
+ const at=$('#cashAt').value||localStr(new Date()),note=$('#cashNote').value.trim();
+ if(T==='adj'){const d=+(v-a.eq).toFixed(2);if(!d){toast('Saldo jurnal sudah sama dengan Binance');return}CASH().push({id:uid(),type:'adj',amt:d,at,note:note||'Samakan dengan Binance'})}
+ else CASH().push({id:uid(),type:T,amt:+Math.abs(v).toFixed(2),at,note});
+ commit();toast(`${CASHL[T][0]} dicatat · saldo ${money(stats(DB.trades).eq,false)}`)}
+document.addEventListener('click',async e=>{const d=e.target.closest('[data-cashdel]');if(!d)return;const x=CASH().find(y=>y.id===d.dataset.cashdel);if(!x)return;
+ DB.cash=CASH().filter(y=>y!==x);save();const l=$('#cashList');if(l)l.innerHTML=cashRows();renderBal();toast(`${CASHL[x.type][0]} ${money(cashAmt(x))} dihapus`)});
+
+
+/* ========== JUDUL TAB: PnL live posisi terbuka ========== */
+const TT={ws:null,px:new Map(),syms:'',back:3000};
+const ttSyms=()=>[...new Set(DB.trades.filter(t=>C(t).open&&t.pair).map(t=>String(t.pair).toUpperCase()))].filter(s=>/^[A-Z0-9]+$/.test(s)).sort();
+function ttConnect(){const syms=ttSyms(),key=syms.join(',');if(key===TT.syms&&TT.ws)return;if(TT.ws){const w=TT.ws;TT.ws=null;try{w.close()}catch(_){}}TT.syms=key;if(!syms.length||NET.ban>Date.now())return;
+ let ws;try{ws=new WebSocket(FWS+'?streams='+syms.map(s=>s.toLowerCase()+'@markPrice@1s').join('/'))}catch(_){return}TT.ws=ws;
+ ws.onopen=()=>{TT.back=3000};ws.onmessage=e=>{try{const d=JSON.parse(e.data).data;if(d&&d.s&&+d.p>0)TT.px.set(d.s,{p:+d.p,t:Date.now()})}catch(_){}};
+ ws.onclose=()=>{if(TT.ws!==ws)return;TT.ws=null;TT.syms='';setTimeout(ttConnect,TT.back);TT.back=Math.min(30000,TT.back*2)};ws.onerror=()=>{try{ws.close()}catch(_){}}}
+function ttTitle(){if(document.body.classList.contains('disg'))return;const open=DB.trades.filter(t=>C(t).open);let t=APP_TITLE;
+ if(open.length){const ups=open.map(uPnl),pr=ups.filter(isN);
+  if(!pr.length)t=`● ${open.length} posisi · menunggu harga — ${APP_TITLE}`;
+  else if(DB.settings.blurNum)t=`● ${open.length} posisi berjalan — ${APP_TITLE}`;
+  else{const u=sum(pr),one=open.length===1?open[0]:null,mg=one?num(one.margin):null;
+   t=`${u>=0?'▲':'▼'} ${money(u)}${one&&mg>0?` (${pct(u/mg,1,true)})`:''} · ${one?String(one.pair).replace(/USDT$/,'')+' '+(one.side||''):open.length+' posisi'}${pr.length<open.length?' (sebagian)':''} — ${APP_TITLE}`}}
+ if(document.title!==t)document.title=t}
+setInterval(()=>{ttConnect();ttTitle()},1000);addEventListener('online',()=>{TT.syms='';ttConnect()});
+
 applyTheme();applyPrivacy();
 /* ========== router & wiring ========== */
 const VIEWS={dashboard:renderDash,jurnal:renderJournal,planner:()=>{const f=$('#pForm');if(!f||!f.contains(document.activeElement)||!f.innerHTML)renderPlannerForm();renderPlanner()},analitik:renderAnalytics,kalender:renderCal,pasar:renderMarket,berita:renderNewsView,advisor:renderAdvisorView,chart:renderChart,'risk-lab':runMC,pengaturan:renderSettings};
@@ -2596,7 +2650,7 @@ const rerender=()=>{const v=location.hash.slice(1)||'dashboard';if(['dashboard',
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',rerender);
 new MutationObserver(rerender).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 route();
-window.__JFP={DB:()=>DB,calc,stats,plan:()=>plan(),CH:()=>CH,X:{chCalc,chAnalyze,explain},DM:{dmCreate,dmSync,dmStats,list:()=>DML()},NEWS:()=>NEWS,mtfVerdict,MTF:()=>MTF,BT:()=>BT,btRun,NI:()=>NI,NLOG:()=>NLOG(),WH:()=>WH,whSum};
+window.__JFP={DB:()=>DB,calc,stats,plan:()=>plan(),CH:()=>CH,X:{chCalc,chAnalyze,explain},DM:{dmCreate,dmSync,dmStats,list:()=>DML()},NEWS:()=>NEWS,TT:()=>TT,mtfVerdict,MTF:()=>MTF,BT:()=>BT,btRun,NI:()=>NI,NLOG:()=>NLOG(),WH:()=>WH,whSum};
 }
 </script>
 </body>
