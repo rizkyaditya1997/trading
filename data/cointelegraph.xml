@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 06:26:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:45:01 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,22 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat</title>
+      <pubDate>Sun, 06 Dec 2026 07:40:00 +0000</pubDate>
+      <atom:updated>Sun, 06 Dec 2026 07:44:55 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat</guid>
+      <link><![CDATA[https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg" alt="OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat" class="type:primaryImage"></p><p>The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.
+</p>]]></description>
+      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg" fileSize="379882" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg" length="379882" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Sat, 05 Dec 2026 14:31:00 +0000</pubDate>
@@ -451,21 +467,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ZF47DDZ978GBXA3FCAVDQG/hi-bitcoins-quantum-upgrade-path-what-bip-360-changes-and-what-it-doesnt-1.jpg" length="577059" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Trump Media reveals Bitcoin loan terms as sell-off pressures collateral</title>
-      <pubDate>Thu, 03 Dec 2026 18:06:57 +0000</pubDate>
-      <atom:updated>Thu, 03 Dec 2026 19:00:49 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12</guid>
-      <link><![CDATA[https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YB86GCD5H8EDPAHXZ81448/loan-cash-bitcoin.png" alt="Trump Media reveals Bitcoin loan terms as sell-off pressures collateral" class="type:primaryImage"></p><p>The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YB86GCD5H8EDPAHXZ81448/loan-cash-bitcoin.png" fileSize="1784902" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YB86GCD5H8EDPAHXZ81448/loan-cash-bitcoin.png" length="1784902" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
