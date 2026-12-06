@@ -383,7 +383,7 @@ details.how summary{cursor:pointer;font-weight:600}
 <!-- ADVISOR -->
 <section class="view" id="v-advisor">
  <div class="vhead"><div><h1 id="avTitle">Robot advisor</h1><p>Robot membaca candle 1 jam & 4 jam ±40 coin teramai, tren BTC, funding, dan jurnal Anda — lalu menyarankan coin, arah, entry, SL/TP, leverage & margin sesuai mode risiko, serta memantau posisi berjalan untuk saran exit secara real-time.</p></div>
-  <div class="acts" style="align-items:flex-end"><label class="f" style="min-width:240px"><span>Mode risiko robot</span><select id="avMode"></select></label><button id="avScan" class="pri">Pindai sekarang</button></div></div>
+  <div class="acts" style="align-items:flex-end"><label class="f" style="min-width:240px"><span>Mode risiko robot</span><select id="avMode"></select></label><label class="small" style="display:flex;gap:6px;align-items:center;min-height:44px;font-weight:600"><input type="checkbox" id="avSingle"> Mode 1 posisi</label><button id="avScan" class="pri">Pindai sekarang</button></div></div>
  <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:-6px 0 14px"><span id="avAt" class="small mute"></span><span id="avStatus" class="small mute"></span><span class="small mute netcd"></span><button class="sm ghost" data-netdiag>Cek koneksi</button>
   <label class="small" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="avAuto"> Pindai otomatis tiap 5 menit</label><button id="avNotif" class="sm ghost">Aktifkan notifikasi exit</button></div>
  <div id="avGuard"></div>
@@ -1497,7 +1497,8 @@ function score(sym,i1,i4,ctx){
   if(ctx.v!==1){if(!(L?i1.green:!i1.green)){sc-=8;warn.push(`Candle 1 jam terakhir belum ${L?'hijau':'merah'} — tunggu konfirmasi`)}
    const d50=(i1.c-i1.e50)/i1.atr*dir;if(d50>4){sc-=8;warn.push(`Sudah ${d50.toFixed(1)} ATR dari EMA50 — gerak sudah panjang, rawan pantulan`)}
    if(sym!=='BTCUSDT'&&ctx.b1===-dir){sc-=8;warn.push('BTC 1 jam berlawanan arah')}
-   if(!ctx.bt){sc+=dmFeedback(dir,warn);sc+=btEdgeAdj(setup,dir,sc,why,warn)}}
+   if(sym!=='BTCUSDT'&&ctx.btc===-dir){sc-=12;warn.unshift('Melawan tren BTC 4 jam — di backtest hasilnya impas/rugi')}
+   if(!ctx.bt){sc+=dmFeedback(dir,warn);sc+=btEdgeAdj(setup,dir,sc,why,warn);sc+=btCoinAdj(sym,why,warn)}}
   sides[dir]={score:Math.max(0,Math.min(100,Math.round(sc))),why,warn,setup,dist}}
  const d=sides[1].score>=sides[-1].score?1:-1;return{sym,dir:d,...sides[d],alt:sides[-d].score,i1,i4,der:ctx.der||null,v:ctx.v||2}}
 const gradeOf=s=>s>=80?'A+':s>=70?'A':s>=55?'B':'C';
@@ -1507,7 +1508,7 @@ function lv(a,st){const cfg=modeCfg(st),i=a.i1,dir=a.dir;let entry=i.c,lim=false
  const rd=Math.abs(entry-sl),mult=cfg.k==='Santai'?[2,3,4.5]:[1.5,2.5,4];return{entry,lim,sl,rd,mult,tps:mult.map(x=>entry+dir*rd*x)}}
 function sizePlan(a,st){
  const cfg=modeCfg(st),dir=a.dir,all=stats(DB.trades),bal=all.eq||DB.settings.initial,g=gradeOf(a.score);
- const{entry,lim,sl,rd,mult,tps}=lv(a,st),slPct=rd/entry;const gf=g==='A+'||g==='A'?1:g==='B'?.5:0;
+ const{entry,lim,sl,rd,mult,tps}=lv(a,st),slPct=rd/entry;const gf=g==='C'?0:1;
  const riskUSD=bal*cfg.risk*gf*(isAlert()?.5:1),qty=rd?riskUSD/rd:0,notional=qty*entry,mmr=(num(DB.settings.mmr)??.5)/100;
  const lev=Math.max(1,Math.min(levCap(st),Math.floor(1/(2*slPct+mmr))));const margin=notional/lev,liq=dir>0?entry*(1-1/lev+mmr):entry*(1+1/lev-mmr);
  const fee=notional*((DB.settings.maker+DB.settings.taker)/100)*(DB.settings.bnb?.9:1);
@@ -1530,7 +1531,7 @@ async function avScan(){
   const regime=bt===1&&up>=dn?['RISK-ON','Pasar condong naik — prioritaskan LONG di pullback','g']:bt===-1&&dn>=up?['RISK-OFF','Pasar condong turun — prioritaskan SHORT, kecilkan ukuran LONG','b']:['CHOPPY','Arah pasar campur — kurangi ukuran & ambil profit lebih cepat','w'];
   AV.scan={at:Date.now(),btc:btc&&{i1:btc.i1,i4:btc.i4},bt,b1,up,dn,avgF,regime,list:ok.map(x=>score(x.s,x.i1,x.i4,{fr:MK.rows.get(x.s)?.r,btc:bt,b1})).sort((a,b)=>b.score-a.score)};
   try{avStatus('Membaca open interest & rasio long/short…');await pool(AV.scan.list.slice(0,12).map(a=>a.sym),4,derGet);AV.scan.list=AV.scan.list.map(a=>{const D=DER.get(a.sym)?.d;return D?score(a.sym,a.i1,a.i4,{fr:MK.rows.get(a.sym)?.r,btc:bt,b1,der:D}):a}).sort((a,b)=>b.score-a.score)}catch(_){}
-  AV.scanAt=Date.now();AV.err=false;netOk();avStatus('');if(!BT.busy&&Date.now()-(BT.tried||0)>30*6e4&&(!BT.res||Date.now()-BT.res.at>7*864e5||BT.res.mode!==modeCfg(DB.settings.style).k))setTimeout(btRun,1500)}
+  AV.scanAt=Date.now();AV.err=false;netOk();avStatus('');if(!BT.busy&&Date.now()-(BT.tried||0)>30*6e4&&(!BT.res||BT.res.ver!==2||Date.now()-BT.res.at>7*864e5||BT.res.mode!==modeCfg(DB.settings.style).k))setTimeout(btRun,1500)}
  catch(e){AV.err=true;netSchedule();avStatus('Belum tersambung ke Binance ('+(e.message||'diblokir')+'). Menyambung ulang otomatis…',true)}
  finally{AV.busy=false;renderAdvisor();if(DB.settings.demoAuto&&!AV.err&&AV.picks?.length){let n=0;for(const a of AV.picks)if(dmCreate(a,{silent:true}))n++;if(n){renderAdvisor();toast(`Auto-demo: ${n} pick baru diuji`)}}}}
 function avStatus(t,bad){const e=$('#avStatus');if(e){e.textContent=t;e.className='small '+(bad?'dn':'mute')}}
@@ -1564,10 +1565,11 @@ function spark(i,p,dir){const cs=i.closes,W=220,H=56,vals=[...cs,p.sl,p.tps[1]];
 function renderAdvisor(){
  const st=DB.settings.style,g=guard(),S=AV.scan;
  $('#avMode').innerHTML=L('style').map(o=>`<option ${o===st?'selected':''}>${esc(o)}</option>`).join('');
- const held=new Set(DB.trades.filter(t=>C(t).open).map(t=>t.pair));const pc0=S?S.list.filter(a=>gradeOf(a.score)!=='C'&&!held.has(a.sym)):[],dc={1:0,'-1':0},picks=pc0.filter(a=>dc[a.dir]++<2).slice(0,6),hidCorr=pc0.length-picks.length;
- const al=isAlert();$('#avTitle').textContent=!S?'Robot advisor':g.stop&&!al?'Robot: STOP — kuota hari ini habis':`Robot${al?' (WASPADA)':''}: ${picks.length} setup layak · pasar ${S.regime[0]}${al?' · risiko 50%':''}${hidCorr>0?` · ${hidCorr} setup searah disembunyikan (maks. 2 per arah)`:''}${BT.res?'':' · BELUM DIKALIBRASI'}`;
+ const held=new Set(DB.trades.filter(t=>C(t).open).map(t=>t.pair));const one=!!DB.settings.single;$('#avSingle').checked=one;const pc0=S?S.list.filter(a=>gradeOf(a.score)!=='C'&&!held.has(a.sym)):[],dc={1:0,'-1':0};let picks=pc0.filter(a=>dc[a.dir]++<2).slice(0,6);const hidCorr=one?0:pc0.length-picks.length;
+ if(one){const B=BT.res;picks=B&&B.ver===2&&B.single.best&&!held.size?pc0.filter(a=>strictOK({...a,s:a.sym,btcAl:a.sym==='BTCUSDT'?S.bt===a.dir:S.bt===a.dir},B.edge,B.coin||{})).slice(0,1):[]}
+ const al=isAlert();$('#avTitle').textContent=!S?'Robot advisor':g.stop&&!al?'Robot: STOP — kuota hari ini habis':`Robot${al?' (WASPADA)':''}${one?' · MODE 1 POSISI':''}: ${one?(picks.length?'1 setup terbaik':'tidak ada setup — tunggu'):picks.length+' setup layak'} · pasar ${S.regime[0]}${al?' · risiko 50%':''}${hidCorr>0?` · ${hidCorr} setup searah disembunyikan (maks. 2 per arah)`:''}${BT.res?'':' · BELUM DIKALIBRASI'}`;
  $('#avAt').textContent=S?'Scan '+new Date(S.at).toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'}):'';
- $('#avGuard').innerHTML=newsWarnHTML()+(g.stop&&!al?`<div class="verdict no" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><div style="flex:1;min-width:240px"><b>Robot tidak menyarankan entry baru hari ini</b><p>Rugi hari ini ${money(g.loss,false)} dari batas ${money(g.lim,false)} · ${g.cnt}/${g.max} trade. Fokus kelola posisi yang berjalan.</p></div><button data-override="1" style="background:#fff;color:#c81e2c;border-color:#fff">Tetap gaskan (mode waspada)</button></div>`:al?`<div class="verdict mid" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><div style="flex:1;min-width:240px"><b>MODE WASPADA aktif</b><p>${g.stop?`Kuota terlewati (rugi ${money(g.loss,false)} / batas ${money(g.lim,false)} · ${g.cnt}/${g.max} trade). `:''}Ukuran posisi di semua saran dipotong 50%. Disiplin SL lebih penting dari biasanya.</p></div><button data-override="0" style="background:#fff;color:#b26a00;border-color:#fff">Matikan</button></div>`:'');
+ $('#avGuard').innerHTML=newsWarnHTML()+(one?singleHTML(held.size):'')+(g.stop&&!al?`<div class="verdict no" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><div style="flex:1;min-width:240px"><b>Robot tidak menyarankan entry baru hari ini</b><p>Rugi hari ini ${money(g.loss,false)} dari batas ${money(g.lim,false)} · ${g.cnt}/${g.max} trade. Fokus kelola posisi yang berjalan.</p></div><button data-override="1" style="background:#fff;color:#c81e2c;border-color:#fff">Tetap gaskan (mode waspada)</button></div>`:al?`<div class="verdict mid" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><div style="flex:1;min-width:240px"><b>MODE WASPADA aktif</b><p>${g.stop?`Kuota terlewati (rugi ${money(g.loss,false)} / batas ${money(g.lim,false)} · ${g.cnt}/${g.max} trade). `:''}Ukuran posisi di semua saran dipotong 50%. Disiplin SL lebih penting dari biasanya.</p></div><button data-override="0" style="background:#fff;color:#b26a00;border-color:#fff">Matikan</button></div>`:'');
  $('#avRegime').innerHTML=S?`<h2>Kondisi pasar</h2><div class="verdict ${S.regime[2]==='b'?'no':S.regime[2]==='w'?'mid':''}" style="margin-top:10px"><b>${S.regime[0]}</b><p>${esc(S.regime[1])}</p></div>
   <dl class="kv" style="margin-top:12px"><dt>BTC tren 4 jam / 1 jam</dt><dd>${['Turun','Netral','Naik'][S.bt+1]} / ${['Turun','Netral','Naik'][S.b1+1]}</dd><dt>BTC RSI 1 jam</dt><dd>${S.btc?S.btc.i1.rsi.toFixed(0):'—'}</dd><dt>Breadth 24 jam</dt><dd>${S.up} naik · ${S.dn} turun</dd><dt>Rata-rata funding</dt><dd>${(S.avgF*100).toFixed(4)}%</dd></dl>`:`<h2>Kondisi pasar</h2><p class="hint">Klik <b>Pindai sekarang</b> untuk membaca pasar.</p>`;
  const cfg=modeCfg(st),bal=stats(DB.trades).eq||DB.settings.initial;
@@ -1579,6 +1581,7 @@ function renderAdvisor(){
   return `<article class="card pick"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><div><h3 style="font-size:18px">${esc(a.sym)} <span class="pill ${L_?'long':'short'}">${L_?'LONG':'SHORT'}</span></h3><span class="small mute">${esc(a.setup)} · grade ${p.grade}</span></div><div class="score" style="text-align:right"><b class="num" style="font-size:30px">${a.score}</b></div></div>
   ${spark(a.i1,p,a.dir)}
   ${derLine(a.der)}
+  ${one&&BT.res?.single?.best?`<div class="verdict" style="padding:8px 10px;margin:4px 0 8px"><b style="font-size:13px">Cara keluar: ${esc(PLAN[BT.res.single.best])}</b><p style="font-size:12px">Backtest walk-forward: win rate ${pct(BT.res.single.v[BT.res.single.best].wr,0)}, ${rfmt(BT.res.single.v[BT.res.single.best].exp)}/trade</p></div>`:''}
   <dl class="kv small"><dt>${p.lim?'Entry limit':'Entry (market)'}</dt><dd class="mono">${price(p.entry)}</dd><dt>Stop loss</dt><dd class="mono dn">${price(p.sl)} (${pct(p.slPct,2)})</dd><dt>TP1 / TP2 / TP3</dt><dd class="mono up">${p.tps.map(price).join(' / ')}</dd>
   <dt>Leverage · margin</dt><dd><b>${p.lev}x · ${money(p.margin,false)}</b>${rp(p.margin)}</dd><dt>Qty · notional</dt><dd>${nf(p.qty,p.qty<1?5:3)} · ${money(p.notional,false)}</dd><dt>Risiko jika SL</dt><dd class="dn">${money(-p.riskUSD)}${rp(-p.riskUSD)} (${pct(p.riskUSD/p.bal,2)})</dd><dt>Est. likuidasi</dt><dd class="mono">${price(p.liq)}</dd></dl>
   <ul class="checks">${a.why.slice(0,4).map(w=>`<li>${esc(w)}</li>`).join('')}${a.warn.map(w=>`<li class="w">${esc(w)}</li>`).join('')}${al?'<li class="x">MODE WASPADA: kuota harian terlewati — ukuran sudah dipotong 50%</li>':''}${newsSoon().length?'<li class="x">Ada rilis berita HIGH IMPACT ≤60 menit — tunda entry atau kecilkan ukuran</li>':''}</ul>
@@ -1616,6 +1619,7 @@ function renderAdvisorView(){mkStart();whStart();renderAdvisor();newsCal(false).
  clearInterval(AV.monT);let n=0;AV.monT=setInterval(()=>{if(location.hash.slice(1)!=='advisor'){clearInterval(AV.monT);return}renderExits();dmLive();renderDemoAct();if(++n%60===0)refreshExitInd()},1000)}
 $('#avScan').onclick=()=>avScan();
 $('#avMode').onchange=e=>{DB.settings.style=e.target.value;save();renderAdvisor()};
+$('#avSingle').onchange=e=>{DB.settings.single=e.target.checked;save();renderAdvisor();toast(e.target.checked?'Mode 1 posisi: hanya 1 setup terbaik yang lolos semua filter':'Mode normal')};
 $('#avAuto').onchange=e=>{AV.auto=e.target.checked;clearInterval(AV.autoT);if(AV.auto){AV.autoT=setInterval(()=>{if(location.hash.slice(1)==='advisor')avScan()},300000)}};
 $('#avNotif').onclick=async()=>{try{const p=await Notification.requestPermission();toast(p==='granted'?'Notifikasi aktif':'Notifikasi tidak diizinkan browser')}catch(e){toast('Browser ini tidak mendukung notifikasi')}};
 $('#avAIbtn').onclick=avAI;
@@ -2091,25 +2095,26 @@ const DM={busy:false,exp:8*36e5,max:72*36e5};
 const dmActive=()=>DML().filter(d=>d.st==='pending'||d.st==='open');
 const dmFee=(n,maker)=>n*((maker?DB.settings.maker:DB.settings.taker)/100)*(DB.settings.bnb?.9:1);
 const dmBal=()=>{const v=num(DB.settings.demoBal);return v>0?v:1000};
-const dmRisk=(mode,grade,alert)=>{const c=modeCfg(mode||DB.settings.style),gf=grade==='A+'||grade==='A'?1:grade==='B'?.5:.25;return dmBal()*c.risk*gf*(alert?.5:1)};
+const dmRisk=(mode,grade,alert)=>{const c=modeCfg(mode||DB.settings.style),gf=grade==='C'?.5:1;return dmBal()*c.risk*gf*(alert?.5:1)};
 function dmFix(){let ch=false;for(const d of DML()){if(d.risk>0.01&&d.v2)continue;if(d.v2&&d.risk>0.01)continue;
  const r=dmRisk(d.mode,d.grade,d.alert);if(!(d.rd>0))continue;d.risk=r;d.qty=r/d.rd;d.margin=d.qty*d.entry/(d.lev||1);d.v2=1;
- if(d.st==='closed'&&isN(d.exit)){const fee=dmFee(d.qty*d.entry,d.lim)+dmFee(d.qty*d.exit,d.res==='TP');d.fee=fee;d.pnl=d.qty*(d.exit-d.entry)*d.dir-fee;d.R=d.pnl/d.risk}ch=true}
+ if(d.st==='closed'&&isN(d.exit)){const q=dmPnl(d,d.exit,d.res);d.fee=q.fee;d.pnl=q.pnl;d.R=d.pnl/d.risk}ch=true}
  if(ch)save();return ch}
 const dmHas=a=>DML().some(d=>(d.st==='pending'||d.st==='open')&&d.sym===a.sym&&d.dir===a.dir);
 function dmCreate(a,{silent=false}={}){
- if(silent&&dmActive().filter(d=>d.dir===a.dir).length>=3)return null;
+ if(silent&&(DB.settings.single?dmActive().length>=1:dmActive().filter(d=>d.dir===a.dir).length>=3))return null;
  if(dmHas(a)){if(!silent)toast(`Demo ${a.sym} ${a.dir>0?'LONG':'SHORT'} sudah berjalan`);return null}
  const p=sizePlan(a,DB.settings.style),live=MK.rows.get(a.sym)?.c,dir=a.dir,entry=p.lim||!isN(live)?p.entry:live;
  if((entry-p.sl)*dir<=0){if(!silent)toast(`${a.sym}: harga sudah melewati SL rencana — demo dibatalkan`);return null}
  const rd=Math.abs(entry-p.sl),risk=dmRisk(DB.settings.style,p.grade,isAlert()),qty=risk/rd,now=Date.now();
  const d={id:uid(),sym:a.sym,dir,score:a.score,grade:p.grade,setup:a.setup,mode:modeCfg(DB.settings.style).k,alert:isAlert(),auto:silent,at:now,chk:now,
   lim:p.lim,st:p.lim?'pending':'open',fill:p.lim?null:now,entry,sl0:p.sl,rd,tp1:entry+dir*rd*(p.tps[0]-p.entry)*dir/p.rd,tp2:entry+dir*rd*(p.tps[1]-p.entry)*dir/p.rd,tp3:entry+dir*rd*(p.tps[2]-p.entry)*dir/p.rd,
-  qty,risk,v2:1,lev:p.lev,margin:qty*entry/p.lev,be:DB.settings.demoBE!==false,beAt:null,mfe:0,mae:0,tp1Hit:false,why:a.why.slice(0,4),warn:a.warn.slice(0,4),der:a.der||null};
+  qty,risk,v2:1,plan:(DB.settings.single&&BT.res?.single?.best)||'tp2',lev:p.lev,margin:qty*entry/p.lev,be:DB.settings.demoBE!==false,beAt:null,mfe:0,mae:0,tp1Hit:false,why:a.why.slice(0,4),warn:a.warn.slice(0,4),der:a.der||null};
  DML().push(d);save();mkSync();if(!silent)toast(`Demo ${a.sym} ${dir>0?'LONG':'SHORT'} ${d.lim?'menunggu limit di '+price(entry):'dibuka di '+price(entry)} — tanpa uang asli`);return d}
-function dmClose(d,px,t,res){const fee=dmFee(d.qty*d.entry,d.lim)+dmFee(d.qty*px,res==='TP');
- Object.assign(d,{st:'closed',res,exit:px,exitAt:t,fee,pnl:d.qty*(px-d.entry)*d.dir-fee});d.R=d.pnl/d.risk;
- if(res!=='MANUAL')notify(`Demo ${d.sym}: ${res==='TP'?'kena TP2':res==='SL'?'kena SL':res==='BE'?'keluar di BE':'ditutup (batas waktu)'} ${rfmt(d.R)}`,`${d.dir>0?'LONG':'SHORT'} skor ${d.score} · ${money(d.pnl)}`)}
+function dmPnl(d,px,res){const pt=d.part||0,fee=dmFee(d.qty*d.entry,d.lim)+(pt?dmFee(d.qty*pt*d.tp1,true):0)+dmFee(d.qty*(1-pt)*px,res==='TP');return{fee,pnl:d.qty*pt*(d.tp1-d.entry)*d.dir+d.qty*(1-pt)*(px-d.entry)*d.dir-fee}}
+function dmClose(d,px,t,res){if(d.part&&res==='BE')res='TP1+BE';const q=dmPnl(d,px,res);
+ Object.assign(d,{st:'closed',res,exit:px,exitAt:t,fee:q.fee,pnl:q.pnl});d.R=d.pnl/d.risk;
+ if(res!=='MANUAL')notify(`Demo ${d.sym}: ${res==='TP'?(d.plan==='tp1'?'kena TP1':'kena TP2'):res==='TP1+BE'?'TP1 lalu BE':res==='SL'?'kena SL':res==='BE'?'keluar di BE':'ditutup (batas waktu)'} ${rfmt(d.R)}`,`${d.dir>0?'LONG':'SHORT'} skor ${d.score} · ${money(d.pnl)}`)}
 function dmBar(d,b){const dir=d.dir;
  if(d.st==='pending'){if(b.t+60e3<=d.at)return;
   if(dir>0?b.l<=d.entry:b.h>=d.entry){d.st='open';d.fill=Math.max(b.t,d.at);if(dir>0?b.l<=d.sl0:b.h>=d.sl0)dmClose(d,d.sl0,b.t,'SL');return}
@@ -2118,7 +2123,7 @@ function dmBar(d,b){const dir=d.dir;
  const sl=d.beAt!=null&&b.t>d.beAt?d.entry:d.sl0;
  if(dir>0?b.l<=sl:b.h>=sl){dmClose(d,sl,b.t,sl===d.entry?'BE':'SL');return}
  d.mfe=Math.max(d.mfe,(dir>0?b.h-d.entry:d.entry-b.l)/d.rd);d.mae=Math.max(d.mae,(dir>0?d.entry-b.l:b.h-d.entry)/d.rd);
- if(dir>0?b.h>=d.tp1:b.l<=d.tp1)d.tp1Hit=true;
+ const h1=dir>0?b.h>=d.tp1:b.l<=d.tp1;if(h1)d.tp1Hit=true;if(h1&&d.plan==='tp1'){dmClose(d,d.tp1,b.t,'TP');return}if(h1&&d.plan==='half'&&!d.part){d.part=.5;if(d.beAt==null)d.beAt=b.t}
  if(dir>0?b.h>=d.tp2:b.l<=d.tp2){dmClose(d,d.tp2,b.t,'TP');return}
  if(d.be&&d.beAt==null&&d.mfe>=1)d.beAt=b.t;
  if(b.t-d.fill>DM.max)dmClose(d,b.c,b.t,'WAKTU')}
@@ -2150,8 +2155,8 @@ function renderDemo(){const el=$('#dmLab');if(!el)return;dmFix();const all=DML()
  <div class="verdict ${v[0]}"><b>${esc(v[1])}</b><p>${esc(v[2])}</p></div>
  <div class="kpis" style="margin-top:12px"><div class="kpi"><span>Demo selesai</span><b>${s.n}</b></div><div class="kpi"><span>Win rate</span><b>${pct(s.wr,0)}</b></div><div class="kpi"><span>Rata-rata R</span><b class="${cls(s.exp)}">${rfmt(s.exp)}</b></div><div class="kpi"><span>Total R</span><b class="${cls(s.totR)}">${rfmt(s.totR)}</b></div><div class="kpi"><span>PnL demo</span><b class="${cls(s.pnl)}">${money(s.n?s.pnl:null)}</b>${s.n?rp(s.pnl):""}</div><div class="kpi"><span>Profit factor</span><b>${s.pf===Infinity?'∞':isN(s.pf)?s.pf.toFixed(2):'—'}</b></div><div class="kpi"><span>Sentuh TP1</span><b>${pct(s.tp1,0)}</b></div><div class="kpi"><span>Limit terisi</span><b>${pct(s.fill,0)}</b></div></div>
  <h3 style="font-size:15px;margin:16px 0 8px">Demo berjalan</h3><div id="dmAct"></div>
- ${s.n?`<div class="cols even" style="margin-top:16px">${grp('Per grade',d=>d.grade)}${grp('Per arah',d=>d.dir>0?'LONG':'SHORT')}${grp('Per setup',d=>d.setup)}${grp('Per rentang skor',d=>d.score>=80?'80–100':d.score>=70?'70–79':d.score>=55?'55–69':'< 55')}</div>
- <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:600">Riwayat demo (${cl.length})</summary><div class="scroll" style="margin-top:8px"><table class="stack"><thead><tr><th>Tutup</th><th>Pair</th><th class="r">Skor</th><th class="r">Entry → Exit</th><th>Hasil</th><th class="r">R</th><th class="r">PnL</th><th class="r">MFE</th><th class="r">Durasi</th><th></th></tr></thead><tbody>${cl.slice(0,100).map(d=>`<tr><td class="small">${fDate(localStr(new Date(d.exitAt)))}</td><td><b>${esc(d.sym)}</b> <span class="pill ${d.dir>0?'long':'short'}">${d.dir>0?'L':'S'}</span></td><td class="r">${d.score} <span class="small mute">${esc(d.grade)}</span></td><td class="r mono small">${price(d.entry)} → ${price(d.exit)}</td><td><span class="pill ${d.pnl>0?'win':d.res==='BE'?'open':'loss'}">${{TP:'TP2',SL:'SL',BE:'BE',WAKTU:'72 jam',MANUAL:'Manual'}[d.res]||d.res}</span></td><td class="r ${cls(d.R)}"><b>${rfmt(d.R)}</b></td><td class="r ${cls(d.pnl)}">${money(d.pnl)}</td><td class="r small">${rfmt(d.mfe)}</td><td class="r small">${dur((d.exitAt-d.fill)/6e4)}</td><td class="r"><button class="sm ghost" data-dmdel="${d.id}" aria-label="Hapus">×</button></td></tr>`).join('')}</tbody></table></div></details>`:''}
+ ${s.n?`<div class="cols even" style="margin-top:16px">${grp('Per grade',d=>d.grade)}${grp('Per arah',d=>d.dir>0?'LONG':'SHORT')}${grp('Per setup',d=>d.setup)}${grp('Per cara keluar',d=>PLAN[d.plan||'tp2'])}${grp('Per rentang skor',d=>d.score>=80?'80–100':d.score>=70?'70–79':d.score>=55?'55–69':'< 55')}</div>
+ <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:600">Riwayat demo (${cl.length})</summary><div class="scroll" style="margin-top:8px"><table class="stack"><thead><tr><th>Tutup</th><th>Pair</th><th class="r">Skor</th><th class="r">Entry → Exit</th><th>Hasil</th><th class="r">R</th><th class="r">PnL</th><th class="r">MFE</th><th class="r">Durasi</th><th></th></tr></thead><tbody>${cl.slice(0,100).map(d=>`<tr><td class="small">${fDate(localStr(new Date(d.exitAt)))}</td><td><b>${esc(d.sym)}</b> <span class="pill ${d.dir>0?'long':'short'}">${d.dir>0?'L':'S'}</span></td><td class="r">${d.score} <span class="small mute">${esc(d.grade)}</span></td><td class="r mono small">${price(d.entry)} → ${price(d.exit)}</td><td><span class="pill ${d.pnl>0?'win':d.res==='BE'?'open':'loss'}">${{TP:d.plan==='tp1'?'TP1':'TP2',SL:'SL',BE:'BE','TP1+BE':'TP1 + BE',WAKTU:'72 jam',MANUAL:'Manual'}[d.res]||d.res}</span></td><td class="r ${cls(d.R)}"><b>${rfmt(d.R)}</b></td><td class="r ${cls(d.pnl)}">${money(d.pnl)}</td><td class="r small">${rfmt(d.mfe)}</td><td class="r small">${dur((d.exitAt-d.fill)/6e4)}</td><td class="r"><button class="sm ghost" data-dmdel="${d.id}" aria-label="Hapus">×</button></td></tr>`).join('')}</tbody></table></div></details>`:''}
  ${s.exp_n?`<p class="hint">${s.exp_n} limit order kedaluwarsa (tidak tersentuh dalam 8 jam) — tidak dihitung sebagai trade.</p>`:''}`;
  renderDemoAct();
  $('#dmAuto').onchange=e=>{DB.settings.demoAuto=e.target.checked;save();if(e.target.checked&&AV.picks?.length){AV.picks.forEach(a=>dmCreate(a,{silent:true}));renderDemo();renderAdvisor()}};
@@ -2408,6 +2413,9 @@ setTimeout(()=>kursLoad(false),1500);setInterval(()=>kursLoad(false),36e5);
 const BT={busy:false,res:null,msg:''};
 try{BT.res=JSON.parse(localStorage.getItem(KEY+'.bt')||'null')}catch(_){}
 const btBucket=s=>s>=80?'80+':s>=70?'70–79':'55–69';
+function strictOK(x,pe,ce){if(!x.btcAl)return false;let p=pe[`${x.setup}|${x.dir}|${btBucket(x.score)}`];if(!p||p.n<20)p=pe[`${x.setup}|${x.dir}`];if(!p||p.n<20||p.exp<=0)return false;const c=ce[x.s];return!!(c&&c.n>=10&&c.exp>0)}
+const PLAN={tp2:'Tutup penuh di TP2',tp1:'Tutup penuh di TP1',half:'Tutup 50% di TP1 → SL ke entry → sisa ke TP2'};
+function btCoinAdj(sym,why,warn){const c=BT.res?.coin?.[sym];if(!c||c.n<15)return 0;if(c.exp<-0.1){warn.unshift(`Backtest ${sym}: ${rfmt(c.exp)}/trade (n=${c.n}) — coin ini sering rugi dengan strategi ini`);return -15}if(c.exp>=0.25){why.unshift(`Backtest ${sym}: ${rfmt(c.exp)}/trade, WR ${pct(c.wr,0)} (n=${c.n}) — coin cocok`);return 4}return 0}
 function btEdgeAdj(setup,dir,sc,why,warn){const R=BT.res;if(!R||!R.edge)return 0;const b=btBucket(sc),L=dir>0,nm=`${setup} ${L?'LONG':'SHORT'}`;
  let e=R.edge[`${setup}|${dir}|${b}`],lab=`${nm} skor ${b}`;if(!e||e.n<20){e=R.edge[`${setup}|${dir}`];lab=nm}if(!e||e.n<20)return 0;
  const d=`Backtest ${R.days} hari: ${lab} → ${rfmt(e.exp)}/trade, WR ${pct(e.wr,0)} (n=${e.n})`;
@@ -2419,16 +2427,18 @@ function dmFeedback(dir,warn){const L=DML().filter(d=>d.st==='closed'&&d.dir===d
 async function kRaw(sym,iv,lim){if(NET.ban>Date.now())throw new Error('dibatasi Binance');const r=await fetch(`${FAPI}klines?symbol=${sym}&interval=${iv}&limit=${lim}`);
  if(r.status===418||r.status===429){NET.ban=Date.now()+((+r.headers.get('Retry-After'))||120)*1000;throw new Error('dibatasi Binance')}if(!r.ok)throw new Error('klines '+r.status);
  return(await r.json()).map(x=>({t:+x[0],o:+x[1],h:+x[2],l:+x[3],c:+x[4],v:+x[7]}))}
-function btTrade(k,t,a,L,feeRate,beOn){const dir=a.dir;let e,fi;
+function btEntry(k,t,a,L){const dir=a.dir;let e,fi;
  if(L.lim){for(let j=t+1;j<=Math.min(k.length-1,t+8);j++){if(dir>0?k[j].l<=L.entry:k[j].h>=L.entry){e=L.entry;fi=j;break}}if(fi==null)return{expired:true,end:Math.min(k.length-1,t+8)}}
  else{if(t+1>=k.length)return null;e=k[t+1].o;fi=t+1}
- if((e-L.sl)*dir<=0)return null;const rd=Math.abs(e-L.sl),tp2=e+dir*rd*L.mult[1],feeR=e*feeRate/rd;let mfe=0,beAt=-1;
- for(let j=fi;j<k.length;j++){const b=k[j],sl=beAt>=0&&j>beAt?e:L.sl;
-  if(dir>0?b.l<=sl:b.h>=sl)return{R:(sl-e)*dir/rd-feeR,res:sl===e?'BE':'SL',end:j,mfe,hold:j-fi+1};
+ if((e-L.sl)*dir<=0)return null;return{e,fi,rd:Math.abs(e-L.sl)}}
+function btExit(k,E,dir,L,plan,feeRate,beOn){const{e,fi,rd}=E,m=L.mult,tpM=plan==='tp1'?m[0]:m[1],feeR=e*feeRate/rd;let mfe=0,beAt=-1,part=0;
+ for(let j=fi;j<k.length;j++){const b=k[j],sl=beAt>=0&&j>beAt?e:L.sl,hit=p=>dir>0?b.h>=p:b.l<=p;
+  if(dir>0?b.l<=sl:b.h>=sl)return{R:part*m[0]+(1-part)*(sl-e)*dir/rd-feeR,res:sl===e?(part?'TP1+BE':'BE'):'SL',end:j,mfe,hold:j-fi+1};
   mfe=Math.max(mfe,(dir>0?b.h-e:e-b.l)/rd);
-  if(!(L.lim&&j===fi)&&(dir>0?b.h>=tp2:b.l<=tp2))return{R:L.mult[1]-feeR,res:'TP',end:j,mfe,hold:j-fi+1};
+  if(!(L.lim&&j===fi)){if(plan==='half'&&!part&&hit(e+dir*rd*m[0])){part=.5;if(beAt<0)beAt=j}
+   if(hit(e+dir*rd*tpM))return{R:(plan==='half'?part*m[0]+(1-part)*tpM:tpM)-feeR,res:plan==='tp1'?'TP1':'TP2',end:j,mfe,hold:j-fi+1}}
   if(beOn&&beAt<0&&mfe>=1)beAt=j;
-  if(j-fi>=72)return{R:(b.c-e)*dir/rd-feeR,res:'WAKTU',end:j,mfe,hold:j-fi+1}}
+  if(j-fi>=72)return{R:part*m[0]+(1-part)*(b.c-e)*dir/rd-feeR,res:'WAKTU',end:j,mfe,hold:j-fi+1}}
  return null}
 function btSum(T){T=[...T].sort((a,b)=>a.t-b.t);const n=T.length;if(!n)return{n:0};const R=T.map(x=>x.R),w=R.filter(r=>r>0),l=R.filter(r=>r<=0);let cum=0,pk=0,dd=0;for(const r of R){cum+=r;pk=Math.max(pk,cum);dd=Math.min(dd,cum-pk)}
  const gl=-sum(l);return{n,wr:w.length/n,exp:sum(R)/n,tot:sum(R),pf:gl>0?sum(w)/gl:null,dd,mfe:sum(T.map(x=>x.mfe))/n,hold:sum(T.map(x=>x.hold))/n}}
@@ -2449,19 +2459,34 @@ async function btRun(){if(BT.busy)return;BT.busy=true;BT.tried=Date.now();const 
     const bi=bIdx.get(k1[t].t),bt=b4At(tc),b1=bi!=null?b1At(bi):0;
     for(const[key,v,th]of[['old',1,thr],['neu',2,thr],['all',2,55]]){if(busy[key]>=t)continue;
      const a=score(c.s,i1,i4,{btc:bt,b1:v===1?null:b1,v,bt:true});if(a.score<th)continue;
-     const L=lv({...a,v},st),r=btTrade(k1,t,a,L,feeRate,beOn);if(!r)continue;busy[key]=r.end;if(r.expired)continue;
-     tracks[key].push({t:k1[t].t,s:c.s,dir:a.dir,score:a.score,setup:a.setup,btcAl:bt===a.dir,...r})}}}
+     const L=lv({...a,v},st),E=btEntry(k1,t,a,L);if(!E)continue;if(E.expired){busy[key]=E.end;continue}
+     const r=btExit(k1,E,a.dir,L,'tp2',feeRate,beOn);if(!r)continue;busy[key]=r.end;
+     const x={t:k1[t].t,s:c.s,dir:a.dir,score:a.score,setup:a.setup,btcAl:bt===a.dir,...r,endT:k1[r.end].t};
+     if(key==='all'){x.alt={};for(const pl of['tp1','half']){const q=btExit(k1,E,a.dir,L,pl,feeRate,beOn);if(q)x.alt[pl]={R:q.R,endT:k1[q.end].t,mfe:q.mfe,hold:q.hold}}}
+     tracks[key].push(x)}}}
+  const mkEdge=T=>{const pe={},ce={};for(const x of T){for(const k of[`${x.setup}|${x.dir}|${btBucket(x.score)}`,`${x.setup}|${x.dir}`])(pe[k]=pe[k]||[]).push(x);(ce[x.s]=ce[x.s]||[]).push(x)}
+   const f=o=>{for(const k in o){const q=btSum(o[k]);o[k]={n:q.n,wr:q.wr,exp:q.exp}}return o};return{pe:f(pe),ce:f(ce)}};
+  const allS=[...tracks.all].sort((a,b)=>a.t-b.t),t0=allS.length?allS[0].t:0,t1=allS.length?allS[allS.length-1].t:0,mid=t0+(t1-t0)/2;
+  const E1=mkEdge(allS.filter(x=>x.endT<mid)),test=allS.filter(x=>x.t>=mid&&strictOK(x,E1.pe,E1.ce));
+  const seq=pl=>{let bz=0;const out=[];for(const x of test){const v=pl==='tp2'?{R:x.R,endT:x.endT,mfe:x.mfe,hold:x.hold}:x.alt&&x.alt[pl];if(!v||x.t<bz)continue;out.push({t:x.t,R:v.R,mfe:v.mfe,hold:v.hold});bz=v.endT}return out};
+  const single={from:mid,days:Math.max(1,Math.round((t1-mid)/864e5)),cand:test.length,v:{}};for(const pl of['tp2','tp1','half'])single.v[pl]=btSum(seq(pl));
+  const okP=Object.entries(single.v).filter(([k,q])=>q.n>=8&&q.exp>0.05).sort((a,b)=>(b[1].wr-a[1].wr)||(b[1].exp-a[1].exp));single.best=okP.length?okP[0][0]:null;
+  const EF=mkEdge(allS);
   const edge={};for(const x of tracks.all){for(const k of[`${x.setup}|${x.dir}|${btBucket(x.score)}`,`${x.setup}|${x.dir}`]){(edge[k]=edge[k]||[]).push(x)}}
   for(const k in edge){const s=btSum(edge[k]);edge[k]={n:s.n,wr:s.wr,exp:s.exp}}
   const grp=(T,f)=>{const m={};for(const x of T){const k=f(x);(m[k]=m[k]||[]).push(x)}return Object.entries(m).map(([k,v])=>[k,btSum(v)]).sort((a,b)=>b[1].n-a[1].n)};
   const days=Math.round((B.k1[B.k1.length-1].t-B.k1[260].t)/864e5);
-  BT.res={at:Date.now(),days,coins:ok.length,mode:cfg.k,thr,old:btSum(tracks.old),neu:btSum(tracks.neu),edge,
+  BT.res={ver:2,single,coin:EF.ce,at:Date.now(),days,coins:ok.length,mode:cfg.k,thr,old:btSum(tracks.old),neu:btSum(tracks.neu),edge,
    bySetup:grp(tracks.all,x=>`${x.setup} ${x.dir>0?'LONG':'SHORT'}`),byScore:grp(tracks.all,x=>btBucket(x.score)),byBtc:grp(tracks.all,x=>x.btcAl?'Searah BTC 4j':'Tidak searah BTC 4j'),byCoin:grp(tracks.neu,x=>x.s).slice(0,10)};
   try{localStorage.setItem(KEY+'.bt',JSON.stringify(BT.res))}catch(_){}
   prog('');toast(`Backtest selesai: aturan baru ${rfmt(BT.res.neu.exp)}/trade vs lama ${rfmt(BT.res.old.exp)}/trade`);
   if(AV.scan)avScan()}
  catch(e){prog('Backtest gagal: '+(e.message||e))}
  finally{BT.busy=false;renderBT();renderAdvisor()}}
+function singleHTML(heldN){const B=BT.res;if(!B||B.ver!==2)return`<div class="verdict mid" style="margin-bottom:12px"><b>Mode 1 posisi butuh backtest terbaru</b><p>Tunggu kartu "Backtest & kalibrasi robot" selesai (berjalan otomatis), atau klik Jalankan ulang.</p></div>`;
+ const S=B.single;if(heldN)return`<div class="verdict mid" style="margin-bottom:12px"><b>Anda sudah punya ${heldN} posisi terbuka</b><p>Mode 1 posisi: fokus kelola posisi itu dulu (lihat saran exit di bawah). Pick baru muncul setelah posisi ditutup.</p></div>`;
+ if(!S.best)return`<div class="verdict no" style="margin-bottom:12px"><b>Mode 1 posisi TIDAK terbukti untung di data terakhir</b><p>Di uji walk-forward ${S.days} hari, tidak ada cara keluar yang menghasilkan untung konsisten (minimal 8 trade). Saran: jangan entry dulu; robot cek ulang otomatis tiap minggu.</p></div>`;
+ const v=S.v[S.best];return`<div class="verdict" style="margin-bottom:12px"><b>Mode 1 posisi aktif — ${esc(PLAN[S.best])}</b><p>Filter: searah BTC 4 jam + pola & coin yang terbukti untung. Uji walk-forward ${S.days} hari (data yang tidak dipakai untuk menyusun filter): ${v.n} trade, win rate ${pct(v.wr,0)}, ${rfmt(v.exp)}/trade, kalah beruntun terburuk ≈ ${rfmt(v.dd)}. Rata-rata ±${(v.n/S.days).toFixed(1)} trade/hari.</p></div>`}
 function renderBT(){const el=$('#btLab');if(!el)return;const R=BT.res;
  const row=(lab,s)=>s&&s.n?`<tr><td>${lab}</td><td class="r">${s.n}</td><td class="r">${pct(s.wr,0)}</td><td class="r ${cls(s.exp)}"><b>${rfmt(s.exp)}</b></td><td class="r ${cls(s.tot)}">${rfmt(s.tot)}</td><td class="r">${isN(s.pf)?s.pf.toFixed(2):'—'}</td><td class="r dn">${rfmt(s.dd)}</td><td class="r">${rfmt(s.mfe)}</td></tr>`:`<tr><td>${lab}</td><td colspan="7" class="mute">tidak ada trade</td></tr>`;
  const tbl=(rows)=>`<table class="stack"><thead><tr><th>Kelompok</th><th class="r">N</th><th class="r">Win</th><th class="r">Rata R</th><th class="r">Total R</th><th class="r">PF</th><th class="r">Max DD</th><th class="r">MFE</th></tr></thead><tbody>${rows}</tbody></table>`;
@@ -2473,6 +2498,7 @@ function renderBT(){const el=$('#btLab');if(!el)return;const R=BT.res;
  <div class="verdict ${v[0]}" style="margin-top:12px"><b>${esc(v[1])}</b><p>${esc(v[2])}</p></div>
  <p class="small mute" style="margin:8px 0">Diuji ${new Date(R.at).toLocaleString('id-ID',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'})} · mode ${esc(R.mode)} · skor minimal ${R.thr} · <b>${blocked}</b> pola diblokir, <b>${good}</b> pola diprioritaskan</p>
  ${tbl(row('Aturan LAMA (sebelum perbaikan)',R.old)+row('Aturan BARU (konfirmasi, anti-kejar, BTC 1j, SL ≥1,5 ATR)',R.neu))}
+ ${R.ver===2&&R.single?`<h3 style="font-size:15px;margin:16px 0 4px">Mode 1 posisi — uji walk-forward</h3><p class="small mute" style="margin:0 0 6px">Filter disusun dari paruh pertama data, lalu diuji di ${R.single.days} hari terakhir yang tidak dipakai menyusun filter. Hanya 1 posisi sekaligus.${R.single.best?` Dipakai: <b>${esc(PLAN[R.single.best])}</b> (win rate tertinggi yang tetap untung).`:' <b>Tidak ada cara keluar yang terbukti untung — mode 1 posisi tidak menyarankan entry.</b>'}</p>${tbl(['tp2','tp1','half'].map(k=>row((R.single.best===k?'✓ ':'')+esc(PLAN[k]),R.single.v[k])).join(''))}`:''}
  <details style="margin-top:12px"><summary style="cursor:pointer;font-weight:600">Rincian: pola mana yang untung / rugi</summary>
   <h3 style="font-size:14px;margin:12px 0 6px">Per setup & arah (semua skor ≥55)</h3>${tbl(R.bySetup.map(([k,s])=>row(esc(k),s)).join(''))}
   <h3 style="font-size:14px;margin:12px 0 6px">Per skor</h3>${tbl(R.byScore.map(([k,s])=>row(esc(k),s)).join(''))}
