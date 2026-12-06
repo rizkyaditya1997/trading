@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 13:59:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:19:04 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,51 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Here’s what happened in crypto today</title>
+      <pubDate>Sun, 06 Dec 2026 14:20:00 +0000</pubDate>
+      <atom:updated>Sun, 06 Dec 2026 14:28:12 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
+      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
+      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Payward wins conditional OCC approval for US national trust bank</title>
+      <pubDate>Sun, 06 Dec 2026 14:08:00 +0000</pubDate>
+      <atom:updated>Sun, 06 Dec 2026 14:14:21 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank</guid>
+      <link><![CDATA[https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95TT3FWP2QCF2ASF83GESQJ/hi-cryptocom-is-granted-conditional-approval-for-bank-trust-charter1.jpg" alt="Payward wins conditional OCC approval for US national trust bank" class="type:primaryImage"></p><p>The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.</p>]]></description>
+      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95TT3FWP2QCF2ASF83GESQJ/hi-cryptocom-is-granted-conditional-approval-for-bank-trust-charter1.jpg" fileSize="540349" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95TT3FWP2QCF2ASF83GESQJ/hi-cryptocom-is-granted-conditional-approval-for-bank-trust-charter1.jpg" length="540349" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>France’s DeFi liability proposal could leave platforms paying</title>
+      <pubDate>Sun, 06 Dec 2026 14:00:00 +0000</pubDate>
+      <atom:updated>Thu, 03 Dec 2026 09:02:04 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying</guid>
+      <link><![CDATA[https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1.jpg" alt="France’s DeFi liability proposal could leave platforms paying" class="type:primaryImage"></p><p>France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.</p>]]></description>
+      <dc:creator>Cointelegraph by Konstantins Vasilenko</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1.jpg" fileSize="825430" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1.jpg" length="825430" type="image/jpeg"/>
+      <category>Opinion</category>
+    </item>
     <item>
       <title>Meta has cut 1.5M teen accounts following Australia social media ban: Reuters</title>
       <pubDate>Sun, 06 Dec 2026 10:40:00 +0000</pubDate>
@@ -45,21 +90,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg" length="379882" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Here’s what happened in crypto today</title>
-      <pubDate>Sat, 05 Dec 2026 14:31:00 +0000</pubDate>
-      <atom:updated>Sat, 05 Dec 2026 14:47:55 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
-      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
-      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
     <item>
@@ -437,36 +467,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YT6VMM97TM8ZFBSC9ZNZSJ/hi-cryptocurrency-vs-quantum-computing.png" length="1612660" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing</title>
-      <pubDate>Thu, 03 Dec 2026 21:09:19 +0000</pubDate>
-      <atom:updated>Thu, 03 Dec 2026 21:19:56 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades</guid>
-      <link><![CDATA[https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YS3W4XNDM1H4KDT4WDCYGK/hi-why-quantum-security-is-rising-on-layer-1-roadmaps-and-which-networks-are-preparing-first-1.jpg" alt="Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing" class="type:primaryImage"></p><p>Coinbase is accelerating quantum security upgrades as industry executives warn that security risks could reshape institutional crypto lending.</p>]]></description>
-      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YS3W4XNDM1H4KDT4WDCYGK/hi-why-quantum-security-is-rising-on-layer-1-roadmaps-and-which-networks-are-preparing-first-1.jpg" fileSize="580763" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YS3W4XNDM1H4KDT4WDCYGK/hi-why-quantum-security-is-rising-on-layer-1-roadmaps-and-which-networks-are-preparing-first-1.jpg" length="580763" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Nvidia CEO tells Senate he believes company’s chips are being smuggled to China</title>
-      <pubDate>Thu, 03 Dec 2026 20:19:09 +0000</pubDate>
-      <atom:updated>Fri, 04 Dec 2026 08:25:55 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china</guid>
-      <link><![CDATA[https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YJPG99H6XQTJCPGR964C8D/hinew-us-government-2.png" alt="Nvidia CEO tells Senate he believes company’s chips are being smuggled to China" class="type:primaryImage"></p><p>Jensen Huang defended Nvidia’s export compliance and acknowledged chip smuggling as a senator sought subpoenas for its board members.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YJPG99H6XQTJCPGR964C8D/hinew-us-government-2.png" fileSize="1664264" type="image/png" medium="image" height="896" width="1200">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YJPG99H6XQTJCPGR964C8D/hinew-us-government-2.png" length="1664264" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
