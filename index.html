@@ -172,6 +172,7 @@ button.sm{min-height:32px;padding:0 10px;font-size:13px}
 .whfeed{max-height:460px;overflow:auto;border:1px solid var(--line);border-radius:10px}.whrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:7px 10px;border-bottom:1px solid var(--line)}.whrow a{color:inherit;text-decoration:none}.whrow .pill{font-size:11px}.whnew{animation:whfl 1.6s ease-out}@keyframes whfl{from{background:color-mix(in srgb,var(--ink) 12%,transparent)}to{background:transparent}}
 .nwitem>a{color:inherit;text-decoration:none}.nwitem>div>button{margin-top:4px}.nibox{background:color-mix(in srgb,var(--ink) 5%,transparent);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:6px;white-space:normal}.nilist{margin:8px 0 0;padding-left:18px}.nilist li{margin:4px 0;line-height:1.45}.niact{margin-top:10px;padding:8px 10px;border-left:3px solid var(--ink);background:color-mix(in srgb,var(--ink) 4%,transparent);border-radius:6px;line-height:1.5}.nidet>td{padding:6px 0 12px!important}.aiout p{margin:6px 0}
 .rp{display:block;font-style:normal;font-size:12px;color:var(--mute);line-height:1.3;white-space:nowrap}dd .rp,.kpi .rp{display:block}.rpi{font-size:11.5px;color:var(--mute)}
+.mtft{width:100%;border-collapse:collapse}.mtft td{padding:7px 4px;border-bottom:1px solid var(--line);vertical-align:middle}.mtft tr{cursor:pointer}.mtft tr:hover td,.mtft tr.on td{background:color-mix(in srgb,var(--ink) 6%,transparent)}.mtft td:last-child{max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .avgrid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
 .pick{display:flex;flex-direction:column;gap:10px}
 .xk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0 6px;padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -1722,7 +1723,7 @@ function chCalc(){const b=CH.bars,c=b.map(x=>x.c);CH.ind={e20:PAT.ema(c,20),e50:
 function chAnalyze(){if(CH.bars.length<60){CH.an=null;return}CH.an=PAT.detect(CH.bars);CH.anAt=Date.now();renderChSide()}
 async function chLoad(){
  chStopWS();CH.err='';CH.bars=[];CH.an=null;CH.cl=null;CH.noOlder=false;loadDraws();chUI();chDraw();
- try{CH.bars=await chFetch();netOk();chCalc();CH.n=Math.min(140,CH.bars.length);CH.end=CH.bars.length-1+6;chAnalyze();chWS()}
+ try{CH.bars=await chFetch();netOk();chCalc();CH.n=Math.min(140,CH.bars.length);CH.end=CH.bars.length-1+6;chAnalyze();chWS();mtfLoad(false)}
  catch(e){CH.err='Belum tersambung ke Binance — data candle tidak bisa diambil. Menyambung ulang otomatis.';netSchedule()}
  renderChSide();chDraw()}
 async function chOlder(){if(CH.loadingOld||CH.noOlder||!CH.bars.length)return;CH.loadingOld=true;
@@ -1858,9 +1859,9 @@ function chBind(){const cv=CH.cv;
  CH.ro=new ResizeObserver(()=>chKick());CH.ro.observe(cv)}
 /* ---------- side panel ---------- */
 function renderChSide(){const box=$('#chSide');if(!box)return;const a=CH.an;
- if(!a){box.innerHTML=`<div class="card"><h2>Analisis AI</h2><p class="hint">${CH.err?esc(CH.err):'Menunggu data candle…'}</p>${CH.err?netHelp():''}</div>`;return}
+ if(!a){box.innerHTML=mtfHTML()+`<div class="card"><h2>Analisis AI</h2><p class="hint">${CH.err?esc(CH.err):'Menunggu data candle…'}</p>${CH.err?netHelp():''}</div>`;return}
  const b=a.bias,cc=b.label==='BULLISH'?'':b.label==='BEARISH'?'no':'mid',pl=a.plan,last=CH.bars[CH.bars.length-1];const openX=new Set($$('#chSide details[open]').map(d=>d.querySelector('summary span')?.textContent));CH.xitems=[];
- box.innerHTML=`<div class="verdict ${cc}"><b>${b.label} · ${b.conf}% yakin</b><p>Skor ${b.score>0?'+':''}${b.score} dari ${b.why.length} sinyal · ${esc(CH.sym)} ${esc(CH.tf)}</p></div>
+ box.innerHTML=mtfHTML()+`<div class="verdict ${cc}"><b>${b.label} · ${b.conf}% yakin</b><p>Skor ${b.score>0?'+':''}${b.score} dari ${b.why.length} sinyal · ${esc(CH.sym)} ${esc(CH.tf)}</p></div>
  <div class="card"><h3>Yang terdeteksi</h3><p class="hint" style="margin:2px 0 6px">Klik poin untuk penjelasan. Angka = bobot ke skor: total ≥ +2 BULLISH, ≤ −2 BEARISH, di antaranya NETRAL.</p><ul class="checks xl">${b.why.map(([v,t,k,ctx])=>{const ix=CH.xitems.push({v,t,k,ctx})-1;return `<li class="${v>0?'':v<0?'x':'w'}"><details data-xi="${ix}"><summary><span>${esc(t)}</span><b class="num ${v>0?'up':v<0?'dn':''}">${v>0?'+':''}${v}</b></summary></details></li>`}).join('')||'<li class="w">Tidak ada sinyal kuat.</li>'}</ul>
   ${a.patterns.length?`<h3 style="margin-top:12px">Pola chart</h3><ul class="checks xl">${a.patterns.map(p=>{const ix=CH.xitems.push({v:null,t:p.name,k:'pat',ctx:p})-1;return `<li class="${p.kind==='bull'?'':p.kind==='bear'?'x':'w'}"><details data-xi="${ix}"><summary><span><b>${esc(p.name)}</b> — ${esc(p.note)}</span></summary></details></li>`}).join('')}</ul>`:''}
   ${a.candles.length?`<h3 style="margin-top:12px">Pola candle</h3><ul class="checks xl">${a.candles.map(c=>{const ix=CH.xitems.push({v:null,t:c.name,k:'candle',ctx:c})-1;return `<li class="${c.kind==='bull'?'':c.kind==='bear'?'x':'w'}"><details data-xi="${ix}"><summary><span>${esc(c.name)} · ${fDate(localStr(new Date(CH.bars[c.i].t)))}</span></summary></details></li>`}).join('')}</ul>`:''}</div>
@@ -2522,6 +2523,33 @@ function renderBT(){const el=$('#btLab');if(!el)return;const R=BT.res;
  </details>`}`}
 document.addEventListener('click',e=>{if(e.target.closest('[data-btrun]'))btRun()});
 
+/* ========== MULTI-TIMEFRAME ========== */
+const MTF={sym:'',at:0,rows:null,busy:false,err:''},MTFS=['5m','15m','1h','4h','1d'],TFN={'5m':'5 menit','15m':'15 menit','1h':'1 jam','4h':'4 jam','1d':'1 hari'};
+async function mtfLoad(force){const sym=CH.sym;if(MTF.busy||(!force&&MTF.sym===sym&&Date.now()-MTF.at<5*6e4&&MTF.rows))return;MTF.busy=true;if(MTF.sym!==sym)MTF.rows=null;MTF.sym=sym;renderChSide();
+ try{const rows=await Promise.all(MTFS.map(async tf=>{const r=await fetch(`${FAPI}klines?symbol=${sym}&interval=${tf}&limit=300`);if(!r.ok)throw new Error('HTTP '+r.status);
+   const b=(await r.json()).map(x=>({t:+x[0],o:+x[1],h:+x[2],l:+x[3],c:+x[4],v:+x[7]})).slice(0,-1);const a=PAT.detect(b);if(!a)return{tf,label:'—',score:0,conf:0};
+   const n=b.length-1,c=b[n].c,e20=a.e20[n],e50=a.e50[n],tr=c>e20&&e20>e50?1:c<e20&&e20<e50?-1:0;
+   return{tf,label:a.bias.label,score:a.bias.score,conf:a.bias.conf,top:a.bias.why[0]?a.bias.why[0][1]:'',tr,c,inv:a.plan?a.plan.sl:null,side:a.plan?a.plan.side:null,closeAt:b[n].t+TFMS[tf]}}));
+  if(CH.sym===sym){MTF.rows=rows;MTF.at=Date.now();MTF.err=''}}
+ catch(e){MTF.err=e.message||'gagal'}finally{MTF.busy=false;renderChSide()}}
+const dirOf=l=>l==='BULLISH'?1:l==='BEARISH'?-1:0,dirTxt=d=>d>0?'naik':d<0?'turun':'netral';
+function mtfVerdict(rows){const g=tf=>rows.find(r=>r.tf===tf)||{},H=dirOf(g('4h').label),D1=dirOf(g('1d').label),h1=dirOf(g('1h').label),m15=dirOf(g('15m').label),m5=dirOf(g('5m').label);
+ const inv=g('4h').inv,invT=inv&&H?` Bias 4 jam batal jika candle 4 jam close ${H<0?'di atas':'di bawah'} <span style="font-weight:700">${price(inv)}</span>.`:'',d1=D1&&H&&D1!==H?' Catatan: 1 hari berlawanan — ruang gerak terbatas, ambil untung lebih cepat.':'';
+ const S=H>0?'LONG':'SHORT';
+ if(!H)return['mid','4 jam NETRAL — tidak ada arah besar',`Timeframe kecil boleh bergerak ke mana saja, tapi tanpa arah 4 jam peluangnya seperti lempar koin. Saran: tunggu 4 jam memilih arah, atau trade kecil saja.${D1?` 1 hari condong ${dirTxt(D1)}.`:''}`];
+ if(h1===H&&m15===H)return['',`SELARAS ${dirTxt(H).toUpperCase()} — boleh cari ${S}`,`4 jam, 1 jam, dan 15 menit searah ${dirTxt(H)}. Cari entry ${S} saat 5 menit pullback lalu berbalik ${dirTxt(H)} lagi${m5===-H?' (5 menit sedang pullback — tunggu berbalik)':''}.${invT}${d1}`];
+ if(h1===-H)return['no',`PERINGATAN — 1 jam sudah melawan 4 jam`,`4 jam masih ${dirTxt(H)}, tapi 1 jam sudah ${dirTxt(h1)}. Tren besar mungkin melemah atau sedang koreksi dalam. Jangan entry ${S} dulu; tunggu 1 jam kembali ${dirTxt(H)}, dan jangan entry berlawanan selama 4 jam belum berubah.${invT}`];
+ if(m15===-H)return['mid',`KONFLIK — 4 jam ${dirTxt(H)}, 15 menit ${dirTxt(m15)} (kemungkinan pantulan)`,`${m15>0?'Kenaikan':'Penurunan'} di 15 menit kemungkinan hanya pantulan di dalam tren 4 jam. Jangan entry melawan 4 jam. Tunggu 15 menit berbalik ${dirTxt(H)} lagi (struktur 15 menit patah), lalu ${S} searah 4 jam.${invT}${d1}`];
+ return['mid',`HAMPIR SELARAS — tunggu konfirmasi 15 menit`,`4 jam ${dirTxt(H)}${h1===H?' dan 1 jam searah':''}, tapi 15 menit belum jelas. Tunggu 15 menit ikut ${dirTxt(H)} sebelum ${S}.${invT}${d1}`]}
+function mtfHTML(){const sym=CH.sym;if(!MTF.rows||MTF.sym!==sym)return`<div class="card"><h3>Multi-timeframe</h3><p class="hint">${MTF.err?'Gagal memuat: '+esc(MTF.err):'Memuat 5m · 15m · 1j · 4j · 1D…'}</p></div>`;
+ const v=mtfVerdict(MTF.rows);
+ return`<div class="card" id="chMTF"><div style="display:flex;justify-content:space-between;gap:6px;align-items:center"><h3>Multi-timeframe ${esc(sym)}</h3><button class="sm ghost" data-mtfre title="Hitung ulang">↻</button></div>
+ <div class="verdict ${v[0]}" style="margin:8px 0"><b style="font-size:15px">${v[1]}</b><p style="font-size:13px">${v[2]}</p></div>
+ <table class="mtft"><tbody>${MTF.rows.slice().reverse().map(r=>{const d=dirOf(r.label);return`<tr data-mtftf="${r.tf}" class="${r.tf===CH.tf?'on':''}" title="Klik untuk buka chart ${TFN[r.tf]}"><td style="white-space:nowrap"><b>${({'5m':'5m','15m':'15m','1h':'1j','4h':'4j','1d':'1D'})[r.tf]}</b></td><td><span class="pill ${d>0?'long':d<0?'short':'open'}">${esc(r.label)}</span></td><td class="r small">${r.conf?r.conf+'%':''}</td><td class="small mute">${esc(r.top||'')}</td></tr>`}).join('')}</tbody></table>
+ <p class="hint" style="margin:6px 0 0">Timeframe besar (4j/1D) = arah; kecil (15m/5m) = waktu masuk. Hanya candle yang sudah close · dihitung ${new Date(MTF.at).toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'})}, otomatis diperbarui tiap 5 menit. Klik baris untuk membuka timeframe itu.</p></div>`}
+document.addEventListener('click',e=>{const r=e.target.closest('[data-mtftf]');if(r){const b=document.querySelector(`#chTf [data-tf="${r.dataset.mtftf}"]`);if(b)b.click();return}if(e.target.closest('[data-mtfre]'))mtfLoad(true)});
+setInterval(()=>{if((location.hash.slice(1)||'')==='chart'&&!document.hidden)mtfLoad(false)},6e4);
+
 applyTheme();applyPrivacy();
 /* ========== router & wiring ========== */
 const VIEWS={dashboard:renderDash,jurnal:renderJournal,planner:()=>{renderPlannerForm();renderPlanner()},analitik:renderAnalytics,kalender:renderCal,pasar:renderMarket,berita:renderNewsView,advisor:renderAdvisorView,chart:renderChart,'risk-lab':runMC,pengaturan:renderSettings};
@@ -2542,7 +2570,7 @@ const rerender=()=>{const v=location.hash.slice(1)||'dashboard';if(['dashboard',
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',rerender);
 new MutationObserver(rerender).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 route();
-window.__JFP={DB:()=>DB,calc,stats,plan:()=>plan(),CH:()=>CH,X:{chCalc,chAnalyze,explain},DM:{dmCreate,dmSync,dmStats,list:()=>DML()},NEWS:()=>NEWS,BT:()=>BT,btRun,NI:()=>NI,NLOG:()=>NLOG(),WH:()=>WH,whSum};
+window.__JFP={DB:()=>DB,calc,stats,plan:()=>plan(),CH:()=>CH,X:{chCalc,chAnalyze,explain},DM:{dmCreate,dmSync,dmStats,list:()=>DML()},NEWS:()=>NEWS,mtfVerdict,MTF:()=>MTF,BT:()=>BT,btRun,NI:()=>NI,NLOG:()=>NLOG(),WH:()=>WH,whSum};
 }
 </script>
 </body>
