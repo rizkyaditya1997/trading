@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 10:48:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:00:25 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,24 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M</title>
+      <pubDate>Mon, 07 Dec 2026 11:38:28 +0000</pubDate>
+      <atom:updated>Mon, 07 Dec 2026 11:54:26 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy</guid>
+      <link><![CDATA[https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M71XK0AKCR5VV61ST5J6AGKW/cold-wallet-1.jpg" alt="Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M" class="type:primaryImage"></p><p>Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M71XK0AKCR5VV61ST5J6AGKW/cold-wallet-1.jpg" fileSize="608360" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M71XK0AKCR5VV61ST5J6AGKW/cold-wallet-1.jpg" length="608360" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week</title>
       <pubDate>Mon, 07 Dec 2026 10:36:57 +0000</pubDate>
-      <atom:updated>Mon, 07 Dec 2026 10:45:47 +0000</atom:updated>
+      <atom:updated>Mon, 07 Dec 2026 11:05:30 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week</guid>
       <link><![CDATA[https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M32CF788SWBBCQ9G0KVD8FQK/article-covers-253627-bitcoin-bull-trap-bear-market-phase-middle-willy-woo-analyst-960x640.webp" alt="BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week" class="type:primaryImage"></p><p>Bitcoin recovered toward $50,000 after Sunday’s weekly close as the debate around crypto quantum attack resistance continued.</p>]]></description>
@@ -453,21 +468,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M908WEVVDNHDXC0DFNZZ2BPY/bear-bang-reg-falling-crypto-bitcoin-960x640.webp" length="87670" type="image/webp"/>
       <category>Markets</category>
-    </item>
-    <item>
-      <title>Hardware wallet implants may share a source, Mark Karpelès says</title>
-      <pubDate>Fri, 04 Dec 2026 09:40:24 +0000</pubDate>
-      <atom:updated>Fri, 04 Dec 2026 13:16:48 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles</guid>
-      <link><![CDATA[https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RYVB0NEJ2WG2BZ7NP0BJR0/22222222222.png" alt="Hardware wallet implants may share a source, Mark Karpelès says" class="type:primaryImage"></p><p>Three implant variants share elements that could point to the same attacker or related parties, former Mt. Gox CEO Mark Karpelès said.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RYVB0NEJ2WG2BZ7NP0BJR0/22222222222.png" fileSize="3257467" type="image/png" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RYVB0NEJ2WG2BZ7NP0BJR0/22222222222.png" length="3257467" type="image/png"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
