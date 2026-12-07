@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 23:18:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:15:11 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,24 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says</title>
+      <pubDate>Sun, 06 Dec 2026 23:49:31 +0000</pubDate>
+      <atom:updated>Mon, 07 Dec 2026 00:13:32 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says</guid>
+      <link><![CDATA[https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook.jpg" alt="Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says" class="type:primaryImage"></p><p>Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning. </p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook.jpg" fileSize="524260" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook.jpg" length="524260" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest</title>
       <pubDate>Sun, 06 Dec 2026 23:18:18 +0000</pubDate>
-      <atom:updated>Sun, 06 Dec 2026 23:18:42 +0000</atom:updated>
+      <atom:updated>Mon, 07 Dec 2026 00:13:52 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest</guid>
       <link><![CDATA[https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96K0GYCS8MRXPFTPDS193Y4/screenshot-2026-12-07-080840.jpg" alt="Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest" class="type:primaryImage"></p><p>The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA.</p>]]></description>
@@ -453,21 +468,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWQ9KFK9G876PMRDWMAK1Z/asia-express-14.jpg" length="739786" type="image/jpeg"/>
       <category>Magazine</category>
-    </item>
-    <item>
-      <title>Upbit parent co-founder tenders resignation over regulatory hurdles</title>
-      <pubDate>Thu, 03 Dec 2026 22:10:02 +0000</pubDate>
-      <atom:updated>Fri, 04 Dec 2026 13:47:09 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles</guid>
-      <link><![CDATA[https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWK73XG7BBR1SC4A7RCT67/bitcoin-holdings-upbit.png" alt="Upbit parent co-founder tenders resignation over regulatory hurdles" class="type:primaryImage"></p><p>Dunamu’s Kim Hyung-nyon cited excessive regulation and delays in the company’s planned merger as reasons for submitting his resignation.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWK73XG7BBR1SC4A7RCT67/bitcoin-holdings-upbit.png" fileSize="1516075" type="image/png" medium="image" height="896" width="1200">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWK73XG7BBR1SC4A7RCT67/bitcoin-holdings-upbit.png" length="1516075" type="image/png"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
