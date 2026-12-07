@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 21:30:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:08:47 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,41 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Bitcoin treasury firms split on strategy amid market downturn</title>
+      <pubDate>Mon, 07 Dec 2026 22:18:21 +0000</pubDate>
+      <atom:updated>Mon, 07 Dec 2026 22:33:39 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992S54N8WCXVDRFG2YQQB25/gamer-memecoin-gambling-bet-risk.png" alt="Bitcoin treasury firms split on strategy amid market downturn" class="type:primaryImage"></p><p>Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992S54N8WCXVDRFG2YQQB25/gamer-memecoin-gambling-bet-risk.png" fileSize="1964009" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992S54N8WCXVDRFG2YQQB25/gamer-memecoin-gambling-bet-risk.png" length="1964009" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg</title>
+      <pubDate>Mon, 07 Dec 2026 22:05:31 +0000</pubDate>
+      <atom:updated>Mon, 07 Dec 2026 22:15:29 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M994G2KZQVADQYV32E6K8CDK/falling-tokens-capitol.png" alt="Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg" class="type:primaryImage"></p><p>The endorsement follows months of bank lobbying in Washington to restrict stablecoin rewards that could compete with traditional deposits.</p>]]></description>
+      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M994G2KZQVADQYV32E6K8CDK/falling-tokens-capitol.png" fileSize="3107956" type="image/png" medium="image" height="966" width="1450">
+        <caption>tokens falling on the capitol </caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">tokens falling on the capitol </media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M994G2KZQVADQYV32E6K8CDK/falling-tokens-capitol.png" length="3107956" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Bitcoin regains ground as investors weigh quantum risks, Fed decision</title>
       <pubDate>Mon, 07 Dec 2026 21:21:48 +0000</pubDate>
-      <atom:updated>Mon, 07 Dec 2026 21:30:24 +0000</atom:updated>
+      <atom:updated>Mon, 07 Dec 2026 21:35:08 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision</guid>
       <link><![CDATA[https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992MQ7GK67VNMY4MT68XN6Z/hi-what-determines-bitcoins-price-across-exchanges.png" alt="Bitcoin regains ground as investors weigh quantum risks, Fed decision" class="type:primaryImage"></p><p>Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.</p>]]></description>
@@ -435,38 +467,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9198BB2H4D59K9J9C0MA3H7/hacking-access-attack-exploit-chrome.png" length="1422339" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec</title>
-      <pubDate>Fri, 04 Dec 2026 20:39:45 +0000</pubDate>
-      <atom:updated>Mon, 07 Dec 2026 18:16:14 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec</guid>
-      <link><![CDATA[https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8FC70J7MM9A71X9NDVGCHMF/running-token.png" alt="‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec" class="type:primaryImage"></p><p>Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.</p>]]></description>
-      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8FC70J7MM9A71X9NDVGCHMF/running-token.png" fileSize="3119155" type="image/png" medium="image" height="966" width="1450">
-        <caption>solana token with legs running</caption>
-        <credit>Cointelegraph</credit>
-        <media:description type="plain">solana token with legs running</media:description>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8FC70J7MM9A71X9NDVGCHMF/running-token.png" length="3119155" type="image/png"/>
-      <category>Interview</category>
-    </item>
-    <item>
-      <title>Bitcoin exchange inflows reach highest level since FTX collapse</title>
-      <pubDate>Fri, 04 Dec 2026 20:15:03 +0000</pubDate>
-      <atom:updated>Fri, 04 Dec 2026 20:27:52 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses</guid>
-      <link><![CDATA[https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5YMN410HHB04XQCTHZ2P4NF/crypto-bitcoin-storage.jpg" alt="Bitcoin exchange inflows reach highest level since FTX collapse" class="type:primaryImage"></p><p>Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.</p>]]></description>
-      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5YMN410HHB04XQCTHZ2P4NF/crypto-bitcoin-storage.jpg" fileSize="490448" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5YMN410HHB04XQCTHZ2P4NF/crypto-bitcoin-storage.jpg" length="490448" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
