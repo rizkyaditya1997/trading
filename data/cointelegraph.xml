@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 17:27:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:37:19 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,24 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>CZ urges clear quantum security deadlines, warns of short-term disruption</title>
+      <pubDate>Mon, 07 Dec 2026 18:29:37 +0000</pubDate>
+      <atom:updated>Mon, 07 Dec 2026 18:30:34 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption</guid>
+      <link><![CDATA[https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V0K0DFSDYJFZE9HN903SHW/hi-the-q-day-prize-challenge-explained-can-quantum-computers-really-break-bitcoin.jpg" alt="CZ urges clear quantum security deadlines, warns of short-term disruption" class="type:primaryImage"></p><p>Binance co-founder CZ urged clear quantum security deadlines, saying AI research curbs would only buy companies limited time to prepare.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V0K0DFSDYJFZE9HN903SHW/hi-the-q-day-prize-challenge-explained-can-quantum-computers-really-break-bitcoin.jpg" fileSize="575680" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V0K0DFSDYJFZE9HN903SHW/hi-the-q-day-prize-challenge-explained-can-quantum-computers-really-break-bitcoin.jpg" length="575680" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse</title>
       <pubDate>Mon, 07 Dec 2026 17:17:35 +0000</pubDate>
-      <atom:updated>Mon, 07 Dec 2026 17:26:45 +0000</atom:updated>
+      <atom:updated>Mon, 07 Dec 2026 17:47:58 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98NWD44PFFMBTSD7W9P0MH1/article-covers-159187-bitcoin-fomc-reaction-btc-price-new-76-5-k-record-1280x853.webp" alt="Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse" class="type:primaryImage"></p><p>Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks.</p>]]></description>
@@ -380,7 +395,7 @@
     <item>
       <title>‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec</title>
       <pubDate>Fri, 04 Dec 2026 20:39:45 +0000</pubDate>
-      <atom:updated>Fri, 04 Dec 2026 20:40:33 +0000</atom:updated>
+      <atom:updated>Mon, 07 Dec 2026 18:16:14 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec</guid>
       <link><![CDATA[https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8FC70J7MM9A71X9NDVGCHMF/running-token.png" alt="‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec" class="type:primaryImage"></p><p>Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.</p>]]></description>
@@ -453,21 +468,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90WCQNY4FP03NA18BA0DV80/us-unemployment-index-us-jobs.jpg" length="785354" type="image/jpeg"/>
       <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes</title>
-      <pubDate>Fri, 04 Dec 2026 17:02:57 +0000</pubDate>
-      <atom:updated>Fri, 04 Dec 2026 17:51:18 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes</guid>
-      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7W5JM0BJ0Z5FQEW9GD5YQE3/article-covers-252484-bitcoin-price-chart-death-cross-back-late-cycle-fears-960x640.webp" alt="Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes" class="type:primaryImage"></p><p>Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI.</p>]]></description>
-      <dc:creator>Cointelegraph by William Suberg</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7W5JM0BJ0Z5FQEW9GD5YQE3/article-covers-252484-bitcoin-price-chart-death-cross-back-late-cycle-fears-960x640.webp" fileSize="26314" type="image/webp" medium="image" height="640" width="960">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7W5JM0BJ0Z5FQEW9GD5YQE3/article-covers-252484-bitcoin-price-chart-death-cross-back-late-cycle-fears-960x640.webp" length="26314" type="image/webp"/>
-      <category>Markets</category>
     </item>
   </channel>
 </rss>
