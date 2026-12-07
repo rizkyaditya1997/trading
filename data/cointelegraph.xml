@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 12:00:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:20:42 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Bitcoin’s AI security risks are harder to predict than quantum threats</title>
+      <pubDate>Mon, 07 Dec 2026 13:08:46 +0000</pubDate>
+      <atom:updated>Mon, 07 Dec 2026 13:18:12 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9810JSDZFEW1RXBSKQH5JE2/bitcoin-labirynth.jpg" alt="Bitcoin’s AI security risks are harder to predict than quantum threats" class="type:primaryImage"></p><p>Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9810JSDZFEW1RXBSKQH5JE2/bitcoin-labirynth.jpg" fileSize="555125" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9810JSDZFEW1RXBSKQH5JE2/bitcoin-labirynth.jpg" length="555125" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M</title>
       <pubDate>Mon, 07 Dec 2026 11:38:28 +0000</pubDate>
@@ -453,21 +468,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90ABJ278Q5AK7880SJA0GJ0/winklevoss.jpg" length="350041" type="image/jpeg"/>
       <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bitcoin price tags $50K as developers pledge January quantum ‘proposals’</title>
-      <pubDate>Fri, 04 Dec 2026 10:54:21 +0000</pubDate>
-      <atom:updated>Fri, 04 Dec 2026 11:06:51 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals</guid>
-      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M908WEVVDNHDXC0DFNZZ2BPY/bear-bang-reg-falling-crypto-bitcoin-960x640.webp" alt="Bitcoin price tags $50K as developers pledge January quantum ‘proposals’" class="type:primaryImage"></p><p>Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday.</p>]]></description>
-      <dc:creator>Cointelegraph by William Suberg</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M908WEVVDNHDXC0DFNZZ2BPY/bear-bang-reg-falling-crypto-bitcoin-960x640.webp" fileSize="87670" type="image/webp" medium="image" height="640" width="960">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M908WEVVDNHDXC0DFNZZ2BPY/bear-bang-reg-falling-crypto-bitcoin-960x640.webp" length="87670" type="image/webp"/>
-      <category>Markets</category>
     </item>
   </channel>
 </rss>
