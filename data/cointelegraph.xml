@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 13:20:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:40:18 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,54 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Here’s what happened in crypto today</title>
+      <pubDate>Mon, 07 Dec 2026 14:10:09 +0000</pubDate>
+      <atom:updated>Mon, 07 Dec 2026 14:39:53 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
+      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
+      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>UK to extend digital securities sandbox to 2032 under Project Athena</title>
+      <pubDate>Mon, 07 Dec 2026 13:51:07 +0000</pubDate>
+      <atom:updated>Mon, 07 Dec 2026 14:15:25 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization</guid>
+      <link><![CDATA[https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6FRVQEAWKQAEZ8JB6F3S0VW/hi-uk-regulations.jpg" alt="UK to extend digital securities sandbox to 2032 under Project Athena" class="type:primaryImage"></p><p>The UK Treasury expects tax guidance on tokenized funds by year-end and plans to replace paper share certificates with digital records from December 2027.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6FRVQEAWKQAEZ8JB6F3S0VW/hi-uk-regulations.jpg" fileSize="328995" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6FRVQEAWKQAEZ8JB6F3S0VW/hi-uk-regulations.jpg" length="328995" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Strategy buys 500 Bitcoin despite $24B in unrealized losses</title>
+      <pubDate>Mon, 07 Dec 2026 13:29:45 +0000</pubDate>
+      <atom:updated>Mon, 07 Dec 2026 13:54:17 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses</guid>
+      <link><![CDATA[https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M989YE4HJP0M8J02PG21BZD2/hi-japan-basic-knowledge-for-beginners-in-stock-investment-strategy.jpg" alt="Strategy buys 500 Bitcoin despite $24B in unrealized losses" class="type:primaryImage"></p><p>Strategy’s Bitcoin holdings rose to 853,000 BTC, while most of the $319.7 million it raised from common stock sales went toward preferred share buybacks.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M989YE4HJP0M8J02PG21BZD2/hi-japan-basic-knowledge-for-beginners-in-stock-investment-strategy.jpg" fileSize="783401" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M989YE4HJP0M8J02PG21BZD2/hi-japan-basic-knowledge-for-beginners-in-stock-investment-strategy.jpg" length="783401" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Bitcoin’s AI security risks are harder to predict than quantum threats</title>
       <pubDate>Mon, 07 Dec 2026 13:08:46 +0000</pubDate>
-      <atom:updated>Mon, 07 Dec 2026 13:18:12 +0000</atom:updated>
+      <atom:updated>Mon, 07 Dec 2026 13:35:16 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat</guid>
       <link><![CDATA[https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9810JSDZFEW1RXBSKQH5JE2/bitcoin-labirynth.jpg" alt="Bitcoin’s AI security risks are harder to predict than quantum threats" class="type:primaryImage"></p><p>Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says.</p>]]></description>
@@ -150,21 +195,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96K0GYCS8MRXPFTPDS193Y4/screenshot-2026-12-07-080840.jpg" length="243093" type="image/jpeg"/>
       <category>Magazine</category>
-    </item>
-    <item>
-      <title>Here’s what happened in crypto today</title>
-      <pubDate>Sun, 06 Dec 2026 14:20:00 +0000</pubDate>
-      <atom:updated>Sun, 06 Dec 2026 14:28:12 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
-      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
-      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
-      <category>Latest News</category>
     </item>
     <item>
       <title>Payward wins conditional OCC approval for US national trust bank</title>
@@ -437,36 +467,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90KNM9452JGDVA38ZEQ2NM2/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto.jpg" length="590751" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>BlackRock says L2 fee sharing may improve Ether value accrual</title>
-      <pubDate>Fri, 04 Dec 2026 13:01:00 +0000</pubDate>
-      <atom:updated>Fri, 04 Dec 2026 13:33:36 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual</guid>
-      <link><![CDATA[https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90HAMRVDEBXBK20HPQB1SEW/hi-blackrock-ethereum.jpg" alt="BlackRock says L2 fee sharing may improve Ether value accrual" class="type:primaryImage"></p><p>BlackRock said redirecting some L2 fees would strengthen ETH value accrual for token holders, arguing that expanding blob capacity would not necessarily mean higher fees paid to the Ethereum mainnet.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90HAMRVDEBXBK20HPQB1SEW/hi-blackrock-ethereum.jpg" fileSize="356599" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90HAMRVDEBXBK20HPQB1SEW/hi-blackrock-ethereum.jpg" length="356599" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning</title>
-      <pubDate>Fri, 04 Dec 2026 12:38:40 +0000</pubDate>
-      <atom:updated>Fri, 04 Dec 2026 13:36:31 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy</guid>
-      <link><![CDATA[https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90ABJ278Q5AK7880SJA0GJ0/winklevoss.jpg" alt="Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning" class="type:primaryImage"></p><p>Cameron Winklevoss questioned Matthew Prince’s judgment over his warning about the cryptography Bitcoin wallets use to sign transactions.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90ABJ278Q5AK7880SJA0GJ0/winklevoss.jpg" fileSize="350041" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90ABJ278Q5AK7880SJA0GJ0/winklevoss.jpg" length="350041" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
