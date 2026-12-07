@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 18:37:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 20:27:57 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,39 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Kalshi asks Supreme Court to hold off on sports betting case</title>
+      <pubDate>Mon, 07 Dec 2026 20:21:25 +0000</pubDate>
+      <atom:updated>Mon, 07 Dec 2026 20:27:21 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case</guid>
+      <link><![CDATA[https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M990CJ47X8RFV1XWYJPWDKBM/court-vs-kalshi-2.png" alt="Kalshi asks Supreme Court to hold off on sports betting case" class="type:primaryImage"></p><p>The prediction market operator argues that new CFTC rules could resolve a split among US courts over whether states can regulate sports event contracts.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M990CJ47X8RFV1XWYJPWDKBM/court-vs-kalshi-2.png" fileSize="1675975" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M990CJ47X8RFV1XWYJPWDKBM/court-vs-kalshi-2.png" length="1675975" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks</title>
+      <pubDate>Mon, 07 Dec 2026 19:56:18 +0000</pubDate>
+      <atom:updated>Mon, 07 Dec 2026 20:06:20 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack</guid>
+      <link><![CDATA[https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98XC10P8CHR41FRRTE9HHGC/hi-dr-reichentals-digital-future-quantum-computing.png" alt="BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks" class="type:primaryImage"></p><p>Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network. </p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98XC10P8CHR41FRRTE9HHGC/hi-dr-reichentals-digital-future-quantum-computing.png" fileSize="1827515" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98XC10P8CHR41FRRTE9HHGC/hi-dr-reichentals-digital-future-quantum-computing.png" length="1827515" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>CZ urges clear quantum security deadlines, warns of short-term disruption</title>
       <pubDate>Mon, 07 Dec 2026 18:29:37 +0000</pubDate>
-      <atom:updated>Mon, 07 Dec 2026 18:30:34 +0000</atom:updated>
+      <atom:updated>Mon, 07 Dec 2026 18:54:16 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption</guid>
       <link><![CDATA[https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V0K0DFSDYJFZE9HN903SHW/hi-the-q-day-prize-challenge-explained-can-quantum-computers-really-break-bitcoin.jpg" alt="CZ urges clear quantum security deadlines, warns of short-term disruption" class="type:primaryImage"></p><p>Binance co-founder CZ urged clear quantum security deadlines, saying AI research curbs would only buy companies limited time to prepare.</p>]]></description>
@@ -437,36 +467,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M912QS5CQ08W85WW1PGRTWPZ/piece-unite-blockchain-cube.png" length="2209748" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>CFTC sets out public-interest test for prediction markets</title>
-      <pubDate>Fri, 04 Dec 2026 17:48:49 +0000</pubDate>
-      <atom:updated>Fri, 04 Dec 2026 18:02:02 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules</guid>
-      <link><![CDATA[https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90X2NGHAHBE547ST6QCJMP8/hi-prediction-market-cftc-rule-3.png" alt="CFTC sets out public-interest test for prediction markets" class="type:primaryImage"></p><p>The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90X2NGHAHBE547ST6QCJMP8/hi-prediction-market-cftc-rule-3.png" fileSize="1618824" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90X2NGHAHBE547ST6QCJMP8/hi-prediction-market-cftc-rule-3.png" length="1618824" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>US economy loses 6,000 jobs in November ahead of Fed rate decision</title>
-      <pubDate>Fri, 04 Dec 2026 17:18:57 +0000</pubDate>
-      <atom:updated>Fri, 04 Dec 2026 17:32:36 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision</guid>
-      <link><![CDATA[https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90WCQNY4FP03NA18BA0DV80/us-unemployment-index-us-jobs.jpg" alt="US economy loses 6,000 jobs in November ahead of Fed rate decision" class="type:primaryImage"></p><p>The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high.</p>]]></description>
-      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90WCQNY4FP03NA18BA0DV80/us-unemployment-index-us-jobs.jpg" fileSize="785354" type="image/jpeg" medium="image" height="967" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90WCQNY4FP03NA18BA0DV80/us-unemployment-index-us-jobs.jpg" length="785354" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
