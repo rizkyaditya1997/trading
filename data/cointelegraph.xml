@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 16:34:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:54:24 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,24 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Bitcoin consolidates near $47K as traders await Fed’s tone on rates</title>
+      <pubDate>Tue, 08 Dec 2026 17:01:59 +0000</pubDate>
+      <atom:updated>Tue, 08 Dec 2026 17:32:51 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B54N3WDZ20AXTJQS6PMMK1/crypto-bitcoin-btc-price-960x640-960x640-960x640.webp" alt="Bitcoin consolidates near $47K as traders await Fed’s tone on rates" class="type:primaryImage"></p><p>Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned.</p>]]></description>
+      <dc:creator>Cointelegraph by William Suberg</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B54N3WDZ20AXTJQS6PMMK1/crypto-bitcoin-btc-price-960x640-960x640-960x640.webp" fileSize="42654" type="image/webp" medium="image" height="640" width="960">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B54N3WDZ20AXTJQS6PMMK1/crypto-bitcoin-btc-price-960x640-960x640-960x640.webp" length="42654" type="image/webp"/>
+      <category>Markets</category>
+    </item>
+    <item>
       <title>SEC proposes broker-dealer overhaul to bring crypto, securities under one roof</title>
       <pubDate>Tue, 08 Dec 2026 16:18:59 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 16:33:27 +0000</atom:updated>
+      <atom:updated>Tue, 08 Dec 2026 17:37:44 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities</guid>
       <link><![CDATA[https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B6QCA2RDQ81MC3V5BBFNK1/news-coffee-crypto2-breaking-news.jpg" alt="SEC proposes broker-dealer overhaul to bring crypto, securities under one roof" class="type:primaryImage"></p><p>The US SEC’s proposed rules could make it easier for traditional financial firms to offer crypto services.</p>]]></description>
@@ -463,21 +478,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9810JSDZFEW1RXBSKQH5JE2/bitcoin-labirynth.jpg" length="555125" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M</title>
-      <pubDate>Mon, 07 Dec 2026 11:38:28 +0000</pubDate>
-      <atom:updated>Mon, 07 Dec 2026 11:54:26 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy</guid>
-      <link><![CDATA[https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M71XK0AKCR5VV61ST5J6AGKW/cold-wallet-1.jpg" alt="Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M" class="type:primaryImage"></p><p>Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M71XK0AKCR5VV61ST5J6AGKW/cold-wallet-1.jpg" fileSize="608360" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M71XK0AKCR5VV61ST5J6AGKW/cold-wallet-1.jpg" length="608360" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
