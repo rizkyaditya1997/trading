@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 09:45:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:56:40 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,38 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Singapore’s largest bank opens its gold vault to retail with 1-gram tokens</title>
+      <pubDate>Tue, 08 Dec 2026 10:31:57 +0000</pubDate>
+      <atom:updated>Tue, 08 Dec 2026 10:56:31 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors</guid>
+      <link><![CDATA[https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AJ6YKDE5HA46PWQ5BM8NE6/hi-what-are-tokenized-debt-instruments.jpg" alt="Singapore’s largest bank opens its gold vault to retail with 1-gram tokens" class="type:primaryImage"></p><p>DBS and POSB customers can trade gold tokens through the digibank app, with each token backed by one gram of bullion in a DBS vault in Singapore.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AJ6YKDE5HA46PWQ5BM8NE6/hi-what-are-tokenized-debt-instruments.jpg" fileSize="521394" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AJ6YKDE5HA46PWQ5BM8NE6/hi-what-are-tokenized-debt-instruments.jpg" length="521394" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures</title>
+      <pubDate>Tue, 08 Dec 2026 10:03:06 +0000</pubDate>
+      <atom:updated>Tue, 08 Dec 2026 10:27:21 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AFBT5PZP462XJZHNG33383/smaller-pink-suitcase.png" alt="BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures" class="type:primaryImage"></p><p>Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification.</p>]]></description>
+      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AFBT5PZP462XJZHNG33383/smaller-pink-suitcase.png" fileSize="3218320" type="image/png" medium="image" height="966" width="1450">
+        <caption>bitcoin walking with two suitcases one smaller than other</caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">bitcoin walking with two suitcases one smaller than other</media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AFBT5PZP462XJZHNG33383/smaller-pink-suitcase.png" length="3218320" type="image/png"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Fidelity’s $340M haul drags Bitcoin ETFs out of slump</title>
       <pubDate>Tue, 08 Dec 2026 08:31:57 +0000</pubDate>
@@ -34,7 +66,7 @@
     <item>
       <title>Ionic Digital sells remaining Bitcoin for $175M to fund data center push</title>
       <pubDate>Tue, 08 Dec 2026 07:43:49 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 07:49:30 +0000</atom:updated>
+      <atom:updated>Tue, 08 Dec 2026 10:02:34 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push</guid>
       <link><![CDATA[https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9A7GA5KVVYGX94B35R87SB6/hi-top-5-biggest-bitcoin-mining-farms.jpg" alt="Ionic Digital sells remaining Bitcoin for $175M to fund data center push" class="type:primaryImage"></p><p>Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.</p>]]></description>
@@ -111,7 +143,7 @@
     <item>
       <title>Tornado Cash bleeds $44M after Ethereum’s cryptography warning</title>
       <pubDate>Tue, 08 Dec 2026 00:57:41 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 09:44:24 +0000</atom:updated>
+      <atom:updated>Tue, 08 Dec 2026 09:51:15 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning</guid>
       <link><![CDATA[https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99HDENJ3AN52ZBH88DGKVA9/hi-tornado-cash-is-the-latest-chapter-in-the-war-against-encryption.jpg" alt="Tornado Cash bleeds $44M after Ethereum’s cryptography warning" class="type:primaryImage"></p><p>Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022. </p>]]></description>
@@ -439,37 +471,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1.jpg" length="825430" type="image/jpeg"/>
       <category>Opinion</category>
-    </item>
-    <item>
-      <title>Meta has cut 1.5M teen accounts following Australia social media ban: Reuters</title>
-      <pubDate>Sun, 06 Dec 2026 10:40:00 +0000</pubDate>
-      <atom:updated>Mon, 07 Dec 2026 02:46:26 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters</guid>
-      <link><![CDATA[https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95F0MX1166SFQPZ12FXWFD1/judge-hammer-regulation-court-law-judgment-australia.jpg" alt="Meta has cut 1.5M teen accounts following Australia social media ban: Reuters" class="type:primaryImage"></p><p>Regulations went into effect last December to address concerns about children’s health.</p>]]></description>
-      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95F0MX1166SFQPZ12FXWFD1/judge-hammer-regulation-court-law-judgment-australia.jpg" fileSize="367521" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95F0MX1166SFQPZ12FXWFD1/judge-hammer-regulation-court-law-judgment-australia.jpg" length="367521" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat</title>
-      <pubDate>Sun, 06 Dec 2026 07:40:00 +0000</pubDate>
-      <atom:updated>Mon, 07 Dec 2026 01:37:17 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat</guid>
-      <link><![CDATA[https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg" alt="OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat" class="type:primaryImage"></p><p>The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.
-</p>]]></description>
-      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg" fileSize="379882" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg" length="379882" type="image/jpeg"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
