@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 05:27:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:28:43 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,41 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Here’s what happened in crypto today</title>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+      <atom:updated>Tue, 08 Dec 2026 05:43:27 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
+      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Can Bitcoin ETFs meet redemptions during a quantum upgrade?</title>
+      <pubDate>Tue, 08 Dec 2026 05:57:10 +0000</pubDate>
+      <atom:updated>Tue, 08 Dec 2026 06:02:20 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade</guid>
+      <link><![CDATA[https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S2WWX28WTFRBM0ZT2S613A/magazineq-day-fact-check-all-21m-bitcoin-are-at-risk-to-quantum-computers.jpg" alt="Can Bitcoin ETFs meet redemptions during a quantum upgrade?" class="type:primaryImage"></p><p>BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.</p>]]></description>
+      <dc:creator>Cointelegraph by Adrian Zmudzinski</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S2WWX28WTFRBM0ZT2S613A/magazineq-day-fact-check-all-21m-bitcoin-are-at-risk-to-quantum-computers.jpg" fileSize="589048" type="image/jpeg" medium="image" height="1446" width="2570">
+        <caption>quantum cryptography attacks</caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">quantum cryptography attacks</media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S2WWX28WTFRBM0ZT2S613A/magazineq-day-fact-check-all-21m-bitcoin-are-at-risk-to-quantum-computers.jpg" length="589048" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography</title>
       <pubDate>Tue, 08 Dec 2026 04:57:35 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 05:06:52 +0000</atom:updated>
+      <atom:updated>Tue, 08 Dec 2026 06:00:41 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography</guid>
       <link><![CDATA[https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99YYRTJQD1PDYQAF4TGXVBX/hi-quantum-computers-could-bring-lost-bitcoin-back-to-life-heres-how-2.jpg" alt="Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography" class="type:primaryImage"></p><p>The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.</p>]]></description>
@@ -34,7 +66,7 @@
     <item>
       <title>Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap</title>
       <pubDate>Tue, 08 Dec 2026 03:22:43 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 03:48:51 +0000</atom:updated>
+      <atom:updated>Tue, 08 Dec 2026 06:03:49 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap</guid>
       <link><![CDATA[https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99SQKW2B01FAPKZ43N1XWPH/hi-an-overview-of-post-quantum-threats-to-pow-cryptocurrencies.jpg" alt="Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap" class="type:primaryImage"></p><p>Founding members of the “Post-Quantum Readiness Group” will work toward common post-quantum security standards and aim to upgrade the infrastructure supporting Tempo by Q1 2027.</p>]]></description>
@@ -49,7 +81,7 @@
     <item>
       <title>Tornado Cash bleeds $44M after Ethereum’s cryptography warning</title>
       <pubDate>Tue, 08 Dec 2026 00:57:41 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 02:02:54 +0000</atom:updated>
+      <atom:updated>Tue, 08 Dec 2026 06:06:40 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning</guid>
       <link><![CDATA[https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99HDENJ3AN52ZBH88DGKVA9/hi-tornado-cash-is-the-latest-chapter-in-the-war-against-encryption.jpg" alt="Tornado Cash bleeds $44M after Ethereum’s cryptography warning" class="type:primaryImage"></p><p>Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022. </p>]]></description>
@@ -141,7 +173,7 @@
     <item>
       <title>CZ urges clear quantum security deadlines, warns of short-term disruption</title>
       <pubDate>Mon, 07 Dec 2026 18:29:37 +0000</pubDate>
-      <atom:updated>Mon, 07 Dec 2026 18:54:16 +0000</atom:updated>
+      <atom:updated>Tue, 08 Dec 2026 05:39:43 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption</guid>
       <link><![CDATA[https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V0K0DFSDYJFZE9HN903SHW/hi-the-q-day-prize-challenge-explained-can-quantum-computers-really-break-bitcoin.jpg" alt="CZ urges clear quantum security deadlines, warns of short-term disruption" class="type:primaryImage"></p><p>Binance co-founder CZ urged clear quantum security deadlines, saying AI research curbs would only buy companies limited time to prepare.</p>]]></description>
@@ -181,21 +213,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98KY9P0E3ZXRH7G3TZ70SFT/hi-how-binance-legal-victory-turned-it-into-wall-streets-favorite-crypto.png" length="1763993" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Here’s what happened in crypto today</title>
-      <pubDate>Mon, 07 Dec 2026 14:10:09 +0000</pubDate>
-      <atom:updated>Mon, 07 Dec 2026 14:39:53 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
-      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
-      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
     <item>
@@ -452,21 +469,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg" length="592568" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report</title>
-      <pubDate>Sat, 05 Dec 2026 07:46:00 +0000</pubDate>
-      <atom:updated>Mon, 07 Dec 2026 02:57:29 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report</guid>
-      <link><![CDATA[https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M92JD7VGYWAM8Z9Y3W8WKT9W/hi-cover-imagereview-of-us-stocks-trump.jpg" alt="Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report" class="type:primaryImage"></p><p>The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.</p>]]></description>
-      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M92JD7VGYWAM8Z9Y3W8WKT9W/hi-cover-imagereview-of-us-stocks-trump.jpg" fileSize="525332" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M92JD7VGYWAM8Z9Y3W8WKT9W/hi-cover-imagereview-of-us-stocks-trump.jpg" length="525332" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
