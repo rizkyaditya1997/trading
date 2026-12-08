@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 18:59:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:10:05 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Tether plans stake in Ethena Labs to widen its DeFi reach</title>
+      <pubDate>Tue, 08 Dec 2026 19:36:24 +0000</pubDate>
+      <atom:updated>Tue, 08 Dec 2026 19:57:25 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin</guid>
+      <link><![CDATA[https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B8TC1WPX89QJVY179NK6XS/hi-tether-swaps-usdt-to-the-bitcoin-network.png" alt="Tether plans stake in Ethena Labs to widen its DeFi reach" class="type:primaryImage"></p><p>Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in strategies supporting USDe.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B8TC1WPX89QJVY179NK6XS/hi-tether-swaps-usdt-to-the-bitcoin-network.png" fileSize="1553342" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B8TC1WPX89QJVY179NK6XS/hi-tether-swaps-usdt-to-the-bitcoin-network.png" length="1553342" type="image/png"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Crypto in 401(k)s gets new ground rules from US Labor Department</title>
       <pubDate>Tue, 08 Dec 2026 18:14:25 +0000</pubDate>
@@ -49,7 +64,7 @@
     <item>
       <title>SEC proposes broker-dealer overhaul to bring crypto, securities under one roof</title>
       <pubDate>Tue, 08 Dec 2026 16:18:59 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 17:37:44 +0000</atom:updated>
+      <atom:updated>Tue, 08 Dec 2026 20:08:25 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities</guid>
       <link><![CDATA[https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B6QCA2RDQ81MC3V5BBFNK1/news-coffee-crypto2-breaking-news.jpg" alt="SEC proposes broker-dealer overhaul to bring crypto, securities under one roof" class="type:primaryImage"></p><p>The US SEC’s proposed rules could make it easier for traditional financial firms to offer crypto services.</p>]]></description>
@@ -463,21 +478,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6FRVQEAWKQAEZ8JB6F3S0VW/hi-uk-regulations.jpg" length="328995" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Strategy buys 500 Bitcoin despite $24B in unrealized losses</title>
-      <pubDate>Mon, 07 Dec 2026 13:29:45 +0000</pubDate>
-      <atom:updated>Mon, 07 Dec 2026 13:54:17 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses</guid>
-      <link><![CDATA[https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M989YE4HJP0M8J02PG21BZD2/hi-japan-basic-knowledge-for-beginners-in-stock-investment-strategy.jpg" alt="Strategy buys 500 Bitcoin despite $24B in unrealized losses" class="type:primaryImage"></p><p>Strategy’s Bitcoin holdings rose to 853,000 BTC, while most of the $319.7 million it raised from common stock sales went toward preferred share buybacks.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M989YE4HJP0M8J02PG21BZD2/hi-japan-basic-knowledge-for-beginners-in-stock-investment-strategy.jpg" fileSize="783401" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M989YE4HJP0M8J02PG21BZD2/hi-japan-basic-knowledge-for-beginners-in-stock-investment-strategy.jpg" length="783401" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
