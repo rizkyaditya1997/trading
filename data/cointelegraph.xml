@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 02:54:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:06:31 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap</title>
+      <pubDate>Tue, 08 Dec 2026 03:22:43 +0000</pubDate>
+      <atom:updated>Tue, 08 Dec 2026 03:48:51 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap</guid>
+      <link><![CDATA[https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99SQKW2B01FAPKZ43N1XWPH/hi-an-overview-of-post-quantum-threats-to-pow-cryptocurrencies.jpg" alt="Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap" class="type:primaryImage"></p><p>Founding members of the “Post-Quantum Readiness Group” will work toward common post-quantum security standards and aim to upgrade the infrastructure supporting Tempo by Q1 2027.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99SQKW2B01FAPKZ43N1XWPH/hi-an-overview-of-post-quantum-threats-to-pow-cryptocurrencies.jpg" fileSize="313736" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99SQKW2B01FAPKZ43N1XWPH/hi-an-overview-of-post-quantum-threats-to-pow-cryptocurrencies.jpg" length="313736" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Tornado Cash bleeds $44M after Ethereum’s cryptography warning</title>
       <pubDate>Tue, 08 Dec 2026 00:57:41 +0000</pubDate>
@@ -34,7 +49,7 @@
     <item>
       <title>Bitcoin treasury firms split on strategy amid market downturn</title>
       <pubDate>Mon, 07 Dec 2026 22:18:21 +0000</pubDate>
-      <atom:updated>Mon, 07 Dec 2026 22:33:39 +0000</atom:updated>
+      <atom:updated>Tue, 08 Dec 2026 03:21:48 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn</guid>
       <link><![CDATA[https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992S54N8WCXVDRFG2YQQB25/gamer-memecoin-gambling-bet-risk.png" alt="Bitcoin treasury firms split on strategy amid market downturn" class="type:primaryImage"></p><p>Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.</p>]]></description>
@@ -66,7 +81,7 @@
     <item>
       <title>Bitcoin regains ground as investors weigh quantum risks, Fed decision</title>
       <pubDate>Mon, 07 Dec 2026 21:21:48 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 02:53:18 +0000</atom:updated>
+      <atom:updated>Tue, 08 Dec 2026 03:10:49 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision</guid>
       <link><![CDATA[https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992MQ7GK67VNMY4MT68XN6Z/hi-what-determines-bitcoins-price-across-exchanges.png" alt="Bitcoin regains ground as investors weigh quantum risks, Fed decision" class="type:primaryImage"></p><p>Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.</p>]]></description>
@@ -81,7 +96,7 @@
     <item>
       <title>Kalshi asks Supreme Court to hold off on sports betting case</title>
       <pubDate>Mon, 07 Dec 2026 20:21:25 +0000</pubDate>
-      <atom:updated>Mon, 07 Dec 2026 20:32:04 +0000</atom:updated>
+      <atom:updated>Tue, 08 Dec 2026 03:37:34 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case</guid>
       <link><![CDATA[https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M990CJ47X8RFV1XWYJPWDKBM/court-vs-kalshi-2.png" alt="Kalshi asks Supreme Court to hold off on sports betting case" class="type:primaryImage"></p><p>The prediction market operator argues that new CFTC rules could resolve a split among US courts over whether states can regulate sports event contracts.</p>]]></description>
@@ -452,21 +467,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2X3YT6NGAV29VGER3AJRNFW/hi-metaplanet-seeks-bitcoin-1.jpg" length="604900" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution</title>
-      <pubDate>Fri, 04 Dec 2026 21:48:33 +0000</pubDate>
-      <atom:updated>Mon, 07 Dec 2026 03:00:05 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution</guid>
-      <link><![CDATA[https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M91BZY5YSKJPEEN8XJNHXXZZ/hi-cover-imagereview-of-mexc-1.png" alt="FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution" class="type:primaryImage"></p><p>The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M91BZY5YSKJPEEN8XJNHXXZZ/hi-cover-imagereview-of-mexc-1.png" fileSize="1609604" type="image/png" medium="image" height="896" width="1200">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M91BZY5YSKJPEEN8XJNHXXZZ/hi-cover-imagereview-of-mexc-1.png" length="1609604" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
