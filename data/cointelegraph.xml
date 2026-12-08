@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 06:28:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:29:13 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Ionic Digital sells remaining Bitcoin for $175M to fund data center push</title>
+      <pubDate>Tue, 08 Dec 2026 07:43:49 +0000</pubDate>
+      <atom:updated>Tue, 08 Dec 2026 07:49:30 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push</guid>
+      <link><![CDATA[https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9A7GA5KVVYGX94B35R87SB6/hi-top-5-biggest-bitcoin-mining-farms.jpg" alt="Ionic Digital sells remaining Bitcoin for $175M to fund data center push" class="type:primaryImage"></p><p>Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9A7GA5KVVYGX94B35R87SB6/hi-top-5-biggest-bitcoin-mining-farms.jpg" fileSize="455053" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9A7GA5KVVYGX94B35R87SB6/hi-top-5-biggest-bitcoin-mining-farms.jpg" length="455053" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
@@ -34,7 +49,7 @@
     <item>
       <title>Can Bitcoin ETFs meet redemptions during a quantum upgrade?</title>
       <pubDate>Tue, 08 Dec 2026 05:57:10 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 06:02:20 +0000</atom:updated>
+      <atom:updated>Tue, 08 Dec 2026 08:21:07 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade</guid>
       <link><![CDATA[https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S2WWX28WTFRBM0ZT2S613A/magazineq-day-fact-check-all-21m-bitcoin-are-at-risk-to-quantum-computers.jpg" alt="Can Bitcoin ETFs meet redemptions during a quantum upgrade?" class="type:primaryImage"></p><p>BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.</p>]]></description>
@@ -96,7 +111,7 @@
     <item>
       <title>Bitcoin treasury firms split on strategy amid market downturn</title>
       <pubDate>Mon, 07 Dec 2026 22:18:21 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 03:21:48 +0000</atom:updated>
+      <atom:updated>Tue, 08 Dec 2026 06:43:03 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn</guid>
       <link><![CDATA[https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992S54N8WCXVDRFG2YQQB25/gamer-memecoin-gambling-bet-risk.png" alt="Bitcoin treasury firms split on strategy amid market downturn" class="type:primaryImage"></p><p>Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.</p>]]></description>
@@ -111,7 +126,7 @@
     <item>
       <title>Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg</title>
       <pubDate>Mon, 07 Dec 2026 22:05:31 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 01:31:29 +0000</atom:updated>
+      <atom:updated>Tue, 08 Dec 2026 06:40:36 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair</guid>
       <link><![CDATA[https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M994G2KZQVADQYV32E6K8CDK/falling-tokens-capitol.png" alt="Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg" class="type:primaryImage"></p><p>The endorsement follows months of bank lobbying in Washington to restrict stablecoin rewards that could compete with traditional deposits.</p>]]></description>
@@ -128,7 +143,7 @@
     <item>
       <title>Bitcoin regains ground as investors weigh quantum risks, Fed decision</title>
       <pubDate>Mon, 07 Dec 2026 21:21:48 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 03:10:49 +0000</atom:updated>
+      <atom:updated>Tue, 08 Dec 2026 06:59:48 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision</guid>
       <link><![CDATA[https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992MQ7GK67VNMY4MT68XN6Z/hi-what-determines-bitcoins-price-across-exchanges.png" alt="Bitcoin regains ground as investors weigh quantum risks, Fed decision" class="type:primaryImage"></p><p>Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.</p>]]></description>
@@ -143,7 +158,7 @@
     <item>
       <title>Kalshi asks Supreme Court to hold off on sports betting case</title>
       <pubDate>Mon, 07 Dec 2026 20:21:25 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 03:37:34 +0000</atom:updated>
+      <atom:updated>Tue, 08 Dec 2026 06:52:55 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case</guid>
       <link><![CDATA[https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M990CJ47X8RFV1XWYJPWDKBM/court-vs-kalshi-2.png" alt="Kalshi asks Supreme Court to hold off on sports betting case" class="type:primaryImage"></p><p>The prediction market operator argues that new CFTC rules could resolve a split among US courts over whether states can regulate sports event contracts.</p>]]></description>
@@ -454,21 +469,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6GEN8GP66RSSXHPQAF0HADV/binance-searchlight.jpg" length="561573" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bronx man charged with $6M crypto theft in Coinbase impersonation fraud</title>
-      <pubDate>Sat, 05 Dec 2026 10:23:00 +0000</pubDate>
-      <atom:updated>Mon, 07 Dec 2026 02:55:30 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud</guid>
-      <link><![CDATA[https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg" alt="Bronx man charged with $6M crypto theft in Coinbase impersonation fraud" class="type:primaryImage"></p><p>The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said.</p>]]></description>
-      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg" fileSize="592568" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg" length="592568" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
