@@ -1,6 +1,6 @@
 {
  "cryptocraft_html": {
-  "panjang": 207605,
+  "panjang": 207649,
   "judul": "Calendar | Crypto Craft",
   "ada_state": true,
   "cuplikan_state": "calendarComponentStates === 'undefined') { window.calendarComponentStates = {} }\nwindow.calendarComponentStates[1] = {\ndays: [{\"date\":\"Sun <span>Dec 6<\\/span>\",\"dateline\":1796540400,\"add\":\"\",\"events\":[]},{\"date\":\"Mon <span>Dec 7<\\/span>\",\"dateline\":1796626800,\"add\":\"\",\"events\":[{\"id\":157595,\"ebaseId\":838,\"name\":\"UK BOE Gov Bailey Speaks\",\"prefixedName\":\"UK BOE Gov Bailey Speaks\",\"trimmedPrefixedName\":\"UK BOE Gov Bailey Speaks\",\"soloTitle\":\"UK BOE Gov Bailey Speaks\",\"soloTitleFull\":\"UK BOE Gov Bailey Speaks\",\"soloTitleShort\":\"UK BOE Gov Bailey Speaks\",\"notice\":\"\",\"dateline\":1796634900,\"country\""
@@ -47,5 +47,5 @@
   "isSubscribable": true,
   "isSubscribed": false
  },
- "waktu": "2026-12-08T01:58:03.642821+00:00"
+ "waktu": "2026-12-08T03:00:24.480028+00:00"
 }
