@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 20:10:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:24:42 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Nexo eyes two crypto exchange deals before year-end as funding tightens</title>
+      <pubDate>Tue, 08 Dec 2026 21:19:13 +0000</pubDate>
+      <atom:updated>Tue, 08 Dec 2026 21:24:20 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens</guid>
+      <link><![CDATA[https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png" alt="Nexo eyes two crypto exchange deals before year-end as funding tightens" class="type:primaryImage"></p><p>The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’s downturn squeezes the industry.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png" fileSize="1345524" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png" length="1345524" type="image/png"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Tether plans stake in Ethena Labs to widen its DeFi reach</title>
       <pubDate>Tue, 08 Dec 2026 19:36:24 +0000</pubDate>
@@ -64,7 +79,7 @@
     <item>
       <title>SEC proposes broker-dealer overhaul to bring crypto, securities under one roof</title>
       <pubDate>Tue, 08 Dec 2026 16:18:59 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 20:08:25 +0000</atom:updated>
+      <atom:updated>Tue, 08 Dec 2026 20:12:29 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities</guid>
       <link><![CDATA[https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B6QCA2RDQ81MC3V5BBFNK1/news-coffee-crypto2-breaking-news.jpg" alt="SEC proposes broker-dealer overhaul to bring crypto, securities under one roof" class="type:primaryImage"></p><p>The US SEC’s proposed rules could make it easier for traditional financial firms to offer crypto services.</p>]]></description>
@@ -463,21 +478,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98KY9P0E3ZXRH7G3TZ70SFT/hi-how-binance-legal-victory-turned-it-into-wall-streets-favorite-crypto.png" length="1763993" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>UK to extend digital securities sandbox to 2032 under Project Athena</title>
-      <pubDate>Mon, 07 Dec 2026 13:51:07 +0000</pubDate>
-      <atom:updated>Mon, 07 Dec 2026 14:15:25 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization</guid>
-      <link><![CDATA[https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6FRVQEAWKQAEZ8JB6F3S0VW/hi-uk-regulations.jpg" alt="UK to extend digital securities sandbox to 2032 under Project Athena" class="type:primaryImage"></p><p>The UK Treasury expects tax guidance on tokenized funds by year-end and plans to replace paper share certificates with digital records from December 2027.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6FRVQEAWKQAEZ8JB6F3S0VW/hi-uk-regulations.jpg" fileSize="328995" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6FRVQEAWKQAEZ8JB6F3S0VW/hi-uk-regulations.jpg" length="328995" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
