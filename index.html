@@ -174,22 +174,6 @@ button.sm{min-height:32px;padding:0 10px;font-size:13px}
 .rp{display:block;font-style:normal;font-size:12px;color:var(--mute);line-height:1.3;white-space:nowrap}dd .rp,.kpi .rp{display:block}.rpi{font-size:11.5px;color:var(--mute)}
 .mtft{width:100%;border-collapse:collapse}.mtft td{padding:7px 4px;border-bottom:1px solid var(--line);vertical-align:middle}.mtft tr{cursor:pointer}.mtft tr:hover td,.mtft tr.on td{background:color-mix(in srgb,var(--ink) 6%,transparent)}.mtft td:last-child{max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .sugfix{position:fixed;right:auto;z-index:1000}.sugwrap{position:relative;flex:1;min-width:0}.sugwrap input{width:100%}.sug{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:60;background:var(--card,var(--bg));border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.25);max-height:360px;overflow:auto;padding:4px}.sugi{display:grid;grid-template-columns:1fr auto 70px;gap:10px;align-items:center;padding:8px 10px;border-radius:8px;cursor:pointer}.sugi .small{text-align:right}.sugi:hover,.sugi.on{background:color-mix(in srgb,var(--ink) 9%,transparent)}
-.ctwrap{display:flex;flex-direction:column;height:calc(100vh - 120px);min-height:520px}
-.cthead{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-end;margin-bottom:10px}.ctopts{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-left:auto}.ctopts>*{flex:0 0 auto}.ctopts select{min-height:38px;width:auto;max-width:280px}
-.ctlog{flex:1;overflow:auto;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:14px;background:color-mix(in srgb,var(--ink) 2%,transparent)}
-.ctm{display:flex;gap:10px;max-width:100%}.ctm.user{flex-direction:column;align-items:flex-end}.ctm.user .ctb{background:var(--ink);color:var(--bg);border-radius:14px 14px 4px 14px;padding:10px 14px;max-width:min(760px,85%);white-space:normal;word-break:break-word}
-.ctm.bot .ctb{flex:1;min-width:0;max-width:900px;line-height:1.55}.ctm.bot .ctb p{margin:6px 0}.ctm.bot .ctb h4{margin:12px 0 4px;font-size:15px}.ctm.bot .ctb ul,.ctm.bot .ctb ol{margin:6px 0;padding-left:22px}.ctm.bot .ctb li{margin:3px 0}
-.ctav{flex:0 0 30px;height:30px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:11px;font-weight:700}
-.ctcode{background:color-mix(in srgb,var(--ink) 8%,transparent);padding:10px;border-radius:8px;overflow:auto;font-size:12.5px}.ctm code{font-family:var(--mono,ui-monospace,monospace);font-size:.92em}
-.cttbl{border-collapse:collapse;margin:8px 0;font-size:13.5px}.cttbl th,.cttbl td{border:1px solid var(--line);padding:6px 9px;text-align:left}.cttbl th{background:color-mix(in srgb,var(--ink) 6%,transparent)}
-.ctact{margin-top:4px;opacity:.7}.ctempty{margin:auto;text-align:center;max-width:560px;padding:20px}
-.ctatts,.ctattrow{display:flex;gap:8px;flex-wrap:wrap}.ctattrow{padding:8px 8px 0}.ctatt{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:10px;padding:4px 6px;font-size:12.5px;max-width:260px;background:var(--bg)}.ctatt span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ctatt img{width:38px;height:38px;object-fit:cover;border-radius:6px}
-.ctpdf{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:6px;background:#d93025;color:#fff;font-size:11px;font-weight:700}
-.chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 8px}.chips button{border:1px solid var(--line);border-radius:999px;padding:4px 12px}
-.ctbox{border:1px solid var(--line);border-radius:14px;background:var(--bg)}.ctbox:focus-within{border-color:var(--ink)}.ctrow{display:flex;gap:6px;align-items:flex-end;padding:8px}
-.ctrow textarea{flex:1;resize:none;border:0;outline:0;background:transparent;min-height:40px;max-height:220px;padding:9px 6px;font:inherit;color:inherit}.ctib{min-width:40px;padding:0 8px;font-size:18px}
-#v-aichat.ctdrop .ctlog{outline:2px dashed var(--ink);outline-offset:-6px}
-.ctdots span{animation:ctd 1.2s infinite}.ctdots span:nth-child(2){animation-delay:.2s}.ctdots span:nth-child(3){animation-delay:.4s}@keyframes ctd{0%,60%,100%{opacity:.2}30%{opacity:1}}
 .avgrid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
 .pick{display:flex;flex-direction:column;gap:10px}
 .xk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0 6px;padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -276,7 +260,6 @@ details.how summary{cursor:pointer;font-weight:600}
   <a href="#chart">Chart</a>
   <a href="#planner">Planner</a>
   <a href="#advisor">AI Advisor</a>
-  <a href="#aichat">AI Chat</a>
   <a href="#analitik">Analitik</a>
   <a href="#kalender">Kalender</a>
   <a href="#risk-lab">Risk Lab</a>
@@ -359,35 +342,6 @@ details.how summary{cursor:pointer;font-weight:600}
  <div class="cal" id="kGrid"></div>
 </section>
 
-<!-- AI CHAT -->
-<section class="view" id="v-aichat">
- <div class="ctwrap">
-  <div class="cthead"><div><h1 style="margin:0">AI Chat</h1><p class="mute small" style="margin:2px 0 0">Analisa bareng AI — <b>Gemini (gratis)</b> atau Claude. Bisa kirim gambar &amp; PDF.</p></div>
-   <div class="ctopts"><label class="small" style="display:flex;gap:6px;align-items:center" title="Sertakan saldo, posisi terbuka + PnL live, trade terakhir, ide robot, backtest, chart & berita"><input type="checkbox" id="ctCtx"> Sertakan data aplikasi</label>
-    <select id="ctModel" aria-label="Pilih AI"></select>
-    <button class="ghost" id="ctNew">Chat baru</button></div></div>
-  <div class="ctlog" id="ctLog" aria-live="polite"></div>
-  <div class="chips" id="ctChips">
-   <button class="sm ghost" data-q="Analisa posisi saya yang sedang berjalan: risikonya, jarak likuidasi, dan apa yang sebaiknya saya lakukan sekarang?">Analisa posisi saya</button>
-   <button class="sm ghost" data-q="Analisa chart terlampir: tren, struktur, level penting, pola, dan skenario naik/turun dengan level invalidasi." data-chart="1">Analisa chart yang dibuka</button>
-   <button class="sm ghost" data-q="Review 10 trade terakhir saya: kesalahan yang berulang apa, dan 3 aturan apa yang sebaiknya saya pegang?">Review trade terakhir</button>
-   <button class="sm ghost" data-q="Dari ide robot AI Advisor sekarang, mana yang paling layak dan kenapa? Apa risikonya?">Bahas ide robot</button>
-   <button class="sm ghost" data-q="Ada berita/rilis data penting dalam beberapa jam ke depan? Apa dampaknya ke posisi saya?">Dampak berita</button>
-  </div>
-  <div class="ctbox">
-   <div class="ctattrow" id="ctAttRow" hidden></div>
-   <div class="ctrow">
-    <button class="ghost ctib" id="ctAttach" title="Lampirkan gambar atau PDF" aria-label="Lampirkan file">📎</button>
-    <button class="ghost ctib" id="ctChart" title="Lampirkan chart yang sedang dibuka" aria-label="Lampirkan chart" hidden>📈</button>
-    <textarea id="ctIn" rows="1" placeholder="Tulis pertanyaan… (Ctrl+V untuk tempel gambar)" title="Enter kirim · Shift+Enter baris baru"></textarea>
-    <button class="pri" id="ctSend">Kirim</button>
-   </div>
-   <input type="file" id="ctFile" accept="image/*,application/pdf,.pdf" multiple hidden>
-  </div>
-  <p class="hint" id="ctFoot" style="margin:6px 2px 0"></p>
- </div>
-</section>
-
 <!-- BERITA -->
 <section class="view" id="v-berita">
  <div class="vhead"><div><h1>Berita &amp; kalender ekonomi</h1><p>Kalender ekonomi minggu ini dari Crypto Craft (feed resmi Fair Economy) dan headline crypto terbaru. Rilis berdampak tinggi otomatis muncul sebagai peringatan di AI Advisor.</p></div>
@@ -395,7 +349,7 @@ details.how summary{cursor:pointer;font-weight:600}
  <div id="nwNext"></div>
  <div class="cols">
   <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center"><h2>Kalender ekonomi (Crypto Craft)</h2><div class="seg" id="nwImp" aria-label="Filter dampak"><button data-i="High">Tinggi</button><button data-i="Medium">Sedang</button><button data-i="Low">Rendah</button></div></div><div class="scroll" id="nwCal" style="margin-top:10px"></div><p class="hint">Waktu sudah dikonversi ke zona waktu perangkat Anda. Kolom "aktual" tidak tersedia di feed — lihat angka rilis di Crypto Craft.</p></div>
-  <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center"><h2>Headline crypto</h2><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="sm pri" id="nwAI" title="Claude merangkum sentimen semua headline & event terdekat">Ringkas sentimen (AI)</button><select id="nwSrc" aria-label="Sumber"><option value="all">Semua sumber</option><option value="mine">Koin saya (posisi & favorit)</option><option>Cointelegraph</option><option>CoinDesk</option><option>Decrypt</option></select></div></div><div id="nwAIout" class="aiout"></div><div id="nwRss" class="nwlist" style="margin-top:10px"></div></div>
+  <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center"><h2>Headline crypto</h2><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="sm pri" id="nwAI" title="Claude merangkum sentimen semua headline & event terdekat">Ringkas sentimen (Claude)</button><select id="nwSrc" aria-label="Sumber"><option value="all">Semua sumber</option><option value="mine">Koin saya (posisi & favorit)</option><option>Cointelegraph</option><option>CoinDesk</option><option>Decrypt</option></select></div></div><div id="nwAIout" class="aiout"></div><div id="nwRss" class="nwlist" style="margin-top:10px"></div></div>
  </div>
 </section>
 
@@ -444,7 +398,7 @@ details.how summary{cursor:pointer;font-weight:600}
  <div class="card" id="btLab" style="margin-top:16px"></div>
  <div class="card" id="dmLab" style="margin-top:16px"></div>
  <details class="card" style="margin-top:16px"><summary style="cursor:pointer;font-weight:600">Semua hasil scan</summary><div class="scroll" id="avAll" style="margin-top:10px"></div></details>
- <div class="card" style="margin-top:16px"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center"><h2>Analisis AI</h2><button id="avAIbtn">Minta analisis</button></div>
+ <div class="card" style="margin-top:16px"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center"><h2>Analisis AI Claude</h2><button id="avAIbtn">Minta analisis</button></div>
   <p class="hint">Opsional. Mengirim ringkasan scan, posisi terbuka, dan statistik jurnal (tanpa API key Binance) ke Claude memakai API key yang sama dengan fitur screenshot.</p><div id="avAIout" style="margin-top:8px"></div></div>
  <p class="hint" style="margin-top:18px">Saran robot berbasis aturan teknikal & statistik jurnal Anda — bukan nasihat keuangan dan tidak menjamin hasil. Selalu pasang SL di Binance; keputusan & risiko tetap di tangan Anda.</p>
 </section>
@@ -459,7 +413,7 @@ details.how summary{cursor:pointer;font-weight:600}
   <div class="seg" id="chTools" aria-label="Alat gambar"><button data-t="cursor" title="Geser & zoom">Kursor</button><button data-t="h" title="Garis horizontal (1 klik)">Garis H</button><button data-t="t" title="Trendline (2 klik)">Trendline</button><button data-t="z" title="Zona (2 klik)">Zona</button><button data-t="f" title="Fibonacci (2 klik)">Fib</button><button data-t="erase" title="Klik gambar untuk menghapus">Hapus</button><button data-t="clear" title="Hapus semua gambar">Bersihkan</button></div>
  </div>
  <div class="chshow" id="chShow">
-  <label><input type="checkbox" data-k="ai"> AI pattern</label><label><input type="checkbox" data-k="claude"> Gambar AI</label><label><input type="checkbox" data-k="ema20"> EMA20</label><label><input type="checkbox" data-k="ema50"> EMA50</label><label><input type="checkbox" data-k="ema200"> EMA200</label><label><input type="checkbox" data-k="vol"> Volume</label><label><input type="checkbox" data-k="rsi"> RSI</label><label><input type="checkbox" data-k="trades"> Trade saya</label><label><input type="checkbox" data-k="whale"> Whale &amp; likuidasi</label>
+  <label><input type="checkbox" data-k="ai"> AI pattern</label><label><input type="checkbox" data-k="claude"> Gambar Claude</label><label><input type="checkbox" data-k="ema20"> EMA20</label><label><input type="checkbox" data-k="ema50"> EMA50</label><label><input type="checkbox" data-k="ema200"> EMA200</label><label><input type="checkbox" data-k="vol"> Volume</label><label><input type="checkbox" data-k="rsi"> RSI</label><label><input type="checkbox" data-k="trades"> Trade saya</label><label><input type="checkbox" data-k="whale"> Whale &amp; likuidasi</label>
  </div>
  <div class="chwrap"><div class="chmain"><canvas id="chCv" style="cursor:grab" aria-label="Chart candlestick interaktif"></canvas></div><aside class="stackgap" id="chSide"></aside></div>
  <div id="tvBox" class="card" style="height:620px;margin-top:16px;padding:0;overflow:hidden" hidden></div>
@@ -525,10 +479,10 @@ details.how summary{cursor:pointer;font-weight:600}
 <dialog id="dlgScan"><div class="mhead"><h2>Import dari screenshot Binance</h2><button class="ghost" data-close aria-label="Tutup">✕</button></div>
  <div class="mbody">
   <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px"><span class="small mute">Mesin pembaca</span>
-   <div class="seg" id="scEngine"><button data-e="ocr">OCR lokal · gratis</button><button data-e="ai">AI (Gemini gratis / Claude) · lebih akurat</button></div></div>
+   <div class="seg" id="scEngine"><button data-e="ocr">OCR lokal · gratis</button><button data-e="ai">AI Claude · lebih akurat</button></div></div>
   <div id="scAI" class="card" style="margin-bottom:12px" hidden><div class="grid g2">
-   <label class="f"><span id="scKeyL">API key</span><input id="scKey" type="password" autocomplete="off" placeholder="AIza... / sk-ant-..."></label>
-   <label class="f"><span>AI</span><select id="scModel"></select></label></div>
+   <label class="f"><span>API key Claude (console.anthropic.com)</span><input id="scKey" type="password" autocomplete="off" placeholder="sk-ant-..."></label>
+   <label class="f"><span>Model</span><input id="scModel" placeholder="claude-sonnet-5-5"></label></div>
    <div style="display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap"><button id="scKeySave">Simpan key</button><span class="hint" style="margin:0">Key hanya disimpan di browser ini, tidak ikut backup. Gambar dikirim langsung ke API Anthropic; biaya sesuai pemakaian akun API Anda.</span></div></div>
   <div id="scTarget"></div><label class="drop" id="scDrop"><input type="file" id="scFile" accept="image/*,application/pdf,.pdf" multiple hidden>
    <b>Pilih / seret screenshot atau PDF Binance ke sini</b><span class="small mute">atau tempel langsung (Ctrl/Cmd + V). Bisa beberapa gambar sekaligus.</span>
@@ -1431,52 +1385,12 @@ async function ocr(file,prog){await loadTess();if(!tessW)tessW=await Tesseract.c
   if(sc(tr)>sc(best)||(!best.length&&tr.length))best=tr;if(best.length&&best.every(t=>t._found===t._of))break}
  return best}
 const AIK=KEY+'.ai';
-/* ===== Penyedia AI: Gemini (gratis) atau Claude (berbayar). Semua fitur AI memanggil format Claude; bila Gemini dipilih, permintaan diterjemahkan otomatis. ===== */
-const GEM_MODELS=[['gemini-3.5-flash','Gemini 3.5 Flash — gratis, paling pintar'],['gemini-3.1-flash-lite','Gemini 3.1 Flash-Lite — gratis, kuota paling longgar'],['gemini-2.5-flash','Gemini 2.5 Flash — gratis'],['gemini-2.5-pro','Gemini 2.5 Pro — gratis, kuota kecil']];
-const CL_MODELS=[['claude-sonnet-5-5','Claude Sonnet 5.5 — berbayar'],['claude-opus-5-5','Claude Opus 5.5 — berbayar, paling pintar'],['claude-haiku-5-5','Claude Haiku 5.5 — berbayar, murah']];
-function aiRaw(){try{return JSON.parse(localStorage.getItem(AIK)||'{}')}catch(e){return{}}}
-function aiProv(){return aiRaw().prov||'gemini'}
-function aiCfg(){const r=aiRaw(),p=r.prov||'gemini';return p==='gemini'?{prov:p,key:r.gkey||'',model:r.gmodel||'gemini-3.5-flash'}:{prov:p,key:r.key||'',model:r.model||'claude-sonnet-5-5'}}
-function aiSaveCfg(o){const r=aiRaw();Object.assign(r,o);localStorage.setItem(AIK,JSON.stringify(r))}
-const aiName=()=>aiProv()==='gemini'?'Gemini':'Claude';
-function gemErr(st,e){const m=(e&&e.message)||('HTTP '+st),s=(e&&e.status)||'';
- if(/API_KEY_INVALID|API key not valid|API key expired|PERMISSION_DENIED/i.test(m+' '+s))return'API key Gemini tidak valid — buat ulang di aistudio.google.com/apikey.';
- if(st===429||/RESOURCE_EXHAUSTED|quota/i.test(m+' '+s))return'Kuota gratis Gemini sedang habis (batas per menit / per hari). Tunggu 1–2 menit, atau pilih Gemini Flash-Lite yang kuotanya lebih longgar.';
- if(/location|region|country|not available in your/i.test(m))return'Gemini API tidak tersedia dari lokasi/jaringan ini: '+m.slice(0,160);
- if(/not found|is not supported|unknown name/i.test(m))return'Versi Gemini ini tidak tersedia untuk key Anda — pilih versi lain di Pengaturan → AI. ('+m.slice(0,120)+')';
- return'Gemini: '+m.slice(0,220)}
-const _nativeFetch=window.fetch.bind(window);
-window.fetch=function(input,init){const url=typeof input==='string'?input:(input&&input.url)||'';
- if(/^https:\/\/api\.anthropic\.com\/v1\/messages/.test(url)&&aiProv()==='gemini')return gemCall(init||{});return _nativeFetch(input,init)};
-async function gemCall(init){let body={};try{body=JSON.parse(init.body||'{}')}catch(_){}
- const h=init.headers||{},hk=typeof h.get==='function'?h.get('x-api-key'):(h['x-api-key']||h['X-Api-Key']),key=String(hk||aiCfg().key||'').trim();
- const model=/^gemini/.test(body.model||'')?body.model:(aiRaw().gmodel||'gemini-3.5-flash');
- const parts=c=>typeof c==='string'?[{text:c}]:(c||[]).map(b=>b.type==='text'?{text:b.text}:(b.type==='image'||b.type==='document')&&b.source&&b.source.type==='base64'?{inline_data:{mime_type:b.source.media_type,data:b.source.data}}:null).filter(Boolean);
- const contents=[];for(const m of body.messages||[]){const role=m.role==='assistant'?'model':'user',ps=parts(m.content);if(!ps.length)continue;const last=contents[contents.length-1];if(last&&last.role===role)last.parts.push(...ps);else contents.push({role,parts:ps})}
- while(contents.length&&contents[0].role!=='user')contents.shift();
- const sys=Array.isArray(body.system)?body.system.map(x=>x.text||'').join('\n'):body.system,req={contents,generationConfig:{maxOutputTokens:Math.min(65536,(body.max_tokens||1024)+8192)}};if(sys)req.systemInstruction={parts:[{text:sys}]};
- const ep=`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:${body.stream?'streamGenerateContent?alt=sse&':'generateContent?'}key=${encodeURIComponent(key)}`;
- const J=(o,st)=>new Response(JSON.stringify(o),{status:st,headers:{'content-type':'application/json'}});
- if(!key)return J({type:'error',error:{message:'Belum ada API key Gemini — isi di Pengaturan → AI.'}},401);
- const r=await _nativeFetch(ep,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(req),signal:init.signal});
- if(!r.ok){const j=await r.json().catch(()=>({}));return J({type:'error',error:{type:'gemini_error',message:gemErr(r.status,j.error)}},r.status)}
- const txt=c=>((c&&c.content&&c.content.parts)||[]).filter(p=>!p.thought&&typeof p.text==='string').map(p=>p.text).join('');
- if(!body.stream){const j=await r.json().catch(()=>({})),c=j.candidates&&j.candidates[0];if(!c){const why=j.promptFeedback&&j.promptFeedback.blockReason;return J({type:'error',error:{message:why?'Gemini menolak permintaan ini ('+why+').':'Gemini tidak memberi jawaban.'}},400)}
-  return J({id:'gem',type:'message',role:'assistant',model,content:[{type:'text',text:txt(c)}],stop_reason:c.finishReason==='MAX_TOKENS'?'max_tokens':'end_turn'},200)}
- const enc=new TextEncoder(),rd=r.body.getReader(),dec=new TextDecoder(),ev=(t,o)=>enc.encode(`event: ${t}\ndata: ${JSON.stringify(o)}\n\n`);
- return new Response(new ReadableStream({async start(ctl){ctl.enqueue(ev('message_start',{type:'message_start',message:{id:'gem',model}}));let buf='';
-  try{for(;;){const{done,value}=await rd.read();if(done)break;buf+=dec.decode(value,{stream:true}).replace(/\r/g,'');let k;
-    while((k=buf.indexOf('\n\n'))>=0){const blk=buf.slice(0,k);buf=buf.slice(k+2);for(const line of blk.split('\n')){if(!line.startsWith('data:'))continue;let d;try{d=JSON.parse(line.slice(5))}catch(_){continue}
-     if(d.error){ctl.enqueue(ev('error',{type:'error',error:{message:gemErr(0,d.error)}}));continue}const t=txt(d.candidates&&d.candidates[0]);if(t)ctl.enqueue(ev('content_block_delta',{type:'content_block_delta',index:0,delta:{type:'text_delta',text:t}}))}}}
-   ctl.enqueue(ev('message_stop',{type:'message_stop'}));ctl.close()}catch(e){ctl.error(e)}},cancel(){try{rd.cancel()}catch(_){}}}),{status:200,headers:{'content-type':'text/event-stream'}})}
-function aiModelOpts(sel){const c=aiCfg();return`<optgroup label="Gratis (Google Gemini)">${GEM_MODELS.map(([v,l])=>`<option value="gemini|${v}" ${c.prov==='gemini'&&c.model===v?'selected':''}>${l}</option>`).join('')}</optgroup><optgroup label="Berbayar (Anthropic Claude)">${CL_MODELS.map(([v,l])=>`<option value="claude|${v}" ${c.prov==='claude'&&c.model===v?'selected':''}>${l}</option>`).join('')}</optgroup>`}
-function aiPick(val){const[p,m]=String(val).split('|');aiSaveCfg(p==='gemini'?{prov:'gemini',gmodel:m}:{prov:'claude',model:m})}
-
+function aiCfg(){try{return JSON.parse(localStorage.getItem(AIK)||'{}')}catch(e){return{}}}
 const AI_PROMPT=`You read screenshots from the Binance Futures app or website (any language, light or dark mode): position history, open positions, PnL share cards, trade/order history.
 Return ONLY a JSON array, one object per distinct position visible (no prose, no code fence). Use null for anything not shown. Numbers as plain numbers (no thousands separators, dot decimal). Fields:
 {"screenshot_kind":"position|order","order_side":"BUY|SELL|null","order_type":"Limit|Market|...","role":"maker|taker|null","price":0,"filled_at":"YYYY-MM-DD HH:MM","pair":"BTCUSDT","side":"LONG|SHORT","leverage":20,"margin_mode":"Cross|Isolated","entry_price":0,"exit_price":0,"mark_price":0,"liq_price":0,"quantity":0,"quantity_unit":"coin|quote","margin":0,"pnl":0,"pnl_is_unrealized":false,"roi_percent":0,"fee":0,"funding_fee":0,"opened_at":"YYYY-MM-DD HH:MM","closed_at":"YYYY-MM-DD HH:MM","is_closed":true,"is_liquidated":false,"liquidation_fee":0}
 Rules: for a single order detail screen (Order No., Filled %, Trade Details) set screenshot_kind="order", order_side, order_type, role, price = average fill price, quantity + quantity_unit (Amount/Quantity in USDT => "quote"), pnl = Realized PNL, fee, filled_at = trade date; leave side null. Otherwise screenshot_kind="position" and "Buy/Long" => LONG, "Sell/Short" => SHORT. Numbers may use comma decimals (3.116,40 = 3116.40). If the screen shows the position was liquidated (Liquidation / Liquidated / Terlikuidasi, liquidation or insurance clearance fee), set is_liquidated=true, is_closed=true, exit_price = liquidation fill price, pnl = realized loss shown, liquidation_fee = clearance fee. exit_price is the average close price for closed positions. Funding fee: negative if paid by the trader. Keep timestamps exactly as shown.`;
-async function aiRead(file){const cfg=aiCfg();if(!cfg.key)throw new Error('API key AI belum diisi (Pengaturan → AI).');
+async function aiRead(file){const cfg=aiCfg();if(!cfg.key)throw new Error('API key Claude belum diisi.');
  const blob=await shrink(file,1568,.9),b64=await new Promise(r=>{const fr=new FileReader();fr.onload=()=>r(String(fr.result).split(',')[1]);fr.readAsDataURL(blob)});
  const res=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'content-type':'application/json','x-api-key':cfg.key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},
   body:JSON.stringify({model:cfg.model||'claude-sonnet-5-5',max_tokens:2000,messages:[{role:'user',content:[{type:'image',source:{type:'base64',media_type:'image/jpeg',data:b64}},{type:'text',text:AI_PROMPT}]}]})});
@@ -1503,7 +1417,7 @@ function openScan(files,opt){if(opt)SCM={mode:opt.mode||'any',target:opt.target|
  if(!d.open)d.showModal();renderScan();if(files&&files.length)addScan(files)}
 function renderScan(){
  const cfg=aiCfg();$$('#scEngine button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.e===scanEngine));
- $('#scAI').hidden=scanEngine!=='ai';$('#scKey').value=cfg.key||'';{const sm=$('#scModel'),k=cfg.prov+'|'+cfg.model;if(sm.dataset.k!==k){sm.innerHTML=aiModelOpts();sm.dataset.k=k}}$('#scKeyL').innerHTML=cfg.prov==='gemini'?'API key Gemini — gratis di <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a>':'API key Claude (console.anthropic.com)';
+ $('#scAI').hidden=scanEngine!=='ai';$('#scKey').value=cfg.key||'';$('#scModel').value=cfg.model||'claude-sonnet-5-5';
  const list=$('#scList'),tg=SCM.target&&DB.trades.find(x=>x.id===SCM.target);
  $('#scTarget').innerHTML=tg?`<div class="card" style="margin-bottom:12px;background:var(--warnbg);border-color:transparent"><b>Trade tujuan:</b> ${esc(tg.pair)} ${esc(tg.side)} ${esc(tg.lev)}x · entry ${price(num(tg.entry))} · ${fDate(tg.entryAt)}<br><span class="small">Hasil baca screenshot akan dipakai untuk menutup trade ini (exit, PnL, fee, status).</span></div>`:'';
  list.innerHTML=SQ.length?SQ.map((it,i)=>`<div class="scitem">${it.pdf?'<div class="pdfth">PDF</div>':`<img src="${it.url}" alt="">`}<div style="flex:1;min-width:0">
@@ -1546,8 +1460,7 @@ $('#scFile').onchange=e=>{addScan(e.target.files);e.target.value=''};
 const dz=$('#scDrop');dz.addEventListener('dragover',e=>{e.preventDefault();dz.classList.add('over')});dz.addEventListener('dragleave',()=>dz.classList.remove('over'));
 dz.addEventListener('drop',e=>{e.preventDefault();dz.classList.remove('over');addScan(e.dataTransfer.files)});
 $('#scEngine').onclick=e=>{const b=e.target.closest('button[data-e]');if(!b)return;scanEngine=b.dataset.e;try{localStorage.setItem(KEY+'.engine',scanEngine)}catch(_){}renderScan()};
-$('#scModel').onchange=e=>{aiPick(e.target.value);renderScan()};
-$('#scKeySave').onclick=()=>{try{aiPick($('#scModel').value);const k=$('#scKey').value.trim(),c=aiCfg();aiSaveCfg(c.prov==='gemini'?{gkey:k}:{key:k});toast(`API key ${aiName()} disimpan di browser ini`);renderScan()}catch(e){toast('Gagal menyimpan')}};
+$('#scKeySave').onclick=()=>{try{localStorage.setItem(AIK,JSON.stringify({key:$('#scKey').value.trim(),model:$('#scModel').value.trim()||'claude-sonnet-5-5'}));toast('API key disimpan di browser ini')}catch(e){toast('Gagal menyimpan')}};
 $('#btnScan').onclick=()=>openScan(null,{mode:'open'});$('#btnScanClose').onclick=()=>openScan(null,{mode:'close'});$('#btnPdf').onclick=()=>{openScan(null,{mode:'close'});$('#scFile').click()};
 document.addEventListener('paste',e=>{const fs=[...(e.clipboardData?.items||[])].filter(i=>i.kind==='file'&&/^image\//.test(i.type)).map(i=>i.getAsFile());if(!fs.length)return;
  if($('#dlgTrade').open){e.preventDefault();shrink(fs[0],1600,.82).then(b=>{SHOT.pending=b;shotUI(editing)});toast('Screenshot dilampirkan');return}
@@ -1701,7 +1614,7 @@ function renderExits(){const box=$('#avExits');if(!box)return;const open=DB.trad
 function notify(title,body){if(document.body.classList.contains('disg'))return;toast(title);try{if(window.Notification&&Notification.permission==='granted')new Notification(title,{body})}catch(e){}}
 async function avAI(){const cfg=aiCfg();const out=$('#avAIout');if(!cfg.key){out.innerHTML=aiKeyHTML();return}
  if(!AV.scan){out.innerHTML='<p class="warn">Jalankan scan dulu.</p>';return}
- out.innerHTML='<p class="mute">AI sedang menganalisis…</p>';
+ out.innerHTML='<p class="mute">Claude sedang menganalisis…</p>';
  const st=DB.settings.style,snap={waktu:new Date().toString(),mode:st,anggaran:guard(),ekuitas:stats(DB.trades).eq,pasar:{regime:AV.scan.regime[0],btc_tren_4j:AV.scan.bt,btc_tren_1j:AV.scan.b1,naik:AV.scan.up,turun:AV.scan.dn,funding_rata2:AV.scan.avgF},
   kandidat:(AV.picks||[]).map(a=>{const p=sizePlan(a,st);return{pair:a.sym,arah:a.dir>0?'LONG':'SHORT',skor:a.score,setup:a.setup,rsi1j:+a.i1.rsi.toFixed(1),atr1j:a.i1.atr,entry:p.entry,sl:p.sl,tp:p.tps,leverage:p.lev,margin:+p.margin.toFixed(2),risiko_usd:+p.riskUSD.toFixed(2),alasan:a.why,peringatan:a.warn}}),
   posisi_terbuka:DB.trades.filter(t=>C(t).open).map(t=>{const px=MK.rows.get(t.pair)?.c,a=exitAdvice(t,AV.ind.get('x:'+t.id),px);return{pair:t.pair,arah:t.side,lev:t.lev,entry:t.entry,sl:t.sl,tp:t.tp,harga:px,R:a.R,unrealized:a.up,saran_robot:a.label,catatan:a.out.map(o=>o[1])}}),
@@ -1962,14 +1875,14 @@ function renderChSide(){const box=$('#chSide');if(!box)return;const a=CH.an;
   ${a.candles.length?`<h3 style="margin-top:12px">Pola candle</h3><ul class="checks xl">${a.candles.map(c=>{const ix=CH.xitems.push({v:null,t:c.name,k:'candle',ctx:c})-1;return `<li class="${c.kind==='bull'?'':c.kind==='bear'?'x':'w'}"><details data-xi="${ix}"><summary><span>${esc(c.name)} · ${fDate(localStr(new Date(CH.bars[c.i].t)))}</span></summary></details></li>`}).join('')}</ul>`:''}</div>
  <div class="card"><h3>Level kunci</h3><dl class="kv" style="margin-top:8px">${a.zones.filter(z=>z.kind==='R').sort((x,y)=>y.lo-x.lo).map(z=>`<dt>Resistance (${z.n}×)</dt><dd class="mono dn">${price(z.lo)} – ${price(z.hi)}</dd>`).join('')}<dt>Harga sekarang</dt><dd class="mono"><b>${price(last.c)}</b></dd>${a.zones.filter(z=>z.kind==='S').sort((x,y)=>y.hi-x.hi).map(z=>`<dt>Support (${z.n}×)</dt><dd class="mono up">${price(z.lo)} – ${price(z.hi)}</dd>`).join('')}<dt>ATR</dt><dd class="mono">${price(a.A)}</dd></dl></div>
  <div class="card"><h3>Rencana dari pola</h3>${pl?`<dl class="kv" style="margin-top:8px"><dt>Arah</dt><dd><span class="pill ${pl.side==='LONG'?'long':'short'}">${pl.side}</span></dd><dt>Entry</dt><dd class="mono">${price(pl.entry)}</dd><dt>Stop loss</dt><dd class="mono dn">${price(pl.sl)}</dd><dt>TP1 / TP2</dt><dd class="mono up">${price(pl.tp1)} / ${price(pl.tp2)}</dd><dt>R:R ke TP2</dt><dd>${pl.rr.toFixed(2)}R</dd></dl><button class="go" id="chToPlan" style="margin-top:10px;width:100%">Kirim ke Planner</button>`:`<p class="hint">Bias netral — tunggu breakout di atas ${price(a.wait.up)} atau breakdown di bawah ${price(a.wait.dn)}.</p>`}</div>
- <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap"><h3>Analisis gambar AI</h3><button class="sm" id="chClaude">Analisis gambar chart</button></div><p class="hint">Mengirim gambar chart + data level ke Claude (API key Anda). Claude menggambar level/pola tambahan berwarna ungu di chart.</p><div id="chClOut">${CH.cl?clHTML():''}</div></div>
+ <div class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap"><h3>Claude vision</h3><button class="sm" id="chClaude">Analisis gambar chart</button></div><p class="hint">Mengirim gambar chart + data level ke Claude (API key Anda). Claude menggambar level/pola tambahan berwarna ungu di chart.</p><div id="chClOut">${CH.cl?clHTML():''}</div></div>
  <p class="hint">Deteksi pola otomatis berbasis aturan — bukan jaminan arah harga. Konfirmasi dengan rencana & SL Anda.</p>`;
  for(const d of $$('#chSide details[data-xi]')){const it=CH.xitems[+d.dataset.xi];const fill=()=>{if(!d.querySelector('.xp'))d.insertAdjacentHTML('beforeend',xHTML(it,+d.dataset.xi))};if(openX.has(d.querySelector('summary span')?.textContent)){d.open=true;fill()}d.addEventListener('toggle',()=>{if(d.open)fill()})}
  const tp=$('#chToPlan');if(tp)tp.onclick=()=>{Object.assign(P,{pair:CH.sym,side:pl.side,e1:+pl.entry.toPrecision(8),priceMode:L('priceMode').find(x=>/^CUSTOM/.test(x))||P.priceMode,split:L('split')[0],slC:+pl.sl.toPrecision(8),tp1C:+pl.tp1.toPrecision(8),tp2C:+pl.tp2.toPrecision(8),tp3C:+(pl.tp2+(pl.tp2-pl.entry)*.5).toPrecision(8),tf:CH.tf});try{localStorage.setItem(KEY+'.planner',JSON.stringify(P))}catch(_){}location.hash='planner';toast('Rencana dari chart dikirim ke Planner')};
  $('#chClaude').onclick=chClaude}
-function clHTML(){const c=CH.cl;return `${c.bias?`<p><b>Bias AI: ${esc(c.bias)}</b></p>`:''}${String(c.analysis||'').split(/\n{2,}/).map(p=>`<p>${esc(p).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>')}</p>`).join('')}<p class="hint">${(c.drawings||[]).length} gambar dari AI · ${esc(c.at||'')}</p>`}
+function clHTML(){const c=CH.cl;return `${c.bias?`<p><b>Bias Claude: ${esc(c.bias)}</b></p>`:''}${String(c.analysis||'').split(/\n{2,}/).map(p=>`<p>${esc(p).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>')}</p>`).join('')}<p class="hint">${(c.drawings||[]).length} gambar dari Claude · ${esc(c.at||'')}</p>`}
 async function chClaude(){const cfg=aiCfg(),out=$('#chClOut');if(!cfg.key){out.innerHTML=aiKeyHTML();return}if(!CH.bars.length)return;
- out.innerHTML='<p class="mute">AI sedang membaca chart…</p>';
+ out.innerHTML='<p class="mute">Claude sedang membaca chart…</p>';
  try{const img=CH.cv.toDataURL('image/png').split(',')[1],a=CH.an,B=CH.bars.slice(-120).map(b=>[localStr(new Date(b.t)).replace('T',' '),+b.o.toPrecision(7),+b.h.toPrecision(7),+b.l.toPrecision(7),+b.c.toPrecision(7)]);
   const data={pair:CH.sym,timeframe:CH.tf,harga:CH.bars[CH.bars.length-1].c,atr:a&&a.A,deteksi_lokal:a&&{bias:a.bias.label,skor:a.bias.score,pola:a.patterns.map(p=>p.name+': '+p.note),zona:a.zones.map(z=>({tipe:z.kind==='S'?'support':'resistance',dari:z.lo,ke:z.hi,sentuh:z.n})),candle:a.candles.map(c=>c.name)},ohlc_120_terakhir:B};
   const prompt=`Kamu analis teknikal crypto futures. Lihat gambar chart terlampir (${CH.sym} ${CH.tf}) dan data JSON. Identifikasi pola chart/candle, struktur pasar, support/resistance, dan skenario. Balas HANYA JSON valid tanpa teks lain:
@@ -1977,7 +1890,7 @@ async function chClaude(){const cfg=aiCfg(),out=$('#chClOut');if(!cfg.key){out.i
 Maks 8 drawings. Waktu trendline harus dari kolom waktu OHLC. Gunakan harga yang konsisten dengan data.\n\n${JSON.stringify(data)}`;
   const res=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'content-type':'application/json','x-api-key':cfg.key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},body:JSON.stringify({model:cfg.model||'claude-sonnet-5-5',max_tokens:1800,messages:[{role:'user',content:[{type:'image',source:{type:'base64',media_type:'image/png',data:img}},{type:'text',text:prompt}]}]})});
   const j=await res.json().catch(()=>({}));if(!res.ok)throw new Error((j.error&&j.error.message)||('HTTP '+res.status));
-  const txt=(j.content||[]).map(c=>c.text||'').join(''),m=txt.match(/\{[\s\S]*\}/);if(!m)throw new Error('Jawaban AI bukan JSON');const o=JSON.parse(m[0]);
+  const txt=(j.content||[]).map(c=>c.text||'').join(''),m=txt.match(/\{[\s\S]*\}/);if(!m)throw new Error('Jawaban Claude bukan JSON');const o=JSON.parse(m[0]);
   o.drawings=(Array.isArray(o.drawings)?o.drawings:[]).slice(0,8).map(d=>({...d,price:num(d.price),from:num(d.from),to:num(d.to),p1:num(d.p1),p2:num(d.p2),t1:d.t1?+pDate(String(d.t1).replace(' ','T')):null,t2:d.t2?+pDate(String(d.t2).replace(' ','T')):null}));
   o.at=new Date().toLocaleTimeString('id-ID');CH.cl=o;CH.show.claude=true;$('#chShow [data-k=claude]').checked=true;out.innerHTML=clHTML();chKick()}
  catch(e){out.innerHTML=`<p class="dn">Gagal: ${esc(e.message)}</p>`}}
@@ -2177,24 +2090,18 @@ $('#btnHide').onclick=()=>disguise(true);
 function applyPrivacy(){document.body.classList.toggle('blurnum',!!DB.settings.blurNum)}
 
 /* ========== API KEY CLAUDE (inline) ========== */
-function aiKeyHTML(){const G=aiProv()==='gemini';return `<div class="aik">
- <div class="seg" style="margin-bottom:8px"><button type="button" data-aiprov="gemini" aria-pressed="${G}">Gemini — GRATIS</button><button type="button" data-aiprov="claude" aria-pressed="${!G}">Claude — berbayar</button></div>
- <p class="small" style="margin:0 0 8px">${G?`Pakai <b>API key Gemini gratis</b> dari Google: buka <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a> → login akun Google → <b>Create API key</b> → salin ke sini. Tanpa kartu kredit. Catatan: di paket gratis, data yang dikirim dapat dipakai Google untuk meningkatkan produknya.`:`Pakai <b>API key Anthropic</b> (berbayar): buat di <a href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener">console.anthropic.com</a> → API Keys. Biaya ditagih sesuai pemakaian.`} Key hanya disimpan di browser ini.</p>
- <div style="display:flex;gap:8px;flex-wrap:wrap"><input type="password" data-aik placeholder="${G?'AIza...':'sk-ant-...'}" autocomplete="off" style="flex:1;min-width:200px"><button class="sm pri" data-aisave>Simpan &amp; tes</button></div><p class="small" data-aires style="margin:6px 0 0"></p></div>`}
+function aiKeyHTML(){return `<div class="aik"><p class="small" style="margin:0 0 8px">Fitur ini memakai <b>API key Anthropic</b> — bukan login Claude biasa. Buat di <a href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener">console.anthropic.com</a> → API Keys. Biaya API ditagih terpisah sesuai pemakaian. Key hanya disimpan di browser ini.</p>
+ <div style="display:flex;gap:8px;flex-wrap:wrap"><input type="password" data-aik placeholder="sk-ant-..." autocomplete="off" style="flex:1;min-width:200px"><button class="sm pri" data-aisave>Simpan &amp; tes</button></div><p class="small" data-aires style="margin:6px 0 0"></p></div>`}
 async function aiTest(key,model){const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'content-type':'application/json','x-api-key':key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},body:JSON.stringify({model:model||'claude-sonnet-5-5',max_tokens:8,messages:[{role:'user',content:'Balas: ok'}]})});
  const j=await r.json().catch(()=>({}));if(!r.ok){const m=(j.error&&j.error.message)||('HTTP '+r.status);throw new Error(/credit|balance/i.test(m)?'Saldo kredit API habis — isi di console.anthropic.com → Billing.':/auth|invalid.*key|x-api-key/i.test(m)?'API key tidak valid.':/model/i.test(m)?'Nama model tidak dikenali: '+m:m)}return true}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-aiprov]');if(!b)return;aiSaveCfg({prov:b.dataset.aiprov});const box=b.closest('.aik');if(box)box.outerHTML=aiKeyHTML();renderAISet();if(location.hash==='#aichat')renderChat();toast('AI: '+(b.dataset.aiprov==='gemini'?'Gemini (gratis)':'Claude (berbayar)'))});
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-aisave]');if(!b)return;const box=b.closest('.aik,.card'),inp=box.querySelector('[data-aik]'),res=box.querySelector('[data-aires]'),mi=box.querySelector('[data-aimodel]');
- const key=(inp.value||'').trim(),cur=aiCfg(),mv=mi&&mi.value.trim(),model=mv&&mv.includes('|')?mv.split('|')[1]:(mv||cur.model);if(mv&&mv.includes('|')&&mv.split('|')[0]!==cur.prov){aiPick(mv);return renderAISet()}if(!key&&!cur.key){res.innerHTML='<span class="dn">Masukkan API key dulu.</span>';return}
- res.textContent='Mengetes key…';try{await aiTest(key||cur.key,model);aiSaveCfg(cur.prov==='gemini'?{prov:'gemini',gkey:key||cur.key,gmodel:model}:{prov:'claude',key:key||cur.key,model});res.innerHTML=`<span class="up"><b>Key ${aiName()} aktif.</b> Silakan klik tombol analisis lagi.</span>`;inp.value='';renderAISet();if(location.hash==='#aichat')renderChat()}
- catch(err){res.innerHTML=`<span class="dn">${esc(err.message==='Failed to fetch'?`Tidak bisa menghubungi server ${aiName()} (cek koneksi / DNS / pemblokir).`:err.message)}</span>`}});
-function renderAISet(){const el=$('#sAI');if(!el)return;const c=aiCfg(),G=c.prov==='gemini';el.innerHTML=`<h2>AI (Gemini gratis / Claude)</h2><p class="hint">Dipakai AI Chat, baca screenshot mode AI, Analisis AI Advisor, analisis gambar di Chart, dan analisa berita. Aktif: <b>${G?'Gemini (gratis)':'Claude (berbayar)'}</b> · ${c.key?`<b class="up">key tersimpan (…${esc(c.key.slice(-4))})</b>`:'<b class="dn">belum ada key</b>'}</p>
- <div class="seg" style="margin:4px 0 10px"><button type="button" data-aiprov="gemini" aria-pressed="${G}">Gemini — GRATIS</button><button type="button" data-aiprov="claude" aria-pressed="${!G}">Claude — berbayar</button></div>
- <div class="grid g2"><label class="f"><span>API key ${G?'Gemini (Google AI Studio)':'Anthropic'}</span><input type="password" data-aik placeholder="${c.key?'(tersimpan — isi untuk mengganti)':G?'AIza...':'sk-ant-...'}" autocomplete="off"></label><label class="f"><span>Versi</span><select data-aimodel>${(G?GEM_MODELS:CL_MODELS).map(([v,l])=>`<option value="${v}" ${c.model===v?'selected':''}>${l}</option>`).join('')}</select></label></div>
- <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="pri" data-aisave>Simpan &amp; tes</button>${c.key?'<button class="ghost bad" id="aiDel">Hapus key</button>':''}<a class="btn ghost" href="${G?'https://aistudio.google.com/apikey':'https://console.anthropic.com/settings/keys'}" target="_blank" rel="noopener">Buat key ${G?'gratis ':''}↗</a></div><p class="small" data-aires style="margin:6px 0 0"></p>
- ${G?'<p class="hint">Gemini gratis punya batas per menit & per hari (cukup untuk pemakaian pribadi). Di paket gratis, data yang dikirim dapat dipakai Google untuk meningkatkan produknya — matikan "Sertakan data aplikasi" di AI Chat bila tidak ingin data akun ikut terkirim.</p>':''}`;
- const d=$('#aiDel');if(d)d.onclick=()=>{aiSaveCfg(G?{gkey:''}:{key:''});renderAISet();toast('API key dihapus dari browser ini')};
- const ms=el.querySelector('[data-aimodel]');ms.onchange=()=>{aiSaveCfg(G?{gmodel:ms.value}:{model:ms.value});toast('Versi AI: '+ms.options[ms.selectedIndex].text)}}
+ const key=(inp.value||'').trim(),cur=aiCfg(),model=(mi&&mi.value.trim())||cur.model||'claude-sonnet-5-5';if(!key&&!cur.key){res.innerHTML='<span class="dn">Masukkan API key dulu.</span>';return}
+ res.textContent='Mengetes key…';try{await aiTest(key||cur.key,model);localStorage.setItem(AIK,JSON.stringify({key:key||cur.key,model}));res.innerHTML='<span class="up"><b>Key aktif.</b> Silakan klik tombol analisis lagi.</span>';inp.value='';renderAISet()}
+ catch(err){res.innerHTML=`<span class="dn">${esc(err.message==='Failed to fetch'?'Tidak bisa menghubungi api.anthropic.com (cek koneksi / pemblokir).':err.message)}</span>`}});
+function renderAISet(){const el=$('#sAI');if(!el)return;const c=aiCfg();el.innerHTML=`<h2>AI Claude</h2><p class="hint">Dipakai untuk baca screenshot mode AI, Analisis AI Advisor, dan Claude vision di Chart. Status: ${c.key?`<b class="up">key tersimpan (…${esc(c.key.slice(-4))})</b>`:'<b class="dn">belum ada key</b>'}</p>
+ <div class="grid g2"><label class="f"><span>API key Anthropic</span><input type="password" data-aik placeholder="${c.key?'(tersimpan — isi untuk mengganti)':'sk-ant-...'}" autocomplete="off"></label><label class="f"><span>Model</span><input data-aimodel value="${esc(c.model||'claude-sonnet-5-5')}"></label></div>
+ <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="pri" data-aisave>Simpan &amp; tes</button>${c.key?'<button class="ghost bad" id="aiDel">Hapus key</button>':''}<a class="btn ghost" href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener">Buat key ↗</a></div><p class="small" data-aires style="margin:6px 0 0"></p>`;
+ const d=$('#aiDel');if(d)d.onclick=()=>{localStorage.removeItem(AIK);renderAISet();toast('API key dihapus dari browser ini')}}
 
 /* ========== DERIVATIF (data ala CoinGlass, gratis dari Binance) ========== */
 const DER=new Map(),FDATA='https://fapi.binance.com/futures/data/';
@@ -2475,7 +2382,7 @@ function niEventHTML(e){const k=niKey(e),sc=niScn(e),past=e.t<=Date.now(),o=NI.r
  if(!past){const exp=hs?hs.abs:e.impact==='High'&&e.country==='USD'?0.008:e.impact==='High'?0.004:0.002;
   h+=`<div class="verdict mid" style="margin-top:10px"><b>Forecast: perkiraan gerak BTC ±${(exp*100).toFixed(1)}% dalam 1 jam setelah rilis${hs?' (dari riwayat Anda)':' (perkiraan umum dampak '+esc(e.impact)+')'}.</b><p>Arah ditentukan selisih aktual vs perkiraan. Hindari entry baru 30 menit sebelum rilis, ${coinsOpen.length?`dan untuk posisi terbuka (${coinsOpen.map(t=>esc(t.pair)+' '+esc(t.side)).join(', ')}) pastikan SL terpasang — jarak SL lebih kecil dari ±${(exp*100*1.5).toFixed(1)}% rawan tersapu wick.`:'atau pakai ukuran lebih kecil bila tetap masuk.'}</p></div>`}
  else{h+=busy?'<p class="mute" style="margin-top:8px">Mengambil reaksi harga dari Binance…</p>':o?niTable(o,[['+15 mnt','m15'],['+1 jam','h1'],['+4 jam','h4'],['Sampai sekarang','now']])+niLesson(e,o.BTCUSDT,sc):''}
- h+=`<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">${past?`<button class="sm" data-nire="${esc(k)}">Hitung ulang reaksi</button>`:''}<button class="sm pri" data-niai="${esc(k)}">${NI.aiBusy.has(k)?'AI menganalisis…':'Analisa dengan AI'}</button></div>${NI.ai.has(k)?`<div class="aiout" style="margin-top:8px">${NI.ai.get(k)}</div>`:''}</div>`;
+ h+=`<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">${past?`<button class="sm" data-nire="${esc(k)}">Hitung ulang reaksi</button>`:''}<button class="sm pri" data-niai="${esc(k)}">${NI.aiBusy.has(k)?'Claude menganalisis…':'Analisa dengan Claude'}</button></div>${NI.ai.has(k)?`<div class="aiout" style="margin-top:8px">${NI.ai.get(k)}</div>`:''}</div>`;
  if(past&&!o&&!busy)setTimeout(()=>niRun(k,niCoins(),e.t).then(o=>o&&niSave(e,o)),0);
  return h}
 const TAGSYM={BTC:'BTCUSDT',ETH:'ETHUSDT',SOL:'SOLUSDT',XRP:'XRPUSDT',BNB:'BNBUSDT',DOGE:'DOGEUSDT'};
@@ -2486,7 +2393,7 @@ function niHeadHTML(x){const k='h:'+x.link,o=NI.res.get(k),busy=NI.busy.has(k),t
  else if(o){const b=o.BTCUSDT,m=b&&!b.err?(isN(b.h1)?b.h1:b.now):null;h+=`<p class="small" style="margin:0">Perubahan harga sejak berita terbit (${relAgo(x.t)}):</p>`+niTable(o,[['+15 mnt','m15'],['+1 jam','h1'],['+4 jam','h4'],['Sampai sekarang','now']])+
   (isN(m)?`<p class="small" style="margin:8px 0 0">BTC ${m>0.003?'naik':m<-0.003?'turun':'datar'} ${pcA(m)} setelah berita ini${isN(b.vx)?` (${b.vx.toFixed(1)}× volatilitas normal${b.vx>=2?' — kemungkinan berita ini ikut menggerakkan pasar':' — pasar tidak bereaksi besar'})`:''}. Catatan: harga juga dipengaruhi faktor lain; ini korelasi waktu, bukan bukti sebab.</p>`:'')}
  else if(x.t)setTimeout(()=>niRun(k,coins,x.t),0);
- h+=`<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="sm pri" data-niai="${esc(k)}">${NI.aiBusy.has(k)?'AI menganalisis…':'Analisa sentimen dengan AI'}</button></div>${NI.ai.has(k)?`<div class="aiout" style="margin-top:8px">${NI.ai.get(k)}</div>`:''}</div>`;return h}
+ h+=`<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="sm pri" data-niai="${esc(k)}">${NI.aiBusy.has(k)?'Claude menganalisis…':'Analisa sentimen dengan Claude'}</button></div>${NI.ai.has(k)?`<div class="aiout" style="margin-top:8px">${NI.ai.get(k)}</div>`:''}</div>`;return h}
 const mdHTML=t=>t.split(/\n{2,}/).map(p=>`<p>${esc(p).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>')}</p>`).join('');
 async function niAI(k){const cfg=aiCfg();if(!cfg.key){NI.ai.set(k,aiKeyHTML());renderNews();return}if(NI.aiBusy.has(k))return;
  let ctx;const px=s=>MK.rows.get(s)?.c;const btcNow=px('BTCUSDT');
@@ -2495,9 +2402,9 @@ async function niAI(k){const cfg=aiCfg();if(!cfg.key){NI.ai.set(k,aiKeyHTML());r
  else{const x=NEWS.rss.find(r=>'h:'+r.link===k);if(!x)return;ctx={jenis:'headline berita',judul:x.title,ringkasan:x.desc,sumber:x.src,terbit:x.t?new Date(x.t).toISOString():null,tag:newsTags(x.title+' '+x.desc),reaksi_harga_sejak_terbit:NI.res.get(k)||null}}
  ctx.harga_sekarang={BTC:btcNow,ETH:px('ETHUSDT'),SOL:px('SOLUSDT')};ctx.posisi_terbuka_pengguna=DB.trades.filter(t=>C(t).open).map(t=>({pair:t.pair,arah:t.side,entry:t.entry,sl:t.sl,tp:t.tp}));ctx.waktu_sekarang=new Date().toISOString();
  const prompt=`Kamu analis makro & crypto untuk trader Binance Futures. Data (JSON):\n${JSON.stringify(ctx)}\n\nTulis dalam Bahasa Indonesia, maks. 200 kata, format:\n1) **Artinya**: apa arti ${k==='all'?'kumpulan berita ini':'berita/data ini'} secara singkat.\n2) **Dampak ke market**: jalur dampaknya ke USD/likuiditas dan ke BTC serta coin terkait.\n3) **Reaksi aktual & pelajaran**: pakai angka reaksi_harga jika ada (jangan mengarang angka); jika belum rilis/belum ada data, katakan.\n4) **Forecast**: bias BTC (naik/turun/netral) untuk beberapa jam ke depan dengan tingkat keyakinan (rendah/sedang/tinggi) dan skenario yang membatalkannya.\n5) **Aksi**: saran praktis termasuk untuk posisi terbuka pengguna bila relevan.\nJika field aktual kosong, kamu tidak tahu angka aktual rilis kecuali tersirat dari reaksi harga — sebutkan itu bila relevan; jika ada, bandingkan dengan perkiraan dan nilai apakah reaksi pasar sesuai teori. Bukan nasihat keuangan.`;
- NI.aiBusy.add(k);renderNews();if(k==='all')$('#nwAIout').innerHTML='<p class="mute">AI sedang membaca headline…</p>';
+ NI.aiBusy.add(k);renderNews();if(k==='all')$('#nwAIout').innerHTML='<p class="mute">Claude sedang membaca headline…</p>';
  try{const res=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'content-type':'application/json','x-api-key':cfg.key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},body:JSON.stringify({model:cfg.model||'claude-sonnet-5-5',max_tokens:900,messages:[{role:'user',content:prompt}]})});
-  const j=await res.json().catch(()=>({}));if(!res.ok)throw new Error((j.error&&j.error.message)||('HTTP '+res.status));NI.ai.set(k,mdHTML((j.content||[]).map(c=>c.text||'').join('').trim())+`<p class="hint">${aiName()} · ${new Date().toLocaleTimeString('id-ID')} · bukan nasihat keuangan</p>`)}
+  const j=await res.json().catch(()=>({}));if(!res.ok)throw new Error((j.error&&j.error.message)||('HTTP '+res.status));NI.ai.set(k,mdHTML((j.content||[]).map(c=>c.text||'').join('').trim())+`<p class="hint">Claude · ${new Date().toLocaleTimeString('id-ID')} · bukan nasihat keuangan</p>`)}
  catch(err){NI.ai.set(k,`<p class="dn">Gagal: ${esc(err.message==='Failed to fetch'?'tidak bisa menghubungi api.anthropic.com':err.message)}</p>`)}
  finally{NI.aiBusy.delete(k);renderNews();if(k==='all')$('#nwAIout').innerHTML=NI.ai.get('all')||''}}
 document.addEventListener('click',e=>{
@@ -2723,104 +2630,9 @@ function ttTitle(){if(document.body.classList.contains('disg'))return;const open
  if(document.title!==t)document.title=t}
 setInterval(()=>{ttConnect();ttTitle()},1000);addEventListener('online',()=>{TT.syms='';ttConnect()});
 
-/* ========== AI CHAT (Claude, dengan lampiran gambar/PDF) ========== */
-const CT={msgs:[],att:[],busy:false,ctl:null,ctx:true};
-try{const h=JSON.parse(localStorage.getItem(KEY+'.chat')||'null');if(h&&Array.isArray(h.m))CT.msgs=h.m.map(m=>({...m,att:(m.att||[]).map(a=>({name:a.name,kind:a.kind}))}));if(h&&h.ctx===false)CT.ctx=false}catch(_){}
-const ctSave=()=>{try{localStorage.setItem(KEY+'.chat',JSON.stringify({ctx:CT.ctx,m:CT.msgs.slice(-80).map(m=>({role:m.role,text:m.text,at:m.at,err:m.err,att:(m.att||[]).map(a=>({name:a.name,kind:a.kind}))}))}))}catch(_){}};
-const CT_SYS=`Kamu adalah asisten analisa trading crypto (Binance USDⓈ-M Futures) di dalam aplikasi "Jurnal Futures Pro" milik pengguna. Jawab dalam Bahasa Indonesia yang santai tapi jelas, ringkas, dan langsung ke inti. Gunakan markdown (judul pendek, poin, tabel bila membandingkan).
-Prinsip:
-- Utamakan manajemen risiko: SL, ukuran posisi, jarak likuidasi, leverage. Ingatkan bila leverage/risiko berlebihan.
-- Pakai angka dari DATA APLIKASI bila ada; jangan mengarang harga, level, atau statistik. Jika data tidak ada atau mungkin basi, katakan.
-- Untuk gambar chart/screenshot: jelaskan apa yang terlihat (tren, struktur, level, pola), lalu skenario naik/turun dengan level invalidasi.
-- Untuk PDF (riwayat posisi, laporan): ringkas angka penting dan pelajaran.
-- Bedakan fakta, interpretasi, dan opini. Tidak ada yang pasti; beri skenario & probabilitas kasar, bukan janji.
-- Akhiri saran entry/exit dengan pengingat singkat bahwa ini bukan nasihat keuangan (cukup satu kalimat pendek).`;
-function ctData(){const o={waktu:new Date().toString()};const tr=(f)=>{try{return f()}catch(_){return undefined}};
- tr(()=>{const a=stats(DB.trades);o.akun={saldo_wallet:+a.eq.toFixed(2),modal_awal:a.init,deposit_withdraw_bersih:a.cash||0,total_trade_tutup:a.n,winrate:a.wr,net_pnl:a.net,profit_factor:a.pf===Infinity?null:a.pf,expectancy:a.exp,max_drawdown:a.mdd,mode_risiko:modeCfg(DB.settings.style).k}});
- tr(()=>{o.posisi_terbuka=DB.trades.filter(t=>C(t).open).map(t=>{const c=C(t),px=livePx(t.pair),u=uPnl(t);return{pair:t.pair,arah:t.side,leverage:num(t.lev),margin:num(t.margin),entry:num(t.entry),sl:num(t.sl)||null,tp:num(t.tp)||null,mode_margin:isCross(t)?'Cross':'Isolated',harga_live:px,unrealized:isN(u)?+u.toFixed(2):null,harga_likuidasi:isN(c.liq)?+c.liq.toFixed(4):null,dibuka:t.entryAt}})});
- tr(()=>{o.trade_terakhir=[...DB.trades].filter(t=>!C(t).open).sort((a,b)=>(closeDate(b)||0)-(closeDate(a)||0)).slice(0,10).map(t=>{const c=C(t);return{pair:t.pair,arah:t.side,lev:num(t.lev),entry:num(t.entry),exit:num(t.exit),net:isN(c.net)?+c.net.toFixed(2):null,R:isN(c.R)?+c.R.toFixed(2):null,status:t.status,tutup:t.exitAt,setup:t.setup||undefined,catatan:t.notes?String(t.notes).slice(0,140):undefined}})});
- tr(()=>{if(AV.scan)o.robot_ai_advisor={kondisi_pasar:AV.scan.regime?.[0],bias_btc_4j:AV.scan.bt,ide_trade:(AV.picks||[]).slice(0,3).map(a=>{const p=lv(a,DB.settings.style);return{pair:a.sym,arah:a.dir>0?'LONG':'SHORT',skor:a.score,setup:a.setup,entry:+p.entry.toPrecision(6),sl:+p.sl.toPrecision(6),tp2:+p.tps[1].toPrecision(6),alasan:a.why.slice(0,3),peringatan:a.warn.slice(0,3)}})}});
- tr(()=>{if(BT.res)o.backtest_robot={hari:BT.res.days,aturan_baru:{n:BT.res.neu.n,winrate:BT.res.neu.wr,rata_R:BT.res.neu.exp},mode_1_posisi:BT.res.single?.best?{cara_keluar:BT.res.single.best,...BT.res.single.v[BT.res.single.best]}:null}});
- tr(()=>{if(CH.sym&&CH.an)o.chart_terbuka={pair:CH.sym,tf:CH.tf,bias:CH.an.bias?.label,keyakinan:CH.an.bias?.conf,harga_terakhir:CH.bars?.[CH.bars.length-1]?.c,multi_timeframe:MTF.sym===CH.sym&&MTF.rows?Object.fromEntries(MTF.rows.map(r=>[r.tf,r.label])):undefined}});
- tr(()=>{const s=newsSoon(240);if(s.length)o.berita_high_impact_4_jam=s.map(e=>({event:e.title,mata_uang:e.country,waktu:new Date(e.t).toISOString(),perkiraan:e.forecast,aktual:actOf(e)||null}))});
- tr(()=>{const d=dmStats(DML());if(d.n)o.lab_demo={selesai:d.n,winrate:d.wr,rata_R:d.exp}});
- return o}
-function ctMD(t){const e=esc(t),blocks=[];let s=e.replace(/```(\w*)\n?([\s\S]*?)```/g,(m,l,c)=>{blocks.push(`<pre class="ctcode"><code>${c.replace(/\n$/,'')}</code></pre>`);return`\u0000${blocks.length-1}\u0000`});
- const inl=x=>x.replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/(^|[^*])\*([^*\n]+)\*/g,'$1<i>$2</i>');
- const out=[];const L=s.split('\n');let i=0;
- while(i<L.length){let l=L[i];
-  if(/^\u0000\d+\u0000$/.test(l.trim())){out.push(blocks[+l.trim().slice(1,-1)]);i++;continue}
-  if(/^\s*\|.*\|\s*$/.test(l)&&i+1<L.length&&/^\s*\|?\s*:?-{2,}/.test(L[i+1])){const row=r=>r.trim().replace(/^\||\|$/g,'').split('|').map(c=>inl(c.trim()));const hd=row(l);i+=2;const rows=[];while(i<L.length&&/^\s*\|.*\|\s*$/.test(L[i])){rows.push(row(L[i]));i++}
-   out.push(`<div class="scroll"><table class="cttbl"><thead><tr>${hd.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);continue}
-  const h=l.match(/^(#{1,4})\s+(.*)/);if(h){out.push(`<h4>${inl(h[2])}</h4>`);i++;continue}
-  if(/^\s*([-*•]|\d+[.)])\s+/.test(l)){const ol=/^\s*\d/.test(l),items=[];while(i<L.length&&/^\s*([-*•]|\d+[.)])\s+/.test(L[i])){items.push(inl(L[i].replace(/^\s*([-*•]|\d+[.)])\s+/,'')));i++}out.push(`<${ol?'ol':'ul'}>${items.map(x=>`<li>${x}</li>`).join('')}</${ol?'ol':'ul'}>`);continue}
-  if(/^\s*(---|\*\*\*)\s*$/.test(l)){out.push('<hr>');i++;continue}
-  if(!l.trim()){i++;continue}
-  const p=[];while(i<L.length&&L[i].trim()&&!/^(#{1,4})\s|^\s*([-*•]|\d+[.)])\s+|^\s*\|/.test(L[i])&&!/^\u0000\d+\u0000$/.test(L[i].trim())){p.push(inl(L[i]));i++}out.push(`<p>${p.join('<br>')}</p>`)}
- return out.join('')}
-const ctAttIcon=a=>a.kind==='pdf'?'<span class="ctpdf">PDF</span>':a.url?`<img src="${a.url}" alt="">`:'<span class="ctpdf">IMG</span>';
-function ctMsgHTML(m,i){const att=(m.att||[]).length?`<div class="ctatts">${m.att.map(a=>`<span class="ctatt" title="${esc(a.name)}">${ctAttIcon(a)}<span>${esc(a.name)}</span></span>`).join('')}</div>`:'';
- if(m.role==='user')return`<div class="ctm user">${att}${m.text?`<div class="ctb">${esc(m.text).replace(/\n/g,'<br>')}</div>`:''}</div>`;
- return`<div class="ctm bot"><div class="ctav">AI</div><div class="ctb">${m.err?`<p class="dn">${esc(m.err)}</p>`:m.text?ctMD(m.text):'<p class="mute ctdots">Menganalisis<span>.</span><span>.</span><span>.</span></p>'}${m.text&&!m.err&&!(CT.busy&&i===CT.msgs.length-1)?`<div class="ctact"><button class="sm ghost" data-ctcopy="${i}">Salin</button></div>`:''}</div></div>`}
-function renderChat(){const log=$('#ctLog');if(!log)return;const cfg=aiCfg(),near=log.scrollHeight-log.scrollTop-log.clientHeight<80;
- if(!cfg.key){log.innerHTML=`<div class="card" style="max-width:640px;margin:20px auto"><h3>AI Chat butuh API key — pilih Gemini gratis atau Claude</h3>${aiKeyHTML()}</div>`}
- else if(!CT.msgs.length)log.innerHTML=`<div class="ctempty"><h3>Tanya apa saja soal trading Anda</h3><p class="mute">Lampirkan screenshot chart/posisi atau PDF riwayat posisi Binance (📎, seret ke sini, atau Ctrl+V). ${CT.ctx?'AI juga melihat data aplikasi: saldo, posisi terbuka + PnL live, trade terakhir, ide robot, backtest, chart & berita.':'Data aplikasi sedang TIDAK disertakan.'}</p></div>`;
- else log.innerHTML=CT.msgs.map(ctMsgHTML).join('');
- if(near||CT.busy)log.scrollTop=log.scrollHeight;
- $('#ctAttRow').innerHTML=CT.att.map((a,i)=>`<span class="ctatt">${ctAttIcon(a)}<span>${esc(a.name)}</span><small class="mute">${a.size}</small><button class="sm ghost" data-ctrm="${i}" aria-label="Hapus lampiran">×</button></span>`).join('');
- $('#ctAttRow').hidden=!CT.att.length;$('#ctSend').textContent=CT.busy?'Stop':'Kirim';$('#ctSend').classList.toggle('bad',CT.busy);$('#ctCtx').checked=CT.ctx;
- {const sm=$('#ctModel'),k=cfg.prov+'|'+cfg.model;if(sm.dataset.k!==k){sm.innerHTML=aiModelOpts();sm.dataset.k=k}}$('#ctFoot').textContent=cfg.prov==='gemini'?'Memakai Gemini gratis (ada batas per menit/hari; data paket gratis dapat dipakai Google). Riwayat teks tersimpan di browser ini; gambar/PDF hanya dikirim untuk 2 pesan terakhir. Bukan nasihat keuangan.':'Memakai Claude (berbayar, ditagih Anthropic). Riwayat teks tersimpan di browser ini; gambar/PDF hanya dikirim untuk 2 pesan terakhir. Bukan nasihat keuangan.';$('#ctChart').hidden=!(CH.bars&&CH.bars.length&&$('#chCv'))}
-const ctKB=b=>b>1048576?(b/1048576).toFixed(1)+' MB':Math.max(1,Math.round(b/1024))+' KB';
-function ctReadB64(file){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(String(r.result).split(',')[1]);r.onerror=()=>rej(r.error);r.readAsDataURL(file)})}
-async function ctImg(file){const url=URL.createObjectURL(file);try{const im=await new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=url});const mx=1568,sc=Math.min(1,mx/Math.max(im.width,im.height));
-  if(sc<1||file.size>3.5e6||!/^image\/(png|jpeg|webp|gif)$/.test(file.type)){const c=document.createElement('canvas');c.width=Math.round(im.width*sc);c.height=Math.round(im.height*sc);c.getContext('2d').drawImage(im,0,0,c.width,c.height);const d=c.toDataURL('image/jpeg',.88);return{kind:'img',media:'image/jpeg',data:d.split(',')[1],url:d,size:ctKB(d.length*.75)}}
-  const d=await ctReadB64(file);return{kind:'img',media:file.type,data:d,url:'data:'+file.type+';base64,'+d,size:ctKB(file.size)}}finally{URL.revokeObjectURL(url)}}
-async function ctAdd(files){for(const f of files){if(CT.att.length>=6){toast('Maksimal 6 lampiran per pesan');break}
- try{if(f.type==='application/pdf'||/\.pdf$/i.test(f.name)){if(f.size>20e6){toast(`${f.name}: PDF maks 20 MB`);continue}CT.att.push({kind:'pdf',name:f.name,media:'application/pdf',data:await ctReadB64(f),size:ctKB(f.size)})}
-  else if(/^image\//.test(f.type)){const a=await ctImg(f);a.name=f.name||'gambar.png';CT.att.push(a)}else toast(`${f.name}: hanya gambar atau PDF`)}catch(e){toast(`${f.name}: gagal dibaca`)}}
- renderChat();$('#ctIn').focus()}
-function ctAttachChart(){const cv=$('#chCv');if(!cv||!CH.bars?.length){toast('Buka chart dulu di tab Chart');return}try{const d=cv.toDataURL('image/png');CT.att.push({kind:'img',name:`Chart ${CH.sym} ${CH.tf}.png`,media:'image/png',data:d.split(',')[1],url:d,size:ctKB(d.length*.75)});renderChat()}catch(e){toast('Chart tidak bisa diambil')}}
-function ctPayload(){const msgs=CT.msgs.filter(m=>!m.err&&(m.text||(m.att||[]).length));const lastUsers=msgs.map((m,i)=>m.role==='user'?i:-1).filter(i=>i>=0).slice(-2);
- const out=msgs.slice(-24).map(m=>{const idx=msgs.indexOf(m);if(m.role==='assistant')return{role:'assistant',content:m.text};const c=[];
-  for(const a of m.att||[]){if(a.data&&lastUsers.includes(idx)){c.push(a.kind==='pdf'?{type:'document',source:{type:'base64',media_type:'application/pdf',data:a.data},title:a.name}:{type:'image',source:{type:'base64',media_type:a.media,data:a.data}})}else c.push({type:'text',text:`[lampiran sebelumnya: ${a.name} — sudah dibahas]`})}
-  c.push({type:'text',text:m.text||'(lihat lampiran)'});return{role:'user',content:c}});
- while(out.length&&out[0].role!=='user')out.shift();return out}
-async function ctSend(){if(CT.busy){CT.ctl?.abort();return}const cfg=aiCfg();if(!cfg.key){renderChat();return}
- const inp=$('#ctIn'),text=inp.value.trim();if(!text&&!CT.att.length)return;
- CT.msgs.push({role:'user',text,att:CT.att,at:Date.now()});CT.att=[];inp.value='';inp.style.height='';const bot={role:'assistant',text:'',at:Date.now()};CT.msgs.push(bot);CT.busy=true;renderChat();
- const sys=CT_SYS+(CT.ctx?`\n\nDATA APLIKASI (JSON, real-time saat pesan dikirim; harga dalam USDT):\n${JSON.stringify(ctData())}`:'');
- CT.ctl=new AbortController();let last=0;
- try{const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',signal:CT.ctl.signal,headers:{'content-type':'application/json','x-api-key':cfg.key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},
-   body:JSON.stringify({model:cfg.model||'claude-sonnet-5-5',max_tokens:3000,stream:true,system:sys,messages:ctPayload()})});
-  if(!r.ok){const j=await r.json().catch(()=>({}));const m=j.error?.message||('HTTP '+r.status);throw new Error(/credit|billing/i.test(m)?'Saldo kredit API habis — isi di console.anthropic.com → Billing.':/auth|x-api-key|invalid.*key/i.test(m)?'API key tidak valid. Perbarui di Pengaturan → AI.':/too large|size|exceed/i.test(m)?'Lampiran terlalu besar: '+m:m)}
-  const rd=r.body.getReader(),dec=new TextDecoder();let buf='';
-  for(;;){const{done,value}=await rd.read();if(done)break;buf+=dec.decode(value,{stream:true});let k;
-   while((k=buf.indexOf('\n\n'))>=0){const ev=buf.slice(0,k);buf=buf.slice(k+2);const line=ev.split('\n').find(l=>l.startsWith('data:'));if(!line)continue;let d;try{d=JSON.parse(line.slice(5))}catch(_){continue}
-    if(d.type==='content_block_delta'&&d.delta?.type==='text_delta'){bot.text+=d.delta.text;if(Date.now()-last>60){last=Date.now();renderChat()}}
-    else if(d.type==='error')throw new Error(d.error?.message||'error')}}
-  if(!bot.text)bot.err=`Tidak ada jawaban dari ${aiName()}.`}
- catch(e){if(e.name==='AbortError'){bot.text+=bot.text?'\n\n*(dihentikan)*':'';if(!bot.text)bot.err='Dihentikan.'}else bot.err=e.message==='Failed to fetch'?`Tidak bisa menghubungi server ${aiName()} (cek koneksi/DNS).`:'Gagal: '+e.message}
- finally{CT.busy=false;CT.ctl=null;ctSave();renderChat()}}
-function renderChatView(){renderChat();setTimeout(()=>$('#ctIn')?.focus(),50)}
-$('#ctSend').onclick=ctSend;
-$('#ctIn').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();ctSend()}});
-$('#ctIn').addEventListener('input',e=>{const t=e.target;t.style.height='';t.style.height=Math.min(220,t.scrollHeight)+'px'});
-$('#ctIn').addEventListener('paste',e=>{const fs=[...(e.clipboardData?.files||[])];if(fs.length){e.preventDefault();ctAdd(fs)}});
-$('#ctFile').onchange=e=>{ctAdd([...e.target.files]);e.target.value=''};
-$('#ctAttach').onclick=()=>$('#ctFile').click();$('#ctChart').onclick=ctAttachChart;
-$('#ctNew').onclick=async()=>{if(CT.msgs.length&&!await ask('Mulai chat baru?','Riwayat percakapan ini akan dihapus.',['Hapus & mulai baru','bad']))return;CT.ctl?.abort();CT.msgs=[];CT.att=[];ctSave();renderChat()};
-$('#ctCtx').onchange=e=>{CT.ctx=e.target.checked;ctSave();renderChat()};
-$('#ctModel').onchange=e=>{aiPick(e.target.value);renderChat();toast('AI: '+e.target.options[e.target.selectedIndex].text)};
-$('#ctChips').onclick=e=>{const b=e.target.closest('[data-q]');if(!b)return;const i=$('#ctIn');i.value=b.dataset.q;i.focus();if(b.dataset.chart)ctAttachChart()};
-document.addEventListener('click',e=>{const r=e.target.closest('[data-ctrm]');if(r){CT.att.splice(+r.dataset.ctrm,1);renderChat();return}
- const c=e.target.closest('[data-ctcopy]');if(c){const m=CT.msgs[+c.dataset.ctcopy];navigator.clipboard?.writeText(m.text).then(()=>toast('Disalin'),()=>toast('Gagal menyalin'))}});
-{const v=$('#v-aichat');['dragenter','dragover'].forEach(t=>v.addEventListener(t,e=>{if([...e.dataTransfer.types].includes('Files')){e.preventDefault();v.classList.add('ctdrop')}}));
- ['dragleave','drop'].forEach(t=>v.addEventListener(t,e=>{if(t==='dragleave'&&v.contains(e.relatedTarget))return;v.classList.remove('ctdrop')}));
- v.addEventListener('drop',e=>{e.preventDefault();ctAdd([...e.dataTransfer.files])})}
-
 applyTheme();applyPrivacy();
 /* ========== router & wiring ========== */
-const VIEWS={dashboard:renderDash,jurnal:renderJournal,planner:()=>{const f=$('#pForm');if(!f||!f.contains(document.activeElement)||!f.innerHTML)renderPlannerForm();renderPlanner()},analitik:renderAnalytics,kalender:renderCal,pasar:renderMarket,berita:renderNewsView,aichat:renderChatView,advisor:renderAdvisorView,chart:renderChart,'risk-lab':runMC,pengaturan:renderSettings};
+const VIEWS={dashboard:renderDash,jurnal:renderJournal,planner:()=>{const f=$('#pForm');if(!f||!f.contains(document.activeElement)||!f.innerHTML)renderPlannerForm();renderPlanner()},analitik:renderAnalytics,kalender:renderCal,pasar:renderMarket,berita:renderNewsView,advisor:renderAdvisorView,chart:renderChart,'risk-lab':runMC,pengaturan:renderSettings};
 function route(){renderAlertBar();let v=location.hash.slice(1);if(!VIEWS[v])v='dashboard';if(v!=='pasar'&&v!=='advisor'&&!((v==='dashboard'||v==='jurnal')&&needLive()))mkStop();if(v!=='chart')chStopWS();$$('section.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
  $$('#tabs a').forEach(a=>{if(a.hash==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  try{VIEWS[v]()}catch(e){console.error(e)}window.scrollTo(0,0)}
@@ -2838,7 +2650,7 @@ const rerender=()=>{const v=location.hash.slice(1)||'dashboard';if(['dashboard',
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',rerender);
 new MutationObserver(rerender).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 route();
-window.__JFP={DB:()=>DB,calc,stats,plan:()=>plan(),CH:()=>CH,X:{chCalc,chAnalyze,explain},DM:{dmCreate,dmSync,dmStats,list:()=>DML()},NEWS:()=>NEWS,CT:()=>CT,ctMD,TT:()=>TT,mtfVerdict,MTF:()=>MTF,BT:()=>BT,btRun,NI:()=>NI,NLOG:()=>NLOG(),WH:()=>WH,whSum};
+window.__JFP={DB:()=>DB,calc,stats,plan:()=>plan(),CH:()=>CH,X:{chCalc,chAnalyze,explain},DM:{dmCreate,dmSync,dmStats,list:()=>DML()},NEWS:()=>NEWS,TT:()=>TT,mtfVerdict,MTF:()=>MTF,BT:()=>BT,btRun,NI:()=>NI,NLOG:()=>NLOG(),WH:()=>WH,whSum};
 }
 </script>
 </body>
