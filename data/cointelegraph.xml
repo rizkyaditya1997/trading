@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 21:37:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:09:38 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,39 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Here’s what happened in crypto today</title>
+      <pubDate>Wed, 09 Dec 2026 22:26:52 +0000</pubDate>
+      <atom:updated>Wed, 09 Dec 2026 22:27:01 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
+      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
+      <dc:creator>Cointelegraph by Ana Paula Pereira</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief</title>
+      <pubDate>Wed, 09 Dec 2026 22:23:37 +0000</pubDate>
+      <atom:updated>Wed, 09 Dec 2026 22:23:45 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027</guid>
+      <link><![CDATA[https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E7PNA6FY5295681V8XVCZ3/kevin-warsh-fed-governor.jpg" alt="Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief" class="type:primaryImage"></p><p>The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E7PNA6FY5295681V8XVCZ3/kevin-warsh-fed-governor.jpg" fileSize="802415" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E7PNA6FY5295681V8XVCZ3/kevin-warsh-fed-governor.jpg" length="802415" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Cypherpunk moves to shore up share price with reverse stock split</title>
       <pubDate>Wed, 09 Dec 2026 21:19:34 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 21:27:47 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 21:57:29 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq</guid>
       <link><![CDATA[https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E8A4NW8W2TYHFMVCKJJDTE/hi-staking-explained-zcash.png" alt="Cypherpunk moves to shore up share price with reverse stock split" class="type:primaryImage"></p><p>The Zcash treasury and mining company’s shares have fallen 41% over the past month, nearing Nasdaq’s $1 minimum bid price requirement.</p>]]></description>
@@ -156,12 +186,12 @@
       <category>Latest News</category>
     </item>
     <item>
-      <title>Bitcoin’s race to post quantum and post AI: Will it upgrade in time?</title>
+      <title>Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?</title>
       <pubDate>Wed, 09 Dec 2026 13:30:00 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 21:36:20 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 23:08:12 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time</guid>
       <link><![CDATA[https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CD585MJ0DXNTR8WXCABBWQ/chained-bitcoin-cover.png" alt="Bitcoin’s race to post quantum and post AI: Will it upgrade in time?" class="type:primaryImage"></p><p>‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CD585MJ0DXNTR8WXCABBWQ/chained-bitcoin-cover.png" alt="Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?" class="type:primaryImage"></p><p>‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.
 </p>]]></description>
       <dc:creator>Cointelegraph by Andrew Fenton</dc:creator>
       <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CD585MJ0DXNTR8WXCABBWQ/chained-bitcoin-cover.png" fileSize="8324219" type="image/png" medium="image" height="1530" width="2720">
@@ -186,21 +216,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W4DT6X2QGZPW2Z4XXWSZW4/hi-setting-the-foundation-for-web3-starts-with-proper-infrastructure.jpg" length="514870" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Here’s what happened in crypto today</title>
-      <pubDate>Wed, 09 Dec 2026 13:24:23 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 17:51:56 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
-      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
-      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
     <item>
@@ -458,21 +473,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2.jpg" length="581781" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms </title>
-      <pubDate>Tue, 08 Dec 2026 14:20:01 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 15:38:13 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes</guid>
-      <link><![CDATA[https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AY83XMZC2FDPMKTHV99APJ/regulations-eu-europe.jpg" alt="ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms " class="type:primaryImage"></p><p>A mid-2027 upgrade will add settlement finality in the Eurosystem DLT and extend settlement hours. The Appia blueprint is targeted for later in 2028.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AY83XMZC2FDPMKTHV99APJ/regulations-eu-europe.jpg" fileSize="644640" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AY83XMZC2FDPMKTHV99APJ/regulations-eu-europe.jpg" length="644640" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
