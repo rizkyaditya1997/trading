@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 11:39:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:35:00 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,55 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Bitcoin’s race to PQAI: Will it upgrade in time?</title>
+      <pubDate>Wed, 09 Dec 2026 13:30:00 +0000</pubDate>
+      <atom:updated>Wed, 09 Dec 2026 12:23:44 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time</guid>
+      <link><![CDATA[https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CD585MJ0DXNTR8WXCABBWQ/chained-bitcoin-cover.png" alt="Bitcoin’s race to PQAI: Will it upgrade in time?" class="type:primaryImage"></p><p>‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.
+</p>]]></description>
+      <dc:creator>Cointelegraph by Andrew Fenton</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CD585MJ0DXNTR8WXCABBWQ/chained-bitcoin-cover.png" fileSize="8324219" type="image/png" medium="image" height="1530" width="2720">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CD585MJ0DXNTR8WXCABBWQ/chained-bitcoin-cover.png" length="8324219" type="image/png"/>
+      <category>Magazine</category>
+    </item>
+    <item>
+      <title>Here’s what happened in crypto today</title>
+      <pubDate>Wed, 09 Dec 2026 13:24:23 +0000</pubDate>
+      <atom:updated>Wed, 09 Dec 2026 13:24:31 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
+      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
+      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>AI anxiety and housing costs push young US adults toward speculation</title>
+      <pubDate>Wed, 09 Dec 2026 12:59:48 +0000</pubDate>
+      <atom:updated>Wed, 09 Dec 2026 12:59:53 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi</guid>
+      <link><![CDATA[https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DCBWV25TAWB9GTEQZDVWPZ/first-2-days-of-unitize-crypto-conference-round-up.jpg" alt="AI anxiety and housing costs push young US adults toward speculation" class="type:primaryImage"></p><p>Rising barriers to homeownership and AI-driven job uncertainty may be making speculative bets more appealing to young Americans.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DCBWV25TAWB9GTEQZDVWPZ/first-2-days-of-unitize-crypto-conference-round-up.jpg" fileSize="426414" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DCBWV25TAWB9GTEQZDVWPZ/first-2-days-of-unitize-crypto-conference-round-up.jpg" length="426414" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Bitcoin’s realized price fell for a month before crash to $40.8K</title>
       <pubDate>Wed, 09 Dec 2026 11:05:16 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 11:05:28 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 13:32:44 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp" alt="Bitcoin’s realized price fell for a month before crash to $40.8K" class="type:primaryImage"></p><p>Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years.</p>]]></description>
@@ -34,7 +80,7 @@
     <item>
       <title>Hyperliquid weekly fees hit record $39M as HYPE price falls</title>
       <pubDate>Wed, 09 Dec 2026 10:51:03 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 10:51:08 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 13:13:18 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline</guid>
       <link><![CDATA[https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SSXM07R00FXVHJM9C31XXF/wall-warning-hyperliquid-2.jpg" alt="Hyperliquid weekly fees hit record $39M as HYPE price falls" class="type:primaryImage"></p><p>Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days.</p>]]></description>
@@ -49,7 +95,7 @@
     <item>
       <title>Cboe taps Ondo to explore US trading venue for tokenized stocks</title>
       <pubDate>Wed, 09 Dec 2026 10:01:29 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 10:01:35 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 13:05:06 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue</guid>
       <link><![CDATA[https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D2SN9NCSFS27DMFJWHABPG/hi-what-is-insider-trading-cboe-1.jpg" alt="Cboe taps Ondo to explore US trading venue for tokenized stocks" class="type:primaryImage"></p><p>Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain for eligible investors overseas.</p>]]></description>
@@ -90,21 +136,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5VG5FEK5DYH3VAXH3PE69X7/bitcoin-etf-7.jpg" length="592148" type="image/jpeg"/>
       <category>Markets</category>
-    </item>
-    <item>
-      <title>Here’s what happened in crypto today</title>
-      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 10:04:39 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
-      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
-      <category>Latest News</category>
     </item>
     <item>
       <title>Ethereum’s post-quantum testnet hums along 18 hours after launch</title>
@@ -338,7 +369,7 @@
     <item>
       <title>EU weighs KuCoin transaction ban in new Russia sanctions package</title>
       <pubDate>Tue, 08 Dec 2026 12:11:06 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 11:24:24 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 13:26:32 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package</guid>
       <link><![CDATA[https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ANYAM2B7EFV6PZC0VSRPZ5/kucoin-eu-blocked.png" alt="EU weighs KuCoin transaction ban in new Russia sanctions package" class="type:primaryImage"></p><p>Austria’s financial regulator said Monday it had ordered KuCoin’s Austrian entity to halt operations to ensure compliance with EU sanctions.</p>]]></description>
@@ -446,36 +477,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S2WWX28WTFRBM0ZT2S613A/magazineq-day-fact-check-all-21m-bitcoin-are-at-risk-to-quantum-computers.jpg" length="589048" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography</title>
-      <pubDate>Tue, 08 Dec 2026 04:57:35 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 02:30:18 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography</guid>
-      <link><![CDATA[https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99YYRTJQD1PDYQAF4TGXVBX/hi-quantum-computers-could-bring-lost-bitcoin-back-to-life-heres-how-2.jpg" alt="Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography" class="type:primaryImage"></p><p>The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99YYRTJQD1PDYQAF4TGXVBX/hi-quantum-computers-could-bring-lost-bitcoin-back-to-life-heres-how-2.jpg" fileSize="718449" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99YYRTJQD1PDYQAF4TGXVBX/hi-quantum-computers-could-bring-lost-bitcoin-back-to-life-heres-how-2.jpg" length="718449" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap</title>
-      <pubDate>Tue, 08 Dec 2026 03:22:43 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 06:03:49 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap</guid>
-      <link><![CDATA[https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99SQKW2B01FAPKZ43N1XWPH/hi-an-overview-of-post-quantum-threats-to-pow-cryptocurrencies.jpg" alt="Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap" class="type:primaryImage"></p><p>Founding members of the “Post-Quantum Readiness Group” will work toward common post-quantum security standards and aim to upgrade the infrastructure supporting Tempo by Q1 2027.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99SQKW2B01FAPKZ43N1XWPH/hi-an-overview-of-post-quantum-threats-to-pow-cryptocurrencies.jpg" fileSize="313736" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99SQKW2B01FAPKZ43N1XWPH/hi-an-overview-of-post-quantum-threats-to-pow-cryptocurrencies.jpg" length="313736" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
