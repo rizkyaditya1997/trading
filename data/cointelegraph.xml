@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 15:35:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:25:45 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,12 +17,44 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
-      <title>Polymarket says funding commitments exceed target amid delay report</title>
+      <title>Wall Street already has the customers crypto wants</title>
+      <pubDate>Wed, 09 Dec 2026 17:21:03 +0000</pubDate>
+      <atom:updated>Wed, 09 Dec 2026 17:22:00 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants</guid>
+      <link><![CDATA[https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DTZ9D301REPVPWWGX5X2HC/hi-pacs-in-crypto-and-blockchain.jpg" alt="Wall Street already has the customers crypto wants" class="type:primaryImage"></p><p>A proposed SEC rule could lower the cost of offering crypto for brokerages that already manage trillions of dollars in client assets.</p>]]></description>
+      <dc:creator>Cointelegraph by Adrian Zmudzinski</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DTZ9D301REPVPWWGX5X2HC/hi-pacs-in-crypto-and-blockchain.jpg" fileSize="431024" type="image/jpeg" medium="image" height="966" width="1450">
+        <caption>crypto institutions</caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">crypto institutions</media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DTZ9D301REPVPWWGX5X2HC/hi-pacs-in-crypto-and-blockchain.jpg" length="431024" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitcoin reclaims $50K as markets await Fed rate decision</title>
+      <pubDate>Wed, 09 Dec 2026 16:27:50 +0000</pubDate>
+      <atom:updated>Wed, 09 Dec 2026 17:24:11 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DQVJE8R9ED29X56TYMG5TM/article-covers-124380-bitcoin-hits-50k-first-time-since-dec-2021-960x640.webp" alt="Bitcoin reclaims $50K as markets await Fed rate decision" class="type:primaryImage"></p><p>Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.</p>]]></description>
+      <dc:creator>Cointelegraph by William Suberg</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DQVJE8R9ED29X56TYMG5TM/article-covers-124380-bitcoin-hits-50k-first-time-since-dec-2021-960x640.webp" fileSize="190076" type="image/webp" medium="image" height="640" width="960">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DQVJE8R9ED29X56TYMG5TM/article-covers-124380-bitcoin-hits-50k-first-time-since-dec-2021-960x640.webp" length="190076" type="image/webp"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Polymarket says secured funds and pledges top fundraising target</title>
       <pubDate>Wed, 09 Dec 2026 14:41:15 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 14:52:28 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 17:16:53 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report</guid>
       <link><![CDATA[https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DEQPC6MAGNPS9XD97S7M29/woman-office-screen-computer-polymarket-1.jpg" alt="Polymarket says funding commitments exceed target amid delay report" class="type:primaryImage"></p><p>Polymarket says secured capital and investor commitments exceed its financing target amid reported concerns over competition and political backlash.</p>]]></description>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DEQPC6MAGNPS9XD97S7M29/woman-office-screen-computer-polymarket-1.jpg" alt="Polymarket says secured funds and pledges top fundraising target" class="type:primaryImage"></p><p>The Financial Times reported earlier that investor concerns about competition from Kalshi and political backlash have delayed Polymarket’s proposed $1 billion round.</p>]]></description>
       <dc:creator>Cointelegraph by Helen Partz</dc:creator>
       <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DEQPC6MAGNPS9XD97S7M29/woman-office-screen-computer-polymarket-1.jpg" fileSize="251061" type="image/jpeg" medium="image" height="966" width="1450">
         <credit>Cointelegraph</credit>
@@ -34,7 +66,7 @@
     <item>
       <title>Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines</title>
       <pubDate>Wed, 09 Dec 2026 14:16:46 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 15:07:13 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 15:55:09 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines</guid>
       <link><![CDATA[https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M66WK9FWJATF4KMADN8DRH10/hi-will-googles-quantum-supremacy-break-bitcoin-in-2022.jpg" alt="Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines" class="type:primaryImage"></p><p>The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware.</p>]]></description>
@@ -82,7 +114,7 @@
     <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Wed, 09 Dec 2026 13:24:23 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 14:31:00 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 15:47:03 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
       <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
@@ -97,7 +129,7 @@
     <item>
       <title>AI anxiety and housing costs push young US adults toward speculation</title>
       <pubDate>Wed, 09 Dec 2026 12:59:48 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 12:59:53 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 17:08:14 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi</guid>
       <link><![CDATA[https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DCBWV25TAWB9GTEQZDVWPZ/first-2-days-of-unitize-crypto-conference-round-up.jpg" alt="AI anxiety and housing costs push young US adults toward speculation" class="type:primaryImage"></p><p>Rising barriers to homeownership and AI-driven job uncertainty may be making speculative bets more appealing to young Americans.</p>]]></description>
@@ -112,7 +144,7 @@
     <item>
       <title>Bitcoin’s realized price fell for a month before crash to $40.8K</title>
       <pubDate>Wed, 09 Dec 2026 11:05:16 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 15:10:01 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 16:10:41 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp" alt="Bitcoin’s realized price fell for a month before crash to $40.8K" class="type:primaryImage"></p><p>Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years.</p>]]></description>
@@ -247,16 +279,16 @@
     <item>
       <title>Nexo eyes 2 crypto exchange deals before year-end as funding tightens</title>
       <pubDate>Tue, 08 Dec 2026 21:19:13 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 15:21:24 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 15:46:17 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens</guid>
       <link><![CDATA[https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DP9ZK1NV9HHA9KENX41MTR/bithumb-acquisition-deal-off-4.png" alt="Nexo eyes 2 crypto exchange deals before year-end as funding tightens" class="type:primaryImage"></p><p>The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’s downturn squeezes the industry.</p>]]></description>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png" alt="Nexo eyes 2 crypto exchange deals before year-end as funding tightens" class="type:primaryImage"></p><p>The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’s downturn squeezes the industry.</p>]]></description>
       <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DP9ZK1NV9HHA9KENX41MTR/bithumb-acquisition-deal-off-4.png" fileSize="1339087" type="image/png" medium="image" height="848" width="1264">
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png" fileSize="1345524" type="image/png" medium="image" height="848" width="1264">
         <credit>Cointelegraph</credit>
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DP9ZK1NV9HHA9KENX41MTR/bithumb-acquisition-deal-off-4.png" length="1339087" type="image/png"/>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png" length="1345524" type="image/png"/>
       <category>Latest News</category>
     </item>
     <item>
@@ -445,38 +477,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AK1ZWSJFEPGBGJZJ780XMG/apecoin-token.jpg" length="374992" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Singapore’s largest bank opens its gold vault to retail with 1-gram tokens</title>
-      <pubDate>Tue, 08 Dec 2026 10:31:57 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 11:04:19 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors</guid>
-      <link><![CDATA[https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AJ6YKDE5HA46PWQ5BM8NE6/hi-what-are-tokenized-debt-instruments.jpg" alt="Singapore’s largest bank opens its gold vault to retail with 1-gram tokens" class="type:primaryImage"></p><p>DBS and POSB customers can trade gold tokens through the digibank app, with each token backed by one gram of bullion in a DBS vault in Singapore.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AJ6YKDE5HA46PWQ5BM8NE6/hi-what-are-tokenized-debt-instruments.jpg" fileSize="521394" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AJ6YKDE5HA46PWQ5BM8NE6/hi-what-are-tokenized-debt-instruments.jpg" length="521394" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures</title>
-      <pubDate>Tue, 08 Dec 2026 10:03:06 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 02:30:08 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin</guid>
-      <link><![CDATA[https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AFBT5PZP462XJZHNG33383/smaller-pink-suitcase.png" alt="BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures" class="type:primaryImage"></p><p>Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification.</p>]]></description>
-      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AFBT5PZP462XJZHNG33383/smaller-pink-suitcase.png" fileSize="3218320" type="image/png" medium="image" height="966" width="1450">
-        <caption>bitcoin walking with two suitcases one smaller than other</caption>
-        <credit>Cointelegraph</credit>
-        <media:description type="plain">bitcoin walking with two suitcases one smaller than other</media:description>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AFBT5PZP462XJZHNG33383/smaller-pink-suitcase.png" length="3218320" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
