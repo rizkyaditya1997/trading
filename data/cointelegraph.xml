@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 07:48:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:54:16 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,39 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Ethereum Foundation declares ‘war mode’ to fast-track quantum security</title>
+      <pubDate>Wed, 09 Dec 2026 08:56:39 +0000</pubDate>
+      <atom:updated>Wed, 09 Dec 2026 09:10:59 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode</guid>
+      <link><![CDATA[https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M77HNTV6D5P7J0G2ASP711HK/hi-quantum-computer-and-ethereum.jpg" alt="Ethereum Foundation declares ‘war mode’ to fast-track quantum security" class="type:primaryImage"></p><p>The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer against quantum and AI threats.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M77HNTV6D5P7J0G2ASP711HK/hi-quantum-computer-and-ethereum.jpg" fileSize="696199" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M77HNTV6D5P7J0G2ASP711HK/hi-quantum-computer-and-ethereum.jpg" length="696199" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows</title>
+      <pubDate>Wed, 09 Dec 2026 08:20:00 +0000</pubDate>
+      <atom:updated>Wed, 09 Dec 2026 08:20:13 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5VG5FEK5DYH3VAXH3PE69X7/bitcoin-etf-7.jpg" alt="Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows" class="type:primaryImage"></p><p>US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5VG5FEK5DYH3VAXH3PE69X7/bitcoin-etf-7.jpg" fileSize="592148" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5VG5FEK5DYH3VAXH3PE69X7/bitcoin-etf-7.jpg" length="592148" type="image/jpeg"/>
+      <category>Markets</category>
+    </item>
+    <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 05:48:11 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 08:15:34 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
       <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
@@ -34,7 +64,7 @@
     <item>
       <title>Ethereum’s post-quantum testnet hums along 18 hours after launch</title>
       <pubDate>Wed, 09 Dec 2026 05:44:07 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 06:50:34 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 08:20:23 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting</guid>
       <link><![CDATA[https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg" alt="Ethereum’s post-quantum testnet hums along 18 hours after launch" class="type:primaryImage"></p><p>Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.</p>]]></description>
@@ -448,36 +478,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M994G2KZQVADQYV32E6K8CDK/falling-tokens-capitol.png" length="3107956" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bitcoin regains ground as investors weigh quantum risks, Fed decision</title>
-      <pubDate>Mon, 07 Dec 2026 21:21:48 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 06:59:48 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision</guid>
-      <link><![CDATA[https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992MQ7GK67VNMY4MT68XN6Z/hi-what-determines-bitcoins-price-across-exchanges.png" alt="Bitcoin regains ground as investors weigh quantum risks, Fed decision" class="type:primaryImage"></p><p>Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.</p>]]></description>
-      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992MQ7GK67VNMY4MT68XN6Z/hi-what-determines-bitcoins-price-across-exchanges.png" fileSize="1451466" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992MQ7GK67VNMY4MT68XN6Z/hi-what-determines-bitcoins-price-across-exchanges.png" length="1451466" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Kalshi asks Supreme Court to hold off on sports betting case</title>
-      <pubDate>Mon, 07 Dec 2026 20:21:25 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 06:52:55 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case</guid>
-      <link><![CDATA[https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M990CJ47X8RFV1XWYJPWDKBM/court-vs-kalshi-2.png" alt="Kalshi asks Supreme Court to hold off on sports betting case" class="type:primaryImage"></p><p>The prediction market operator argues that new CFTC rules could resolve a split among US courts over whether states can regulate sports event contracts.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M990CJ47X8RFV1XWYJPWDKBM/court-vs-kalshi-2.png" fileSize="1675975" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M990CJ47X8RFV1XWYJPWDKBM/court-vs-kalshi-2.png" length="1675975" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
