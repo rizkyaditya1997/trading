@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 20:16:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:37:03 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,39 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Cypherpunk moves to shore up share price with reverse stock split</title>
+      <pubDate>Wed, 09 Dec 2026 21:19:34 +0000</pubDate>
+      <atom:updated>Wed, 09 Dec 2026 21:27:47 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq</guid>
+      <link><![CDATA[https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E8A4NW8W2TYHFMVCKJJDTE/hi-staking-explained-zcash.png" alt="Cypherpunk moves to shore up share price with reverse stock split" class="type:primaryImage"></p><p>The Zcash treasury and mining company’s shares have fallen 41% over the past month, nearing Nasdaq’s $1 minimum bid price requirement.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E8A4NW8W2TYHFMVCKJJDTE/hi-staking-explained-zcash.png" fileSize="1384281" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E8A4NW8W2TYHFMVCKJJDTE/hi-staking-explained-zcash.png" length="1384281" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint</title>
+      <pubDate>Wed, 09 Dec 2026 20:54:53 +0000</pubDate>
+      <atom:updated>Wed, 09 Dec 2026 21:20:26 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint</guid>
+      <link><![CDATA[https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E5P1PP1TGDV1006QBWD005/hi-cynthia-lummis2.png" alt="Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint" class="type:primaryImage"></p><p>Speaking at the Blockchain Association’s Policy Summit, the Wyoming senator said the bill could still guide federal rules on digital asset classification and disclosure.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E5P1PP1TGDV1006QBWD005/hi-cynthia-lummis2.png" fileSize="1716671" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E5P1PP1TGDV1006QBWD005/hi-cynthia-lummis2.png" length="1716671" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Fed raises rates by 25 basis points, projects further hikes in 2027</title>
       <pubDate>Wed, 09 Dec 2026 19:05:45 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 20:15:59 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 21:05:24 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook</guid>
       <link><![CDATA[https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E26R13N4H1C1C29N9AZAZ4/kevin-warsh-fed-2.jpg" alt="Fed raises rates by 25 basis points, projects further hikes in 2027" class="type:primaryImage"></p><p>The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.</p>]]></description>
@@ -126,12 +156,12 @@
       <category>Latest News</category>
     </item>
     <item>
-      <title>Bitcoin’s race to PQAI: Will it upgrade in time?</title>
+      <title>Bitcoin’s race to post quantum and post AI: Will it upgrade in time?</title>
       <pubDate>Wed, 09 Dec 2026 13:30:00 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 12:23:44 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 21:36:20 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time</guid>
       <link><![CDATA[https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CD585MJ0DXNTR8WXCABBWQ/chained-bitcoin-cover.png" alt="Bitcoin’s race to PQAI: Will it upgrade in time?" class="type:primaryImage"></p><p>‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CD585MJ0DXNTR8WXCABBWQ/chained-bitcoin-cover.png" alt="Bitcoin’s race to post quantum and post AI: Will it upgrade in time?" class="type:primaryImage"></p><p>‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.
 </p>]]></description>
       <dc:creator>Cointelegraph by Andrew Fenton</dc:creator>
       <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CD585MJ0DXNTR8WXCABBWQ/chained-bitcoin-cover.png" fileSize="8324219" type="image/png" medium="image" height="1530" width="2720">
@@ -444,38 +474,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AY83XMZC2FDPMKTHV99APJ/regulations-eu-europe.jpg" length="644640" type="image/jpeg"/>
       <category>Latest News</category>
-    </item>
-    <item>
-      <title>Zcash poll sees near-unanimous support for quantum security measures</title>
-      <pubDate>Tue, 08 Dec 2026 13:43:40 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 14:12:16 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures</guid>
-      <link><![CDATA[https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AXCEARKR4H5D454WMA9CD6/quantum-computer-background.png" alt="Zcash poll sees near-unanimous support for quantum security measures" class="type:primaryImage"></p><p>Zcash developers are accelerating efforts to protect the network against cryptographic threats, but disagree over ZEC holders’ role in determining security response.</p>]]></description>
-      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AXCEARKR4H5D454WMA9CD6/quantum-computer-background.png" fileSize="3820146" type="image/png" medium="image" height="966" width="1450">
-        <caption>token with zcash sign with quantum computer in background</caption>
-        <credit>Cointelegraph</credit>
-        <media:description type="plain">token with zcash sign with quantum computer in background</media:description>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AXCEARKR4H5D454WMA9CD6/quantum-computer-background.png" length="3820146" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu</title>
-      <pubDate>Tue, 08 Dec 2026 13:30:00 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 02:59:02 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu</guid>
-      <link><![CDATA[https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98FN9SR7YJ87ZXEBKNP27P3/cointelegraph-alice-liu-illustration.png" alt="Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu" class="type:primaryImage"></p><p>CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.</p>]]></description>
-      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98FN9SR7YJ87ZXEBKNP27P3/cointelegraph-alice-liu-illustration.png" fileSize="3040586" type="image/png" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98FN9SR7YJ87ZXEBKNP27P3/cointelegraph-alice-liu-illustration.png" length="3040586" type="image/png"/>
-      <category>Magazine</category>
     </item>
   </channel>
 </rss>
