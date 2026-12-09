@@ -2,7 +2,13 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1f17">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Jurnal Futures">
+<link rel="apple-touch-icon" id="appIcon" href="">
 <title>Jurnal Futures Pro</title>
 <meta name="description" content="Jurnal trading Binance Futures: dashboard, analitik, pre-trade planner, kalender PnL, dan simulasi Monte Carlo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -174,6 +180,28 @@ button.sm{min-height:32px;padding:0 10px;font-size:13px}
 .rp{display:block;font-style:normal;font-size:12px;color:var(--mute);line-height:1.3;white-space:nowrap}dd .rp,.kpi .rp{display:block}.rpi{font-size:11.5px;color:var(--mute)}
 .mtft{width:100%;border-collapse:collapse}.mtft td{padding:7px 4px;border-bottom:1px solid var(--line);vertical-align:middle}.mtft tr{cursor:pointer}.mtft tr:hover td,.mtft tr.on td{background:color-mix(in srgb,var(--ink) 6%,transparent)}.mtft td:last-child{max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .sugfix{position:fixed;right:auto;z-index:1000}.sugwrap{position:relative;flex:1;min-width:0}.sugwrap input{width:100%}.sug{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:60;background:var(--card,var(--bg));border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.25);max-height:360px;overflow:auto;padding:4px}.sugi{display:grid;grid-template-columns:1fr auto 70px;gap:10px;align-items:center;padding:8px 10px;border-radius:8px;cursor:pointer}.sugi .small{text-align:right}.sugi:hover,.sugi.on{background:color-mix(in srgb,var(--ink) 9%,transparent)}
+.hb{position:relative}.hbn{position:absolute;top:2px;right:2px;min-width:16px;height:16px;border-radius:8px;background:#e0a100;color:#000;font:700 10px/16px system-ui;padding:0 4px;text-align:center}
+.alrban{position:fixed;left:50%;top:10px;transform:translateX(-50%);z-index:1200;display:flex;gap:14px;align-items:center;background:#e0a100;color:#111;padding:12px 16px;border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.35);max-width:94vw;animation:alrp 1s ease-in-out infinite alternate}.alrban div{display:flex;flex-direction:column}.alrban b{font-size:16px}.alrban span{font-size:12.5px}.alrban button{background:#111;color:#fff;border:0;white-space:nowrap}@keyframes alrp{from{box-shadow:0 0 0 0 rgba(224,161,0,.7)}to{box-shadow:0 0 0 14px rgba(224,161,0,0)}}
+
+/* ===== mobile ===== */
+.bnav,.bsheet{display:none}
+@media(max-width:760px){
+ nav.tabs{display:none}
+ .topin{flex-wrap:nowrap;padding:8px 12px;padding-top:max(8px,env(safe-area-inset-top))}.brand{font-size:15px;gap:8px;min-width:0}.brand .bt{overflow:hidden;text-overflow:ellipsis}
+ .hbtns{margin-left:auto;gap:2px}.hb{min-width:38px;padding:0 6px}.topbtn{padding:0 12px}
+ main{padding:16px 12px calc(84px + env(safe-area-inset-bottom))}
+ .vhead h1{font-size:26px}
+ .bnav{display:grid;grid-template-columns:repeat(6,1fr);position:fixed;left:0;right:0;bottom:0;z-index:40;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:4px 2px calc(4px + env(safe-area-inset-bottom))}
+ .bnav a,.bnav button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 0;border:0;background:none;color:var(--mute);font:600 10.5px/1.1 inherit;text-decoration:none;min-height:52px;justify-content:center;border-radius:10px}
+ .bnav a[aria-current],.bnav button.on{color:var(--up)}.bnav a[aria-current] svg,.bnav button.on svg{stroke-width:2.4}
+ .bsheet{display:block;position:fixed;inset:0;z-index:39;background:rgba(0,0,0,.35)}.bsheet[hidden]{display:none}
+ .bsin{position:absolute;left:8px;right:8px;bottom:calc(70px + env(safe-area-inset-bottom));background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:8px;display:grid;grid-template-columns:1fr 1fr;gap:6px;box-shadow:0 -10px 40px rgba(0,0,0,.25)}
+ .bsin a,.bsin button{padding:14px 12px;border-radius:10px;background:var(--bg2);color:var(--ink);text-decoration:none;font-weight:600;border:0;text-align:left;font-size:15px}.bsin a[aria-current]{outline:2px solid var(--up)}
+ .toast{bottom:calc(82px + env(safe-area-inset-bottom))}
+ .pmini{bottom:calc(76px + env(safe-area-inset-bottom))!important}
+ .alrban{top:max(10px,env(safe-area-inset-top))}
+ dialog{width:100vw;max-width:100vw;max-height:94dvh;border-radius:16px 16px 0 0;margin:auto auto 0}
+}
 .avgrid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
 .pick{display:flex;flex-direction:column;gap:10px}
 .xk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0 6px;padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -265,9 +293,21 @@ details.how summary{cursor:pointer;font-weight:600}
   <a href="#risk-lab">Risk Lab</a>
   <a href="#pengaturan">Pengaturan</a>
  </nav>
- <div class="hbtns"><button class="ghost hb" id="btnHide" title="Mode kantor: layar samaran (tombol `)" aria-label="Mode kantor"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c5 0 9 5 9 7a11 11 0 0 1-2.4 3.4M6.3 6.3C4 7.8 3 10.6 3 12c0 2 4 7 9 7a9 9 0 0 0 4.2-1"/></svg></button><button class="ghost hb" id="btnTheme"></button><button class="pri topbtn" id="btnNew" title="Tambah trade baru (tombol N)">+ Trade</button></div>
+ <div class="hbtns"><button class="ghost hb" id="btnAlr" title="Alert harga (bunyi)" aria-label="Alert harga"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><b id="alrN" class="hbn" hidden>0</b></button><button class="ghost hb" id="btnHide" title="Mode kantor: layar samaran (tombol `)" aria-label="Mode kantor"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c5 0 9 5 9 7a11 11 0 0 1-2.4 3.4M6.3 6.3C4 7.8 3 10.6 3 12c0 2 4 7 9 7a9 9 0 0 0 4.2-1"/></svg></button><button class="ghost hb" id="btnTheme"></button><button class="pri topbtn" id="btnNew" title="Tambah trade baru (tombol N)">+ Trade</button></div>
 </div></header>
 <div id="alertBar" class="alertbar" hidden></div>
+<nav class="bnav" id="bnav" aria-label="Menu utama">
+ <a href="#dashboard"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg><span>Home</span></a>
+ <a href="#jurnal"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3 6h.01M3 12h.01M3 18h.01"/></svg><span>Jurnal</span></a>
+ <a href="#pasar"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Pasar</span></a>
+ <a href="#chart"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v4M7 15v6M17 3v8M17 17v4"/><rect x="5" y="7" width="4" height="8" rx="1"/><rect x="15" y="11" width="4" height="6" rx="1"/></svg><span>Chart</span></a>
+ <a href="#advisor"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M9 14h.01M15 14h.01"/></svg><span>Advisor</span></a>
+ <button type="button" id="bnMore" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg><span>Lainnya</span></button>
+</nav>
+<div class="bsheet" id="bsheet" hidden><div class="bsin">
+ <a href="#berita">Berita</a><a href="#planner">Planner</a><a href="#analitik">Analitik</a><a href="#kalender">Kalender</a><a href="#risk-lab">Risk Lab</a><a href="#pengaturan">Pengaturan</a>
+ <button type="button" id="bsAlr">🔔 Alert harga</button><button type="button" id="bsInstall">📲 Pasang di layar utama</button>
+</div></div>
 <div id="disguise" hidden></div>
 
 <main>
@@ -406,7 +446,7 @@ details.how summary{cursor:pointer;font-weight:600}
 <!-- CHART -->
 <section class="view" id="v-chart">
  <div class="vhead"><div><h1 id="chTitle">Chart</h1><p>Scroll / cubit untuk zoom, seret untuk geser, klik dua kali untuk reset. AI menggambar support/resistance, trendline, pola chart & candle, divergensi, Fibonacci, dan rencana entry otomatis.</p></div>
-  <div class="acts" style="align-items:center"><span class="pill" id="chLive">—</span><button id="chRe" class="sm">Analisis ulang</button><button id="chTV" class="sm">TradingView penuh</button></div></div>
+  <div class="acts" style="align-items:center"><span class="pill" id="chLive">—</span><button id="chAlr" class="sm" title="Pasang alert harga untuk pair ini">🔔 Alert</button><button id="chRe" class="sm">Analisis ulang</button><button id="chTV" class="sm">TradingView penuh</button></div></div>
  <div class="chbar">
   <div style="display:flex;gap:6px;min-width:220px;flex:1 1 220px"><div class="sugwrap"><input id="chSym" placeholder="Cari coin… mis. BTC" autocomplete="off" spellcheck="false" style="text-transform:uppercase" aria-label="Pair" role="combobox" aria-expanded="false" aria-controls="chSug"><div id="chSug" class="sug" role="listbox" hidden></div></div><button id="chGo">Buka</button></div>
   <div class="seg" id="chTf"><button data-tf="1m">1m</button><button data-tf="5m">5m</button><button data-tf="15m">15m</button><button data-tf="1h">1j</button><button data-tf="4h">4j</button><button data-tf="1d">1H</button></div>
@@ -456,7 +496,7 @@ details.how summary{cursor:pointer;font-weight:600}
    </div>
    <p class="hint" id="sInfo"></p>
   </div>
-  <div class="stackgap"><div class="card" id="sAI"></div><div class="card" id="sIDR"></div><div class="card stackgap"><h2>Privasi & tampilan</h2><label class="small" style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="sBlur"> Blur semua angka (arahkan kursor untuk melihat)</label><p class="hint" style="margin:0">Layar samaran: tekan tombol <b>`</b> (di bawah Esc) atau ikon mata-coret di kanan atas. Untuk kembali: tekan <b>`</b> lagi, atau klik tab <b>Data</b> di bawah spreadsheet.</p></div>
+  <div class="stackgap"><div class="card" id="sSync"></div><div class="card" id="sAI"></div><div class="card" id="sIDR"></div><div class="card stackgap"><h2>Privasi & tampilan</h2><label class="small" style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="sBlur"> Blur semua angka (arahkan kursor untuk melihat)</label><p class="hint" style="margin:0">Layar samaran: tekan tombol <b>`</b> (di bawah Esc) atau ikon mata-coret di kanan atas. Untuk kembali: tekan <b>`</b> lagi, atau klik tab <b>Data</b> di bawah spreadsheet.</p></div>
   <div class="card stackgap">
    <h2>Daftar dropdown</h2><p class="hint">Satu pilihan per baris. Sama seperti sheet Referensi_Dropdown — bebas ditambah/diubah.</p>
    <label class="f"><span>Pilih daftar</span><select id="sList"></select></label>
@@ -476,6 +516,21 @@ details.how summary{cursor:pointer;font-weight:600}
 <dialog id="dlgMsg" class="sm"><div class="mhead"><h2 id="mTitle"></h2><button class="ghost" data-close aria-label="Tutup">✕</button></div>
  <div class="mbody" id="mBody"></div><div class="mfoot" id="mFoot"></div></dialog>
 
+<div id="alrBanner" class="alrban" role="alert" hidden><div><b></b><span></span></div><button id="alrStop">Matikan bunyi</button></div>
+<dialog id="dlgAlr"><div class="mhead"><h2>Alert harga (bunyi)</h2><button class="ghost" data-close aria-label="Tutup">✕</button></div>
+ <div class="mbody">
+  <div class="grid g2"><label class="f"><span>Pair</span><input id="alSym" data-coin autocomplete="off" spellcheck="false" style="text-transform:uppercase" placeholder="ETHUSDT"></label><div class="f"><span>&nbsp;</span><p id="alPx" style="margin:10px 0 0"></p></div></div>
+  <div class="grid g2" style="margin-top:8px"><label class="f"><span>▲ Bunyi kalau harga NAIK ke</span><input id="alUp" type="number" step="any" inputmode="decimal" placeholder="harga atas (opsional)"></label><label class="f"><span>▼ Bunyi kalau harga TURUN ke</span><input id="alDn" type="number" step="any" inputmode="decimal" placeholder="harga bawah (opsional)"></label></div>
+  <div id="alQuick" style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:8px"><span class="small mute">Isi cepat ±</span><button class="sm ghost" data-q="0.5">0,5%</button><button class="sm ghost" data-q="1">1%</button><button class="sm ghost" data-q="2">2%</button><button class="sm ghost" data-q="5">5%</button></div>
+  <label class="f" style="margin-top:8px"><span>Catatan (opsional)</span><input id="alNote" placeholder="mis. breakout resistance / SL mental"></label>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:10px"><label class="small" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="alOco" checked> Kalau satu kena, matikan pasangannya</label><button class="pri" id="alSave" style="margin-left:auto">Pasang alert</button></div>
+  <h3 style="font-size:15px;margin:18px 0 6px">Daftar alert</h3><div id="alList"></div>
+  <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:600">Pengaturan bunyi</summary>
+   <div class="grid g2" style="margin-top:10px"><label class="f"><span>Volume</span><input id="alVol" type="range" min="0.1" max="1" step="0.1"></label><label class="f"><span>Lama bunyi (detik)</span><input id="alRing" type="number" min="5" max="300" step="5"></label></div>
+   <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:8px"><label class="small" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="alSpeak"> Ucapkan alert (suara)</label><label class="small" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="alWake"> Jaga layar tetap menyala (HP)</label><button class="ghost" id="alTest">Tes bunyi</button></div>
+  </details>
+  <p class="hint" style="margin-top:12px">Alert berjalan selama halaman ini terbuka (boleh di tab lain / di belakang). Di HP, browser biasanya berhenti saat layar terkunci — nyalakan "Jaga layar tetap menyala", atau pasang juga alert di aplikasi Binance untuk saat HP dikunci. Pertama kali, izinkan notifikasi agar muncul pop-up.</p>
+ </div></dialog>
 <dialog id="dlgScan"><div class="mhead"><h2>Import dari screenshot Binance</h2><button class="ghost" data-close aria-label="Tutup">✕</button></div>
  <div class="mbody">
   <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px"><span class="small mute">Mesin pembaca</span>
@@ -531,7 +586,7 @@ let DB;
 function freshDB(){return{trades:SEED.map(t=>({...t,id:uid(),entryAt:(t.entryAt||'').replace(' ','T'),exitAt:(t.exitAt||'').replace(' ','T'),tags:''})),lists:defLists(),
  settings:{initial:1000,style:XL_LISTS['Mode Gaya Trading'][1],maker:0.02,taker:0.05,bnb:true,mmr:0.5,maxTrades:5,riskCustom:'',dailyCustom:''},v:1}}
 function load(){try{const s=localStorage.getItem(KEY);if(s){const d=JSON.parse(s);d.lists={...defLists(),...d.lists};d.settings={...freshDB().settings,...d.settings};return d}}catch(e){}return freshDB()}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(DB))}catch(e){toast('Gagal menyimpan ke browser — lakukan backup JSON')}}
+function save(){DB._u=Date.now();try{localStorage.setItem(KEY,JSON.stringify(DB))}catch(e){toast('Gagal menyimpan ke browser — lakukan backup JSON')}if(typeof syAuto==='function')syAuto()}
 DB=load();
 const L=k=>DB.lists[k]||[];
 
@@ -1024,7 +1079,7 @@ $('#mcRun').onclick=runMC;$('#mcSynth').onchange=()=>{$('#mcSynthBox').style.dis
 /* ========== SETTINGS ========== */
 const SF=[['initial','Modal awal (USDT)','n'],['style','Mode gaya trading default','sel'],['maxTrades','Maks. trade per hari','n'],['dailyCustom','Daily loss custom (%) — kosong = ikut mode','n'],['maker','Maker fee (%)','n'],['taker','Taker fee (%)','n'],['mmr','Maintenance margin rate (%)','n'],['bnb','Diskon fee BNB 10%','chk']];
 function renderSettings(){
- const s=DB.settings;renderAISet();renderIDRSet();$('#sBlur').checked=!!s.blurNum;$('#sBlur').onchange=e=>{s.blurNum=e.target.checked;save();applyPrivacy()};
+ const s=DB.settings;renderAISet();renderSync();renderIDRSet();$('#sBlur').checked=!!s.blurNum;$('#sBlur').onchange=e=>{s.blurNum=e.target.checked;save();applyPrivacy()};
  $('#sAcc').innerHTML=SF.map(([k,l,t])=>t==='sel'?`<label class="f" style="grid-column:1/-1"><span>${l}</span><select data-s="${k}">${L('style').map(o=>`<option ${o===s[k]?'selected':''}>${esc(o)}</option>`).join('')}</select></label>`:t==='chk'?`<label class="small" style="display:flex;gap:8px;align-items:center"><input type="checkbox" data-s="${k}" ${s[k]?'checked':''}> ${l}</label>`:`<label class="f"><span>${l}</span><input type="number" step="any" data-s="${k}" value="${s[k]??''}"></label>`).join('');
  $('#sAcc').onchange=e=>{const k=e.target.dataset.s;if(!k)return;s[k]=e.target.type==='checkbox'?e.target.checked:e.target.type==='number'?(e.target.value===''?'':+e.target.value):e.target.value;commit();toast('Pengaturan disimpan')};
  const sl=$('#sList');if(!sl.options.length)sl.innerHTML=Object.entries(LIST_MAP).map(([k,l])=>`<option value="${k}">${esc(l)}</option>`).join('');
@@ -1787,6 +1842,7 @@ function chDraw(){
  // journal trades
  if(CH.show.trades)drawTrades(x,g,K);
  if(CH.show.whale)drawWhale(x,g,K);
+ drawAlerts(x,g,K);
  // user drawings
  for(const d of CH.draws)drawShape(x,g,K,d,false);drawHL(x,g,K);if(CH.tmp&&CH.mouse)drawShape(x,g,K,{...CH.tmp,b:CH.mouse.tp},true);
  x.restore();
@@ -2616,12 +2672,12 @@ document.addEventListener('click',async e=>{const d=e.target.closest('[data-cash
 
 /* ========== JUDUL TAB: PnL live posisi terbuka ========== */
 const TT={ws:null,px:new Map(),syms:'',back:3000};
-const ttSyms=()=>[...new Set(DB.trades.filter(t=>C(t).open&&t.pair).map(t=>String(t.pair).toUpperCase()))].filter(s=>/^[A-Z0-9]+$/.test(s)).sort();
+const ttSyms=()=>[...new Set([...DB.trades.filter(t=>C(t).open&&t.pair).map(t=>String(t.pair).toUpperCase()),...(typeof alrOn==='function'?alrOn().map(a=>a.sym):[])])].filter(s=>/^[A-Z0-9]+$/.test(s)).sort();
 function ttConnect(){const syms=ttSyms(),key=syms.join(',');if(key===TT.syms&&TT.ws)return;if(TT.ws){const w=TT.ws;TT.ws=null;try{w.close()}catch(_){}}TT.syms=key;if(!syms.length||NET.ban>Date.now())return;
  let ws;try{ws=new WebSocket(FWS+'?streams='+syms.map(s=>s.toLowerCase()+'@markPrice@1s').join('/'))}catch(_){return}TT.ws=ws;
  ws.onopen=()=>{TT.back=3000};ws.onmessage=e=>{try{const d=JSON.parse(e.data).data;if(d&&d.s&&+d.p>0)TT.px.set(d.s,{p:+d.p,t:Date.now()})}catch(_){}};
  ws.onclose=()=>{if(TT.ws!==ws)return;TT.ws=null;TT.syms='';setTimeout(ttConnect,TT.back);TT.back=Math.min(30000,TT.back*2)};ws.onerror=()=>{try{ws.close()}catch(_){}}}
-function ttTitle(){if(document.body.classList.contains('disg'))return;const open=DB.trades.filter(t=>C(t).open);let t=APP_TITLE;
+function ttTitle(){if(document.body.classList.contains('disg'))return;if(typeof ALR!=='undefined'&&ALR.flashUntil>Date.now()){const ft=(Date.now()/1000|0)%2?ALR.flash:APP_TITLE;if(document.title!==ft)document.title=ft;return}const open=DB.trades.filter(t=>C(t).open);let t=APP_TITLE;
  if(open.length){const ups=open.map(uPnl),pr=ups.filter(isN);
   if(!pr.length)t=`● ${open.length} posisi · menunggu harga — ${APP_TITLE}`;
   else if(DB.settings.blurNum)t=`● ${open.length} posisi berjalan — ${APP_TITLE}`;
@@ -2630,11 +2686,129 @@ function ttTitle(){if(document.body.classList.contains('disg'))return;const open
  if(document.title!==t)document.title=t}
 setInterval(()=>{ttConnect();ttTitle()},1000);addEventListener('online',()=>{TT.syms='';ttConnect()});
 
+/* ========== ALERT HARGA (suara) ========== */
+const ALS=()=>Array.isArray(DB.alerts)?DB.alerts:(DB.alerts=[]);
+const ALR={ac:null,ring:null,ringUntil:0,flash:'',flashUntil:0,wake:null,last:new Map()};
+const alrOn=()=>ALS().filter(a=>!a.hitAt&&!a.off);
+function alrCfg(){const s=DB.settings;return{vol:isN(num(s.alrVol))?num(s.alrVol):0.8,speak:s.alrSpeak!==false,wake:!!s.alrWake,ringSec:num(s.alrRing)||30}}
+function alrAudio(){try{if(!ALR.ac){const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return null;ALR.ac=new AC()}if(ALR.ac.state==='suspended')ALR.ac.resume();return ALR.ac}catch(_){return null}}
+['pointerdown','keydown','touchstart'].forEach(t=>addEventListener(t,()=>{if(alrOn().length)alrAudio()},{passive:true}));
+function alrBeep(up=true){const ac=alrAudio();if(!ac)return;const v=alrCfg().vol,t0=ac.currentTime,seq=up?[880,1175,1568]:[1568,1175,880];
+ for(let r=0;r<2;r++)seq.forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=t0+r*0.75+i*0.18;o.type='square';o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(0.35*v,t+0.01);g.gain.exponentialRampToValueAtTime(0.0001,t+0.16);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+0.17)})}
+function alrSay(txt){try{if(!alrCfg().speak||!window.speechSynthesis)return;const u=new SpeechSynthesisUtterance(txt);u.lang='id-ID';u.volume=Math.min(1,alrCfg().vol+0.1);speechSynthesis.cancel();speechSynthesis.speak(u)}catch(_){}}
+function alrStop(){clearInterval(ALR.ring);ALR.ring=null;ALR.ringUntil=0;ALR.flashUntil=0;try{speechSynthesis.cancel()}catch(_){}const b=$('#alrBanner');if(b)b.hidden=true}
+function alrFire(a,px){a.hitAt=Date.now();a.hitPx=px;const base=String(a.sym).replace(/USDT$/,''),up=a.dir>0,msg=`${base} ${up?'naik ke':'turun ke'} ${price(a.price)}`;
+ if(a.grp&&a.oco!==false)for(const b of ALS())if(b!==a&&b.grp===a.grp&&!b.hitAt)b.off=true;
+ save();const disg=document.body.classList.contains('disg');
+ if(!disg){alrBeep(up);alrSay(`Alert ${base}. Harga ${up?'naik ke':'turun ke'} ${String(price(a.price)).replace(/,/g,'')}`);try{navigator.vibrate&&navigator.vibrate([500,200,500,200,800])}catch(_){}
+  clearInterval(ALR.ring);ALR.ringUntil=Date.now()+alrCfg().ringSec*1000;ALR.ring=setInterval(()=>{if(Date.now()>ALR.ringUntil){alrStop();return}alrBeep(up)},2600);
+  ALR.flash=`🔔 ${msg}`;ALR.flashUntil=ALR.ringUntil;const bn=$('#alrBanner');if(bn){bn.querySelector('b').textContent=`🔔 ${msg}`;bn.querySelector('span').textContent=`${a.note?a.note+' · ':''}harga sekarang ${price(px)} · ${new Date().toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit',second:'2-digit'})}`;bn.hidden=false}}
+ notify(`🔔 Alert ${base}: ${up?'≥':'≤'} ${price(a.price)}`,`${a.note?a.note+' · ':''}Harga ${price(px)}`);
+ renderAlrBadge();if($('#dlgAlr')?.open)renderAlrList();if(location.hash==='#chart')chKick()}
+function alrCheck(){const L=alrOn();if(!L.length)return;for(const a of L){const px=livePx(a.sym);if(!isN(px))continue;
+ if(!a.dir){a.dir=a.price>=px?1:-1;save();continue}
+ if(a.dir>0?px>=a.price:px<=a.price)alrFire(a,px)}}
+function renderAlrBadge(){const n=alrOn().length,b=$('#alrN');if(b){b.textContent=n;b.hidden=!n}}
+async function alrWake(){const want=alrCfg().wake&&alrOn().length&&!document.hidden;try{if(want&&!ALR.wake&&navigator.wakeLock){ALR.wake=await navigator.wakeLock.request('screen');ALR.wake.addEventListener('release',()=>{ALR.wake=null})}else if(!want&&ALR.wake){await ALR.wake.release();ALR.wake=null}}catch(_){}}
+document.addEventListener('visibilitychange',()=>{ALR.wake=null;alrWake()});
+function alrDlg(sym){const d=$('#dlgAlr');const s=(sym||CH.sym||'BTCUSDT').toUpperCase();$('#alSym').value=s;$('#alUp').value='';$('#alDn').value='';$('#alNote').value='';renderAlrForm();renderAlrList();if(!d.open)d.showModal();alrAudio();
+ try{if(window.Notification&&Notification.permission==='default')Notification.requestPermission()}catch(_){}}
+function renderAlrForm(){const s=$('#alSym').value.trim().toUpperCase(),px=livePx(s);$('#alPx').innerHTML=isN(px)?`Harga sekarang <b>${price(px)}</b>`:'<span class="mute">menunggu harga…</span>';
+ const c=alrCfg();$('#alVol').value=c.vol;$('#alSpeak').checked=c.speak;$('#alWake').checked=c.wake;$('#alRing').value=c.ringSec}
+function renderAlrList(){const L=[...ALS()].sort((a,b)=>(!!a.hitAt||!!a.off)-(!!b.hitAt||!!b.off)||b.at-a.at);
+ $('#alList').innerHTML=L.length?`<table class="stack"><thead><tr><th>Pair</th><th>Kondisi</th><th class="r">Harga sekarang</th><th>Status</th><th></th></tr></thead><tbody>${L.map(a=>{const px=livePx(a.sym),dist=isN(px)?(a.price-px)/px:null;return`<tr><td><b>${esc(a.sym.replace(/USDT$/,''))}</b>${a.note?`<br><span class="small mute">${esc(a.note)}</span>`:''}</td><td>${a.dir>0?'<span class="up">▲ naik ke</span>':a.dir<0?'<span class="dn">▼ turun ke</span>':'menyentuh'} <b class="mono">${price(a.price)}</b></td><td class="r mono">${isN(px)?price(px):'—'}${isN(dist)&&!a.hitAt&&!a.off?`<br><span class="small mute">${pct(Math.abs(dist),2)} lagi</span>`:''}</td><td>${a.hitAt?`<span class="pill win">Kena</span> <span class="small mute">${new Date(a.hitAt).toLocaleString('id-ID',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'})}</span>`:a.off?'<span class="pill">Batal (pasangan kena)</span>':'<span class="pill open">Aktif</span>'}</td><td class="r" style="white-space:nowrap">${a.hitAt||a.off?`<button class="sm ghost" data-alre="${a.id}">Aktifkan lagi</button>`:''}<button class="sm ghost" data-aldel="${a.id}" aria-label="Hapus">×</button></td></tr>`}).join('')}</tbody></table>`:'<p class="mute small">Belum ada alert.</p>'}
+function alrSave(){const s=$('#alSym').value.trim().toUpperCase().replace(/[^A-Z0-9]/g,''),up=num($('#alUp').value),dn=num($('#alDn').value),note=$('#alNote').value.trim(),oco=$('#alOco').checked,px=livePx(s);
+ if(!s){toast('Isi pair dulu');return}if(!(up>0)&&!(dn>0)){toast('Isi minimal satu harga (atas atau bawah)');return}
+ if(up>0&&dn>0&&up<=dn){toast('Harga atas harus lebih tinggi dari harga bawah');return}
+ const grp=up>0&&dn>0?uid():null,mk=(p,dir)=>({id:uid(),sym:/USDT$|USDC$/.test(s)?s:s+'USDT',price:p,dir,note,oco,grp,at:Date.now()});
+ if(up>0)ALS().push(mk(up,isN(px)?(up>=px?1:-1):1));if(dn>0)ALS().push(mk(dn,isN(px)?(dn>=px?1:-1):-1));
+ save();alrAudio();ttConnect();renderAlrList();renderAlrBadge();alrWake();$('#alUp').value='';$('#alDn').value='';$('#alNote').value='';
+ toast(`Alert ${s.replace(/USDT$/,'')} dipasang${up>0?' · atas '+price(up):''}${dn>0?' · bawah '+price(dn):''}`);if(location.hash==='#chart')chKick()}
+function drawAlerts(x,g,K){for(const a of ALS().filter(a=>a.sym===CH.sym&&!a.off)){const y=g.y(a.price);if(!isFinite(y))continue;const cc=a.hitAt?K.mute||'#888':'#e0a100';
+ x.setLineDash([6,4]);x.strokeStyle=cc;x.lineWidth=1.5;x.beginPath();x.moveTo(0,y);x.lineTo(g.pw,y);x.stroke();x.setLineDash([]);x.lineWidth=1;label(x,`🔔 ${a.hitAt?'(kena) ':''}${price(a.price)}`,8,y-11,cc,col('--bg'))}}
+$('#btnAlr').onclick=()=>alrDlg(location.hash==='#chart'?CH.sym:null);$('#chAlr').onclick=()=>alrDlg(CH.sym);
+$('#alSym').addEventListener('input',renderAlrForm);$('#alSave').onclick=alrSave;
+$('#alTest').onclick=()=>{alrAudio();alrBeep(true);alrSay('Tes alert harga');try{navigator.vibrate&&navigator.vibrate(300)}catch(_){}};
+$('#alVol').oninput=e=>{DB.settings.alrVol=+e.target.value;save()};$('#alSpeak').onchange=e=>{DB.settings.alrSpeak=e.target.checked;save()};$('#alRing').onchange=e=>{DB.settings.alrRing=num(e.target.value)||30;save()};
+$('#alWake').onchange=e=>{DB.settings.alrWake=e.target.checked;save();alrWake();toast(e.target.checked?'Layar dijaga tetap menyala selama ada alert aktif':'Layar boleh mati')};
+$('#alQuick').onclick=e=>{const b=e.target.closest('[data-q]');if(!b)return;const px=livePx($('#alSym').value.trim().toUpperCase());if(!isN(px)){toast('Harga belum tersedia');return}const q=+b.dataset.q;$('#alUp').value=+(px*(1+q/100)).toPrecision(6);$('#alDn').value=+(px*(1-q/100)).toPrecision(6)};
+$('#alrStop').onclick=alrStop;
+document.addEventListener('click',e=>{const d=e.target.closest('[data-aldel]');if(d){DB.alerts=ALS().filter(a=>a.id!==d.dataset.aldel);save();renderAlrList();renderAlrBadge();if(location.hash==='#chart')chKick();return}
+ const r=e.target.closest('[data-alre]');if(r){const a=ALS().find(x=>x.id===r.dataset.alre);if(a){const px=livePx(a.sym);a.hitAt=null;a.off=false;a.dir=isN(px)?(a.price>=px?1:-1):a.dir;a.at=Date.now();save();renderAlrList();renderAlrBadge();ttConnect()}}});
+let alrTick=0;setInterval(()=>{alrCheck();if($('#dlgAlr')?.open&&++alrTick%3===0){const s=$('#alSym').value.trim().toUpperCase(),px=livePx(s);$('#alPx').innerHTML=isN(px)?`Harga sekarang <b>${price(px)}</b>`:'<span class="mute">menunggu harga…</span>';renderAlrList()}},1000);setTimeout(()=>{renderAlrBadge();alrWake()},500);
+
+
+/* ===== mobile: menu bawah, ikon layar utama ===== */
+$('#bnMore').onclick=()=>{const s=$('#bsheet');s.hidden=!s.hidden;$('#bnMore').setAttribute('aria-expanded',!s.hidden)};
+$('#bsheet').addEventListener('click',e=>{if(e.target===$('#bsheet')||e.target.closest('a'))$('#bsheet').hidden=true});
+$('#bsAlr').onclick=()=>{$('#bsheet').hidden=true;alrDlg()};
+let BIP=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();BIP=e});
+$('#bsInstall').onclick=async()=>{$('#bsheet').hidden=true;if(BIP){BIP.prompt();try{await BIP.userChoice}catch(_){}BIP=null;return}
+ const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);await ask('Pasang di layar utama',ios?'<p>Di <b>Safari</b>: ketuk tombol <b>Bagikan</b> (kotak dengan panah ke atas) → <b>Tambahkan ke Layar Utama</b> → <b>Tambah</b>.</p><p class="hint">Harus lewat Safari, bukan Chrome, di iPhone.</p>':'<p>Di <b>Chrome</b>: ketuk menu <b>⋮</b> (kanan atas) → <b>Tambahkan ke layar utama</b> / <b>Instal aplikasi</b> → <b>Tambah</b>.</p><p class="hint">Setelah itu buka dari ikon "Jurnal Futures" di layar utama — tampil layar penuh seperti aplikasi.</p>',['Mengerti','pri'])};
+(()=>{try{const c=document.createElement('canvas');c.width=c.height=180;const x=c.getContext('2d');x.fillStyle='#12a150';x.beginPath();x.roundRect?x.roundRect(0,0,180,180,40):x.rect(0,0,180,180);x.fill();x.strokeStyle='#fff';x.lineWidth=16;x.lineCap='round';x.lineJoin='round';x.beginPath();x.moveTo(30,130);x.lineTo(75,85);x.lineTo(105,115);x.lineTo(150,60);x.stroke();x.beginPath();x.moveTo(112,58);x.lineTo(150,58);x.lineTo(150,96);x.stroke();const u=c.toDataURL('image/png');$('#appIcon').href=u}catch(_){}})();
+
+/* ========== SINKRON LAPTOP ↔ HP (GitHub Gist pribadi) ========== */
+const SYK=KEY+'.sync',SYF='jurnal-futures-pro.json',SYD='Jurnal Futures Pro — sinkron (jangan dihapus)';
+const SY={busy:false,t:null,msg:''};
+function syCfg(){try{return JSON.parse(localStorage.getItem(SYK)||'{}')}catch(_){return{}}}
+function sySet(o){const c={...syCfg(),...o};localStorage.setItem(SYK,JSON.stringify(c));return c}
+const syLocalU=()=>{if(!(num(DB._u)>0)){DB._u=Date.now();try{localStorage.setItem(KEY,JSON.stringify(DB))}catch(_){}}return num(DB._u)};
+async function syApi(path,opt={}){const c=syCfg();const r=await fetch('https://api.github.com'+path,{...opt,headers:{'Accept':'application/vnd.github+json','Authorization':'Bearer '+c.token,'X-GitHub-Api-Version':'2022-11-28',...(opt.body?{'Content-Type':'application/json'}:{})},cache:'no-store'});
+ if(r.status===401)throw new Error('Token GitHub tidak valid / kedaluwarsa.');if(r.status===403||r.status===404){const j=await r.json().catch(()=>({}));throw new Error(/scope|permission|Resource not accessible/i.test(j.message||'')?'Token tidak punya izin "gist". Buat token dengan centang gist.':(j.message||'HTTP '+r.status))}
+ if(!r.ok){const j=await r.json().catch(()=>({}));throw new Error(j.message||'HTTP '+r.status)}return r.status===204?null:r.json()}
+async function syFind(){const c=syCfg();if(c.gist)return c.gist;for(let pg=1;pg<=5;pg++){const L=await syApi(`/gists?per_page=100&page=${pg}`);const g=L.find(x=>x.description===SYD&&x.files&&x.files[SYF]);if(g){sySet({gist:g.id});return g.id}if(L.length<100)break}return null}
+async function syRemote(){const id=await syFind();if(!id)return null;const g=await syApi('/gists/'+id);const f=g.files&&g.files[SYF];if(!f)return null;
+ let txt=f.content;if(f.truncated&&f.raw_url){const r=await fetch(f.raw_url,{cache:'no-store'});txt=await r.text()}try{return JSON.parse(txt)}catch(_){throw new Error('Data cloud rusak')}}
+function syPack(){return JSON.stringify({app:'jurnal-futures-pro',v:1,u:syLocalU(),dev:syDev(),at:new Date().toISOString(),db:DB})}
+const syDev=()=>/Mobi|Android|iPhone/i.test(navigator.userAgent)?'HP':'Laptop/PC';
+async function syPush(force){const c=syCfg();if(!c.token)throw new Error('Belum terhubung');
+ if(!force){const rm=await syRemote().catch(()=>null);if(rm&&c.lastU&&rm.u>c.lastU&&rm.u!==syLocalU()){return syConflict(rm,'push')}}
+ const body=JSON.stringify({description:SYD,files:{[SYF]:{content:syPack()}}});let id=await syFind();
+ if(id)await syApi('/gists/'+id,{method:'PATCH',body});else{const g=await syApi('/gists',{method:'POST',body:JSON.stringify({description:SYD,public:false,files:{[SYF]:{content:syPack()}}})});id=g.id;sySet({gist:id})}
+ sySet({lastU:syLocalU(),lastAt:Date.now(),lastDir:'kirim'});return'sent'}
+function syApply(rm){try{localStorage.setItem(KEY+'.presync',JSON.stringify(DB))}catch(_){}const d=rm.db;
+ DB={...freshDB(),...d,lists:{...defLists(),...d.lists},settings:{...freshDB().settings,...d.settings}};DB._u=rm.u;CACHE=new Map();try{localStorage.setItem(KEY,JSON.stringify(DB))}catch(_){}sySet({lastU:rm.u,lastAt:Date.now(),lastDir:'ambil'});route()}
+const sySig=d=>JSON.stringify([(d.trades||[]),(d.cash||[])]);
+function syMerge(rm){const R=rm.db||{},newerR=rm.u>syLocalU(),out={...(newerR?R:DB)};
+ for(const k of['trades','cash','alerts','demo']){const a=Array.isArray(DB[k])?DB[k]:[],b=Array.isArray(R[k])?R[k]:[],m=new Map();for(const x of a)if(x&&x.id)m.set(x.id,x);for(const x of b)if(x&&x.id&&(!m.has(x.id)||newerR))m.set(x.id,x);out[k]=[...m.values()]}
+ out.settings={...(newerR?DB.settings:R.settings),...(newerR?R.settings:DB.settings)};out.lists={...(DB.lists||{}),...(R.lists||{})};return out}
+async function syConflict(rm,from){if(sySig(rm.db||{})===sySig(DB)){if(rm.u>syLocalU()){syApply(rm);return'pulled'}await syPush(true);return'sent'}
+ const rt=(rm.db?.trades||[]).length,lt=DB.trades.length,mg=syMerge(rm),mt=mg.trades.length;
+ const ok=await ask('Data berubah di dua perangkat',`<p>Data di cloud (dari <b>${esc(rm.dev||'perangkat lain')}</b>, ${esc(new Date(rm.u).toLocaleString('id-ID'))}, ${rt} trade) dan data di perangkat ini (${lt} trade) <b>sama-sama berubah</b> sejak sinkron terakhir.</p><p><b>Gabungkan</b> = semua trade, deposit/withdraw, alert & demo dari kedua perangkat disatukan (hasil: ${mt} trade). Untuk trade yang diubah di dua tempat, versi yang paling baru dipakai.</p><p class="hint">Data sebelum digabung tetap disimpan sebagai cadangan di perangkat ini.</p>`,['Gabungkan keduanya (disarankan)','pri']);
+ if(ok){try{localStorage.setItem(KEY+'.presync',JSON.stringify(DB))}catch(_){}DB={...freshDB(),...mg,lists:{...defLists(),...mg.lists},settings:{...freshDB().settings,...mg.settings}};DB._u=Date.now();CACHE=new Map();try{localStorage.setItem(KEY,JSON.stringify(DB))}catch(_){}await syPush(true);route();toast(`Digabung: ${mt} trade`);return'merged'}
+ const ok2=await ask('Pilih salah satu?',`<p>Tidak digabung. Pakai <b>data cloud</b> (${rt} trade, dari ${esc(rm.dev||'perangkat lain')})?</p><p class="hint">Batal = tidak melakukan apa-apa sekarang.</p>`,['Pakai data cloud','pri']);
+ if(ok2){syApply(rm);toast('Data cloud dipakai');return'pulled'}return'cancel'}
+async function syPull(manual){const c=syCfg();if(!c.token)throw new Error('Belum terhubung');const rm=await syRemote();if(!rm){if(manual)toast('Belum ada data di cloud — kirim dulu dari perangkat utama');return'none'}
+ if(rm.u===syLocalU()||sySig(rm.db||{})===sySig(DB)&&JSON.stringify(rm.db?.settings||{})===JSON.stringify(DB.settings||{})){sySet({lastU:Math.max(rm.u,syLocalU()),lastAt:Date.now()});return'same'}const localChanged=syLocalU()>(c.lastU||0),remoteChanged=rm.u>(c.lastU||0);
+ if(remoteChanged&&localChanged&&c.lastU)return syConflict(rm,'pull');
+ if(remoteChanged||(!c.lastU&&rm.u>syLocalU())||manual&&rm.u!==syLocalU()){if(!c.lastU&&DB.trades.length&&!await ask('Ambil data dari cloud?',`Cloud berisi <b>${(rm.db?.trades||[]).length} trade</b> (dari ${esc(rm.dev||'perangkat lain')}). Data di perangkat ini (${DB.trades.length} trade) akan diganti — cadangannya tetap disimpan.`,['Ambil data cloud','pri']))return'cancel';syApply(rm);return'pulled'}
+ return'older'}
+async function syRun(kind,manual){if(SY.busy)return;SY.busy=true;SY.msg=kind==='pull'?'Mengambil dari cloud…':'Mengirim ke cloud…';renderSync();
+ try{let r=kind==='pull'?await syPull(manual):await syPush(false);if(r==='older'&&syCfg().auto!==false){r=await syPush(false)}SY.msg=({merged:'Data kedua perangkat digabung & dikirim ✓',pulled:'Data terbaru diambil dari cloud ✓',sent:'Terkirim ke cloud ✓',same:'Sudah sama dengan cloud ✓',none:'Cloud masih kosong',older:'Data perangkat ini lebih baru — kirim untuk memperbarui cloud',cancel:'Dibatalkan'})[r]||'';if(manual&&r!=='cancel')toast(SY.msg)}
+ catch(e){SY.msg='Gagal: '+(e.message==='Failed to fetch'?'tidak bisa menghubungi GitHub (cek koneksi)':e.message);if(manual)toast(SY.msg)}finally{SY.busy=false;renderSync()}}
+function syAuto(){const c=syCfg();if(!c.token||c.auto===false||SY.busy)return;clearTimeout(SY.t);SY.t=setTimeout(()=>{SY.t=null;syRun('push')},Math.max(15000,60000-(Date.now()-(c.lastAt||0))))}
+function renderSync(){const el=$('#sSync');if(!el)return;const c=syCfg(),on=!!c.token;
+ el.innerHTML=`<h2>Sinkron laptop ↔ HP</h2><p class="hint">Data jurnal tersimpan di browser masing-masing perangkat. Supaya HP & laptop berisi data yang sama, simpan salinannya di <b>GitHub Gist pribadi</b> milik Anda (tidak publik). Status: ${on?`<b class="up">terhubung</b>${c.lastAt?` · terakhir ${c.lastDir||''} ${new Date(c.lastAt).toLocaleString('id-ID',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'})}`:''}`:'<b class="dn">belum terhubung</b>'}</p>
+ ${on?`<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px"><button class="pri" id="syPush" ${SY.busy?'disabled':''}>⬆ Kirim ke cloud</button><button id="syPull" ${SY.busy?'disabled':''}>⬇ Ambil dari cloud</button><label class="small" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="syAuto" ${c.auto!==false?'checked':''}> Otomatis (ambil saat dibuka, kirim setelah ada perubahan)</label><button class="ghost bad" id="syOff">Putuskan</button></div>`:
+ `<ol class="small" style="margin:8px 0;padding-left:20px;line-height:1.6"><li>Buka <a href="https://github.com/settings/tokens/new?scopes=gist&description=Jurnal%20Futures%20Pro%20sync" target="_blank" rel="noopener">github.com/settings/tokens/new</a> (login GitHub Anda).</li><li>Note: <i>Jurnal Futures Pro sync</i>, Expiration: <b>No expiration</b> (atau 1 tahun), centang <b>gist</b> saja → <b>Generate token</b>.</li><li>Salin token (diawali <code>ghp_</code>) dan tempel di bawah. Lakukan hal yang sama di HP dengan token yang sama.</li></ol>
+ <div style="display:flex;gap:8px;flex-wrap:wrap"><input type="password" id="syTok" placeholder="ghp_..." autocomplete="off" style="flex:1;min-width:220px"><button class="pri" id="syConn" ${SY.busy?'disabled':''}>Hubungkan</button></div>`}
+ <p class="small" id="syMsg" style="margin:8px 0 0">${esc(SY.msg)}</p>
+ <p class="hint">Token hanya disimpan di browser ini dan hanya punya izin Gist. Cadangan data lama otomatis disimpan setiap kali data diambil dari cloud. Data yang disinkron termasuk trade, deposit/withdraw, alert, demo, dan pengaturan.</p>`;
+ if(on){$('#syPush').onclick=()=>syRun('push',true);$('#syPull').onclick=()=>syRun('pull',true);$('#syAuto').onchange=e=>{sySet({auto:e.target.checked});toast(e.target.checked?'Sinkron otomatis aktif':'Sinkron otomatis mati')};
+  $('#syOff').onclick=async()=>{if(await ask('Putuskan sinkron?','Token dihapus dari perangkat ini. Data di cloud & perangkat tidak dihapus.',['Putuskan','bad'])){localStorage.removeItem(SYK);SY.msg='';renderSync()}}}
+ else $('#syConn').onclick=async()=>{const t=$('#syTok').value.trim();if(!/^(ghp_|github_pat_|gho_)/.test(t)){toast('Token GitHub biasanya diawali ghp_');}if(!t)return;sySet({token:t,auto:true});SY.busy=true;SY.msg='Menghubungkan…';renderSync();
+  try{const u=await syApi('/user');const rm=await syRemote();SY.busy=false;
+   if(rm){SY.msg=`Terhubung sebagai ${u.login}. Cloud berisi ${(rm.db?.trades||[]).length} trade.`;renderSync();await syRun('pull',true)}else{SY.msg=`Terhubung sebagai ${u.login}. Mengirim data perangkat ini sebagai data awal…`;renderSync();await syRun('push',true)}}
+  catch(e){localStorage.removeItem(SYK);SY.busy=false;SY.msg='Gagal: '+(e.message==='Failed to fetch'?'tidak bisa menghubungi GitHub':e.message);renderSync()}}}
+setTimeout(()=>{const c=syCfg();if(c.token&&c.auto!==false)syRun('pull')},2500);
+document.addEventListener('visibilitychange',()=>{const c=syCfg();if(!document.hidden&&c.token&&c.auto!==false&&Date.now()-(SY.lastVis||0)>60e3){SY.lastVis=Date.now();syRun('pull')}});
+addEventListener('pagehide',()=>{const c=syCfg();if(c.token&&c.auto!==false&&SY.t&&syLocalU()>(c.lastU||0)){clearTimeout(SY.t);try{fetch('https://api.github.com/gists/'+c.gist,{method:'PATCH',keepalive:true,headers:{'Accept':'application/vnd.github+json','Authorization':'Bearer '+c.token,'Content-Type':'application/json'},body:JSON.stringify({files:{[SYF]:{content:syPack()}}})})}catch(_){}}});
+
 applyTheme();applyPrivacy();
 /* ========== router & wiring ========== */
 const VIEWS={dashboard:renderDash,jurnal:renderJournal,planner:()=>{const f=$('#pForm');if(!f||!f.contains(document.activeElement)||!f.innerHTML)renderPlannerForm();renderPlanner()},analitik:renderAnalytics,kalender:renderCal,pasar:renderMarket,berita:renderNewsView,advisor:renderAdvisorView,chart:renderChart,'risk-lab':runMC,pengaturan:renderSettings};
 function route(){renderAlertBar();let v=location.hash.slice(1);if(!VIEWS[v])v='dashboard';if(v!=='pasar'&&v!=='advisor'&&!((v==='dashboard'||v==='jurnal')&&needLive()))mkStop();if(v!=='chart')chStopWS();$$('section.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
- $$('#tabs a').forEach(a=>{if(a.hash==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ $$('#tabs a,#bnav a,#bsheet a').forEach(a=>{if(a.hash==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});{const more=['berita','planner','analitik','kalender','risk-lab','pengaturan'].includes(v),bm=$('#bnMore');if(bm)bm.classList.toggle('on',more);const bs=$('#bsheet');if(bs)bs.hidden=true}
  try{VIEWS[v]()}catch(e){console.error(e)}window.scrollTo(0,0)}
 function commit(){CACHE=new Map();save();route()}
 addEventListener('hashchange',route);
@@ -2650,7 +2824,7 @@ const rerender=()=>{const v=location.hash.slice(1)||'dashboard';if(['dashboard',
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',rerender);
 new MutationObserver(rerender).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 route();
-window.__JFP={DB:()=>DB,calc,stats,plan:()=>plan(),CH:()=>CH,X:{chCalc,chAnalyze,explain},DM:{dmCreate,dmSync,dmStats,list:()=>DML()},NEWS:()=>NEWS,TT:()=>TT,mtfVerdict,MTF:()=>MTF,BT:()=>BT,btRun,NI:()=>NI,NLOG:()=>NLOG(),WH:()=>WH,whSum};
+window.__JFP={DB:()=>DB,calc,stats,plan:()=>plan(),CH:()=>CH,X:{chCalc,chAnalyze,explain},DM:{dmCreate,dmSync,dmStats,list:()=>DML()},NEWS:()=>NEWS,syRun,SY:()=>SY,ALR:()=>ALR,alrCheck,TT:()=>TT,mtfVerdict,MTF:()=>MTF,BT:()=>BT,btRun,NI:()=>NI,NLOG:()=>NLOG(),WH:()=>WH,whSum};
 }
 </script>
 </body>
