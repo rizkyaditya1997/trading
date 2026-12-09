@@ -1,9 +1,9 @@
 {
  "cryptocraft_html": {
-  "panjang": 212497,
+  "panjang": 212687,
   "judul": "Calendar | Crypto Craft",
   "ada_state": true,
-  "cuplikan_state": "calendarComponentStates === 'undefined') { window.calendarComponentStates = {} }\nwindow.calendarComponentStates[1] = {\ndays: [{\"date\":\"Sun <span>Dec 6<\\/span>\",\"dateline\":1796533200,\"add\":\"\",\"events\":[]},{\"date\":\"Mon <span>Dec 7<\\/span>\",\"dateline\":1796619600,\"add\":\"\",\"events\":[{\"id\":157595,\"ebaseId\":838,\"name\":\"UK BOE Gov Bailey Speaks\",\"prefixedName\":\"UK BOE Gov Bailey Speaks\",\"trimmedPrefixedName\":\"UK BOE Gov Bailey Speaks\",\"soloTitle\":\"UK BOE Gov Bailey Speaks\",\"soloTitleFull\":\"UK BOE Gov Bailey Speaks\",\"soloTitleShort\":\"UK BOE Gov Bailey Speaks\",\"notice\":\"\",\"dateline\":1796634900,\"country\""
+  "cuplikan_state": "calendarComponentStates === 'undefined') { window.calendarComponentStates = {} }\nwindow.calendarComponentStates[1] = {\ndays: [{\"date\":\"Sun <span>Dec 6<\\/span>\",\"dateline\":1796536800,\"add\":\"\",\"events\":[]},{\"date\":\"Mon <span>Dec 7<\\/span>\",\"dateline\":1796623200,\"add\":\"\",\"events\":[{\"id\":157595,\"ebaseId\":838,\"name\":\"UK BOE Gov Bailey Speaks\",\"prefixedName\":\"UK BOE Gov Bailey Speaks\",\"trimmedPrefixedName\":\"UK BOE Gov Bailey Speaks\",\"soloTitle\":\"UK BOE Gov Bailey Speaks\",\"soloTitleFull\":\"UK BOE Gov Bailey Speaks\",\"soloTitleShort\":\"UK BOE Gov Bailey Speaks\",\"notice\":\"\",\"dateline\":1796634900,\"country\""
  },
  "contoh_event_cc": {
   "id": 157595,
@@ -33,7 +33,7 @@
   "impactName": "low",
   "impactClass": "icon--cc-impact-yel",
   "impactTitle": "Low Impact Expected",
-  "timeLabel": "4:15am",
+  "timeLabel": "3:15am",
   "timeMasked": false,
   "hideHistory": 0,
   "hideSoloPage": 0,
@@ -47,5 +47,403 @@
   "isSubscribable": true,
   "isSubscribed": false
  },
- "waktu": "2026-12-09T18:43:02.785913+00:00"
+ "nasdaq_contoh": [
+  {
+   "day": "2026-12-09",
+   "gmt": "06:00",
+   "country": "United States",
+   "name": "NFIB Small Business Optimism",
+   "actual": "95.2"
+  },
+  {
+   "day": "2026-12-09",
+   "gmt": "08:14",
+   "country": "United States",
+   "name": "ADP Employment Change Weekly",
+   "actual": "16.50K"
+  },
+  {
+   "day": "2026-12-09",
+   "gmt": "08:15",
+   "country": "United States",
+   "name": "ADP Employment Change Weekly",
+   "actual": "9.00K"
+  },
+  {
+   "day": "2026-12-09",
+   "gmt": "08:30",
+   "country": "United States",
+   "name": "Exports",
+   "actual": "331.40B"
+  },
+  {
+   "day": "2026-12-09",
+   "gmt": "08:30",
+   "country": "United States",
+   "name": "Imports",
+   "actual": "451.60B"
+  },
+  {
+   "day": "2026-12-09",
+   "gmt": "08:30",
+   "country": "United States",
+   "name": "Nonfarm Productivity",
+   "actual": "4.9%"
+  },
+  {
+   "day": "2026-12-09",
+   "gmt": "08:30",
+   "country": "United States",
+   "name": "Trade Balance",
+   "actual": "-120.30B"
+  },
+  {
+   "day": "2026-12-09",
+   "gmt": "08:30",
+   "country": "United States",
+   "name": "Unit Labor Costs",
+   "actual": "-2.0%"
+  },
+  {
+   "day": "2026-12-09",
+   "gmt": "08:55",
+   "country": "United States",
+   "name": "Redbook",
+   "actual": "9.6%"
+  },
+  {
+   "day": "2026-12-09",
+   "gmt": "11:30",
+   "country": "United States",
+   "name": "Atlanta Fed GDPNow",
+   "actual": "1.6%"
+  },
+  {
+   "day": "2026-12-09",
+   "gmt": "12:00",
+   "country": "United States",
+   "name": "EIA Short-Term Energy Outlook",
+   "actual": ""
+  },
+  {
+   "day": "2026-12-09",
+   "gmt": "13:00",
+   "country": "United States",
+   "name": "10-Year Note Auction",
+   "actual": "4.977%"
+  },
+  {
+   "day": "2026-12-09",
+   "gmt": "16:30",
+   "country": "United States",
+   "name": "API Weekly Crude Oil Stock",
+   "actual": "2.231M"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "07:00",
+   "country": "United States",
+   "name": "MBA 30-Year Mortgage Rate",
+   "actual": "7.35%"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "07:00",
+   "country": "United States",
+   "name": "MBA Mortgage Applications",
+   "actual": "-0.8%"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "07:00",
+   "country": "United States",
+   "name": "MBA Purchase Index",
+   "actual": "149.0"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "07:00",
+   "country": "United States",
+   "name": "Mortgage Market Index",
+   "actual": "202.8"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "07:00",
+   "country": "United States",
+   "name": "Mortgage Refinance Index",
+   "actual": "505.4"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "10:00",
+   "country": "United States",
+   "name": "Existing Home Sales",
+   "actual": "3.49M"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "10:00",
+   "country": "United States",
+   "name": "Existing Home Sales",
+   "actual": "-6.2%"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "10:00",
+   "country": "United States",
+   "name": "Wholesale Inventories",
+   "actual": "1.0%"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "10:00",
+   "country": "United States",
+   "name": "Wholesale Trade Sales",
+   "actual": "1.1%"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "10:30",
+   "country": "United States",
+   "name": "Crude Oil Inventories",
+   "actual": "2.360M"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "10:30",
+   "country": "United States",
+   "name": "EIA Refinery Crude Runs",
+   "actual": "0.037M"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "10:30",
+   "country": "United States",
+   "name": "Crude Oil Imports",
+   "actual": "0.920M"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "10:30",
+   "country": "United States",
+   "name": "Cushing Crude Oil Inventories",
+   "actual": "-0.530M"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "10:30",
+   "country": "United States",
+   "name": "Distillate Fuel Production",
+   "actual": "-0.059M"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "10:30",
+   "country": "United States",
+   "name": "EIA Weekly Distillates Stocks",
+   "actual": "5.890M"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "10:30",
+   "country": "United States",
+   "name": "Gasoline Production",
+   "actual": "-0.286M"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "10:30",
+   "country": "United States",
+   "name": "Heating Oil Stockpiles",
+   "actual": "-0.938M"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "10:30",
+   "country": "United States",
+   "name": "EIA Weekly Refinery Utilization Rates",
+   "actual": "-0.1%"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "10:30",
+   "country": "United States",
+   "name": "Gasoline Inventories",
+   "actual": "4.420M"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "11:00",
+   "country": "United States",
+   "name": "Atlanta Fed GDPNow",
+   "actual": "1.5%"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "11:00",
+   "country": "United States",
+   "name": "Thomson Reuters IPSOS PCSI",
+   "actual": "47.89"
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "14:00",
+   "country": "United States",
+   "name": "Interest Rate Projection - 1st Yr",
+   "actual": ""
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "14:00",
+   "country": "United States",
+   "name": "Interest Rate Projection - 2nd Yr",
+   "actual": ""
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "14:00",
+   "country": "United States",
+   "name": "Interest Rate Projection - 3rd Yr",
+   "actual": ""
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "14:00",
+   "country": "United States",
+   "name": "Interest Rate Projection - Current",
+   "actual": ""
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "14:00",
+   "country": "United States",
+   "name": "Interest Rate Projection - Longer",
+   "actual": ""
+  },
+  {
+   "day": "2026-12-10",
+   "gmt": "14:00",
+   "country": "United States",
+   "name": "FOMC Economic Projections",
+   "actual": ""
+  }
+ ],
+ "nasdaq_negara": [
+  "Australia",
+  "Brazil",
+  "Canada",
+  "China",
+  "Euro Zone",
+  "France",
+  "Germany",
+  "Hong Kong",
+  "India",
+  "Japan",
+  "New Zealand",
+  "South Africa",
+  "South Korea",
+  "Spain",
+  "United Kingdom",
+  "United States"
+ ],
+ "tidak_cocok": [
+  {
+   "event": "FOMC Economic Projections",
+   "negara": "USD",
+   "utc": "2026-12-09T19:00:00+00:00",
+   "et": "2026-12-09T14:00:00-05:00",
+   "kandidat": [
+    {
+     "skor": 1.0,
+     "day": "2026-12-10",
+     "gmt": "14:00",
+     "country": "United States",
+     "name": "FOMC Economic Projections",
+     "actual": ""
+    },
+    {
+     "skor": 0.5,
+     "day": "2026-12-10",
+     "gmt": "10:30",
+     "country": "United States",
+     "name": "Gasoline Production",
+     "actual": "-0.286M"
+    },
+    {
+     "skor": 0.5,
+     "day": "2026-12-10",
+     "gmt": "14:00",
+     "country": "United States",
+     "name": "Interest Rate Projection - 1st Yr",
+     "actual": ""
+    }
+   ]
+  },
+  {
+   "event": "FOMC Statement",
+   "negara": "USD",
+   "utc": "2026-12-09T19:00:00+00:00",
+   "et": "2026-12-09T14:00:00-05:00",
+   "kandidat": [
+    {
+     "skor": 1.0,
+     "day": "2026-12-10",
+     "gmt": "14:00",
+     "country": "United States",
+     "name": "FOMC Statement",
+     "actual": ""
+    },
+    {
+     "skor": 0.51,
+     "day": "2026-12-10",
+     "gmt": "14:30",
+     "country": "United States",
+     "name": "FOMC Press Conference",
+     "actual": ""
+    },
+    {
+     "skor": 0.45,
+     "day": "2026-12-10",
+     "gmt": "14:00",
+     "country": "United States",
+     "name": "Fed Interest Rate Decision",
+     "actual": ""
+    }
+   ]
+  },
+  {
+   "event": "FOMC Press Conference",
+   "negara": "USD",
+   "utc": "2026-12-09T19:30:00+00:00",
+   "et": "2026-12-09T14:30:00-05:00",
+   "kandidat": [
+    {
+     "skor": 1.0,
+     "day": "2026-12-10",
+     "gmt": "14:30",
+     "country": "United States",
+     "name": "FOMC Press Conference",
+     "actual": ""
+    },
+    {
+     "skor": 0.48,
+     "day": "2026-12-10",
+     "gmt": "14:00",
+     "country": "United States",
+     "name": "FOMC Economic Projections",
+     "actual": ""
+    },
+    {
+     "skor": 0.46,
+     "day": "2026-12-10",
+     "gmt": "14:00",
+     "country": "United States",
+     "name": "FOMC Statement",
+     "actual": ""
+    }
+   ]
+  }
+ ],
+ "waktu": "2026-12-09T20:24:38.900769+00:00"
 }

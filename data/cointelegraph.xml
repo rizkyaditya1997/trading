@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 18:36:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:16:44 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,41 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Fed raises rates by 25 basis points, projects further hikes in 2027</title>
+      <pubDate>Wed, 09 Dec 2026 19:05:45 +0000</pubDate>
+      <atom:updated>Wed, 09 Dec 2026 20:15:59 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook</guid>
+      <link><![CDATA[https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E26R13N4H1C1C29N9AZAZ4/kevin-warsh-fed-2.jpg" alt="Fed raises rates by 25 basis points, projects further hikes in 2027" class="type:primaryImage"></p><p>The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E26R13N4H1C1C29N9AZAZ4/kevin-warsh-fed-2.jpg" fileSize="907670" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E26R13N4H1C1C29N9AZAZ4/kevin-warsh-fed-2.jpg" length="907670" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance</title>
+      <pubDate>Wed, 09 Dec 2026 18:50:41 +0000</pubDate>
+      <atom:updated>Wed, 09 Dec 2026 19:11:48 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc</guid>
+      <link><![CDATA[https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E0EKR8G2BRGQ14JK89KTKN/digital-euro-background.png" alt="Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance" class="type:primaryImage"></p><p>The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.</p>]]></description>
+      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E0EKR8G2BRGQ14JK89KTKN/digital-euro-background.png" fileSize="3317323" type="image/png" medium="image" height="966" width="1450">
+        <caption>Christine Lagarde with a digital euro in the background </caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">Christine Lagarde with a digital euro in the background </media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E0EKR8G2BRGQ14JK89KTKN/digital-euro-background.png" length="3317323" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Prediction markets, digital dollar face new curbs in Senate defense bill</title>
       <pubDate>Wed, 09 Dec 2026 18:21:30 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 18:35:16 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 18:38:27 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill</guid>
       <link><![CDATA[https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DW2QM7XH5YRERQDCZGFFHH/top-10-congresspeople-involved-in-crypto-cbdc-2.png" alt="Prediction markets, digital dollar face new curbs in Senate defense bill" class="type:primaryImage"></p><p>The US legislation would restrict insider trading by military and intelligence personnel, extend the CBDC ban to 2031 and set quantum security deadlines.</p>]]></description>
@@ -444,38 +476,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98FN9SR7YJ87ZXEBKNP27P3/cointelegraph-alice-liu-illustration.png" length="3040586" type="image/png"/>
       <category>Magazine</category>
-    </item>
-    <item>
-      <title>Qivalis begins euro stablecoin rollout on Ethereum with select partners</title>
-      <pubDate>Tue, 08 Dec 2026 12:33:11 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 12:49:31 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners</guid>
-      <link><![CDATA[https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9APH1YG5SCG3XJ6CMVBM2TS/hi-stablecoins-are-dominating-the-market-ahead-of-halving-and-market-uncertainty2.jpg" alt="Qivalis begins euro stablecoin rollout on Ethereum with select partners" class="type:primaryImage"></p><p>Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9APH1YG5SCG3XJ6CMVBM2TS/hi-stablecoins-are-dominating-the-market-ahead-of-halving-and-market-uncertainty2.jpg" fileSize="374273" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9APH1YG5SCG3XJ6CMVBM2TS/hi-stablecoins-are-dominating-the-market-ahead-of-halving-and-market-uncertainty2.jpg" length="374273" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>EU weighs KuCoin transaction ban in new Russia sanctions package</title>
-      <pubDate>Tue, 08 Dec 2026 12:11:06 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 15:05:00 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package</guid>
-      <link><![CDATA[https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ANYAM2B7EFV6PZC0VSRPZ5/kucoin-eu-blocked.png" alt="EU weighs KuCoin transaction ban in new Russia sanctions package" class="type:primaryImage"></p><p>Austria’s financial regulator said Monday it had ordered KuCoin’s Austrian entity to halt operations to ensure compliance with EU sanctions.</p>]]></description>
-      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ANYAM2B7EFV6PZC0VSRPZ5/kucoin-eu-blocked.png" fileSize="2460494" type="image/png" medium="image" height="966" width="1450">
-        <caption>kucoin blocked </caption>
-        <credit>Cointelegraph</credit>
-        <media:description type="plain">kucoin blocked </media:description>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ANYAM2B7EFV6PZC0VSRPZ5/kucoin-eu-blocked.png" length="2460494" type="image/png"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
