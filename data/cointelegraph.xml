@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 09:54:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:39:05 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,51 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Bitcoin’s realized price fell for a month before crash to $40.8K</title>
+      <pubDate>Wed, 09 Dec 2026 11:05:16 +0000</pubDate>
+      <atom:updated>Wed, 09 Dec 2026 11:05:28 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp" alt="Bitcoin’s realized price fell for a month before crash to $40.8K" class="type:primaryImage"></p><p>Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years.</p>]]></description>
+      <dc:creator>Cointelegraph by William Suberg</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp" fileSize="143642" type="image/webp" medium="image" height="640" width="960">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp" length="143642" type="image/webp"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Hyperliquid weekly fees hit record $39M as HYPE price falls</title>
+      <pubDate>Wed, 09 Dec 2026 10:51:03 +0000</pubDate>
+      <atom:updated>Wed, 09 Dec 2026 10:51:08 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline</guid>
+      <link><![CDATA[https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SSXM07R00FXVHJM9C31XXF/wall-warning-hyperliquid-2.jpg" alt="Hyperliquid weekly fees hit record $39M as HYPE price falls" class="type:primaryImage"></p><p>Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SSXM07R00FXVHJM9C31XXF/wall-warning-hyperliquid-2.jpg" fileSize="826948" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SSXM07R00FXVHJM9C31XXF/wall-warning-hyperliquid-2.jpg" length="826948" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Cboe taps Ondo to explore US trading venue for tokenized stocks</title>
+      <pubDate>Wed, 09 Dec 2026 10:01:29 +0000</pubDate>
+      <atom:updated>Wed, 09 Dec 2026 10:01:35 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue</guid>
+      <link><![CDATA[https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D2SN9NCSFS27DMFJWHABPG/hi-what-is-insider-trading-cboe-1.jpg" alt="Cboe taps Ondo to explore US trading venue for tokenized stocks" class="type:primaryImage"></p><p>Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain for eligible investors overseas.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D2SN9NCSFS27DMFJWHABPG/hi-what-is-insider-trading-cboe-1.jpg" fileSize="416933" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D2SN9NCSFS27DMFJWHABPG/hi-what-is-insider-trading-cboe-1.jpg" length="416933" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Ethereum Foundation declares ‘war mode’ to fast-track quantum security</title>
       <pubDate>Wed, 09 Dec 2026 08:56:39 +0000</pubDate>
@@ -34,7 +79,7 @@
     <item>
       <title>Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows</title>
       <pubDate>Wed, 09 Dec 2026 08:20:00 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 08:20:13 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 10:12:21 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5VG5FEK5DYH3VAXH3PE69X7/bitcoin-etf-7.jpg" alt="Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows" class="type:primaryImage"></p><p>US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.</p>]]></description>
@@ -49,7 +94,7 @@
     <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 08:15:34 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 10:04:39 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
       <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
@@ -64,7 +109,7 @@
     <item>
       <title>Ethereum’s post-quantum testnet hums along 18 hours after launch</title>
       <pubDate>Wed, 09 Dec 2026 05:44:07 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 08:20:23 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 10:06:34 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting</guid>
       <link><![CDATA[https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg" alt="Ethereum’s post-quantum testnet hums along 18 hours after launch" class="type:primaryImage"></p><p>Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.</p>]]></description>
@@ -293,7 +338,7 @@
     <item>
       <title>EU weighs KuCoin transaction ban in new Russia sanctions package</title>
       <pubDate>Tue, 08 Dec 2026 12:11:06 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 02:29:56 +0000</atom:updated>
+      <atom:updated>Wed, 09 Dec 2026 11:24:24 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package</guid>
       <link><![CDATA[https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ANYAM2B7EFV6PZC0VSRPZ5/kucoin-eu-blocked.png" alt="EU weighs KuCoin transaction ban in new Russia sanctions package" class="type:primaryImage"></p><p>Austria’s financial regulator said Monday it had ordered KuCoin’s Austrian entity to halt operations to ensure compliance with EU sanctions.</p>]]></description>
@@ -431,53 +476,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99SQKW2B01FAPKZ43N1XWPH/hi-an-overview-of-post-quantum-threats-to-pow-cryptocurrencies.jpg" length="313736" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Tornado Cash bleeds $44M after Ethereum’s cryptography warning</title>
-      <pubDate>Tue, 08 Dec 2026 00:57:41 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 09:51:15 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning</guid>
-      <link><![CDATA[https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99HDENJ3AN52ZBH88DGKVA9/hi-tornado-cash-is-the-latest-chapter-in-the-war-against-encryption.jpg" alt="Tornado Cash bleeds $44M after Ethereum’s cryptography warning" class="type:primaryImage"></p><p>Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022. </p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99HDENJ3AN52ZBH88DGKVA9/hi-tornado-cash-is-the-latest-chapter-in-the-war-against-encryption.jpg" fileSize="324625" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99HDENJ3AN52ZBH88DGKVA9/hi-tornado-cash-is-the-latest-chapter-in-the-war-against-encryption.jpg" length="324625" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bitcoin treasury firms split on strategy amid market downturn</title>
-      <pubDate>Mon, 07 Dec 2026 22:18:21 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 06:43:03 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn</guid>
-      <link><![CDATA[https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992S54N8WCXVDRFG2YQQB25/gamer-memecoin-gambling-bet-risk.png" alt="Bitcoin treasury firms split on strategy amid market downturn" class="type:primaryImage"></p><p>Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992S54N8WCXVDRFG2YQQB25/gamer-memecoin-gambling-bet-risk.png" fileSize="1964009" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992S54N8WCXVDRFG2YQQB25/gamer-memecoin-gambling-bet-risk.png" length="1964009" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg</title>
-      <pubDate>Mon, 07 Dec 2026 22:05:31 +0000</pubDate>
-      <atom:updated>Tue, 08 Dec 2026 06:40:36 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair</guid>
-      <link><![CDATA[https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M994G2KZQVADQYV32E6K8CDK/falling-tokens-capitol.png" alt="Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg" class="type:primaryImage"></p><p>The endorsement follows months of bank lobbying in Washington to restrict stablecoin rewards that could compete with traditional deposits.</p>]]></description>
-      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M994G2KZQVADQYV32E6K8CDK/falling-tokens-capitol.png" fileSize="3107956" type="image/png" medium="image" height="966" width="1450">
-        <caption>tokens falling on the capitol </caption>
-        <credit>Cointelegraph</credit>
-        <media:description type="plain">tokens falling on the capitol </media:description>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M994G2KZQVADQYV32E6K8CDK/falling-tokens-capitol.png" length="3107956" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
