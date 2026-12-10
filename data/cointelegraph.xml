@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 15:21:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 17:06:52 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,36 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets</title>
+      <pubDate>Thu, 10 Dec 2026 16:45:07 +0000</pubDate>
+      <atom:updated>Thu, 10 Dec 2026 16:46:39 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GBSR4R4N5T6KQVRNAF4ETK/article-covers-230440-bitcoin-briefly-falls-below-2025-entry-point-960x640.webp" alt="Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets" class="type:primaryImage"></p><p>Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.</p>]]></description>
+      <dc:creator>Cointelegraph by William Suberg</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GBSR4R4N5T6KQVRNAF4ETK/article-covers-230440-bitcoin-briefly-falls-below-2025-entry-point-960x640.webp" fileSize="97342" type="image/webp" medium="image" height="640" width="960">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GBSR4R4N5T6KQVRNAF4ETK/article-covers-230440-bitcoin-briefly-falls-below-2025-entry-point-960x640.webp" length="97342" type="image/webp"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Aptos Labs names new CTO to lead post-quantum push</title>
+      <pubDate>Thu, 10 Dec 2026 16:30:00 +0000</pubDate>
+      <atom:updated>Thu, 10 Dec 2026 07:06:07 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push</guid>
+      <link><![CDATA[https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4SBPCTGPG3FDASX5ZEZCYYW/aptos.jpg" alt="Aptos Labs names new CTO to lead post-quantum push" class="type:primaryImage"></p><p>The chief technology officer role had been vacant for nearly two years since Avery Ching took over as CEO in December 2024.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4SBPCTGPG3FDASX5ZEZCYYW/aptos.jpg" fileSize="532189" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4SBPCTGPG3FDASX5ZEZCYYW/aptos.jpg" length="532189" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Thu, 10 Dec 2026 13:30:36 +0000</pubDate>
@@ -441,36 +471,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M77HNTV6D5P7J0G2ASP711HK/hi-quantum-computer-and-ethereum.jpg" length="696199" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows</title>
-      <pubDate>Wed, 09 Dec 2026 08:20:00 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 02:01:00 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling</guid>
-      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5VG5FEK5DYH3VAXH3PE69X7/bitcoin-etf-7.jpg" alt="Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows" class="type:primaryImage"></p><p>US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5VG5FEK5DYH3VAXH3PE69X7/bitcoin-etf-7.jpg" fileSize="592148" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5VG5FEK5DYH3VAXH3PE69X7/bitcoin-etf-7.jpg" length="592148" type="image/jpeg"/>
-      <category>Markets</category>
-    </item>
-    <item>
-      <title>Ethereum’s post-quantum testnet hums along 18 hours after launch</title>
-      <pubDate>Wed, 09 Dec 2026 05:44:07 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 02:06:37 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting</guid>
-      <link><![CDATA[https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg" alt="Ethereum’s post-quantum testnet hums along 18 hours after launch" class="type:primaryImage"></p><p>Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg" fileSize="576693" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg" length="576693" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
