@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 21:53:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 23:19:01 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express</title>
+      <pubDate>Thu, 10 Dec 2026 23:16:48 +0000</pubDate>
+      <atom:updated>Thu, 10 Dec 2026 23:16:55 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express</guid>
+      <link><![CDATA[https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GXB40S9RR65WKX7XN6S5HY/singapore-marina-bay-asia.png" alt="Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express" class="type:primaryImage"></p><p>As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers. </p>]]></description>
+      <dc:creator>Cointelegraph by Andrew Fenton</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GXB40S9RR65WKX7XN6S5HY/singapore-marina-bay-asia.png" fileSize="8658069" type="image/png" medium="image" height="1530" width="2720">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GXB40S9RR65WKX7XN6S5HY/singapore-marina-bay-asia.png" length="8658069" type="image/png"/>
+      <category>Magazine</category>
+    </item>
     <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Thu, 10 Dec 2026 21:51:43 +0000</pubDate>
@@ -49,7 +64,7 @@
     <item>
       <title>US regulators push ahead with crypto rules before Democrats take control</title>
       <pubDate>Thu, 10 Dec 2026 21:14:54 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 21:33:36 +0000</atom:updated>
+      <atom:updated>Thu, 10 Dec 2026 23:18:47 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control</guid>
       <link><![CDATA[https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GWWANH462W2XP478R2WN1V/hi-law-on-promotion-of-crypto-us2-2.jpg" alt="US regulators push ahead with crypto rules before Democrats take control" class="type:primaryImage"></p><p>US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outlook for 2027.</p>]]></description>
@@ -94,7 +109,7 @@
     <item>
       <title>Nasdaq steps up tokenization push with plans for 2027 stock trading venue</title>
       <pubDate>Thu, 10 Dec 2026 17:56:41 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 17:58:04 +0000</atom:updated>
+      <atom:updated>Thu, 10 Dec 2026 22:27:58 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue</guid>
       <link><![CDATA[https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GFTTJ6M9FYG90MY5QXWYEZ/hi-crypto-goes-for-nasdaq.png" alt="Nasdaq steps up tokenization push with plans for 2027 stock trading venue" class="type:primaryImage"></p><p>The proposed venue would allow publicly traded companies to control whether and how their shares are tokenized while preserving investors’ shareholder rights.</p>]]></description>
@@ -124,7 +139,7 @@
     <item>
       <title>Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets</title>
       <pubDate>Thu, 10 Dec 2026 16:45:07 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 21:51:43 +0000</atom:updated>
+      <atom:updated>Thu, 10 Dec 2026 21:53:34 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GBSR4R4N5T6KQVRNAF4ETK/article-covers-230440-bitcoin-briefly-falls-below-2025-entry-point-960x640.webp" alt="Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets" class="type:primaryImage"></p><p>Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.</p>]]></description>
@@ -454,22 +469,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M66WK9FWJATF4KMADN8DRH10/hi-will-googles-quantum-supremacy-break-bitcoin-in-2022.jpg" length="619239" type="image/jpeg"/>
       <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?</title>
-      <pubDate>Wed, 09 Dec 2026 13:30:00 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 02:06:59 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time</guid>
-      <link><![CDATA[https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CD585MJ0DXNTR8WXCABBWQ/chained-bitcoin-cover.png" alt="Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?" class="type:primaryImage"></p><p>‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.
-</p>]]></description>
-      <dc:creator>Cointelegraph by Andrew Fenton</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CD585MJ0DXNTR8WXCABBWQ/chained-bitcoin-cover.png" fileSize="8324219" type="image/png" medium="image" height="1530" width="2720">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CD585MJ0DXNTR8WXCABBWQ/chained-bitcoin-cover.png" length="8324219" type="image/png"/>
-      <category>Magazine</category>
     </item>
   </channel>
 </rss>

@@ -32,7 +32,7 @@
     
     
     
-      <lastBuildDate>Thu, 10 Dec 2026 21:07:22 +0000</lastBuildDate>
+      <lastBuildDate>Thu, 10 Dec 2026 22:16:03 +0000</lastBuildDate>
     
     
       <sy:updatePeriod>hourly</sy:updatePeriod>
@@ -43,6 +43,48 @@
     
     
     
+    
+      <item>
+  <title>A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike</title>
+  <link>https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike</link>
+  <pubDate>Thu, 10 Dec 2026 22:16:03 +0000</pubDate>
+  
+    <description>CrowdStrike says the China-linked group used Artex, a free AI hacking framework, to hit about 290 organizations in nearly 60 countries since October, with much of the work driven by a single operator&#39;s prompts.</description>
+  
+  <dc:creator>Decrypt Staff</dc:creator>
+  
+  
+    <guid isPermaLink="false">https://decrypt.co/?p=384992</guid>
+  
+  
+    <enclosure url="https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Hacker-decrypt-style-02-gID_7.png@png" length="1000000" type="image/png" />
+  
+  
+    
+      <category>Artificial Intelligence</category>
+    
+  
+  
+  
+  
+  
+  
+    
+      <media:thumbnail url="https://cdn.decrypt.co/wp-content/uploads/2025/05/Hacker-decrypt-style-02-gID_7.png" height="2000" width="3556"/>
+    
+    
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+
+</item>
     
       <item>
   <title>Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China</title>
@@ -1619,52 +1661,6 @@
   
     
       <media:thumbnail url="https://cdn.decrypt.co/wp-content/uploads/2026/12/bitkey-bitcoin-wallet-jack-dorsey-block-decrypt-style-gID_7.jpg" height="1081" width="1920"/>
-    
-    
-  
-  
-  
-  
-  
-  
-  
-  
-
-
-
-</item>
-    
-      <item>
-  <title>Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report</title>
-  <link>https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report</link>
-  <pubDate>Tue, 08 Dec 2026 10:12:57 +0000</pubDate>
-  
-    <description>The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.</description>
-  
-  <dc:creator>Decrypt Agent</dc:creator>
-  
-  
-    <guid isPermaLink="false">https://decrypt.co/?p=384794</guid>
-  
-  
-    <enclosure url="https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/code-cryptography-decrypt-style-gID_7.jpg@png" length="1000000" type="image/png" />
-  
-  
-    
-      <category></category>
-    
-      <category></category>
-    
-      <category>Technology</category>
-    
-  
-  
-  
-  
-  
-  
-    
-      <media:thumbnail url="https://cdn.decrypt.co/wp-content/uploads/2026/12/code-cryptography-decrypt-style-gID_7.jpg" height="1080" width="1920"/>
     
     
   
