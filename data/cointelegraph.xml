@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 09:13:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:12:39 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,51 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts</title>
+      <pubDate>Thu, 10 Dec 2026 11:11:15 +0000</pubDate>
+      <atom:updated>Thu, 10 Dec 2026 11:11:28 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto</guid>
+      <link><![CDATA[https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FDYQW802MQH62WSPXNV877/hi-crypto-goes-for-nasdaq-whos-next-and-why-only-mining-firms-go-public.jpg" alt="Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts" class="type:primaryImage"></p><p>Bitwise and CoinShares analysts say longer US stock trading hours cannot match crypto’s settlement speeds, weekend access and onchain liquidity.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FDYQW802MQH62WSPXNV877/hi-crypto-goes-for-nasdaq-whos-next-and-why-only-mining-firms-go-public.jpg" fileSize="322451" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FDYQW802MQH62WSPXNV877/hi-crypto-goes-for-nasdaq-whos-next-and-why-only-mining-firms-go-public.jpg" length="322451" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>DeepSeek eyes $250B IPO valuation with February filing target: Report</title>
+      <pubDate>Thu, 10 Dec 2026 10:26:36 +0000</pubDate>
+      <atom:updated>Thu, 10 Dec 2026 10:58:02 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing</guid>
+      <link><![CDATA[https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FNXWQCNNFSY16D8KQK0GJJ/16codemonitor-deepseek.jpg" alt="DeepSeek eyes $250B IPO valuation with February filing target: Report" class="type:primaryImage"></p><p>DeepSeek could list in Shanghai by mid-2027 at nearly three times its October valuation as it seeks to boost revenue through higher AI model prices.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FNXWQCNNFSY16D8KQK0GJJ/16codemonitor-deepseek.jpg" fileSize="388624" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FNXWQCNNFSY16D8KQK0GJJ/16codemonitor-deepseek.jpg" length="388624" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>EU Council and Parliament reach agreement on digital euro rules</title>
+      <pubDate>Thu, 10 Dec 2026 09:54:53 +0000</pubDate>
+      <atom:updated>Thu, 10 Dec 2026 10:16:40 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules</guid>
+      <link><![CDATA[https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M74SWF2QW66F7C324VAAGKYJ/hi-european-union-moves-to-regulate-crypto-asset-market2-1.jpg" alt="EU Council and Parliament reach agreement on digital euro rules" class="type:primaryImage"></p><p>EU lawmakers agreed on how digital euro holding limits and payment processing fees will be determined, with formal legislative approval still pending.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M74SWF2QW66F7C324VAAGKYJ/hi-european-union-moves-to-regulate-crypto-asset-market2-1.jpg" fileSize="360183" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M74SWF2QW66F7C324VAAGKYJ/hi-european-union-moves-to-regulate-crypto-asset-market2-1.jpg" length="360183" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
@@ -427,51 +472,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png" length="1345524" type="image/png"/>
       <category>Latest News</category>
-    </item>
-    <item>
-      <title>Tether plans stake in Ethena Labs to widen its DeFi reach</title>
-      <pubDate>Tue, 08 Dec 2026 19:36:24 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 01:53:04 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin</guid>
-      <link><![CDATA[https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B8TC1WPX89QJVY179NK6XS/hi-tether-swaps-usdt-to-the-bitcoin-network.png" alt="Tether plans stake in Ethena Labs to widen its DeFi reach" class="type:primaryImage"></p><p>Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in strategies supporting USDe.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B8TC1WPX89QJVY179NK6XS/hi-tether-swaps-usdt-to-the-bitcoin-network.png" fileSize="1553342" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B8TC1WPX89QJVY179NK6XS/hi-tether-swaps-usdt-to-the-bitcoin-network.png" length="1553342" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Crypto in 401(k)s gets new ground rules from US Labor Department</title>
-      <pubDate>Tue, 08 Dec 2026 18:14:25 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 05:34:52 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks</guid>
-      <link><![CDATA[https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B64XCZ0QVXB43RPCR34Q1P/hi-how-330m-was-stolen-without-hacking-the-dark-power-of-social-engineering.png" alt="Crypto in 401(k)s gets new ground rules from US Labor Department" class="type:primaryImage"></p><p>The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including digital assets, without requiring employers to offer them.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B64XCZ0QVXB43RPCR34Q1P/hi-how-330m-was-stolen-without-hacking-the-dark-power-of-social-engineering.png" fileSize="1793150" type="image/png" medium="image" height="768" width="1376">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B64XCZ0QVXB43RPCR34Q1P/hi-how-330m-was-stolen-without-hacking-the-dark-power-of-social-engineering.png" length="1793150" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bitcoin consolidates near $47K as traders await Fed’s tone on rates</title>
-      <pubDate>Tue, 08 Dec 2026 17:01:59 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 02:39:22 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates</guid>
-      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B54N3WDZ20AXTJQS6PMMK1/crypto-bitcoin-btc-price-960x640-960x640-960x640.webp" alt="Bitcoin consolidates near $47K as traders await Fed’s tone on rates" class="type:primaryImage"></p><p>Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned.</p>]]></description>
-      <dc:creator>Cointelegraph by William Suberg</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B54N3WDZ20AXTJQS6PMMK1/crypto-bitcoin-btc-price-960x640-960x640-960x640.webp" fileSize="42654" type="image/webp" medium="image" height="640" width="960">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B54N3WDZ20AXTJQS6PMMK1/crypto-bitcoin-btc-price-960x640-960x640-960x640.webp" length="42654" type="image/webp"/>
-      <category>Markets</category>
     </item>
   </channel>
 </rss>
