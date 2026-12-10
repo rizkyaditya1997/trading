@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 17:06:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:52:24 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,36 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Nasdaq steps up tokenization push with plans for 2027 stock trading venue</title>
+      <pubDate>Thu, 10 Dec 2026 17:56:41 +0000</pubDate>
+      <atom:updated>Thu, 10 Dec 2026 17:58:04 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue</guid>
+      <link><![CDATA[https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GFTTJ6M9FYG90MY5QXWYEZ/hi-crypto-goes-for-nasdaq.png" alt="Nasdaq steps up tokenization push with plans for 2027 stock trading venue" class="type:primaryImage"></p><p>The proposed venue would allow publicly traded companies to control whether and how their shares are tokenized while preserving investors’ shareholder rights.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GFTTJ6M9FYG90MY5QXWYEZ/hi-crypto-goes-for-nasdaq.png" fileSize="1644732" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GFTTJ6M9FYG90MY5QXWYEZ/hi-crypto-goes-for-nasdaq.png" length="1644732" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>US inflation holds at 3.7%, offers little relief for battered crypto markets</title>
+      <pubDate>Thu, 10 Dec 2026 17:30:39 +0000</pubDate>
+      <atom:updated>Thu, 10 Dec 2026 18:05:12 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets</guid>
+      <link><![CDATA[https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M25WNWCPP6BF687FEHQSBZ6X/money-dollar-calculator-inflation.jpg" alt="US inflation holds at 3.7%, offers little relief for battered crypto markets" class="type:primaryImage"></p><p>US consumer prices fell 0.1% in November, but persistent inflation and the prospect of further Fed rate hikes in 2027 could weigh on crypto markets.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M25WNWCPP6BF687FEHQSBZ6X/money-dollar-calculator-inflation.jpg" fileSize="543727" type="image/jpeg" medium="image" height="967" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M25WNWCPP6BF687FEHQSBZ6X/money-dollar-calculator-inflation.jpg" length="543727" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets</title>
       <pubDate>Thu, 10 Dec 2026 16:45:07 +0000</pubDate>
@@ -441,36 +471,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SSXM07R00FXVHJM9C31XXF/wall-warning-hyperliquid-2.jpg" length="826948" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Cboe taps Ondo to explore US trading venue for tokenized stocks</title>
-      <pubDate>Wed, 09 Dec 2026 10:01:29 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 13:05:06 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue</guid>
-      <link><![CDATA[https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D2SN9NCSFS27DMFJWHABPG/hi-what-is-insider-trading-cboe-1.jpg" alt="Cboe taps Ondo to explore US trading venue for tokenized stocks" class="type:primaryImage"></p><p>Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain for eligible investors overseas.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D2SN9NCSFS27DMFJWHABPG/hi-what-is-insider-trading-cboe-1.jpg" fileSize="416933" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D2SN9NCSFS27DMFJWHABPG/hi-what-is-insider-trading-cboe-1.jpg" length="416933" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Ethereum Foundation declares ‘war mode’ to fast-track quantum security</title>
-      <pubDate>Wed, 09 Dec 2026 08:56:39 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 01:51:16 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode</guid>
-      <link><![CDATA[https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M77HNTV6D5P7J0G2ASP711HK/hi-quantum-computer-and-ethereum.jpg" alt="Ethereum Foundation declares ‘war mode’ to fast-track quantum security" class="type:primaryImage"></p><p>The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer against quantum and AI threats.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M77HNTV6D5P7J0G2ASP711HK/hi-quantum-computer-and-ethereum.jpg" fileSize="696199" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M77HNTV6D5P7J0G2ASP711HK/hi-quantum-computer-and-ethereum.jpg" length="696199" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
