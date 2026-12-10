@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 04:50:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:47:28 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Here’s what happened in crypto today</title>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+      <atom:updated>Thu, 10 Dec 2026 06:13:40 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
+      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Hong Kong passes crypto tax break, courting funds and family offices</title>
       <pubDate>Thu, 10 Dec 2026 03:03:46 +0000</pubDate>
@@ -34,7 +49,7 @@
     <item>
       <title>Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’</title>
       <pubDate>Thu, 10 Dec 2026 01:03:24 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 02:13:03 +0000</atom:updated>
+      <atom:updated>Thu, 10 Dec 2026 06:26:10 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions</guid>
       <link><![CDATA[https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9EQABQPHS75CG8VQQPEW4CB/hi-ledger-and-monero-1.jpg" alt="Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’" class="type:primaryImage"></p><p>Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states.</p>]]></description>
@@ -49,7 +64,7 @@
     <item>
       <title>Broadridge pilots stock tokenization for employee shareholders</title>
       <pubDate>Wed, 09 Dec 2026 23:10:25 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 23:44:51 +0000</atom:updated>
+      <atom:updated>Thu, 10 Dec 2026 06:13:28 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders</guid>
       <link><![CDATA[https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DY01QBD4053BWFQYEZNRVJ/hi-how-ondo-finance-plans-to-bring-tokenized-us-stocks-to-solana-4.png" alt="Broadridge pilots stock tokenization for employee shareholders" class="type:primaryImage"></p><p>The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights.</p>]]></description>
@@ -62,24 +77,9 @@
       <category>Latest News</category>
     </item>
     <item>
-      <title>Here’s what happened in crypto today</title>
-      <pubDate>Wed, 09 Dec 2026 22:26:52 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 00:20:07 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
-      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
-      <dc:creator>Cointelegraph by Ana Paula Pereira</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
       <title>Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief</title>
       <pubDate>Wed, 09 Dec 2026 22:23:37 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 01:38:40 +0000</atom:updated>
+      <atom:updated>Thu, 10 Dec 2026 05:57:21 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027</guid>
       <link><![CDATA[https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E7PNA6FY5295681V8XVCZ3/kevin-warsh-fed-governor.jpg" alt="Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief" class="type:primaryImage"></p><p>The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses.</p>]]></description>
@@ -94,7 +94,7 @@
     <item>
       <title>Cypherpunk moves to shore up share price with reverse stock split</title>
       <pubDate>Wed, 09 Dec 2026 21:19:34 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 01:50:52 +0000</atom:updated>
+      <atom:updated>Thu, 10 Dec 2026 05:54:28 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq</guid>
       <link><![CDATA[https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E8A4NW8W2TYHFMVCKJJDTE/hi-staking-explained-zcash.png" alt="Cypherpunk moves to shore up share price with reverse stock split" class="type:primaryImage"></p><p>The Zcash treasury and mining company’s shares have fallen 41% over the past month, nearing Nasdaq’s $1 minimum bid price requirement.</p>]]></description>
@@ -109,7 +109,7 @@
     <item>
       <title>Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint</title>
       <pubDate>Wed, 09 Dec 2026 20:54:53 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 01:45:04 +0000</atom:updated>
+      <atom:updated>Thu, 10 Dec 2026 06:00:12 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint</guid>
       <link><![CDATA[https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E5P1PP1TGDV1006QBWD005/hi-cynthia-lummis2.png" alt="Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint" class="type:primaryImage"></p><p>Speaking at the Blockchain Association’s Policy Summit, the Wyoming senator said the bill could still guide federal rules on digital asset classification and disclosure.</p>]]></description>
@@ -124,7 +124,7 @@
     <item>
       <title>Fed raises rates by 25 basis points, projects further hikes in 2027</title>
       <pubDate>Wed, 09 Dec 2026 19:05:45 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 01:38:30 +0000</atom:updated>
+      <atom:updated>Thu, 10 Dec 2026 06:44:05 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook</guid>
       <link><![CDATA[https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E26R13N4H1C1C29N9AZAZ4/kevin-warsh-fed-2.jpg" alt="Fed raises rates by 25 basis points, projects further hikes in 2027" class="type:primaryImage"></p><p>The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.</p>]]></description>
@@ -139,7 +139,7 @@
     <item>
       <title>Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance</title>
       <pubDate>Wed, 09 Dec 2026 18:50:41 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 01:45:11 +0000</atom:updated>
+      <atom:updated>Thu, 10 Dec 2026 06:02:44 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc</guid>
       <link><![CDATA[https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E0EKR8G2BRGQ14JK89KTKN/digital-euro-background.png" alt="Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance" class="type:primaryImage"></p><p>The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.</p>]]></description>
@@ -171,7 +171,7 @@
     <item>
       <title>Wall Street already has the customers crypto wants</title>
       <pubDate>Wed, 09 Dec 2026 17:21:03 +0000</pubDate>
-      <atom:updated>Wed, 09 Dec 2026 17:50:56 +0000</atom:updated>
+      <atom:updated>Thu, 10 Dec 2026 05:48:13 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants</guid>
       <link><![CDATA[https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DTZ9D301REPVPWWGX5X2HC/hi-pacs-in-crypto-and-blockchain.jpg" alt="Wall Street already has the customers crypto wants" class="type:primaryImage"></p><p>A proposed SEC rule could lower the cost of offering crypto for brokerages that already manage trillions of dollars in client assets.</p>]]></description>
