@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 18:52:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:27:45 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>AmericanFortress pitches free quantum shield for Bitcoin, with blind spots</title>
+      <pubDate>Thu, 10 Dec 2026 19:01:26 +0000</pubDate>
+      <atom:updated>Thu, 10 Dec 2026 19:02:53 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots</guid>
+      <link><![CDATA[https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M71XK0AKCR5VV61ST5J6AGKW/cold-wallet-1.jpg" alt="AmericanFortress pitches free quantum shield for Bitcoin, with blind spots" class="type:primaryImage"></p><p>The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M71XK0AKCR5VV61ST5J6AGKW/cold-wallet-1.jpg" fileSize="608360" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M71XK0AKCR5VV61ST5J6AGKW/cold-wallet-1.jpg" length="608360" type="image/jpeg"/>
+      <category>Interview</category>
+    </item>
     <item>
       <title>Nasdaq steps up tokenization push with plans for 2027 stock trading venue</title>
       <pubDate>Thu, 10 Dec 2026 17:56:41 +0000</pubDate>
@@ -49,7 +64,7 @@
     <item>
       <title>Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets</title>
       <pubDate>Thu, 10 Dec 2026 16:45:07 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 16:46:39 +0000</atom:updated>
+      <atom:updated>Thu, 10 Dec 2026 18:59:21 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GBSR4R4N5T6KQVRNAF4ETK/article-covers-230440-bitcoin-briefly-falls-below-2025-entry-point-960x640.webp" alt="Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets" class="type:primaryImage"></p><p>Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.</p>]]></description>
@@ -457,21 +472,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp" length="143642" type="image/webp"/>
       <category>Markets</category>
-    </item>
-    <item>
-      <title>Hyperliquid weekly fees hit record $39M as HYPE price falls</title>
-      <pubDate>Wed, 09 Dec 2026 10:51:03 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 01:55:40 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline</guid>
-      <link><![CDATA[https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SSXM07R00FXVHJM9C31XXF/wall-warning-hyperliquid-2.jpg" alt="Hyperliquid weekly fees hit record $39M as HYPE price falls" class="type:primaryImage"></p><p>Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SSXM07R00FXVHJM9C31XXF/wall-warning-hyperliquid-2.jpg" fileSize="826948" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SSXM07R00FXVHJM9C31XXF/wall-warning-hyperliquid-2.jpg" length="826948" type="image/jpeg"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
