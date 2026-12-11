@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 08:55:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:42:33 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,39 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Blockchain.com among first crypto exchanges registered by Nigerian SEC</title>
+      <pubDate>Fri, 11 Dec 2026 10:02:35 +0000</pubDate>
+      <atom:updated>Fri, 11 Dec 2026 10:14:07 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration</guid>
+      <link><![CDATA[https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6RFZC8EDJXT26642DWHC0EV/hi-the-crypto-act-explained-nigeria-1.jpg" alt="Blockchain.com among first crypto exchanges registered by Nigerian SEC" class="type:primaryImage"></p><p>Blockchain.com joins Luno and Quidax among the first crypto exchanges to secure full registration from Nigeria’s Securities and Exchange Commission.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6RFZC8EDJXT26642DWHC0EV/hi-the-crypto-act-explained-nigeria-1.jpg" fileSize="484838" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6RFZC8EDJXT26642DWHC0EV/hi-the-crypto-act-explained-nigeria-1.jpg" length="484838" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Washington state judge rules Coinbase staking is not a security</title>
+      <pubDate>Fri, 11 Dec 2026 09:14:53 +0000</pubDate>
+      <atom:updated>Fri, 11 Dec 2026 09:25:38 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities</guid>
+      <link><![CDATA[https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J1JRZP0MSD8QX0DQSQTF5F/hi-the-action-against-coinbase-is-bad-news-2.jpg" alt="Washington state judge rules Coinbase staking is not a security" class="type:primaryImage"></p><p>A Washington judge set aside a proposed $4 million fine against Coinbase, ruling that its staking service does not constitute a securities offering.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J1JRZP0MSD8QX0DQSQTF5F/hi-the-action-against-coinbase-is-bad-news-2.jpg" fileSize="322356" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J1JRZP0MSD8QX0DQSQTF5F/hi-the-action-against-coinbase-is-bad-news-2.jpg" length="322356" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Bitcoin extends losses as AI financing fears hit Asian stocks</title>
       <pubDate>Fri, 11 Dec 2026 07:58:36 +0000</pubDate>
-      <atom:updated>Fri, 11 Dec 2026 08:27:26 +0000</atom:updated>
+      <atom:updated>Fri, 11 Dec 2026 10:38:03 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9HZEE06G99VHCXCQMHRT21N/crypto-bitcoin-falling-1.jpg" alt="Bitcoin extends losses as AI financing fears hit Asian stocks" class="type:primaryImage"></p><p>Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.</p>]]></description>
@@ -64,7 +94,7 @@
     <item>
       <title>Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade</title>
       <pubDate>Fri, 11 Dec 2026 02:43:27 +0000</pubDate>
-      <atom:updated>Fri, 11 Dec 2026 02:52:05 +0000</atom:updated>
+      <atom:updated>Fri, 11 Dec 2026 10:41:22 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade</guid>
       <link><![CDATA[https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9HFG49YZGNYJWR092TPTA23/hi-confusion-with-tezos.jpg" alt="Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade" class="type:primaryImage"></p><p>Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027. </p>]]></description>
@@ -94,7 +124,7 @@
     <item>
       <title>Ledger users urged to update devices over Bitcoin Taproot flaw</title>
       <pubDate>Fri, 11 Dec 2026 00:11:47 +0000</pubDate>
-      <atom:updated>Fri, 11 Dec 2026 08:38:11 +0000</atom:updated>
+      <atom:updated>Fri, 11 Dec 2026 09:45:43 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw</guid>
       <link><![CDATA[https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9H60SEGP3AST1KRE2AGQ78M/hi-ledger-nano-s-plus-review-unlocking-features-security-and-performance.jpg" alt="Ledger users urged to update devices over Bitcoin Taproot flaw" class="type:primaryImage"></p><p>Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.</p>]]></description>
@@ -434,38 +464,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E5P1PP1TGDV1006QBWD005/hi-cynthia-lummis2.png" length="1716671" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Fed raises rates by 25 basis points, projects further hikes in 2027</title>
-      <pubDate>Wed, 09 Dec 2026 19:05:45 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 06:48:33 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook</guid>
-      <link><![CDATA[https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E26R13N4H1C1C29N9AZAZ4/kevin-warsh-fed-2.jpg" alt="Fed raises rates by 25 basis points, projects further hikes in 2027" class="type:primaryImage"></p><p>The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.</p>]]></description>
-      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E26R13N4H1C1C29N9AZAZ4/kevin-warsh-fed-2.jpg" fileSize="907670" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E26R13N4H1C1C29N9AZAZ4/kevin-warsh-fed-2.jpg" length="907670" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance</title>
-      <pubDate>Wed, 09 Dec 2026 18:50:41 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 06:02:44 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc</guid>
-      <link><![CDATA[https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E0EKR8G2BRGQ14JK89KTKN/digital-euro-background.png" alt="Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance" class="type:primaryImage"></p><p>The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.</p>]]></description>
-      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E0EKR8G2BRGQ14JK89KTKN/digital-euro-background.png" fileSize="3317323" type="image/png" medium="image" height="966" width="1450">
-        <caption>Christine Lagarde with a digital euro in the background </caption>
-        <credit>Cointelegraph</credit>
-        <media:description type="plain">Christine Lagarde with a digital euro in the background </media:description>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E0EKR8G2BRGQ14JK89KTKN/digital-euro-background.png" length="3317323" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
