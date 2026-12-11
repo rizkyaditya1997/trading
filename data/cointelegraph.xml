@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 19:20:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:45:52 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,24 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Ledger finds 7 more apps affected by private key vulnerability</title>
+      <pubDate>Fri, 11 Dec 2026 19:59:39 +0000</pubDate>
+      <atom:updated>Fri, 11 Dec 2026 20:44:34 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin</guid>
+      <link><![CDATA[https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9K0PM8835RMM2P6WBJVNGC1/hi-crypto-industry-reacts-to-ledgers-key-recovery-service-noting-both-good-and-bad-aspects.png" alt="Ledger finds 7 more apps affected by private key vulnerability" class="type:primaryImage"></p><p>Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9K0PM8835RMM2P6WBJVNGC1/hi-crypto-industry-reacts-to-ledgers-key-recovery-service-noting-both-good-and-bad-aspects.png" fileSize="1768996" type="image/png" medium="image" height="768" width="1376">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9K0PM8835RMM2P6WBJVNGC1/hi-crypto-industry-reacts-to-ledgers-key-recovery-service-noting-both-good-and-bad-aspects.png" length="1768996" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Bitcoin eyes $45K as oil tumbles, tech stocks rebound</title>
       <pubDate>Fri, 11 Dec 2026 17:43:44 +0000</pubDate>
-      <atom:updated>Fri, 11 Dec 2026 18:26:20 +0000</atom:updated>
+      <atom:updated>Fri, 11 Dec 2026 20:45:39 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JZ3B1ZZY8ADNZEYNA5ZV3W/hi-why-oil-rich-investors-are-pushing-bitcoins-next-liquidity-wave-960x640.webp" alt="Bitcoin eyes $45K as oil tumbles, tech stocks rebound" class="type:primaryImage"></p><p>Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.</p>]]></description>
@@ -449,21 +464,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FNXWQCNNFSY16D8KQK0GJJ/16codemonitor-deepseek.jpg" length="388624" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>EU Council and Parliament reach agreement on digital euro rules</title>
-      <pubDate>Thu, 10 Dec 2026 09:54:53 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 10:16:40 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules</guid>
-      <link><![CDATA[https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M74SWF2QW66F7C324VAAGKYJ/hi-european-union-moves-to-regulate-crypto-asset-market2-1.jpg" alt="EU Council and Parliament reach agreement on digital euro rules" class="type:primaryImage"></p><p>EU lawmakers agreed on how digital euro holding limits and payment processing fees will be determined, with formal legislative approval still pending.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M74SWF2QW66F7C324VAAGKYJ/hi-european-union-moves-to-regulate-crypto-asset-market2-1.jpg" fileSize="360183" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M74SWF2QW66F7C324VAAGKYJ/hi-european-union-moves-to-regulate-crypto-asset-market2-1.jpg" length="360183" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
