@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 23:19:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:40:17 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,24 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Ledger users warned of potential Bitcoin Taproot security flaw</title>
+      <pubDate>Fri, 11 Dec 2026 00:11:47 +0000</pubDate>
+      <atom:updated>Fri, 11 Dec 2026 00:39:30 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw</guid>
+      <link><![CDATA[https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9H60SEGP3AST1KRE2AGQ78M/hi-ledger-nano-s-plus-review-unlocking-features-security-and-performance.jpg" alt="Ledger users warned of potential Bitcoin Taproot security flaw" class="type:primaryImage"></p><p>Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9H60SEGP3AST1KRE2AGQ78M/hi-ledger-nano-s-plus-review-unlocking-features-security-and-performance.jpg" fileSize="571282" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9H60SEGP3AST1KRE2AGQ78M/hi-ledger-nano-s-plus-review-unlocking-features-security-and-performance.jpg" length="571282" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express</title>
       <pubDate>Thu, 10 Dec 2026 23:16:48 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 23:16:55 +0000</atom:updated>
+      <atom:updated>Fri, 11 Dec 2026 00:28:19 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express</guid>
       <link><![CDATA[https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GXB40S9RR65WKX7XN6S5HY/singapore-marina-bay-asia.png" alt="Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express" class="type:primaryImage"></p><p>As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers. </p>]]></description>
@@ -34,7 +49,7 @@
     <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Thu, 10 Dec 2026 21:51:43 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 21:51:53 +0000</atom:updated>
+      <atom:updated>Thu, 10 Dec 2026 23:32:50 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
       <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
@@ -49,7 +64,7 @@
     <item>
       <title>Coinbase sets January deadline for Bitcoin quantum security upgrades</title>
       <pubDate>Thu, 10 Dec 2026 21:29:16 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 21:29:27 +0000</atom:updated>
+      <atom:updated>Fri, 11 Dec 2026 00:14:56 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats</guid>
       <link><![CDATA[https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GPW490JE9G8CZKG0W3KFVE/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.png" alt="Coinbase sets January deadline for Bitcoin quantum security upgrades" class="type:primaryImage"></p><p>Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.</p>]]></description>
@@ -64,7 +79,7 @@
     <item>
       <title>US regulators push ahead with crypto rules before Democrats take control</title>
       <pubDate>Thu, 10 Dec 2026 21:14:54 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 23:18:47 +0000</atom:updated>
+      <atom:updated>Fri, 11 Dec 2026 00:04:30 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control</guid>
       <link><![CDATA[https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GWWANH462W2XP478R2WN1V/hi-law-on-promotion-of-crypto-us2-2.jpg" alt="US regulators push ahead with crypto rules before Democrats take control" class="type:primaryImage"></p><p>US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outlook for 2027.</p>]]></description>
@@ -79,7 +94,7 @@
     <item>
       <title>Ethereum weighs greater power for large validators to counter quantum threats</title>
       <pubDate>Thu, 10 Dec 2026 20:52:35 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 21:46:36 +0000</atom:updated>
+      <atom:updated>Thu, 10 Dec 2026 23:50:04 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats</guid>
       <link><![CDATA[https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GKD3EWT2T5H3P2GJEKG8JE/hi-what-is-the-ethereum-price-testnet-a-beginners-guide.png" alt="Ethereum weighs greater power for large validators to counter quantum threats" class="type:primaryImage"></p><p>Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.</p>]]></description>
@@ -109,7 +124,7 @@
     <item>
       <title>Nasdaq steps up tokenization push with plans for 2027 stock trading venue</title>
       <pubDate>Thu, 10 Dec 2026 17:56:41 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 22:27:58 +0000</atom:updated>
+      <atom:updated>Fri, 11 Dec 2026 00:21:15 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue</guid>
       <link><![CDATA[https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GFTTJ6M9FYG90MY5QXWYEZ/hi-crypto-goes-for-nasdaq.png" alt="Nasdaq steps up tokenization push with plans for 2027 stock trading venue" class="type:primaryImage"></p><p>The proposed venue would allow publicly traded companies to control whether and how their shares are tokenized while preserving investors’ shareholder rights.</p>]]></description>
@@ -124,7 +139,7 @@
     <item>
       <title>US inflation holds at 3.7%, offers little relief for battered crypto markets</title>
       <pubDate>Thu, 10 Dec 2026 17:30:39 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 18:05:12 +0000</atom:updated>
+      <atom:updated>Fri, 11 Dec 2026 00:20:48 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets</guid>
       <link><![CDATA[https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M25WNWCPP6BF687FEHQSBZ6X/money-dollar-calculator-inflation.jpg" alt="US inflation holds at 3.7%, offers little relief for battered crypto markets" class="type:primaryImage"></p><p>US consumer prices fell 0.1% in November, but persistent inflation and the prospect of further Fed rate hikes in 2027 could weigh on crypto markets.</p>]]></description>
@@ -139,7 +154,7 @@
     <item>
       <title>Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets</title>
       <pubDate>Thu, 10 Dec 2026 16:45:07 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 21:53:34 +0000</atom:updated>
+      <atom:updated>Fri, 11 Dec 2026 00:13:31 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GBSR4R4N5T6KQVRNAF4ETK/article-covers-230440-bitcoin-briefly-falls-below-2025-entry-point-960x640.webp" alt="Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets" class="type:primaryImage"></p><p>Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.</p>]]></description>
@@ -169,7 +184,7 @@
     <item>
       <title>Ethereum Foundation sets first Kernel funding review for Q2 2027</title>
       <pubDate>Thu, 10 Dec 2026 13:20:33 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 15:17:40 +0000</atom:updated>
+      <atom:updated>Fri, 11 Dec 2026 00:25:23 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure</guid>
       <link><![CDATA[https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2T7NKWN03KJ6ZDTP8T7YWSJ/hi-ethereum-classic-under-the-regulatory-spotlight.jpg" alt="Ethereum Foundation sets first Kernel funding review for Q2 2027" class="type:primaryImage"></p><p>The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.</p>]]></description>
@@ -244,7 +259,7 @@
     <item>
       <title>DeepSeek eyes $250B IPO valuation with February filing target: Report</title>
       <pubDate>Thu, 10 Dec 2026 10:26:36 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 10:58:02 +0000</atom:updated>
+      <atom:updated>Fri, 11 Dec 2026 00:24:17 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing</guid>
       <link><![CDATA[https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FNXWQCNNFSY16D8KQK0GJJ/16codemonitor-deepseek.jpg" alt="DeepSeek eyes $250B IPO valuation with February filing target: Report" class="type:primaryImage"></p><p>DeepSeek could list in Shanghai by mid-2027 at nearly three times its October valuation as it seeks to boost revenue through higher AI model prices.</p>]]></description>
@@ -453,21 +468,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DEQPC6MAGNPS9XD97S7M29/woman-office-screen-computer-polymarket-1.jpg" length="251061" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines</title>
-      <pubDate>Wed, 09 Dec 2026 14:16:46 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 01:51:02 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines</guid>
-      <link><![CDATA[https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M66WK9FWJATF4KMADN8DRH10/hi-will-googles-quantum-supremacy-break-bitcoin-in-2022.jpg" alt="Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines" class="type:primaryImage"></p><p>The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M66WK9FWJATF4KMADN8DRH10/hi-will-googles-quantum-supremacy-break-bitcoin-in-2022.jpg" fileSize="619239" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M66WK9FWJATF4KMADN8DRH10/hi-will-googles-quantum-supremacy-break-bitcoin-in-2022.jpg" length="619239" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
