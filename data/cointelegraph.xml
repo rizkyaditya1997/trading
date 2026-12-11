@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 10:42:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:27:37 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,36 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Ledger says Bitcoin Taproot flaw was patched in November</title>
+      <pubDate>Fri, 11 Dec 2026 11:52:08 +0000</pubDate>
+      <atom:updated>Fri, 11 Dec 2026 12:18:20 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november</guid>
+      <link><![CDATA[https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JCA88VYZTZ85JNTGX9747A/2.png" alt="Ledger says Bitcoin Taproot flaw was patched in November" class="type:primaryImage"></p><p>Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JCA88VYZTZ85JNTGX9747A/2.png" fileSize="3263710" type="image/png" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JCA88VYZTZ85JNTGX9747A/2.png" length="3263710" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>THORChain proposal offers nodes a way to turn away illicit funds</title>
+      <pubDate>Fri, 11 Dec 2026 11:08:00 +0000</pubDate>
+      <atom:updated>Fri, 11 Dec 2026 11:31:22 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds</guid>
+      <link><![CDATA[https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J9FGFHA852TRCHZ53PZ976/crypto-aml-1.jpg" alt="THORChain proposal offers nodes a way to turn away illicit funds" class="type:primaryImage"></p><p>THORChain node operators could screen wallets linked to illicit activity without changing consensus rules, but doing so could reduce their rewards.</p>]]></description>
+      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J9FGFHA852TRCHZ53PZ976/crypto-aml-1.jpg" fileSize="369217" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J9FGFHA852TRCHZ53PZ976/crypto-aml-1.jpg" length="369217" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Blockchain.com among first crypto exchanges registered by Nigerian SEC</title>
       <pubDate>Fri, 11 Dec 2026 10:02:35 +0000</pubDate>
@@ -94,7 +124,7 @@
     <item>
       <title>Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade</title>
       <pubDate>Fri, 11 Dec 2026 02:43:27 +0000</pubDate>
-      <atom:updated>Fri, 11 Dec 2026 10:41:22 +0000</atom:updated>
+      <atom:updated>Fri, 11 Dec 2026 10:52:01 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade</guid>
       <link><![CDATA[https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9HFG49YZGNYJWR092TPTA23/hi-confusion-with-tezos.jpg" alt="Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade" class="type:primaryImage"></p><p>Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027. </p>]]></description>
@@ -434,36 +464,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E7PNA6FY5295681V8XVCZ3/kevin-warsh-fed-governor.jpg" length="802415" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Cypherpunk moves to shore up share price with reverse stock split</title>
-      <pubDate>Wed, 09 Dec 2026 21:19:34 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 05:54:28 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq</guid>
-      <link><![CDATA[https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E8A4NW8W2TYHFMVCKJJDTE/hi-staking-explained-zcash.png" alt="Cypherpunk moves to shore up share price with reverse stock split" class="type:primaryImage"></p><p>The Zcash treasury and mining company’s shares have fallen 41% over the past month, nearing Nasdaq’s $1 minimum bid price requirement.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E8A4NW8W2TYHFMVCKJJDTE/hi-staking-explained-zcash.png" fileSize="1384281" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E8A4NW8W2TYHFMVCKJJDTE/hi-staking-explained-zcash.png" length="1384281" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint</title>
-      <pubDate>Wed, 09 Dec 2026 20:54:53 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 06:00:12 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint</guid>
-      <link><![CDATA[https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E5P1PP1TGDV1006QBWD005/hi-cynthia-lummis2.png" alt="Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint" class="type:primaryImage"></p><p>Speaking at the Blockchain Association’s Policy Summit, the Wyoming senator said the bill could still guide federal rules on digital asset classification and disclosure.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E5P1PP1TGDV1006QBWD005/hi-cynthia-lummis2.png" fileSize="1716671" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E5P1PP1TGDV1006QBWD005/hi-cynthia-lummis2.png" length="1716671" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
