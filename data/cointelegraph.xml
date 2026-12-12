@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 08:24:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:52:40 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report</title>
+      <pubDate>Sat, 12 Dec 2026 09:13:00 +0000</pubDate>
+      <atom:updated>Sat, 12 Dec 2026 09:21:52 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report</guid>
+      <link><![CDATA[https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MR8D4C06RDZHCMBPRPRBED/anthonyscaramucci1.jpg" alt="Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report" class="type:primaryImage"></p><p>As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored. </p>]]></description>
+      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MR8D4C06RDZHCMBPRPRBED/anthonyscaramucci1.jpg" fileSize="2652798" type="image/jpeg" medium="image" height="1664" width="2496">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MR8D4C06RDZHCMBPRPRBED/anthonyscaramucci1.jpg" length="2652798" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says</title>
       <pubDate>Sat, 12 Dec 2026 06:44:00 +0000</pubDate>
@@ -449,21 +464,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FS67C7VXXPFP0783B48TCB/hi-token-burning-explained-wlfi.jpg" length="333028" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>US bill targets anonymous access to foreign AI hacking tools</title>
-      <pubDate>Thu, 10 Dec 2026 12:06:40 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 12:29:19 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools</guid>
-      <link><![CDATA[https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FW5BGW2PBXQ0QP5WJD0RRR/hi-us-senate-infrastructure-bill-doom-and-gloom-for-crypto-2.jpg" alt="US bill targets anonymous access to foreign AI hacking tools" class="type:primaryImage"></p><p>The bipartisan bill would require platforms such as GitHub and Hugging Face to identify users accessing certain AI tools developed by foreign adversaries.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FW5BGW2PBXQ0QP5WJD0RRR/hi-us-senate-infrastructure-bill-doom-and-gloom-for-crypto-2.jpg" fileSize="296052" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FW5BGW2PBXQ0QP5WJD0RRR/hi-us-senate-infrastructure-bill-doom-and-gloom-for-crypto-2.jpg" length="296052" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
