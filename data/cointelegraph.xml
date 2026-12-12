@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 11:04:56 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:28:03 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Coinbase chief Armstrong says crypto will become preferred currency of AI</title>
+      <pubDate>Sat, 12 Dec 2026 12:02:00 +0000</pubDate>
+      <atom:updated>Sat, 12 Dec 2026 12:13:11 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai</guid>
+      <link><![CDATA[https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong.jpg" alt="Coinbase chief Armstrong says crypto will become preferred currency of AI" class="type:primaryImage"></p><p>Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.</p>]]></description>
+      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong.jpg" fileSize="591945" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong.jpg" length="591945" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report</title>
       <pubDate>Sat, 12 Dec 2026 09:13:00 +0000</pubDate>
@@ -449,21 +464,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2T7NKWN03KJ6ZDTP8T7YWSJ/hi-ethereum-classic-under-the-regulatory-spotlight.jpg" length="378552" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Dolomite’s USD1 pool has less than a cent available for withdrawals</title>
-      <pubDate>Thu, 10 Dec 2026 12:49:50 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 14:09:11 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch</guid>
-      <link><![CDATA[https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FS67C7VXXPFP0783B48TCB/hi-token-burning-explained-wlfi.jpg" alt="Dolomite’s USD1 pool has less than a cent available for withdrawals" class="type:primaryImage"></p><p>World Liberty Financial repaid about 88% of its USD1 debt, but lenders withdrew funds within seconds of each repayment, according to Bitquery.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FS67C7VXXPFP0783B48TCB/hi-token-burning-explained-wlfi.jpg" fileSize="333028" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FS67C7VXXPFP0783B48TCB/hi-token-burning-explained-wlfi.jpg" length="333028" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
