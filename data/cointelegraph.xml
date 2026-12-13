@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 08:59:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:28:33 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Australian PM to discuss wave of cyberattacks with AI chiefs at G-20</title>
+      <pubDate>Sun, 13 Dec 2026 10:11:00 +0000</pubDate>
+      <atom:updated>Sun, 13 Dec 2026 10:19:35 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20</guid>
+      <link><![CDATA[https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1.jpg" alt="Australian PM to discuss wave of cyberattacks with AI chiefs at G-20" class="type:primaryImage"></p><p>Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026. </p>]]></description>
+      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1.jpg" fileSize="432224" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1.jpg" length="432224" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Hylo offers 10% bounty to recover funds after $9.86M Solana exploit</title>
       <pubDate>Sun, 13 Dec 2026 07:07:00 +0000</pubDate>
@@ -450,21 +465,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GBSR4R4N5T6KQVRNAF4ETK/article-covers-230440-bitcoin-briefly-falls-below-2025-entry-point-960x640.webp" length="97342" type="image/webp"/>
       <category>Markets</category>
-    </item>
-    <item>
-      <title>Aptos Labs names new CTO to lead post-quantum push</title>
-      <pubDate>Thu, 10 Dec 2026 16:30:00 +0000</pubDate>
-      <atom:updated>Thu, 10 Dec 2026 07:06:07 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push</guid>
-      <link><![CDATA[https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4SBPCTGPG3FDASX5ZEZCYYW/aptos.jpg" alt="Aptos Labs names new CTO to lead post-quantum push" class="type:primaryImage"></p><p>The chief technology officer role had been vacant for nearly two years since Avery Ching took over as CEO in December 2024.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4SBPCTGPG3FDASX5ZEZCYYW/aptos.jpg" fileSize="532189" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4SBPCTGPG3FDASX5ZEZCYYW/aptos.jpg" length="532189" type="image/jpeg"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
