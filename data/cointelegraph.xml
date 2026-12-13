@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 11:43:39 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:20:50 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Sports betting reportedly linked to increases in US bankruptcy, suicide</title>
+      <pubDate>Sun, 13 Dec 2026 12:15:00 +0000</pubDate>
+      <atom:updated>Sun, 13 Dec 2026 12:22:33 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide</guid>
+      <link><![CDATA[https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9QMT4QTYGX3B5HM4WQSCXC2/sports-fan-football-1.jpg" alt="Sports betting reportedly linked to increases in US bankruptcy, suicide" class="type:primaryImage"></p><p>“For the average citizen, online sports betting is inescapable,” the report said.</p>]]></description>
+      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9QMT4QTYGX3B5HM4WQSCXC2/sports-fan-football-1.jpg" fileSize="439189" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9QMT4QTYGX3B5HM4WQSCXC2/sports-fan-football-1.jpg" length="439189" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Australian PM to discuss wave of cyberattacks with AI chiefs at G-20</title>
       <pubDate>Sun, 13 Dec 2026 10:11:00 +0000</pubDate>
@@ -450,21 +465,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M25WNWCPP6BF687FEHQSBZ6X/money-dollar-calculator-inflation.jpg" length="543727" type="image/jpeg"/>
       <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets</title>
-      <pubDate>Thu, 10 Dec 2026 16:45:07 +0000</pubDate>
-      <atom:updated>Fri, 11 Dec 2026 00:13:31 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets</guid>
-      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GBSR4R4N5T6KQVRNAF4ETK/article-covers-230440-bitcoin-briefly-falls-below-2025-entry-point-960x640.webp" alt="Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets" class="type:primaryImage"></p><p>Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.</p>]]></description>
-      <dc:creator>Cointelegraph by William Suberg</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GBSR4R4N5T6KQVRNAF4ETK/article-covers-230440-bitcoin-briefly-falls-below-2025-entry-point-960x640.webp" fileSize="97342" type="image/webp" medium="image" height="640" width="960">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GBSR4R4N5T6KQVRNAF4ETK/article-covers-230440-bitcoin-briefly-falls-below-2025-entry-point-960x640.webp" length="97342" type="image/webp"/>
-      <category>Markets</category>
     </item>
   </channel>
 </rss>
