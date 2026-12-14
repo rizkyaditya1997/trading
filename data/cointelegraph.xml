@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 09:52:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:54:29 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,51 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Vitalik Buterin floats 2-day window to cancel crypto transfers</title>
+      <pubDate>Mon, 14 Dec 2026 11:49:54 +0000</pubDate>
+      <atom:updated>Mon, 14 Dec 2026 11:50:03 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud</guid>
+      <link><![CDATA[https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T3PQVVXBW1R2DCVTM6Z7R1/vitalik-portrait-crypto-002.jpg" alt="Vitalik Buterin floats 2-day window to cancel crypto transfers" class="type:primaryImage"></p><p>Vitalik Buterin outlined a wallet security model that could give users two days to cancel transfers, arguing that programmable wallets could offer better fraud protection than banks.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T3PQVVXBW1R2DCVTM6Z7R1/vitalik-portrait-crypto-002.jpg" fileSize="383846" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T3PQVVXBW1R2DCVTM6Z7R1/vitalik-portrait-crypto-002.jpg" length="383846" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitwise lines up 10 crypto ETPs for Italy’s retail market</title>
+      <pubDate>Mon, 14 Dec 2026 10:50:07 +0000</pubDate>
+      <atom:updated>Mon, 14 Dec 2026 10:52:34 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T2K179QC25RRN0T0DSXX77/italy-flag-bitwise.png" alt="Bitwise lines up 10 crypto ETPs for Italy’s retail market" class="type:primaryImage"></p><p>Bitwise’s planned listings coincide with Borsa Italiana’s opening of crypto-linked investment products to retail investors on Jan. 11.</p>]]></description>
+      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T2K179QC25RRN0T0DSXX77/italy-flag-bitwise.png" fileSize="3850669" type="image/png" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T2K179QC25RRN0T0DSXX77/italy-flag-bitwise.png" length="3850669" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments</title>
+      <pubDate>Mon, 14 Dec 2026 10:25:49 +0000</pubDate>
+      <atom:updated>Mon, 14 Dec 2026 10:50:43 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments</guid>
+      <link><![CDATA[https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T1CFWFK12KMR9CF0PCWDNR/japan-garden-bonsai-meditation-crypto-stablecoin.jpg" alt="Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments" class="type:primaryImage"></p><p>SBI and Kbank will explore yen- and won-denominated stablecoins for cross-border payments between two of Asia’s largest economies.</p>]]></description>
+      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T1CFWFK12KMR9CF0PCWDNR/japan-garden-bonsai-meditation-crypto-stablecoin.jpg" fileSize="646716" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T1CFWFK12KMR9CF0PCWDNR/japan-garden-bonsai-meditation-crypto-stablecoin.jpg" length="646716" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Worst December in 13 years? Three things to know in Bitcoin this week</title>
       <pubDate>Mon, 14 Dec 2026 08:13:59 +0000</pubDate>
@@ -34,7 +79,7 @@
     <item>
       <title>Bitcoin ETFs draw $571M in first weekly inflows in seven weeks</title>
       <pubDate>Mon, 14 Dec 2026 07:36:02 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 07:36:09 +0000</atom:updated>
+      <atom:updated>Mon, 14 Dec 2026 10:33:25 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SNMB5YVF5RDY8PGH6CXG0Y/huge-bitcoin-walks-the-city.jpg" alt="Bitcoin ETFs draw $571M in first weekly inflows in seven weeks" class="type:primaryImage"></p><p>US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.</p>]]></description>
@@ -94,7 +139,7 @@
     <item>
       <title>Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest</title>
       <pubDate>Sun, 13 Dec 2026 23:16:27 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 09:19:34 +0000</atom:updated>
+      <atom:updated>Mon, 14 Dec 2026 11:52:39 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest</guid>
       <link><![CDATA[https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RM9HFDN6GV4R72QHK0CCK1/pqai-oz-cover-1450x960.png" alt="Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest" class="type:primaryImage"></p><p>Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.</p>]]></description>
@@ -419,51 +464,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GB952CVVD6RRCX1M4BFTKT/hi-what-are-ether-futures-etfs-and-how-do-they-work.png" length="1677214" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Ledger users urged to update devices over Bitcoin Taproot flaw</title>
-      <pubDate>Fri, 11 Dec 2026 00:11:47 +0000</pubDate>
-      <atom:updated>Fri, 11 Dec 2026 15:16:59 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw</guid>
-      <link><![CDATA[https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9H60SEGP3AST1KRE2AGQ78M/hi-ledger-nano-s-plus-review-unlocking-features-security-and-performance.jpg" alt="Ledger users urged to update devices over Bitcoin Taproot flaw" class="type:primaryImage"></p><p>Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9H60SEGP3AST1KRE2AGQ78M/hi-ledger-nano-s-plus-review-unlocking-features-security-and-performance.jpg" fileSize="571282" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9H60SEGP3AST1KRE2AGQ78M/hi-ledger-nano-s-plus-review-unlocking-features-security-and-performance.jpg" length="571282" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express</title>
-      <pubDate>Thu, 10 Dec 2026 23:16:48 +0000</pubDate>
-      <atom:updated>Fri, 11 Dec 2026 00:28:19 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express</guid>
-      <link><![CDATA[https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GXB40S9RR65WKX7XN6S5HY/singapore-marina-bay-asia.png" alt="Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express" class="type:primaryImage"></p><p>As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers. </p>]]></description>
-      <dc:creator>Cointelegraph by Andrew Fenton</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GXB40S9RR65WKX7XN6S5HY/singapore-marina-bay-asia.png" fileSize="8658069" type="image/png" medium="image" height="1530" width="2720">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GXB40S9RR65WKX7XN6S5HY/singapore-marina-bay-asia.png" length="8658069" type="image/png"/>
-      <category>Magazine</category>
-    </item>
-    <item>
-      <title>Coinbase sets January deadline for Bitcoin quantum security upgrades</title>
-      <pubDate>Thu, 10 Dec 2026 21:29:16 +0000</pubDate>
-      <atom:updated>Fri, 11 Dec 2026 00:14:56 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats</guid>
-      <link><![CDATA[https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GPW490JE9G8CZKG0W3KFVE/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.png" alt="Coinbase sets January deadline for Bitcoin quantum security upgrades" class="type:primaryImage"></p><p>Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GPW490JE9G8CZKG0W3KFVE/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.png" fileSize="1675605" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GPW490JE9G8CZKG0W3KFVE/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.png" length="1675605" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
