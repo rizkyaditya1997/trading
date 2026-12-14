@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 22:04:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:41:56 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,54 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Trezor says more data leaked from Skladon, affecting 114K customers</title>
+      <pubDate>Mon, 14 Dec 2026 23:39:02 +0000</pubDate>
+      <atom:updated>Mon, 14 Dec 2026 23:41:47 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers</guid>
+      <link><![CDATA[https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VD0F1CG1S0RK4669YZPJMR/hi-how-blockchain-technology-is-used-in-supply-chain-management.jpg" alt="Trezor says more data leaked from Skladon, affecting 114K customers" class="type:primaryImage"></p><p>Trezor warned users to watch out for phishing by phone, text, email and post, as well as “potential risks to physical security.”</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VD0F1CG1S0RK4669YZPJMR/hi-how-blockchain-technology-is-used-in-supply-chain-management.jpg" fileSize="462253" type="image/jpeg" medium="image" height="1364" width="2048">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VD0F1CG1S0RK4669YZPJMR/hi-how-blockchain-technology-is-used-in-supply-chain-management.jpg" length="462253" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Here’s what happened in crypto today</title>
+      <pubDate>Mon, 14 Dec 2026 22:52:54 +0000</pubDate>
+      <atom:updated>Mon, 14 Dec 2026 23:07:22 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
+      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
+      <dc:creator>Cointelegraph by Ana Paula Pereira</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Massachusetts top court upholds ban on Kalshi sports contracts</title>
+      <pubDate>Mon, 14 Dec 2026 22:29:25 +0000</pubDate>
+      <atom:updated>Mon, 14 Dec 2026 22:37:55 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts</guid>
+      <link><![CDATA[https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg" alt="Massachusetts top court upholds ban on Kalshi sports contracts" class="type:primaryImage"></p><p>The ruling comes as prediction markets face growing scrutiny over consumer protections, including their ability to offer sports contracts to users under 21.</p>]]></description>
+      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg" fileSize="375280" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg" length="375280" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>US regulator kicks off stablecoin licensing under new federal rules</title>
       <pubDate>Mon, 14 Dec 2026 21:51:41 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 22:01:49 +0000</atom:updated>
+      <atom:updated>Mon, 14 Dec 2026 22:57:04 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules</guid>
       <link><![CDATA[https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9V6A6WY314T41SDT4DS9WB6/hi-the-defi-stack-stablecoins-exchanges-synthetics-money-markets-and-insurance-spain.jpg" alt="US regulator kicks off stablecoin licensing under new federal rules" class="type:primaryImage"></p><p>The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18.</p>]]></description>
@@ -79,9 +124,9 @@
     <item>
       <title>Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks</title>
       <pubDate>Mon, 14 Dec 2026 17:27:42 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 18:43:57 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains</guid>
-      <link><![CDATA[https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <atom:updated>Mon, 14 Dec 2026 22:31:55 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M79N7DA5EN5QTEX2W50DFFNH/hi-so-what-is-happening-to-bitcoin-bear-market-1.jpg" alt="Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks" class="type:primaryImage"></p><p>Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.</p>]]></description>
       <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
       <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M79N7DA5EN5QTEX2W50DFFNH/hi-so-what-is-happening-to-bitcoin-bear-market-1.jpg" fileSize="723070" type="image/jpeg" medium="image" height="966" width="1450">
@@ -89,7 +134,7 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M79N7DA5EN5QTEX2W50DFFNH/hi-so-what-is-happening-to-bitcoin-bear-market-1.jpg" length="723070" type="image/jpeg"/>
-      <category>Latest News</category>
+      <category>Markets</category>
     </item>
     <item>
       <title>Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B</title>
@@ -195,21 +240,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SNMB5YVF5RDY8PGH6CXG0Y/huge-bitcoin-walks-the-city.jpg" length="402991" type="image/jpeg"/>
       <category>Markets</category>
-    </item>
-    <item>
-      <title>Here’s what happened in crypto today</title>
-      <pubDate>Mon, 14 Dec 2026 05:54:37 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 14:26:11 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
-      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
-      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
-      <category>Latest News</category>
     </item>
     <item>
       <title>Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week</title>
@@ -434,36 +464,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JK18APY356SYTBKM7A8VYG/robinhood-2.jpg" length="390660" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Zcash testnet adds post-quantum addresses, freezes Sapling deposits</title>
-      <pubDate>Fri, 11 Dec 2026 12:41:31 +0000</pubDate>
-      <atom:updated>Fri, 11 Dec 2026 20:47:57 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits</guid>
-      <link><![CDATA[https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QZ8PA38PE2N6K2QE0N13TT/hi-top-5-biggest-mining-farms-zcash-2.jpg" alt="Zcash testnet adds post-quantum addresses, freezes Sapling deposits" class="type:primaryImage"></p><p>Zcash is testing quantum-resistant signatures for transparent transactions and blocking new deposits into its older Sapling privacy pool.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QZ8PA38PE2N6K2QE0N13TT/hi-top-5-biggest-mining-farms-zcash-2.jpg" fileSize="808079" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QZ8PA38PE2N6K2QE0N13TT/hi-top-5-biggest-mining-farms-zcash-2.jpg" length="808079" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Ledger says Bitcoin Taproot flaw was patched in November</title>
-      <pubDate>Fri, 11 Dec 2026 11:52:08 +0000</pubDate>
-      <atom:updated>Fri, 11 Dec 2026 14:13:35 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november</guid>
-      <link><![CDATA[https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JCA88VYZTZ85JNTGX9747A/2.png" alt="Ledger says Bitcoin Taproot flaw was patched in November" class="type:primaryImage"></p><p>Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JCA88VYZTZ85JNTGX9747A/2.png" fileSize="3263710" type="image/png" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JCA88VYZTZ85JNTGX9747A/2.png" length="3263710" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
