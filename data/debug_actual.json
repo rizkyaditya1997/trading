@@ -1,6 +1,6 @@
 {
  "cryptocraft_html": {
-  "panjang": 236230,
+  "panjang": 236238,
   "judul": "Calendar | Crypto Craft",
   "ada_state": true,
   "cuplikan_state": "calendarComponentStates === 'undefined') { window.calendarComponentStates = {} }\nwindow.calendarComponentStates[1] = {\ndays: [{\"date\":\"Sun <span>Dec 13<\\/span>\",\"dateline\":1797120000,\"add\":\"\",\"events\":[]},{\"date\":\"Mon <span>Dec 14<\\/span>\",\"dateline\":1797206400,\"add\":\"\",\"events\":[{\"id\":149181,\"ebaseId\":80,\"name\":\"CA CPI m\\/m\",\"prefixedName\":\"CA CPI m\\/m\",\"trimmedPrefixedName\":\"CA CPI m\\/m\",\"soloTitle\":\"CA CPI m\\/m\",\"soloTitleFull\":\"CA CPI m\\/m\",\"soloTitleShort\":\"CA CPI m\\/m\",\"notice\":\"\",\"dateline\":1797255000,\"country\":\"CA\",\"currency\":\"CAD\",\"hasLinkedThreads\":true,\"hasNotice\":false,\"hasDataValu"
@@ -47,5 +47,5 @@
   "isSubscribable": true,
   "isSubscribed": false
  },
- "waktu": "2026-12-14T17:42:34.815024+00:00"
+ "waktu": "2026-12-14T19:29:02.482866+00:00"
 }
