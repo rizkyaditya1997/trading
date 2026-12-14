@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 11:54:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:55:25 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,39 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B</title>
+      <pubDate>Mon, 14 Dec 2026 13:22:54 +0000</pubDate>
+      <atom:updated>Mon, 14 Dec 2026 13:55:05 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion</guid>
+      <link><![CDATA[https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M512PJ7T3H0MKWY3KK1SEH21/strategy.jpg" alt="Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B" class="type:primaryImage"></p><p>Michael Saylor’s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M512PJ7T3H0MKWY3KK1SEH21/strategy.jpg" fileSize="453703" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M512PJ7T3H0MKWY3KK1SEH21/strategy.jpg" length="453703" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>UK launches inquiry into stablecoins, digital pound and tokenization</title>
+      <pubDate>Mon, 14 Dec 2026 13:00:03 +0000</pubDate>
+      <atom:updated>Mon, 14 Dec 2026 13:54:16 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization</guid>
+      <link><![CDATA[https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T89CTWX5TX8K38KFX6R8BE/hi-a-list-of-most-prominent-fiat-backed-stablecoins-uk-2.jpg" alt="UK launches inquiry into stablecoins, digital pound and tokenization" class="type:primaryImage"></p><p>UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T89CTWX5TX8K38KFX6R8BE/hi-a-list-of-most-prominent-fiat-backed-stablecoins-uk-2.jpg" fileSize="446897" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T89CTWX5TX8K38KFX6R8BE/hi-a-list-of-most-prominent-fiat-backed-stablecoins-uk-2.jpg" length="446897" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Vitalik Buterin floats 2-day window to cancel crypto transfers</title>
       <pubDate>Mon, 14 Dec 2026 11:49:54 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 11:50:03 +0000</atom:updated>
+      <atom:updated>Mon, 14 Dec 2026 13:02:45 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud</guid>
       <link><![CDATA[https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T3PQVVXBW1R2DCVTM6Z7R1/vitalik-portrait-crypto-002.jpg" alt="Vitalik Buterin floats 2-day window to cancel crypto transfers" class="type:primaryImage"></p><p>Vitalik Buterin outlined a wallet security model that could give users two days to cancel transfers, arguing that programmable wallets could offer better fraud protection than banks.</p>]]></description>
@@ -34,7 +64,7 @@
     <item>
       <title>Bitwise lines up 10 crypto ETPs for Italy’s retail market</title>
       <pubDate>Mon, 14 Dec 2026 10:50:07 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 10:52:34 +0000</atom:updated>
+      <atom:updated>Mon, 14 Dec 2026 12:56:32 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market</guid>
       <link><![CDATA[https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T2K179QC25RRN0T0DSXX77/italy-flag-bitwise.png" alt="Bitwise lines up 10 crypto ETPs for Italy’s retail market" class="type:primaryImage"></p><p>Bitwise’s planned listings coincide with Borsa Italiana’s opening of crypto-linked investment products to retail investors on Jan. 11.</p>]]></description>
@@ -64,7 +94,7 @@
     <item>
       <title>Worst December in 13 years? Three things to know in Bitcoin this week</title>
       <pubDate>Mon, 14 Dec 2026 08:13:59 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 08:14:08 +0000</atom:updated>
+      <atom:updated>Mon, 14 Dec 2026 12:41:14 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week</guid>
       <link><![CDATA[https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SPW0BH4VEQKEHM4MMDRJRS/hi-china-bitcoins-1280x853.webp" alt="Worst December in 13 years? Three things to know in Bitcoin this week" class="type:primaryImage"></p><p>Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.</p>]]></description>
@@ -94,11 +124,11 @@
     <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Mon, 14 Dec 2026 05:54:37 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 08:29:17 +0000</atom:updated>
+      <atom:updated>Mon, 14 Dec 2026 13:33:13 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
       <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
       <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
         <credit>Cointelegraph</credit>
         <media:credit role="publishing company">Cointelegraph</media:credit>
@@ -109,7 +139,7 @@
     <item>
       <title>Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week</title>
       <pubDate>Mon, 14 Dec 2026 02:25:13 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 03:46:18 +0000</atom:updated>
+      <atom:updated>Mon, 14 Dec 2026 12:05:47 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week</guid>
       <link><![CDATA[https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9S5AQBX4H0YE6NE558PYVGY/hi-bitcoins-big-month-bitcoins-post-quantum-migration.jpg" alt="Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week" class="type:primaryImage"></p><p>Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.</p>]]></description>
@@ -139,7 +169,7 @@
     <item>
       <title>Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest</title>
       <pubDate>Sun, 13 Dec 2026 23:16:27 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 11:52:39 +0000</atom:updated>
+      <atom:updated>Mon, 14 Dec 2026 11:56:41 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest</guid>
       <link><![CDATA[https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RM9HFDN6GV4R72QHK0CCK1/pqai-oz-cover-1450x960.png" alt="Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest" class="type:primaryImage"></p><p>Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.</p>]]></description>
@@ -434,36 +464,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2G1M9RG81KG7CSFP69XNX5A/hi-what-is-chaosgpt-an-ai-tool-that-wants-to-destroy-humanity.jpg" length="383210" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade</title>
-      <pubDate>Fri, 11 Dec 2026 02:43:27 +0000</pubDate>
-      <atom:updated>Fri, 11 Dec 2026 20:54:12 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade</guid>
-      <link><![CDATA[https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9HFG49YZGNYJWR092TPTA23/hi-confusion-with-tezos.jpg" alt="Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade" class="type:primaryImage"></p><p>Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027. </p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9HFG49YZGNYJWR092TPTA23/hi-confusion-with-tezos.jpg" fileSize="262084" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9HFG49YZGNYJWR092TPTA23/hi-confusion-with-tezos.jpg" length="262084" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading</title>
-      <pubDate>Fri, 11 Dec 2026 00:55:47 +0000</pubDate>
-      <atom:updated>Fri, 11 Dec 2026 20:54:13 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading</guid>
-      <link><![CDATA[https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GB952CVVD6RRCX1M4BFTKT/hi-what-are-ether-futures-etfs-and-how-do-they-work.png" alt="Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading" class="type:primaryImage"></p><p>The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GB952CVVD6RRCX1M4BFTKT/hi-what-are-ether-futures-etfs-and-how-do-they-work.png" fileSize="1677214" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GB952CVVD6RRCX1M4BFTKT/hi-what-are-ether-futures-etfs-and-how-do-they-work.png" length="1677214" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
