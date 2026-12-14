@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 20:48:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:04:12 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,36 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>US regulator kicks off stablecoin licensing under new federal rules</title>
+      <pubDate>Mon, 14 Dec 2026 21:51:41 +0000</pubDate>
+      <atom:updated>Mon, 14 Dec 2026 22:01:49 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules</guid>
+      <link><![CDATA[https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9V6A6WY314T41SDT4DS9WB6/hi-the-defi-stack-stablecoins-exchanges-synthetics-money-markets-and-insurance-spain.jpg" alt="US regulator kicks off stablecoin licensing under new federal rules" class="type:primaryImage"></p><p>The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9V6A6WY314T41SDT4DS9WB6/hi-the-defi-stack-stablecoins-exchanges-synthetics-money-markets-and-insurance-spain.jpg" fileSize="345017" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9V6A6WY314T41SDT4DS9WB6/hi-the-defi-stack-stablecoins-exchanges-synthetics-money-markets-and-insurance-spain.jpg" length="345017" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>US disrupts Akira ransomware network following $3M USDT seizure</title>
+      <pubDate>Mon, 14 Dec 2026 21:27:06 +0000</pubDate>
+      <atom:updated>Mon, 14 Dec 2026 21:37:06 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network</guid>
+      <link><![CDATA[https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9V2D95A1XHZEEPNNJPMX02J/hi-china-exit-scam-1.png" alt="US disrupts Akira ransomware network following $3M USDT seizure" class="type:primaryImage"></p><p>The international operation targeted over 300 servers and domains, with US authorities seizing stablecoins through orders issued to Tether.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9V2D95A1XHZEEPNNJPMX02J/hi-china-exit-scam-1.png" fileSize="1795936" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9V2D95A1XHZEEPNNJPMX02J/hi-china-exit-scam-1.png" length="1795936" type="image/png"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Etherscan discloses server breach linked to Microsoft vulnerabilities</title>
       <pubDate>Mon, 14 Dec 2026 20:08:57 +0000</pubDate>
@@ -434,36 +464,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JCA88VYZTZ85JNTGX9747A/2.png" length="3263710" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>THORChain proposal offers nodes a way to turn away illicit funds</title>
-      <pubDate>Fri, 11 Dec 2026 11:08:00 +0000</pubDate>
-      <atom:updated>Fri, 11 Dec 2026 20:51:04 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds</guid>
-      <link><![CDATA[https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J9FGFHA852TRCHZ53PZ976/crypto-aml-1.jpg" alt="THORChain proposal offers nodes a way to turn away illicit funds" class="type:primaryImage"></p><p>THORChain node operators could screen wallets linked to illicit activity without changing consensus rules, but doing so could reduce their rewards.</p>]]></description>
-      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J9FGFHA852TRCHZ53PZ976/crypto-aml-1.jpg" fileSize="369217" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J9FGFHA852TRCHZ53PZ976/crypto-aml-1.jpg" length="369217" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Blockchain.com among first crypto exchanges registered by Nigerian SEC</title>
-      <pubDate>Fri, 11 Dec 2026 10:02:35 +0000</pubDate>
-      <atom:updated>Fri, 11 Dec 2026 20:51:03 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration</guid>
-      <link><![CDATA[https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6RFZC8EDJXT26642DWHC0EV/hi-the-crypto-act-explained-nigeria-1.jpg" alt="Blockchain.com among first crypto exchanges registered by Nigerian SEC" class="type:primaryImage"></p><p>Blockchain.com joins Luno and Quidax among the first crypto exchanges to secure full registration from Nigeria’s Securities and Exchange Commission.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6RFZC8EDJXT26642DWHC0EV/hi-the-crypto-act-explained-nigeria-1.jpg" fileSize="484838" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6RFZC8EDJXT26642DWHC0EV/hi-the-crypto-act-explained-nigeria-1.jpg" length="484838" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
