@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 03:41:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:41:44 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,24 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security</title>
+      <pubDate>Tue, 15 Dec 2026 05:38:11 +0000</pubDate>
+      <atom:updated>Tue, 15 Dec 2026 05:41:19 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security</guid>
+      <link><![CDATA[https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W2E36HMTCP0ZWHJ8PK72HW/hi-crypto-needs-to-self-regulate-before-regulators-crack-down.jpg" alt="‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security" class="type:primaryImage"></p><p>Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards. </p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W2E36HMTCP0ZWHJ8PK72HW/hi-crypto-needs-to-self-regulate-before-regulators-crack-down.jpg" fileSize="296709" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W2E36HMTCP0ZWHJ8PK72HW/hi-crypto-needs-to-self-regulate-before-regulators-crack-down.jpg" length="296709" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>US states sue to block CFTC’s new prediction market rule</title>
       <pubDate>Tue, 15 Dec 2026 01:43:07 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 02:02:50 +0000</atom:updated>
+      <atom:updated>Tue, 15 Dec 2026 04:32:24 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule</guid>
       <link><![CDATA[https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VK41M6S3GMACCMAJDYMCQW/hi-5-key-highlights-of-the-secs-lawsuit-against-2.jpg" alt="US states sue to block CFTC’s new prediction market rule" class="type:primaryImage"></p><p>A coalition of 24 US states warns the CFTC’s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets.</p>]]></description>
@@ -79,7 +94,7 @@
     <item>
       <title>US regulator kicks off stablecoin licensing under new federal rules</title>
       <pubDate>Mon, 14 Dec 2026 21:51:41 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 01:44:38 +0000</atom:updated>
+      <atom:updated>Tue, 15 Dec 2026 04:27:28 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules</guid>
       <link><![CDATA[https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9V6A6WY314T41SDT4DS9WB6/hi-the-defi-stack-stablecoins-exchanges-synthetics-money-markets-and-insurance-spain.jpg" alt="US regulator kicks off stablecoin licensing under new federal rules" class="type:primaryImage"></p><p>The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18.</p>]]></description>
@@ -450,21 +465,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JZ3B1ZZY8ADNZEYNA5ZV3W/hi-why-oil-rich-investors-are-pushing-bitcoins-next-liquidity-wave-960x640.webp" length="69566" type="image/webp"/>
       <category>Markets</category>
-    </item>
-    <item>
-      <title>Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook</title>
-      <pubDate>Fri, 11 Dec 2026 17:05:44 +0000</pubDate>
-      <atom:updated>Fri, 11 Dec 2026 20:47:21 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions</guid>
-      <link><![CDATA[https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JV9FC824AWPEFVNASC1KQB/hi-goldman-sachs-and-bitcoin-etf-1.png" alt="Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook" class="type:primaryImage"></p><p>The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JV9FC824AWPEFVNASC1KQB/hi-goldman-sachs-and-bitcoin-etf-1.png" fileSize="1585375" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JV9FC824AWPEFVNASC1KQB/hi-goldman-sachs-and-bitcoin-etf-1.png" length="1585375" type="image/png"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
