@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 11:39:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:37:54 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,66 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>AI listings could suck oxygen from crypto for 6 months: Bybit CEO</title>
+      <pubDate>Tue, 15 Dec 2026 13:30:00 +0000</pubDate>
+      <atom:updated>Tue, 15 Dec 2026 00:27:21 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo</guid>
+      <link><![CDATA[https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SZ3E7WTPKQXD7DT6A8DATR/ben-zhou-bybit.png" alt="AI listings could suck oxygen from crypto for 6 months: Bybit CEO" class="type:primaryImage"></p><p>Bybit CEO Ben Zhou says upcoming AI listings could prolong crypto’s slump, but AI agents could also create new demand for cryptocurrency payments.</p>]]></description>
+      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SZ3E7WTPKQXD7DT6A8DATR/ben-zhou-bybit.png" fileSize="2936744" type="image/png" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SZ3E7WTPKQXD7DT6A8DATR/ben-zhou-bybit.png" length="2936744" type="image/png"/>
+      <category>Magazine</category>
+    </item>
+    <item>
+      <title>Hong Kong taps wholesale CBDC for after-hours derivatives trading</title>
+      <pubDate>Tue, 15 Dec 2026 13:17:47 +0000</pubDate>
+      <atom:updated>Tue, 15 Dec 2026 13:23:30 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading</guid>
+      <link><![CDATA[https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9WVNVSCCY2ACP4VPD2PVWXY/coin-with-cbdc.png" alt="Hong Kong taps wholesale CBDC for after-hours derivatives trading" class="type:primaryImage"></p><p>Hong Kong’s new wholesale CBDC payment system supports after-hours derivatives trading ahead of a planned 75-minute session extension in March 2027.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9WVNVSCCY2ACP4VPD2PVWXY/coin-with-cbdc.png" fileSize="3273218" type="image/png" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9WVNVSCCY2ACP4VPD2PVWXY/coin-with-cbdc.png" length="3273218" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Ledger traces private key vulnerability to operating system bug</title>
+      <pubDate>Tue, 15 Dec 2026 12:49:58 +0000</pubDate>
+      <atom:updated>Tue, 15 Dec 2026 13:09:40 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug</guid>
+      <link><![CDATA[https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4GRGXKMAHZKV9E9CX9KV3TA/cover-42a2e0df9fac2bb5.jpg" alt="Ledger traces private key vulnerability to operating system bug" class="type:primaryImage"></p><p>Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys.</p>]]></description>
+      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4GRGXKMAHZKV9E9CX9KV3TA/cover-42a2e0df9fac2bb5.jpg" fileSize="476964" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4GRGXKMAHZKV9E9CX9KV3TA/cover-42a2e0df9fac2bb5.jpg" length="476964" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Euroclear, French central bank launch tokenized debt in $322B market</title>
+      <pubDate>Tue, 15 Dec 2026 11:39:06 +0000</pubDate>
+      <atom:updated>Tue, 15 Dec 2026 11:45:01 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt</guid>
+      <link><![CDATA[https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M31SZBB8Q9BGS5MAPPJDRVD8/hi-the-digital-token-how-it-will-impact-the-current-financial-system-ecb-2.jpg" alt="Euroclear, French central bank launch tokenized debt in $322B market" class="type:primaryImage"></p><p>France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M31SZBB8Q9BGS5MAPPJDRVD8/hi-the-digital-token-how-it-will-impact-the-current-financial-system-ecb-2.jpg" fileSize="811396" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M31SZBB8Q9BGS5MAPPJDRVD8/hi-the-digital-token-how-it-will-impact-the-current-financial-system-ecb-2.jpg" length="811396" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Perpetuals targets perps trading losses with mandatory stop-loss contracts</title>
       <pubDate>Tue, 15 Dec 2026 11:30:00 +0000</pubDate>
@@ -406,66 +466,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1.jpg" length="432224" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Hylo offers 10% bounty to recover funds after $9.86M Solana exploit</title>
-      <pubDate>Sun, 13 Dec 2026 07:07:00 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 01:56:22 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit</guid>
-      <link><![CDATA[https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg" alt="Hylo offers 10% bounty to recover funds after $9.86M Solana exploit" class="type:primaryImage"></p><p>The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.</p>]]></description>
-      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg" fileSize="592568" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg" length="592568" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Coinbase chief Armstrong says crypto will become preferred currency of AI</title>
-      <pubDate>Sat, 12 Dec 2026 12:02:00 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 01:56:28 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai</guid>
-      <link><![CDATA[https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong.jpg" alt="Coinbase chief Armstrong says crypto will become preferred currency of AI" class="type:primaryImage"></p><p>Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.</p>]]></description>
-      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong.jpg" fileSize="591945" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong.jpg" length="591945" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report</title>
-      <pubDate>Sat, 12 Dec 2026 09:13:00 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 01:58:46 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report</guid>
-      <link><![CDATA[https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MR8D4C06RDZHCMBPRPRBED/anthonyscaramucci1.jpg" alt="Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report" class="type:primaryImage"></p><p>As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored. </p>]]></description>
-      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MR8D4C06RDZHCMBPRPRBED/anthonyscaramucci1.jpg" fileSize="2652798" type="image/jpeg" medium="image" height="1664" width="2496">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MR8D4C06RDZHCMBPRPRBED/anthonyscaramucci1.jpg" length="2652798" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says</title>
-      <pubDate>Sat, 12 Dec 2026 06:44:00 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 02:00:27 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says</guid>
-      <link><![CDATA[https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MFR9GHPC6KJ8BKNK83SWC2/hi-digitized-europe-the-shift-to-a-cashless-world-2.jpg" alt="ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says" class="type:primaryImage"></p><p>Board looking at architecture that allows changing the cryptography algorithms frequently and easily.</p>]]></description>
-      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MFR9GHPC6KJ8BKNK83SWC2/hi-digitized-europe-the-shift-to-a-cashless-world-2.jpg" fileSize="347400" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MFR9GHPC6KJ8BKNK83SWC2/hi-digitized-europe-the-shift-to-a-cashless-world-2.jpg" length="347400" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
