@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 09:57:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:39:03 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,41 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Perpetuals targets perps trading losses with mandatory stop-loss contracts</title>
+      <pubDate>Tue, 15 Dec 2026 11:30:00 +0000</pubDate>
+      <atom:updated>Tue, 15 Dec 2026 08:25:54 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts</guid>
+      <link><![CDATA[https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VG4E2GN0K5ZT4VMK1FTD52/sweating-coin-character.png" alt="Perpetuals targets perps trading losses with mandatory stop-loss contracts" class="type:primaryImage"></p><p>The company’s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading.</p>]]></description>
+      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VG4E2GN0K5ZT4VMK1FTD52/sweating-coin-character.png" fileSize="3703997" type="image/png" medium="image" height="966" width="1450">
+        <caption>token character looking at charts sweating</caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">token character looking at charts sweating</media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VG4E2GN0K5ZT4VMK1FTD52/sweating-coin-character.png" length="3703997" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>EU regulator urges crypto users to avoid unauthorized providers</title>
+      <pubDate>Tue, 15 Dec 2026 10:57:55 +0000</pubDate>
+      <atom:updated>Tue, 15 Dec 2026 11:22:13 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica</guid>
+      <link><![CDATA[https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3M2KBZRZGPMFNM6GR5WJ7YC/hi-what-is-mica-markets-in-crypto-assets-regulation-esma-2.jpg" alt="EU regulator urges crypto users to avoid unauthorized providers" class="type:primaryImage"></p><p>The EU’s securities watchdog is advising crypto users to verify their providers’ MiCA authorization or risk losing access to regulatory protections.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3M2KBZRZGPMFNM6GR5WJ7YC/hi-what-is-mica-markets-in-crypto-assets-regulation-esma-2.jpg" fileSize="637143" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3M2KBZRZGPMFNM6GR5WJ7YC/hi-what-is-mica-markets-in-crypto-assets-regulation-esma-2.jpg" length="637143" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK</title>
       <pubDate>Tue, 15 Dec 2026 09:48:27 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 09:56:55 +0000</atom:updated>
+      <atom:updated>Tue, 15 Dec 2026 10:01:26 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik</guid>
       <link><![CDATA[https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2.jpg" alt="Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK" class="type:primaryImage"></p><p>Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged.</p>]]></description>
@@ -434,36 +466,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MFR9GHPC6KJ8BKNK83SWC2/hi-digitized-europe-the-shift-to-a-cashless-world-2.jpg" length="347400" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>US lawmaker moves to block CFTC’s prediction market framework</title>
-      <pubDate>Fri, 11 Dec 2026 21:52:25 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 02:01:37 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule</guid>
-      <link><![CDATA[https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KF71D7KJH7H7Z2Z1NBGBF4/hi-when-prediction-markets-go-wrong-who-decides-what-counts-as-the-truth.png" alt="US lawmaker moves to block CFTC’s prediction market framework" class="type:primaryImage"></p><p>Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KF71D7KJH7H7Z2Z1NBGBF4/hi-when-prediction-markets-go-wrong-who-decides-what-counts-as-the-truth.png" fileSize="1733735" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KF71D7KJH7H7Z2Z1NBGBF4/hi-when-prediction-markets-go-wrong-who-decides-what-counts-as-the-truth.png" length="1733735" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network</title>
-      <pubDate>Fri, 11 Dec 2026 21:32:38 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 02:02:37 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network</guid>
-      <link><![CDATA[https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KB9W1N5ZVW7BBHE41Q4PY6/hi-mining-map-2.png" alt="Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network" class="type:primaryImage"></p><p>The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KB9W1N5ZVW7BBHE41Q4PY6/hi-mining-map-2.png" fileSize="2010609" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KB9W1N5ZVW7BBHE41Q4PY6/hi-mining-map-2.png" length="2010609" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
