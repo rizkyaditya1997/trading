@@ -158,28 +158,28 @@
    "gmt": "16:00",
    "country": "United States",
    "name": "US Foreign Buying, T-bonds",
-   "actual": "-22.80B"
+   "actual": ""
   },
   {
    "day": "2026-12-16",
    "gmt": "16:00",
    "country": "United States",
    "name": "Overall Net Capital Flow",
-   "actual": "19.10B"
+   "actual": ""
   },
   {
    "day": "2026-12-16",
    "gmt": "16:00",
    "country": "United States",
    "name": "TIC Net Long-Term Transactions",
-   "actual": "-13.7B"
+   "actual": ""
   },
   {
    "day": "2026-12-16",
    "gmt": "16:00",
    "country": "United States",
    "name": "TIC Net Long-Term Transactions including Swaps",
-   "actual": "-13.70B"
+   "actual": ""
   },
   {
    "day": "2026-12-16",
@@ -209,5 +209,5 @@
   "United Kingdom",
   "United States"
  ],
- "waktu": "2026-12-15T21:46:20.605926+00:00"
+ "waktu": "2026-12-15T23:22:42.205441+00:00"
 }
