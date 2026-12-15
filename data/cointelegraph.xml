@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 07:57:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:57:06 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,24 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK</title>
+      <pubDate>Tue, 15 Dec 2026 09:48:27 +0000</pubDate>
+      <atom:updated>Tue, 15 Dec 2026 09:56:55 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik</guid>
+      <link><![CDATA[https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2.jpg" alt="Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK" class="type:primaryImage"></p><p>Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged.</p>]]></description>
+      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2.jpg" fileSize="581781" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2.jpg" length="581781" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Bitcoin falls below $45K as tech sell-off spreads to Asia</title>
       <pubDate>Tue, 15 Dec 2026 07:49:13 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 07:56:58 +0000</atom:updated>
+      <atom:updated>Tue, 15 Dec 2026 08:19:00 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6DNNRNEZ70BJDEPEQ3YPXSJ/hi-report-on-bitcoin-market-1.jpg" alt="Bitcoin falls below $45K as tech sell-off spreads to Asia" class="type:primaryImage"></p><p>Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.</p>]]></description>
@@ -259,7 +274,7 @@
     <item>
       <title>Worst December in 13 years? Three things to know in Bitcoin this week</title>
       <pubDate>Mon, 14 Dec 2026 08:13:59 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 01:51:52 +0000</atom:updated>
+      <atom:updated>Tue, 15 Dec 2026 09:34:31 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week</guid>
       <link><![CDATA[https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SPW0BH4VEQKEHM4MMDRJRS/hi-china-bitcoins-1280x853.webp" alt="Worst December in 13 years? Three things to know in Bitcoin this week" class="type:primaryImage"></p><p>Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.</p>]]></description>
@@ -449,21 +464,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KB9W1N5ZVW7BBHE41Q4PY6/hi-mining-map-2.png" length="2010609" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Ledger finds 7 more apps affected by private key vulnerability</title>
-      <pubDate>Fri, 11 Dec 2026 19:59:39 +0000</pubDate>
-      <atom:updated>Fri, 11 Dec 2026 20:44:34 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin</guid>
-      <link><![CDATA[https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9K0PM8835RMM2P6WBJVNGC1/hi-crypto-industry-reacts-to-ledgers-key-recovery-service-noting-both-good-and-bad-aspects.png" alt="Ledger finds 7 more apps affected by private key vulnerability" class="type:primaryImage"></p><p>Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9K0PM8835RMM2P6WBJVNGC1/hi-crypto-industry-reacts-to-ledgers-key-recovery-service-noting-both-good-and-bad-aspects.png" fileSize="1768996" type="image/png" medium="image" height="768" width="1376">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9K0PM8835RMM2P6WBJVNGC1/hi-crypto-industry-reacts-to-ledgers-key-recovery-service-noting-both-good-and-bad-aspects.png" length="1768996" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
