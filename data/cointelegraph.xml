@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 17:25:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:45:43 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,55 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>US stablecoin rules could push Circle and SoFi toward Treasurys</title>
+      <pubDate>Tue, 15 Dec 2026 18:19:39 +0000</pubDate>
+      <atom:updated>Tue, 15 Dec 2026 18:39:56 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys</guid>
+      <link><![CDATA[https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X7YSAKQT3DAWFY0D4A6B4J/hi-others-are-making-a-push-to-build-crypto-infrastructure-as-stablecoin-expands-distribution.jpg" alt="US stablecoin rules could push Circle and SoFi toward Treasurys" class="type:primaryImage"></p><p>A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi’s competitive advantages as a bank.</p>]]></description>
+      <dc:creator>Cointelegraph by Adrian Zmudzinski</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X7YSAKQT3DAWFY0D4A6B4J/hi-others-are-making-a-push-to-build-crypto-infrastructure-as-stablecoin-expands-distribution.jpg" fileSize="733140" type="image/jpeg" medium="image" height="966" width="1450">
+        <caption>stablecoin</caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">stablecoin</media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X7YSAKQT3DAWFY0D4A6B4J/hi-others-are-making-a-push-to-build-crypto-infrastructure-as-stablecoin-expands-distribution.jpg" length="733140" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>US producer prices fall less than expected as Bitcoin slides to $44K</title>
+      <pubDate>Tue, 15 Dec 2026 18:03:32 +0000</pubDate>
+      <atom:updated>Tue, 15 Dec 2026 18:23:42 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1Y8ZNSF5WMPGFQ1661WSGAG/hi-why-bitcoin-treasury-stocks-fall-faster-than-the-assets-they-hold-2.jpg" alt="US producer prices fall less than expected as Bitcoin slides to $44K" class="type:primaryImage"></p><p>Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1Y8ZNSF5WMPGFQ1661WSGAG/hi-why-bitcoin-treasury-stocks-fall-faster-than-the-assets-they-hold-2.jpg" fileSize="635105" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1Y8ZNSF5WMPGFQ1661WSGAG/hi-why-bitcoin-treasury-stocks-fall-faster-than-the-assets-they-hold-2.jpg" length="635105" type="image/jpeg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Google Cloud shuts down blockchain node services amid institutional push</title>
+      <pubDate>Tue, 15 Dec 2026 17:38:26 +0000</pubDate>
+      <atom:updated>Tue, 15 Dec 2026 18:27:32 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push</guid>
+      <link><![CDATA[https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X9WDN2FSV4A3A8EFB1X4B4/google-cloud.jpg" alt="Google Cloud shuts down blockchain node services amid institutional push" class="type:primaryImage"></p><p>The tech giant is ending two developer-facing services four years after establishing a dedicated digital assets team to attract crypto businesses.</p>]]></description>
+      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X9WDN2FSV4A3A8EFB1X4B4/google-cloud.jpg" fileSize="351687" type="image/jpeg" medium="image" height="966" width="1450">
+        <caption>cloud with google logo coming out of a vault</caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">cloud with google logo coming out of a vault</media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X9WDN2FSV4A3A8EFB1X4B4/google-cloud.jpg" length="351687" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Tue, 15 Dec 2026 13:46:23 +0000</pubDate>
@@ -34,7 +83,7 @@
     <item>
       <title>AI listings could suck oxygen from crypto for 6 months: Bybit CEO</title>
       <pubDate>Tue, 15 Dec 2026 13:30:00 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 00:27:21 +0000</atom:updated>
+      <atom:updated>Tue, 15 Dec 2026 18:37:15 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo</guid>
       <link><![CDATA[https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SZ3E7WTPKQXD7DT6A8DATR/ben-zhou-bybit.png" alt="AI listings could suck oxygen from crypto for 6 months: Bybit CEO" class="type:primaryImage"></p><p>Bybit CEO Ben Zhou says upcoming AI listings could prolong crypto’s slump, but AI agents could also create new demand for cryptocurrency payments.</p>]]></description>
@@ -49,7 +98,7 @@
     <item>
       <title>Hong Kong taps wholesale CBDC for after-hours derivatives trading</title>
       <pubDate>Tue, 15 Dec 2026 13:17:47 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 13:23:30 +0000</atom:updated>
+      <atom:updated>Tue, 15 Dec 2026 18:33:39 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading</guid>
       <link><![CDATA[https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9WVNVSCCY2ACP4VPD2PVWXY/coin-with-cbdc.png" alt="Hong Kong taps wholesale CBDC for after-hours derivatives trading" class="type:primaryImage"></p><p>Hong Kong’s new wholesale CBDC payment system supports after-hours derivatives trading ahead of a planned 75-minute session extension in March 2027.</p>]]></description>
@@ -64,7 +113,7 @@
     <item>
       <title>Ledger traces private key vulnerability to operating system bug</title>
       <pubDate>Tue, 15 Dec 2026 12:49:58 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 13:09:40 +0000</atom:updated>
+      <atom:updated>Tue, 15 Dec 2026 18:27:31 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug</guid>
       <link><![CDATA[https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4GRGXKMAHZKV9E9CX9KV3TA/cover-42a2e0df9fac2bb5.jpg" alt="Ledger traces private key vulnerability to operating system bug" class="type:primaryImage"></p><p>Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys.</p>]]></description>
@@ -79,7 +128,7 @@
     <item>
       <title>Euroclear, French central bank launch tokenized debt in $322B market</title>
       <pubDate>Tue, 15 Dec 2026 11:39:06 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 13:48:09 +0000</atom:updated>
+      <atom:updated>Tue, 15 Dec 2026 18:33:47 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt</guid>
       <link><![CDATA[https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M31SZBB8Q9BGS5MAPPJDRVD8/hi-the-digital-token-how-it-will-impact-the-current-financial-system-ecb-2.jpg" alt="Euroclear, French central bank launch tokenized debt in $322B market" class="type:primaryImage"></p><p>France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.</p>]]></description>
@@ -94,7 +143,7 @@
     <item>
       <title>Perpetuals targets perps trading losses with mandatory stop-loss contracts</title>
       <pubDate>Tue, 15 Dec 2026 11:30:00 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 08:25:54 +0000</atom:updated>
+      <atom:updated>Tue, 15 Dec 2026 18:35:30 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts</guid>
       <link><![CDATA[https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VG4E2GN0K5ZT4VMK1FTD52/sweating-coin-character.png" alt="Perpetuals targets perps trading losses with mandatory stop-loss contracts" class="type:primaryImage"></p><p>The company’s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading.</p>]]></description>
@@ -111,7 +160,7 @@
     <item>
       <title>EU regulator urges crypto users to avoid unauthorized providers</title>
       <pubDate>Tue, 15 Dec 2026 10:57:55 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 11:22:13 +0000</atom:updated>
+      <atom:updated>Tue, 15 Dec 2026 18:33:40 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica</guid>
       <link><![CDATA[https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3M2KBZRZGPMFNM6GR5WJ7YC/hi-what-is-mica-markets-in-crypto-assets-regulation-esma-2.jpg" alt="EU regulator urges crypto users to avoid unauthorized providers" class="type:primaryImage"></p><p>The EU’s securities watchdog is advising crypto users to verify their providers’ MiCA authorization or risk losing access to regulatory protections.</p>]]></description>
@@ -126,7 +175,7 @@
     <item>
       <title>Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK</title>
       <pubDate>Tue, 15 Dec 2026 09:48:27 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 10:01:26 +0000</atom:updated>
+      <atom:updated>Tue, 15 Dec 2026 18:31:26 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik</guid>
       <link><![CDATA[https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2.jpg" alt="Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK" class="type:primaryImage"></p><p>Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged.</p>]]></description>
@@ -141,7 +190,7 @@
     <item>
       <title>Bitcoin falls below $45K as tech sell-off spreads to Asia</title>
       <pubDate>Tue, 15 Dec 2026 07:49:13 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 08:19:00 +0000</atom:updated>
+      <atom:updated>Tue, 15 Dec 2026 18:31:25 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6DNNRNEZ70BJDEPEQ3YPXSJ/hi-report-on-bitcoin-market-1.jpg" alt="Bitcoin falls below $45K as tech sell-off spreads to Asia" class="type:primaryImage"></p><p>Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.</p>]]></description>
@@ -156,7 +205,7 @@
     <item>
       <title>‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security</title>
       <pubDate>Tue, 15 Dec 2026 05:38:11 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 05:44:53 +0000</atom:updated>
+      <atom:updated>Tue, 15 Dec 2026 18:31:32 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security</guid>
       <link><![CDATA[https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W2E36HMTCP0ZWHJ8PK72HW/hi-crypto-needs-to-self-regulate-before-regulators-crack-down.jpg" alt="‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security" class="type:primaryImage"></p><p>Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards. </p>]]></description>
@@ -422,51 +471,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RS9Y0FQVP5B4T3PRP2V3CE/hi-btc-price-recovery-is-slower-than-expected.jpg" length="394400" type="image/jpeg"/>
       <category>Markets</category>
-    </item>
-    <item>
-      <title>Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest</title>
-      <pubDate>Sun, 13 Dec 2026 23:16:27 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 14:00:12 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest</guid>
-      <link><![CDATA[https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RM9HFDN6GV4R72QHK0CCK1/pqai-oz-cover-1450x960.png" alt="Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest" class="type:primaryImage"></p><p>Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.</p>]]></description>
-      <dc:creator>Cointelegraph by Andrew Fenton</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RM9HFDN6GV4R72QHK0CCK1/pqai-oz-cover-1450x960.png" fileSize="3637146" type="image/png" medium="image" height="960" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9RM9HFDN6GV4R72QHK0CCK1/pqai-oz-cover-1450x960.png" length="3637146" type="image/png"/>
-      <category>Magazine</category>
-    </item>
-    <item>
-      <title>Sports betting reportedly linked to increases in US bankruptcy, suicide</title>
-      <pubDate>Sun, 13 Dec 2026 12:15:00 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 02:02:36 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide</guid>
-      <link><![CDATA[https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9QMT4QTYGX3B5HM4WQSCXC2/sports-fan-football-1.jpg" alt="Sports betting reportedly linked to increases in US bankruptcy, suicide" class="type:primaryImage"></p><p>“For the average citizen, online sports betting is inescapable,” the report said.</p>]]></description>
-      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9QMT4QTYGX3B5HM4WQSCXC2/sports-fan-football-1.jpg" fileSize="439189" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9QMT4QTYGX3B5HM4WQSCXC2/sports-fan-football-1.jpg" length="439189" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Australian PM to discuss wave of cyberattacks with AI chiefs at G-20</title>
-      <pubDate>Sun, 13 Dec 2026 10:11:00 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 01:58:28 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20</guid>
-      <link><![CDATA[https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1.jpg" alt="Australian PM to discuss wave of cyberattacks with AI chiefs at G-20" class="type:primaryImage"></p><p>Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026. </p>]]></description>
-      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1.jpg" fileSize="432224" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1.jpg" length="432224" type="image/jpeg"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
