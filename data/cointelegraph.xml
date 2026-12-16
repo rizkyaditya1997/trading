@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 09:46:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:49:57 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,39 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>ZKsync votes to end mandatory tokenholder approval for protocol upgrades</title>
+      <pubDate>Wed, 16 Dec 2026 10:26:07 +0000</pubDate>
+      <atom:updated>Wed, 16 Dec 2026 10:32:06 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval</guid>
+      <link><![CDATA[https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z38KGDG022TNJQP326JRNK/hi-blockchain-based-voting-systems-have-potential-despite-security-concerns.jpg" alt="ZKsync votes to end mandatory tokenholder approval for protocol upgrades" class="type:primaryImage"></p><p>The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z38KGDG022TNJQP326JRNK/hi-blockchain-based-voting-systems-have-potential-despite-security-concerns.jpg" fileSize="514094" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z38KGDG022TNJQP326JRNK/hi-blockchain-based-voting-systems-have-potential-despite-security-concerns.jpg" length="514094" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Strategy admits STRC overissuance, eyes cash for Bitcoin downturns</title>
+      <pubDate>Wed, 16 Dec 2026 10:05:34 +0000</pubDate>
+      <atom:updated>Wed, 16 Dec 2026 10:20:18 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns</guid>
+      <link><![CDATA[https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YZ6KK2H7PJKSZ2YEY3JA0M/11111111-2.png" alt="Strategy admits STRC overissuance, eyes cash for Bitcoin downturns" class="type:primaryImage"></p><p>Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YZ6KK2H7PJKSZ2YEY3JA0M/11111111-2.png" fileSize="2769775" type="image/png" medium="image" height="1024" width="1536">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YZ6KK2H7PJKSZ2YEY3JA0M/11111111-2.png" length="2769775" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says</title>
       <pubDate>Wed, 16 Dec 2026 08:43:09 +0000</pubDate>
-      <atom:updated>Wed, 16 Dec 2026 09:26:08 +0000</atom:updated>
+      <atom:updated>Wed, 16 Dec 2026 10:38:37 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YTJGGNB3YX44HJRSSBEQG6/hi-what-bitcoins-funding-rate-really-tells-you-1.jpg" alt="Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says" class="type:primaryImage"></p><p>Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.</p>]]></description>
@@ -312,7 +342,7 @@
     <item>
       <title>EU regulator urges crypto users to avoid unauthorized providers</title>
       <pubDate>Tue, 15 Dec 2026 10:57:55 +0000</pubDate>
-      <atom:updated>Wed, 16 Dec 2026 09:43:02 +0000</atom:updated>
+      <atom:updated>Wed, 16 Dec 2026 09:52:47 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica</guid>
       <link><![CDATA[https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3M2KBZRZGPMFNM6GR5WJ7YC/hi-what-is-mica-markets-in-crypto-assets-regulation-esma-2.jpg" alt="EU regulator urges crypto users to avoid unauthorized providers" class="type:primaryImage"></p><p>The EU’s securities watchdog is advising crypto users to verify their providers’ MiCA authorization or risk losing access to regulatory protections.</p>]]></description>
@@ -442,36 +472,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9V2D95A1XHZEEPNNJPMX02J/hi-china-exit-scam-1.png" length="1795936" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Etherscan discloses server breach linked to Microsoft vulnerabilities</title>
-      <pubDate>Mon, 14 Dec 2026 20:08:57 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 06:30:39 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities</guid>
-      <link><![CDATA[https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TX9FYYN64P6AMBG3Y7JB3Q/hi-top-hacks-so-far.png" alt="Etherscan discloses server breach linked to Microsoft vulnerabilities" class="type:primaryImage"></p><p>The Ethereum blockchain explorer is applying security patches and rotating credentials as it investigates whether user data was compromised.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TX9FYYN64P6AMBG3Y7JB3Q/hi-top-hacks-so-far.png" fileSize="1754785" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TX9FYYN64P6AMBG3Y7JB3Q/hi-top-hacks-so-far.png" length="1754785" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Drift’s $150M recovery plan falls apart as successor exchange shuts down</title>
-      <pubDate>Mon, 14 Dec 2026 18:18:19 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 01:48:03 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down</guid>
-      <link><![CDATA[https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TKQBJ2KWSEVWP3KHXG2MJC/hi-who-will-launch-altcoins-futures-not-cme-nft.png" alt="Drift’s $150M recovery plan falls apart as successor exchange shuts down" class="type:primaryImage"></p><p>The decentralized exchange, relaunched as Velocity, is shutting down after failing to generate enough trading revenue to unlock recovery funding from Tether and other partners.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TKQBJ2KWSEVWP3KHXG2MJC/hi-who-will-launch-altcoins-futures-not-cme-nft.png" fileSize="1541326" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TKQBJ2KWSEVWP3KHXG2MJC/hi-who-will-launch-altcoins-futures-not-cme-nft.png" length="1541326" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
