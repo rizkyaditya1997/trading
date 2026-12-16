@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 15:38:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:38:58 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Bitcoin sinks below $43K as investors pull $780M from ETFs</title>
+      <pubDate>Wed, 16 Dec 2026 16:24:15 +0000</pubDate>
+      <atom:updated>Wed, 16 Dec 2026 16:37:11 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZPZVE7DED0HDMVZXDX5VA9/analysic-analytics-coat-of-arms-red-bear-bitcoin-1.jpg" alt="Bitcoin sinks below $43K as investors pull $780M from ETFs" class="type:primaryImage"></p><p>Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZPZVE7DED0HDMVZXDX5VA9/analysic-analytics-coat-of-arms-red-bear-bitcoin-1.jpg" fileSize="846404" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZPZVE7DED0HDMVZXDX5VA9/analysic-analytics-coat-of-arms-red-bear-bitcoin-1.jpg" length="846404" type="image/jpeg"/>
+      <category>Markets</category>
+    </item>
     <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Wed, 16 Dec 2026 13:44:09 +0000</pubDate>
@@ -79,7 +94,7 @@
     <item>
       <title>Strategy admits STRC overissuance, eyes cash for Bitcoin downturns</title>
       <pubDate>Wed, 16 Dec 2026 10:05:34 +0000</pubDate>
-      <atom:updated>Wed, 16 Dec 2026 10:20:18 +0000</atom:updated>
+      <atom:updated>Wed, 16 Dec 2026 16:06:32 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns</guid>
       <link><![CDATA[https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YZ6KK2H7PJKSZ2YEY3JA0M/11111111-2.png" alt="Strategy admits STRC overissuance, eyes cash for Bitcoin downturns" class="type:primaryImage"></p><p>Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.</p>]]></description>
@@ -94,7 +109,7 @@
     <item>
       <title>Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says</title>
       <pubDate>Wed, 16 Dec 2026 08:43:09 +0000</pubDate>
-      <atom:updated>Wed, 16 Dec 2026 10:38:37 +0000</atom:updated>
+      <atom:updated>Wed, 16 Dec 2026 16:18:12 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YTJGGNB3YX44HJRSSBEQG6/hi-what-bitcoins-funding-rate-really-tells-you-1.jpg" alt="Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says" class="type:primaryImage"></p><p>Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.</p>]]></description>
@@ -109,7 +124,7 @@
     <item>
       <title>Zcash updates Zebra, clears key hurdle for quantum-resistant payments</title>
       <pubDate>Wed, 16 Dec 2026 08:07:29 +0000</pubDate>
-      <atom:updated>Wed, 16 Dec 2026 08:14:25 +0000</atom:updated>
+      <atom:updated>Wed, 16 Dec 2026 16:21:14 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade</guid>
       <link><![CDATA[https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1XWJSJ8XM9PBWB2HGFX3KCS/zcash-rally-etf-grayscale-privacy-coins.jpg" alt="Zcash updates Zebra, clears key hurdle for quantum-resistant payments" class="type:primaryImage"></p><p>The foundation urged node operators to install Zebra 8.0.0 before Thursday’s NU8 upgrade, which will also halt new deposits into Sapling.</p>]]></description>
@@ -124,7 +139,7 @@
     <item>
       <title>Crypto insurers could scrutinize post-quantum plans at next renewals</title>
       <pubDate>Wed, 16 Dec 2026 04:32:00 +0000</pubDate>
-      <atom:updated>Mon, 14 Dec 2026 05:43:24 +0000</atom:updated>
+      <atom:updated>Wed, 16 Dec 2026 16:23:08 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals</guid>
       <link><![CDATA[https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SAJE04G4XHFQ9EKTKW7KXN/hi-teardrop-attacks-in-crypto-what-they-are-and-how-to-stop-them.jpg" alt="Crypto insurers could scrutinize post-quantum plans at next renewals" class="type:primaryImage"></p><p>The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability of insurance coverage. </p>]]></description>
@@ -457,21 +472,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VD0F1CG1S0RK4669YZPJMR/hi-how-blockchain-technology-is-used-in-supply-chain-management.jpg" length="462253" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Massachusetts top court upholds ban on Kalshi sports contracts</title>
-      <pubDate>Mon, 14 Dec 2026 22:29:25 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 01:51:51 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts</guid>
-      <link><![CDATA[https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg" alt="Massachusetts top court upholds ban on Kalshi sports contracts" class="type:primaryImage"></p><p>The ruling comes as prediction markets face growing scrutiny over consumer protections, including their ability to offer sports contracts to users under 21.</p>]]></description>
-      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg" fileSize="375280" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg" length="375280" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
