@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 02:42:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:38:54 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Ava Labs CEO denies promoting prediction markets amid Turkey probe</title>
+      <pubDate>Wed, 16 Dec 2026 03:29:45 +0000</pubDate>
+      <atom:updated>Wed, 16 Dec 2026 03:37:10 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe</guid>
+      <link><![CDATA[https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YC1H3CN4X0JFES9TVV899Z/emin-gun-sirer.png" alt="Ava Labs CEO denies promoting prediction markets amid Turkey probe" class="type:primaryImage"></p><p>Turkish news agency İhlas Haber Ajansı listed Sirer’s X handle among accounts allegedly used by suspects to direct users to prediction markets.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YC1H3CN4X0JFES9TVV899Z/emin-gun-sirer.png" fileSize="2082334" type="image/png" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YC1H3CN4X0JFES9TVV899Z/emin-gun-sirer.png" length="2082334" type="image/png"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says</title>
       <pubDate>Wed, 16 Dec 2026 01:55:33 +0000</pubDate>
@@ -282,7 +297,7 @@
     <item>
       <title>Bitcoin falls below $45K as tech sell-off spreads to Asia</title>
       <pubDate>Tue, 15 Dec 2026 07:49:13 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 18:31:25 +0000</atom:updated>
+      <atom:updated>Wed, 16 Dec 2026 03:06:43 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6DNNRNEZ70BJDEPEQ3YPXSJ/hi-report-on-bitcoin-market-1.jpg" alt="Bitcoin falls below $45K as tech sell-off spreads to Asia" class="type:primaryImage"></p><p>Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.</p>]]></description>
@@ -457,21 +472,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T89CTWX5TX8K38KFX6R8BE/hi-a-list-of-most-prominent-fiat-backed-stablecoins-uk-2.jpg" length="446897" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Vitalik Buterin floats 2-day window to cancel crypto transfers</title>
-      <pubDate>Mon, 14 Dec 2026 11:49:54 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 01:40:45 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud</guid>
-      <link><![CDATA[https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T3PQVVXBW1R2DCVTM6Z7R1/vitalik-portrait-crypto-002.jpg" alt="Vitalik Buterin floats 2-day window to cancel crypto transfers" class="type:primaryImage"></p><p>Vitalik Buterin outlined a wallet security model that could give users two days to cancel transfers, arguing that programmable wallets could offer better fraud protection than banks.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T3PQVVXBW1R2DCVTM6Z7R1/vitalik-portrait-crypto-002.jpg" fileSize="383846" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T3PQVVXBW1R2DCVTM6Z7R1/vitalik-portrait-crypto-002.jpg" length="383846" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>

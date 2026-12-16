@@ -1,9 +1,9 @@
 {
  "cryptocraft_html": {
-  "panjang": 237291,
+  "panjang": 237274,
   "judul": "Calendar | Crypto Craft",
   "ada_state": true,
-  "cuplikan_state": "calendarComponentStates === 'undefined') { window.calendarComponentStates = {} }\nwindow.calendarComponentStates[1] = {\ndays: [{\"date\":\"Sun <span>Dec 13<\\/span>\",\"dateline\":1797148800,\"add\":\"\",\"events\":[]},{\"date\":\"Mon <span>Dec 14<\\/span>\",\"dateline\":1797235200,\"add\":\"\",\"events\":[{\"id\":149181,\"ebaseId\":80,\"name\":\"CA CPI m\\/m\",\"prefixedName\":\"CA CPI m\\/m\",\"trimmedPrefixedName\":\"CA CPI m\\/m\",\"soloTitle\":\"CA CPI m\\/m\",\"soloTitleFull\":\"CA CPI m\\/m\",\"soloTitleShort\":\"CA CPI m\\/m\",\"notice\":\"\",\"dateline\":1797255000,\"country\":\"CA\",\"currency\":\"CAD\",\"hasLinkedThreads\":true,\"hasNotice\":false,\"hasDataValu"
+  "cuplikan_state": "calendarComponentStates === 'undefined') { window.calendarComponentStates = {} }\nwindow.calendarComponentStates[1] = {\ndays: [{\"date\":\"Sun <span>Dec 13<\\/span>\",\"dateline\":1797141600,\"add\":\"\",\"events\":[]},{\"date\":\"Mon <span>Dec 14<\\/span>\",\"dateline\":1797228000,\"add\":\"\",\"events\":[{\"id\":149181,\"ebaseId\":80,\"name\":\"CA CPI m\\/m\",\"prefixedName\":\"CA CPI m\\/m\",\"trimmedPrefixedName\":\"CA CPI m\\/m\",\"soloTitle\":\"CA CPI m\\/m\",\"soloTitleFull\":\"CA CPI m\\/m\",\"soloTitleShort\":\"CA CPI m\\/m\",\"notice\":\"\",\"dateline\":1797255000,\"country\":\"CA\",\"currency\":\"CAD\",\"hasLinkedThreads\":true,\"hasNotice\":false,\"hasDataValu"
  },
  "contoh_event_cc": {
   "id": 149181,
@@ -33,7 +33,7 @@
   "impactName": "low",
   "impactClass": "icon--cc-impact-yel",
   "impactTitle": "Low Impact Expected",
-  "timeLabel": "5:30am",
+  "timeLabel": "7:30am",
   "timeMasked": false,
   "hideHistory": 0,
   "hideSoloPage": 0,
@@ -209,5 +209,5 @@
   "United Kingdom",
   "United States"
  ],
- "waktu": "2026-12-16T02:46:33.225684+00:00"
+ "waktu": "2026-12-16T03:45:06.169421+00:00"
 }
