@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 20:39:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:35:23 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,23 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Commodity markets split on 24/7 trading as crypto platforms gain ground</title>
+      <pubDate>Wed, 16 Dec 2026 21:19:53 +0000</pubDate>
+      <atom:updated>Wed, 16 Dec 2026 21:33:38 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground</guid>
+      <link><![CDATA[https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA03Y3V60METKG9JV3X87T8C/day-and-night-split.png" alt="Commodity markets split on 24/7 trading as crypto platforms gain ground" class="type:primaryImage"></p><p>Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.</p>]]></description>
+      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA03Y3V60METKG9JV3X87T8C/day-and-night-split.png" fileSize="2996872" type="image/png" medium="image" height="966" width="1450">
+        <caption>oil wells in day and night</caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">oil wells in day and night</media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA03Y3V60METKG9JV3X87T8C/day-and-night-split.png" length="2996872" type="image/png"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Drift Foundation says recovery efforts will continue despite Velocity closure</title>
       <pubDate>Wed, 16 Dec 2026 20:20:56 +0000</pubDate>
@@ -49,16 +66,16 @@
     <item>
       <title>Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax</title>
       <pubDate>Wed, 16 Dec 2026 18:17:25 +0000</pubDate>
-      <atom:updated>Wed, 16 Dec 2026 18:34:46 +0000</atom:updated>
+      <atom:updated>Wed, 16 Dec 2026 21:29:52 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax</guid>
       <link><![CDATA[https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZVHWZBN7VYQM590XHJ6TYB/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin.png" alt="Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax" class="type:primaryImage"></p><p>Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation.</p>]]></description>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0C5QPNJ1E7M5F26ZGDGQT8/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin-2.png" alt="Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax" class="type:primaryImage"></p><p>Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation.</p>]]></description>
       <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZVHWZBN7VYQM590XHJ6TYB/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin.png" fileSize="1504264" type="image/png" medium="image" height="848" width="1264">
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0C5QPNJ1E7M5F26ZGDGQT8/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin-2.png" fileSize="1550524" type="image/png" medium="image" height="848" width="1264">
         <credit>Cointelegraph</credit>
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZVHWZBN7VYQM590XHJ6TYB/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin.png" length="1504264" type="image/png"/>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0C5QPNJ1E7M5F26ZGDGQT8/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin-2.png" length="1550524" type="image/png"/>
       <category>Latest News</category>
     </item>
     <item>
@@ -458,21 +475,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2.jpg" length="581781" type="image/jpeg"/>
       <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bitcoin falls below $45K as tech sell-off spreads to Asia</title>
-      <pubDate>Tue, 15 Dec 2026 07:49:13 +0000</pubDate>
-      <atom:updated>Wed, 16 Dec 2026 03:06:43 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia</guid>
-      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6DNNRNEZ70BJDEPEQ3YPXSJ/hi-report-on-bitcoin-market-1.jpg" alt="Bitcoin falls below $45K as tech sell-off spreads to Asia" class="type:primaryImage"></p><p>Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6DNNRNEZ70BJDEPEQ3YPXSJ/hi-report-on-bitcoin-market-1.jpg" fileSize="632774" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6DNNRNEZ70BJDEPEQ3YPXSJ/hi-report-on-bitcoin-market-1.jpg" length="632774" type="image/jpeg"/>
-      <category>Markets</category>
     </item>
   </channel>
 </rss>
