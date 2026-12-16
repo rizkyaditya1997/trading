@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 00:32:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:57:01 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says</title>
+      <pubDate>Wed, 16 Dec 2026 01:55:33 +0000</pubDate>
+      <atom:updated>Wed, 16 Dec 2026 01:55:42 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says</guid>
+      <link><![CDATA[https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Y8WRA2RA2W42RENSDEAH05/hi-dr-reichentals-digital-future-quantum-computing.jpg" alt="Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says" class="type:primaryImage"></p><p>Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Y8WRA2RA2W42RENSDEAH05/hi-dr-reichentals-digital-future-quantum-computing.jpg" fileSize="376870" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Y8WRA2RA2W42RENSDEAH05/hi-dr-reichentals-digital-future-quantum-computing.jpg" length="376870" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Tue, 15 Dec 2026 22:31:49 +0000</pubDate>
@@ -34,7 +49,7 @@
     <item>
       <title>Bitcoin dormant for 15 years moves at record pace: Galaxy</title>
       <pubDate>Tue, 15 Dec 2026 22:02:20 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 22:09:11 +0000</atom:updated>
+      <atom:updated>Wed, 16 Dec 2026 01:10:44 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy</guid>
       <link><![CDATA[https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XNW2T14TR0GZQWCXKM58TK/to-the-moon-crypto-bitcoin.jpg" alt="Bitcoin dormant for 15 years moves at record pace: Galaxy" class="type:primaryImage"></p><p>The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.</p>]]></description>
@@ -49,7 +64,7 @@
     <item>
       <title>WisdomTree secures SEC relief for tokenized ETF shares</title>
       <pubDate>Tue, 15 Dec 2026 21:47:40 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 21:58:38 +0000</atom:updated>
+      <atom:updated>Wed, 16 Dec 2026 01:13:37 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares</guid>
       <link><![CDATA[https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XG0QYEBFZGMX2DMHA0TF9W/hi-why-weisdomtree-needs-a-stablecoin-1.png" alt="WisdomTree secures SEC relief for tokenized ETF shares" class="type:primaryImage"></p><p>The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.</p>]]></description>
@@ -64,7 +79,7 @@
     <item>
       <title>Aave proposal seeks to scale back token borrowing as risks outweigh revenue</title>
       <pubDate>Tue, 15 Dec 2026 21:10:26 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 21:18:27 +0000</atom:updated>
+      <atom:updated>Wed, 16 Dec 2026 01:17:48 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue</guid>
       <link><![CDATA[https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg" alt="Aave proposal seeks to scale back token borrowing as risks outweigh revenue" class="type:primaryImage"></p><p>Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.</p>]]></description>
@@ -79,7 +94,7 @@
     <item>
       <title>Bank of England lays out final terms for sterling stablecoins</title>
       <pubDate>Tue, 15 Dec 2026 20:44:48 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 20:58:05 +0000</atom:updated>
+      <atom:updated>Wed, 16 Dec 2026 01:16:35 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins</guid>
       <link><![CDATA[https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XGRRP6GN64XH04RTCZYX8X/bank-of-england-backdrop.png" alt="Bank of England lays out final terms for sterling stablecoins" class="type:primaryImage"></p><p>Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves.</p>]]></description>
@@ -96,7 +111,7 @@
     <item>
       <title>Ethereum tests faster staking exits as $2B in ETH awaits withdrawal</title>
       <pubDate>Tue, 15 Dec 2026 19:10:43 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 19:25:59 +0000</atom:updated>
+      <atom:updated>Wed, 16 Dec 2026 01:15:14 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal</guid>
       <link><![CDATA[https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XBHTBG27V5J82PSB79CA0S/hi-ethereums-fusaka-upgrade-set-for-november-what-you-need-to-know.jpg" alt="Ethereum tests faster staking exits as $2B in ETH awaits withdrawal" class="type:primaryImage"></p><p>The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.</p>]]></description>
@@ -457,21 +472,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T3PQVVXBW1R2DCVTM6Z7R1/vitalik-portrait-crypto-002.jpg" length="383846" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bitwise lines up 10 crypto ETPs for Italy’s retail market</title>
-      <pubDate>Mon, 14 Dec 2026 10:50:07 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 01:57:36 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market</guid>
-      <link><![CDATA[https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T2K179QC25RRN0T0DSXX77/italy-flag-bitwise.png" alt="Bitwise lines up 10 crypto ETPs for Italy’s retail market" class="type:primaryImage"></p><p>Bitwise’s planned listings coincide with Borsa Italiana’s opening of crypto-linked investment products to retail investors on Jan. 11.</p>]]></description>
-      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T2K179QC25RRN0T0DSXX77/italy-flag-bitwise.png" fileSize="3850669" type="image/png" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T2K179QC25RRN0T0DSXX77/italy-flag-bitwise.png" length="3850669" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>

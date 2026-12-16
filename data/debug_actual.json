@@ -1,9 +1,9 @@
 {
  "cryptocraft_html": {
-  "panjang": 237274,
+  "panjang": 237291,
   "judul": "Calendar | Crypto Craft",
   "ada_state": true,
-  "cuplikan_state": "calendarComponentStates === 'undefined') { window.calendarComponentStates = {} }\nwindow.calendarComponentStates[1] = {\ndays: [{\"date\":\"Sun <span>Dec 13<\\/span>\",\"dateline\":1797141600,\"add\":\"\",\"events\":[]},{\"date\":\"Mon <span>Dec 14<\\/span>\",\"dateline\":1797228000,\"add\":\"\",\"events\":[{\"id\":149181,\"ebaseId\":80,\"name\":\"CA CPI m\\/m\",\"prefixedName\":\"CA CPI m\\/m\",\"trimmedPrefixedName\":\"CA CPI m\\/m\",\"soloTitle\":\"CA CPI m\\/m\",\"soloTitleFull\":\"CA CPI m\\/m\",\"soloTitleShort\":\"CA CPI m\\/m\",\"notice\":\"\",\"dateline\":1797255000,\"country\":\"CA\",\"currency\":\"CAD\",\"hasLinkedThreads\":true,\"hasNotice\":false,\"hasDataValu"
+  "cuplikan_state": "calendarComponentStates === 'undefined') { window.calendarComponentStates = {} }\nwindow.calendarComponentStates[1] = {\ndays: [{\"date\":\"Sun <span>Dec 13<\\/span>\",\"dateline\":1797148800,\"add\":\"\",\"events\":[]},{\"date\":\"Mon <span>Dec 14<\\/span>\",\"dateline\":1797235200,\"add\":\"\",\"events\":[{\"id\":149181,\"ebaseId\":80,\"name\":\"CA CPI m\\/m\",\"prefixedName\":\"CA CPI m\\/m\",\"trimmedPrefixedName\":\"CA CPI m\\/m\",\"soloTitle\":\"CA CPI m\\/m\",\"soloTitleFull\":\"CA CPI m\\/m\",\"soloTitleShort\":\"CA CPI m\\/m\",\"notice\":\"\",\"dateline\":1797255000,\"country\":\"CA\",\"currency\":\"CAD\",\"hasLinkedThreads\":true,\"hasNotice\":false,\"hasDataValu"
  },
  "contoh_event_cc": {
   "id": 149181,
@@ -33,7 +33,7 @@
   "impactName": "low",
   "impactClass": "icon--cc-impact-yel",
   "impactTitle": "Low Impact Expected",
-  "timeLabel": "7:30am",
+  "timeLabel": "5:30am",
   "timeMasked": false,
   "hideHistory": 0,
   "hideSoloPage": 0,
@@ -88,14 +88,14 @@
    "gmt": "08:30",
    "country": "United States",
    "name": "Core PPI",
-   "actual": "4.9%"
+   "actual": "0.4%"
   },
   {
    "day": "2026-12-16",
    "gmt": "08:30",
    "country": "United States",
    "name": "Core PPI",
-   "actual": "0.4%"
+   "actual": "4.9%"
   },
   {
    "day": "2026-12-16",
@@ -109,14 +109,14 @@
    "gmt": "08:30",
    "country": "United States",
    "name": "PPI",
-   "actual": "-0.1%"
+   "actual": "5.7%"
   },
   {
    "day": "2026-12-16",
    "gmt": "08:30",
    "country": "United States",
    "name": "PPI",
-   "actual": "5.7%"
+   "actual": "-0.1%"
   },
   {
    "day": "2026-12-16",
@@ -158,35 +158,35 @@
    "gmt": "16:00",
    "country": "United States",
    "name": "US Foreign Buying, T-bonds",
-   "actual": ""
+   "actual": "-22.80B"
   },
   {
    "day": "2026-12-16",
    "gmt": "16:00",
    "country": "United States",
    "name": "Overall Net Capital Flow",
-   "actual": ""
+   "actual": "19.10B"
   },
   {
    "day": "2026-12-16",
    "gmt": "16:00",
    "country": "United States",
    "name": "TIC Net Long-Term Transactions",
-   "actual": ""
+   "actual": "-13.7B"
   },
   {
    "day": "2026-12-16",
    "gmt": "16:00",
    "country": "United States",
    "name": "TIC Net Long-Term Transactions including Swaps",
-   "actual": ""
+   "actual": "-13.70B"
   },
   {
    "day": "2026-12-16",
    "gmt": "16:30",
    "country": "United States",
    "name": "API Weekly Crude Oil Stock",
-   "actual": ""
+   "actual": "-1.432M"
   }
  ],
  "nasdaq_negara": [
@@ -209,5 +209,5 @@
   "United Kingdom",
   "United States"
  ],
- "waktu": "2026-12-16T00:38:50.279821+00:00"
+ "waktu": "2026-12-16T02:00:57.541017+00:00"
 }
