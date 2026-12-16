@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 03:38:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:42:57 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,24 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Crypto insurers could scrutinize post-quantum plans at next renewals</title>
+      <pubDate>Wed, 16 Dec 2026 04:32:00 +0000</pubDate>
+      <atom:updated>Mon, 14 Dec 2026 05:43:24 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals</guid>
+      <link><![CDATA[https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SAJE04G4XHFQ9EKTKW7KXN/hi-teardrop-attacks-in-crypto-what-they-are-and-how-to-stop-them.jpg" alt="Crypto insurers could scrutinize post-quantum plans at next renewals" class="type:primaryImage"></p><p>The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability of insurance coverage. </p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SAJE04G4XHFQ9EKTKW7KXN/hi-teardrop-attacks-in-crypto-what-they-are-and-how-to-stop-them.jpg" fileSize="341227" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SAJE04G4XHFQ9EKTKW7KXN/hi-teardrop-attacks-in-crypto-what-they-are-and-how-to-stop-them.jpg" length="341227" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Ava Labs CEO denies promoting prediction markets amid Turkey probe</title>
       <pubDate>Wed, 16 Dec 2026 03:29:45 +0000</pubDate>
-      <atom:updated>Wed, 16 Dec 2026 03:37:10 +0000</atom:updated>
+      <atom:updated>Wed, 16 Dec 2026 04:11:57 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe</guid>
       <link><![CDATA[https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YC1H3CN4X0JFES9TVV899Z/emin-gun-sirer.png" alt="Ava Labs CEO denies promoting prediction markets amid Turkey probe" class="type:primaryImage"></p><p>Turkish news agency İhlas Haber Ajansı listed Sirer’s X handle among accounts allegedly used by suspects to direct users to prediction markets.</p>]]></description>
@@ -457,21 +472,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M512PJ7T3H0MKWY3KK1SEH21/strategy.jpg" length="453703" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>UK launches inquiry into stablecoins, digital pound and tokenization</title>
-      <pubDate>Mon, 14 Dec 2026 13:00:03 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 01:57:36 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization</guid>
-      <link><![CDATA[https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T89CTWX5TX8K38KFX6R8BE/hi-a-list-of-most-prominent-fiat-backed-stablecoins-uk-2.jpg" alt="UK launches inquiry into stablecoins, digital pound and tokenization" class="type:primaryImage"></p><p>UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T89CTWX5TX8K38KFX6R8BE/hi-a-list-of-most-prominent-fiat-backed-stablecoins-uk-2.jpg" fileSize="446897" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T89CTWX5TX8K38KFX6R8BE/hi-a-list-of-most-prominent-fiat-backed-stablecoins-uk-2.jpg" length="446897" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
