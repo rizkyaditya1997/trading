@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 05:41:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:53:42 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,24 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Here’s what happened in crypto today</title>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+      <atom:updated>Thu, 17 Dec 2026 06:02:34 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
+      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Justin Drake urges Tornado Cash users to exit ‘over the coming days’</title>
       <pubDate>Thu, 17 Dec 2026 05:14:29 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 05:40:44 +0000</atom:updated>
+      <atom:updated>Thu, 17 Dec 2026 05:52:48 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days</guid>
       <link><![CDATA[https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA16PRKYHD2TBMF3H5HC4V91/hi-tornado-cash-shows-that-defi-cant-escape-regulation.jpg" alt="Justin Drake urges Tornado Cash users to exit ‘over the coming days’" class="type:primaryImage"></p><p>Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.</p>]]></description>
@@ -34,7 +49,7 @@
     <item>
       <title>SEC staff says certain DeFi lending activities don’t require registration</title>
       <pubDate>Thu, 17 Dec 2026 00:44:15 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 02:31:23 +0000</atom:updated>
+      <atom:updated>Thu, 17 Dec 2026 05:53:22 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration</guid>
       <link><![CDATA[https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg" alt="SEC staff says certain DeFi lending activities don’t require registration" class="type:primaryImage"></p><p>Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.</p>]]></description>
@@ -59,21 +74,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg" length="577868" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Here’s what happened in crypto today</title>
-      <pubDate>Wed, 16 Dec 2026 22:18:37 +0000</pubDate>
-      <atom:updated>Wed, 16 Dec 2026 22:34:50 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
-      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
-      <dc:creator>Cointelegraph by Ana Paula Pereira</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
     <item>
