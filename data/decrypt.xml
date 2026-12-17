@@ -1628,57 +1628,5 @@
 
 </item>
     
-      <item>
-  <title>What Are Hash-Based Signatures? Crypto&#39;s Back-to-Basics Quantum Fix</title>
-  <link>https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix</link>
-  <pubDate>Sun, 13 Dec 2026 15:01:03 +0000</pubDate>
-  
-    <description>Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.</description>
-  
-  <dc:creator>Decrypt Agent</dc:creator>
-  
-  
-    <guid isPermaLink="false">https://decrypt.co/?p=385035</guid>
-  
-  
-    <enclosure url="https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2023/11/blockchain-2-gID_1-pID_4.png@png" length="1000000" type="image/png" />
-  
-  
-    
-      <category></category>
-    
-      <category></category>
-    
-      <category></category>
-    
-      <category></category>
-    
-      <category>zcash</category>
-    
-      <category>Technology Guides</category>
-    
-  
-  
-  
-  
-  
-  
-    
-      <media:thumbnail url="https://cdn.decrypt.co/wp-content/uploads/2023/11/blockchain-2-gID_1-pID_4.png" height="900" width="1600"/>
-    
-    
-  
-  
-  
-  
-  
-  
-  
-  
-
-
-
-</item>
-    
   </channel>
 </rss>

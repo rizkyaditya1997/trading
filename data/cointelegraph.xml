@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 12:50:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:56:09 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,56 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Here’s what happened in crypto today</title>
+      <pubDate>Thu, 17 Dec 2026 13:20:38 +0000</pubDate>
+      <atom:updated>Thu, 17 Dec 2026 13:54:11 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
+      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
+      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Crypto ETFs face uncertain 2027 recovery after billions in US outflows</title>
+      <pubDate>Thu, 17 Dec 2026 13:13:17 +0000</pubDate>
+      <atom:updated>Thu, 17 Dec 2026 13:28:55 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027</guid>
+      <link><![CDATA[https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TB9GHZX23SVF3P7YQYGY1N/11111.jpeg" alt="Crypto ETFs face uncertain 2027 recovery after billions in US outflows" class="type:primaryImage"></p><p>Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TB9GHZX23SVF3P7YQYGY1N/11111.jpeg" fileSize="388528" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TB9GHZX23SVF3P7YQYGY1N/11111.jpeg" length="388528" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Tokenized stocks find an unlikely growth engine in memecoins</title>
+      <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
+      <atom:updated>Wed, 16 Dec 2026 23:23:21 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins</guid>
+      <link><![CDATA[https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XTT45HF7DNVDFWQYX09A81/memecoin-rain.png" alt="Tokenized stocks find an unlikely growth engine in memecoins" class="type:primaryImage"></p><p>A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, with memecoin pairings helping fuel trading volumes.</p>]]></description>
+      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XTT45HF7DNVDFWQYX09A81/memecoin-rain.png" fileSize="3898438" type="image/png" medium="image" height="966" width="1450">
+        <caption>bank with memecoins falling from the sky </caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">bank with memecoins falling from the sky </media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XTT45HF7DNVDFWQYX09A81/memecoin-rain.png" length="3898438" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Fireblocks claims its security tool prevented $500M in potential crypto theft</title>
       <pubDate>Thu, 17 Dec 2026 12:30:46 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 12:50:02 +0000</atom:updated>
+      <atom:updated>Thu, 17 Dec 2026 12:57:09 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft</guid>
       <link><![CDATA[https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1XX3XTX54JWVMQ8H83YQVF/hi-dollar-pegged-stablecoin-the-ultimate-growth-driver-for-crypto-lending-fireblocks.jpg" alt="Fireblocks claims its security tool prevented $500M in potential crypto theft" class="type:primaryImage"></p><p>Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.</p>]]></description>
@@ -49,7 +96,7 @@
     <item>
       <title>EU adopts 22nd Russia sanctions package targeting crypto firms</title>
       <pubDate>Thu, 17 Dec 2026 10:51:54 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 12:28:56 +0000</atom:updated>
+      <atom:updated>Thu, 17 Dec 2026 13:48:11 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms</guid>
       <link><![CDATA[https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1S61STASSJKJJNBSYS4A9P/hi-crypto-offers-russia-no-way-out-from-western-sanctions.jpg" alt="EU adopts 22nd Russia sanctions package targeting crypto firms" class="type:primaryImage"></p><p>The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.</p>]]></description>
@@ -90,21 +137,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1DJZ4SZ7N2QVWH79NE341M/hi-japan-ipo-stocks-explained2-1.jpg" length="193559" type="image/jpeg"/>
       <category>Markets</category>
-    </item>
-    <item>
-      <title>Here’s what happened in crypto today</title>
-      <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 06:02:34 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
-      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
-      <category>Latest News</category>
     </item>
     <item>
       <title>Justin Drake urges Tornado Cash users to exit ‘over the coming days’</title>
@@ -438,38 +470,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XGRRP6GN64XH04RTCZYX8X/bank-of-england-backdrop.png" length="3330066" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Ethereum tests faster staking exits as $2B in ETH awaits withdrawal</title>
-      <pubDate>Tue, 15 Dec 2026 19:10:43 +0000</pubDate>
-      <atom:updated>Wed, 16 Dec 2026 01:15:14 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal</guid>
-      <link><![CDATA[https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XBHTBG27V5J82PSB79CA0S/hi-ethereums-fusaka-upgrade-set-for-november-what-you-need-to-know.jpg" alt="Ethereum tests faster staking exits as $2B in ETH awaits withdrawal" class="type:primaryImage"></p><p>The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XBHTBG27V5J82PSB79CA0S/hi-ethereums-fusaka-upgrade-set-for-november-what-you-need-to-know.jpg" fileSize="561030" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XBHTBG27V5J82PSB79CA0S/hi-ethereums-fusaka-upgrade-set-for-november-what-you-need-to-know.jpg" length="561030" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>US stablecoin rules could push Circle and SoFi toward Treasurys</title>
-      <pubDate>Tue, 15 Dec 2026 18:19:39 +0000</pubDate>
-      <atom:updated>Wed, 16 Dec 2026 08:35:48 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys</guid>
-      <link><![CDATA[https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X7YSAKQT3DAWFY0D4A6B4J/hi-others-are-making-a-push-to-build-crypto-infrastructure-as-stablecoin-expands-distribution.jpg" alt="US stablecoin rules could push Circle and SoFi toward Treasurys" class="type:primaryImage"></p><p>A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi’s competitive advantages as a bank.</p>]]></description>
-      <dc:creator>Cointelegraph by Adrian Zmudzinski</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X7YSAKQT3DAWFY0D4A6B4J/hi-others-are-making-a-push-to-build-crypto-infrastructure-as-stablecoin-expands-distribution.jpg" fileSize="733140" type="image/jpeg" medium="image" height="966" width="1450">
-        <caption>stablecoin</caption>
-        <credit>Cointelegraph</credit>
-        <media:description type="plain">stablecoin</media:description>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X7YSAKQT3DAWFY0D4A6B4J/hi-others-are-making-a-push-to-build-crypto-infrastructure-as-stablecoin-expands-distribution.jpg" length="733140" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
