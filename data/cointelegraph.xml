@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 19:39:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:38:32 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title><![CDATA[S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base]]></title>
+      <pubDate>Thu, 17 Dec 2026 20:05:06 +0000</pubDate>
+      <atom:updated>Thu, 17 Dec 2026 20:05:21 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base</guid>
+      <link><![CDATA[https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2NP3V7QEBPMSYNS0591QJF/super-ethereum-1.jpg" alt="S&amp;P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base" class="type:primaryImage"></p><p>S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2NP3V7QEBPMSYNS0591QJF/super-ethereum-1.jpg" fileSize="336159" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2NP3V7QEBPMSYNS0591QJF/super-ethereum-1.jpg" length="336159" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Russia, Brazil move to close gaps in crypto regulation</title>
       <pubDate>Thu, 17 Dec 2026 18:45:33 +0000</pubDate>
@@ -96,7 +111,7 @@
     <item>
       <title>Crypto ETFs face uncertain 2027 recovery after billions in US outflows</title>
       <pubDate>Thu, 17 Dec 2026 13:13:17 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 15:17:14 +0000</atom:updated>
+      <atom:updated>Thu, 17 Dec 2026 20:35:44 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027</guid>
       <link><![CDATA[https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TB9GHZX23SVF3P7YQYGY1N/11111.jpeg" alt="Crypto ETFs face uncertain 2027 recovery after billions in US outflows" class="type:primaryImage"></p><p>Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.</p>]]></description>
@@ -455,21 +470,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YC1H3CN4X0JFES9TVV899Z/emin-gun-sirer.png" length="2082334" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says</title>
-      <pubDate>Wed, 16 Dec 2026 01:55:33 +0000</pubDate>
-      <atom:updated>Wed, 16 Dec 2026 18:34:42 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says</guid>
-      <link><![CDATA[https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Y8WRA2RA2W42RENSDEAH05/hi-dr-reichentals-digital-future-quantum-computing.jpg" alt="Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says" class="type:primaryImage"></p><p>Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Y8WRA2RA2W42RENSDEAH05/hi-dr-reichentals-digital-future-quantum-computing.jpg" fileSize="376870" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Y8WRA2RA2W42RENSDEAH05/hi-dr-reichentals-digital-future-quantum-computing.jpg" length="376870" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
