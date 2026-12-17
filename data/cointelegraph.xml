@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 20:38:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:38:49 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,24 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Japan’s megabanks near stablecoin trading approval: Report</title>
+      <pubDate>Thu, 17 Dec 2026 20:55:43 +0000</pubDate>
+      <atom:updated>Thu, 17 Dec 2026 21:32:12 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report</guid>
+      <link><![CDATA[https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2QN2A35212W0B0EV78Y6DC/skjapan.png" alt="Japan’s megabanks near stablecoin trading approval: Report" class="type:primaryImage"></p><p>The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2QN2A35212W0B0EV78Y6DC/skjapan.png" fileSize="1590928" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2QN2A35212W0B0EV78Y6DC/skjapan.png" length="1590928" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title><![CDATA[S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base]]></title>
       <pubDate>Thu, 17 Dec 2026 20:05:06 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 20:05:21 +0000</atom:updated>
+      <atom:updated>Thu, 17 Dec 2026 21:17:10 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base</guid>
       <link><![CDATA[https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2NP3V7QEBPMSYNS0591QJF/super-ethereum-1.jpg" alt="S&amp;P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base" class="type:primaryImage"></p><p>S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.</p>]]></description>
@@ -34,7 +49,7 @@
     <item>
       <title>Russia, Brazil move to close gaps in crypto regulation</title>
       <pubDate>Thu, 17 Dec 2026 18:45:33 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 18:45:39 +0000</atom:updated>
+      <atom:updated>Thu, 17 Dec 2026 21:15:02 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation</guid>
       <link><![CDATA[https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png" alt="Russia, Brazil move to close gaps in crypto regulation" class="type:primaryImage"></p><p>Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.</p>]]></description>
@@ -49,7 +64,7 @@
     <item>
       <title>Bitcoin holds above $45K as tech stocks rally, ECB raises rates</title>
       <pubDate>Thu, 17 Dec 2026 17:35:38 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 19:36:13 +0000</atom:updated>
+      <atom:updated>Thu, 17 Dec 2026 21:35:47 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates</guid>
       <link><![CDATA[https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KCZXGV1C50ET53JWS4RJ0V/hi-can-bitcoins-hard-cap-be-changed-3.jpg" alt="Bitcoin holds above $45K as tech stocks rally, ECB raises rates" class="type:primaryImage"></p><p>Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.</p>]]></description>
@@ -111,7 +126,7 @@
     <item>
       <title>Crypto ETFs face uncertain 2027 recovery after billions in US outflows</title>
       <pubDate>Thu, 17 Dec 2026 13:13:17 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 20:35:44 +0000</atom:updated>
+      <atom:updated>Thu, 17 Dec 2026 20:57:08 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027</guid>
       <link><![CDATA[https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TB9GHZX23SVF3P7YQYGY1N/11111.jpeg" alt="Crypto ETFs face uncertain 2027 recovery after billions in US outflows" class="type:primaryImage"></p><p>Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.</p>]]></description>
@@ -455,21 +470,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SAJE04G4XHFQ9EKTKW7KXN/hi-teardrop-attacks-in-crypto-what-they-are-and-how-to-stop-them.jpg" length="341227" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Ava Labs CEO denies promoting prediction markets amid Turkey probe</title>
-      <pubDate>Wed, 16 Dec 2026 03:29:45 +0000</pubDate>
-      <atom:updated>Wed, 16 Dec 2026 18:30:14 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe</guid>
-      <link><![CDATA[https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YC1H3CN4X0JFES9TVV899Z/emin-gun-sirer.png" alt="Ava Labs CEO denies promoting prediction markets amid Turkey probe" class="type:primaryImage"></p><p>Turkish news agency İhlas Haber Ajansı listed Sirer’s X handle among accounts allegedly used by suspects to direct users to prediction markets.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YC1H3CN4X0JFES9TVV899Z/emin-gun-sirer.png" fileSize="2082334" type="image/png" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YC1H3CN4X0JFES9TVV899Z/emin-gun-sirer.png" length="2082334" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
