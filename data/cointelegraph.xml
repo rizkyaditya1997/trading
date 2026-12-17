@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 11:35:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:50:49 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,39 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Fireblocks claims its security tool prevented $500M in potential crypto theft</title>
+      <pubDate>Thu, 17 Dec 2026 12:30:46 +0000</pubDate>
+      <atom:updated>Thu, 17 Dec 2026 12:50:02 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft</guid>
+      <link><![CDATA[https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1XX3XTX54JWVMQ8H83YQVF/hi-dollar-pegged-stablecoin-the-ultimate-growth-driver-for-crypto-lending-fireblocks.jpg" alt="Fireblocks claims its security tool prevented $500M in potential crypto theft" class="type:primaryImage"></p><p>Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1XX3XTX54JWVMQ8H83YQVF/hi-dollar-pegged-stablecoin-the-ultimate-growth-driver-for-crypto-lending-fireblocks.jpg" fileSize="353325" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1XX3XTX54JWVMQ8H83YQVF/hi-dollar-pegged-stablecoin-the-ultimate-growth-driver-for-crypto-lending-fireblocks.jpg" length="353325" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Solana co-founder eyes quantum-resistant block finality in Q1 2027</title>
+      <pubDate>Thu, 17 Dec 2026 11:39:11 +0000</pubDate>
+      <atom:updated>Thu, 17 Dec 2026 12:42:12 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality</guid>
+      <link><![CDATA[https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2J0C2PCAGZC7WZDC6R7BJFX/hi-solana-ecosystem-expands-institutional-push-with-europe-focused-research-arm-1.jpg" alt="Solana co-founder eyes quantum-resistant block finality in Q1 2027" class="type:primaryImage"></p><p>The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2J0C2PCAGZC7WZDC6R7BJFX/hi-solana-ecosystem-expands-institutional-push-with-europe-focused-research-arm-1.jpg" fileSize="484476" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2J0C2PCAGZC7WZDC6R7BJFX/hi-solana-ecosystem-expands-institutional-push-with-europe-focused-research-arm-1.jpg" length="484476" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>EU adopts 22nd Russia sanctions package targeting crypto firms</title>
       <pubDate>Thu, 17 Dec 2026 10:51:54 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 11:34:00 +0000</atom:updated>
+      <atom:updated>Thu, 17 Dec 2026 12:28:56 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms</guid>
       <link><![CDATA[https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1S61STASSJKJJNBSYS4A9P/hi-crypto-offers-russia-no-way-out-from-western-sanctions.jpg" alt="EU adopts 22nd Russia sanctions package targeting crypto firms" class="type:primaryImage"></p><p>The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.</p>]]></description>
@@ -440,38 +470,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X7YSAKQT3DAWFY0D4A6B4J/hi-others-are-making-a-push-to-build-crypto-infrastructure-as-stablecoin-expands-distribution.jpg" length="733140" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>US producer prices fall less than expected as Bitcoin slides to $44K</title>
-      <pubDate>Tue, 15 Dec 2026 18:03:32 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 18:23:42 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin</guid>
-      <link><![CDATA[https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1Y8ZNSF5WMPGFQ1661WSGAG/hi-why-bitcoin-treasury-stocks-fall-faster-than-the-assets-they-hold-2.jpg" alt="US producer prices fall less than expected as Bitcoin slides to $44K" class="type:primaryImage"></p><p>Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.</p>]]></description>
-      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1Y8ZNSF5WMPGFQ1661WSGAG/hi-why-bitcoin-treasury-stocks-fall-faster-than-the-assets-they-hold-2.jpg" fileSize="635105" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1Y8ZNSF5WMPGFQ1661WSGAG/hi-why-bitcoin-treasury-stocks-fall-faster-than-the-assets-they-hold-2.jpg" length="635105" type="image/jpeg"/>
-      <category>Markets</category>
-    </item>
-    <item>
-      <title>Google Cloud shuts down blockchain node services amid institutional push</title>
-      <pubDate>Tue, 15 Dec 2026 17:38:26 +0000</pubDate>
-      <atom:updated>Wed, 16 Dec 2026 08:31:06 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push</guid>
-      <link><![CDATA[https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X9WDN2FSV4A3A8EFB1X4B4/google-cloud.jpg" alt="Google Cloud shuts down blockchain node services amid institutional push" class="type:primaryImage"></p><p>The tech giant is ending two developer-facing services four years after establishing a dedicated digital assets team to attract crypto businesses.</p>]]></description>
-      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X9WDN2FSV4A3A8EFB1X4B4/google-cloud.jpg" fileSize="351687" type="image/jpeg" medium="image" height="966" width="1450">
-        <caption>cloud with google logo coming out of a vault</caption>
-        <credit>Cointelegraph</credit>
-        <media:description type="plain">cloud with google logo coming out of a vault</media:description>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X9WDN2FSV4A3A8EFB1X4B4/google-cloud.jpg" length="351687" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>

@@ -1,9 +1,9 @@
 {
  "cryptocraft_html": {
-  "panjang": 238088,
+  "panjang": 238208,
   "judul": "Calendar | Crypto Craft",
   "ada_state": true,
-  "cuplikan_state": "calendarComponentStates === 'undefined') { window.calendarComponentStates = {} }\nwindow.calendarComponentStates[1] = {\ndays: [{\"date\":\"Sun <span>Dec 13<\\/span>\",\"dateline\":1797138000,\"add\":\"\",\"events\":[]},{\"date\":\"Mon <span>Dec 14<\\/span>\",\"dateline\":1797224400,\"add\":\"\",\"events\":[{\"id\":149181,\"ebaseId\":80,\"name\":\"CA CPI m\\/m\",\"prefixedName\":\"CA CPI m\\/m\",\"trimmedPrefixedName\":\"CA CPI m\\/m\",\"soloTitle\":\"CA CPI m\\/m\",\"soloTitleFull\":\"CA CPI m\\/m\",\"soloTitleShort\":\"CA CPI m\\/m\",\"notice\":\"\",\"dateline\":1797255000,\"country\":\"CA\",\"currency\":\"CAD\",\"hasLinkedThreads\":true,\"hasNotice\":false,\"hasDataValu"
+  "cuplikan_state": "calendarComponentStates === 'undefined') { window.calendarComponentStates = {} }\nwindow.calendarComponentStates[1] = {\ndays: [{\"date\":\"Sun <span>Dec 13<\\/span>\",\"dateline\":1797141600,\"add\":\"\",\"events\":[]},{\"date\":\"Mon <span>Dec 14<\\/span>\",\"dateline\":1797228000,\"add\":\"\",\"events\":[{\"id\":149181,\"ebaseId\":80,\"name\":\"CA CPI m\\/m\",\"prefixedName\":\"CA CPI m\\/m\",\"trimmedPrefixedName\":\"CA CPI m\\/m\",\"soloTitle\":\"CA CPI m\\/m\",\"soloTitleFull\":\"CA CPI m\\/m\",\"soloTitleShort\":\"CA CPI m\\/m\",\"notice\":\"\",\"dateline\":1797255000,\"country\":\"CA\",\"currency\":\"CAD\",\"hasLinkedThreads\":true,\"hasNotice\":false,\"hasDataValu"
  },
  "contoh_event_cc": {
   "id": 149181,
@@ -33,7 +33,7 @@
   "impactName": "low",
   "impactClass": "icon--cc-impact-yel",
   "impactTitle": "Low Impact Expected",
-  "timeLabel": "8:30am",
+  "timeLabel": "7:30am",
   "timeMasked": false,
   "hideHistory": 0,
   "hideSoloPage": 0,
@@ -68,6 +68,125 @@
    "country": "United States",
    "name": "6-Month Bill Auction",
    "actual": "4.435%"
+  },
+  {
+   "day": "2026-12-16",
+   "gmt": "07:00",
+   "country": "United States",
+   "name": "FOMC Member Bowman Speaks",
+   "actual": ""
+  },
+  {
+   "day": "2026-12-16",
+   "gmt": "08:15",
+   "country": "United States",
+   "name": "ADP Employment Change Weekly",
+   "actual": "1.30K"
+  },
+  {
+   "day": "2026-12-16",
+   "gmt": "08:30",
+   "country": "United States",
+   "name": "Core PPI",
+   "actual": "0.4%"
+  },
+  {
+   "day": "2026-12-16",
+   "gmt": "08:30",
+   "country": "United States",
+   "name": "Core PPI",
+   "actual": "4.9%"
+  },
+  {
+   "day": "2026-12-16",
+   "gmt": "08:30",
+   "country": "United States",
+   "name": "NY Empire State Manufacturing Index",
+   "actual": "15.90"
+  },
+  {
+   "day": "2026-12-16",
+   "gmt": "08:30",
+   "country": "United States",
+   "name": "PPI",
+   "actual": "5.7%"
+  },
+  {
+   "day": "2026-12-16",
+   "gmt": "08:30",
+   "country": "United States",
+   "name": "PPI",
+   "actual": "-0.1%"
+  },
+  {
+   "day": "2026-12-16",
+   "gmt": "08:30",
+   "country": "United States",
+   "name": "PPI ex. Food/Energy/Transport",
+   "actual": "4.9%"
+  },
+  {
+   "day": "2026-12-16",
+   "gmt": "08:30",
+   "country": "United States",
+   "name": "PPI ex. Food/Energy/Transport",
+   "actual": "0.4%"
+  },
+  {
+   "day": "2026-12-16",
+   "gmt": "08:55",
+   "country": "United States",
+   "name": "Redbook",
+   "actual": "9.8%"
+  },
+  {
+   "day": "2026-12-16",
+   "gmt": "10:00",
+   "country": "United States",
+   "name": "FOMC Member Bowman Speaks",
+   "actual": ""
+  },
+  {
+   "day": "2026-12-16",
+   "gmt": "13:15",
+   "country": "United States",
+   "name": "FOMC Member Williams Speaks",
+   "actual": ""
+  },
+  {
+   "day": "2026-12-16",
+   "gmt": "16:00",
+   "country": "United States",
+   "name": "US Foreign Buying, T-bonds",
+   "actual": "-22.80B"
+  },
+  {
+   "day": "2026-12-16",
+   "gmt": "16:00",
+   "country": "United States",
+   "name": "Overall Net Capital Flow",
+   "actual": "19.10B"
+  },
+  {
+   "day": "2026-12-16",
+   "gmt": "16:00",
+   "country": "United States",
+   "name": "TIC Net Long-Term Transactions",
+   "actual": "-13.7B"
+  },
+  {
+   "day": "2026-12-16",
+   "gmt": "16:00",
+   "country": "United States",
+   "name": "TIC Net Long-Term Transactions including Swaps",
+   "actual": "-13.70B"
+  },
+  {
+   "day": "2026-12-16",
+   "gmt": "16:30",
+   "country": "United States",
+   "name": "API Weekly Crude Oil Stock",
+   "actual": "-1.432M"
   }
  ],
  "nasdaq_negara": [
@@ -75,12 +194,19 @@
   "Brazil",
   "Canada",
   "China",
+  "Euro Zone",
   "France",
+  "Germany",
   "Hong Kong",
   "India",
+  "Japan",
+  "New Zealand",
+  "South Africa",
   "South Korea",
+  "Spain",
   "Switzerland",
+  "United Kingdom",
   "United States"
  ],
- "waktu": "2026-12-17T11:42:54.159912+00:00"
+ "waktu": "2026-12-17T12:54:15.399711+00:00"
 }
