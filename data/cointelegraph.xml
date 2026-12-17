@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 04:42:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:41:39 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Justin Drake urges Tornado Cash users to exit ‘over the coming days’</title>
+      <pubDate>Thu, 17 Dec 2026 05:14:29 +0000</pubDate>
+      <atom:updated>Thu, 17 Dec 2026 05:40:44 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days</guid>
+      <link><![CDATA[https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA16PRKYHD2TBMF3H5HC4V91/hi-tornado-cash-shows-that-defi-cant-escape-regulation.jpg" alt="Justin Drake urges Tornado Cash users to exit ‘over the coming days’" class="type:primaryImage"></p><p>Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA16PRKYHD2TBMF3H5HC4V91/hi-tornado-cash-shows-that-defi-cant-escape-regulation.jpg" fileSize="288920" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA16PRKYHD2TBMF3H5HC4V91/hi-tornado-cash-shows-that-defi-cant-escape-regulation.jpg" length="288920" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>SEC staff says certain DeFi lending activities don’t require registration</title>
       <pubDate>Thu, 17 Dec 2026 00:44:15 +0000</pubDate>
@@ -457,21 +472,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4GRGXKMAHZKV9E9CX9KV3TA/cover-42a2e0df9fac2bb5.jpg" length="476964" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Euroclear, French central bank launch tokenized debt in $322B market</title>
-      <pubDate>Tue, 15 Dec 2026 11:39:06 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 18:33:47 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt</guid>
-      <link><![CDATA[https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M31SZBB8Q9BGS5MAPPJDRVD8/hi-the-digital-token-how-it-will-impact-the-current-financial-system-ecb-2.jpg" alt="Euroclear, French central bank launch tokenized debt in $322B market" class="type:primaryImage"></p><p>France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M31SZBB8Q9BGS5MAPPJDRVD8/hi-the-digital-token-how-it-will-impact-the-current-financial-system-ecb-2.jpg" fileSize="811396" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M31SZBB8Q9BGS5MAPPJDRVD8/hi-the-digital-token-how-it-will-impact-the-current-financial-system-ecb-2.jpg" length="811396" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
