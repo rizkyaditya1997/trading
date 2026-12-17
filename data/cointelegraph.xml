@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 23:34:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:51:42 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,36 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>SEC staff says certain DeFi lending activities don’t require registration</title>
+      <pubDate>Thu, 17 Dec 2026 00:44:15 +0000</pubDate>
+      <atom:updated>Thu, 17 Dec 2026 00:48:19 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration</guid>
+      <link><![CDATA[https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg" alt="SEC staff says certain DeFi lending activities don’t require registration" class="type:primaryImage"></p><p>The decentralized lending market spans more than 600 protocols with nearly $37 billion in total value locked.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg" fileSize="458240" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg" length="458240" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Robinhood joins crypto firms seeking US national bank charters</title>
+      <pubDate>Wed, 16 Dec 2026 23:54:23 +0000</pubDate>
+      <atom:updated>Thu, 17 Dec 2026 00:02:34 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters</guid>
+      <link><![CDATA[https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg" alt="Robinhood joins crypto firms seeking US national bank charters" class="type:primaryImage"></p><p>Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg" fileSize="577868" type="image/jpeg" medium="image" height="967" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg" length="577868" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Wed, 16 Dec 2026 22:18:37 +0000</pubDate>
@@ -442,38 +472,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M31SZBB8Q9BGS5MAPPJDRVD8/hi-the-digital-token-how-it-will-impact-the-current-financial-system-ecb-2.jpg" length="811396" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Perpetuals targets perps trading losses with mandatory stop-loss contracts</title>
-      <pubDate>Tue, 15 Dec 2026 11:30:00 +0000</pubDate>
-      <atom:updated>Tue, 15 Dec 2026 18:35:30 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts</guid>
-      <link><![CDATA[https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VG4E2GN0K5ZT4VMK1FTD52/sweating-coin-character.png" alt="Perpetuals targets perps trading losses with mandatory stop-loss contracts" class="type:primaryImage"></p><p>The company’s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading.</p>]]></description>
-      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VG4E2GN0K5ZT4VMK1FTD52/sweating-coin-character.png" fileSize="3703997" type="image/png" medium="image" height="966" width="1450">
-        <caption>token character looking at charts sweating</caption>
-        <credit>Cointelegraph</credit>
-        <media:description type="plain">token character looking at charts sweating</media:description>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VG4E2GN0K5ZT4VMK1FTD52/sweating-coin-character.png" length="3703997" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>EU regulator urges crypto users to avoid unauthorized providers</title>
-      <pubDate>Tue, 15 Dec 2026 10:57:55 +0000</pubDate>
-      <atom:updated>Wed, 16 Dec 2026 09:52:47 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica</guid>
-      <link><![CDATA[https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3M2KBZRZGPMFNM6GR5WJ7YC/hi-what-is-mica-markets-in-crypto-assets-regulation-esma-2.jpg" alt="EU regulator urges crypto users to avoid unauthorized providers" class="type:primaryImage"></p><p>The EU’s securities watchdog is advising crypto users to verify their providers’ MiCA authorization or risk losing access to regulatory protections.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3M2KBZRZGPMFNM6GR5WJ7YC/hi-what-is-mica-markets-in-crypto-assets-regulation-esma-2.jpg" fileSize="637143" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3M2KBZRZGPMFNM6GR5WJ7YC/hi-what-is-mica-markets-in-crypto-assets-regulation-esma-2.jpg" length="637143" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
