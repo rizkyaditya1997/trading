@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 13:56:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:46:25 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis</title>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <atom:updated>Wed, 16 Dec 2026 22:24:55 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis</guid>
+      <link><![CDATA[https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA080GQPFBA2ZHBX2AD5TW57/hi-north-korea-hack-ai.png" alt="Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis" class="type:primaryImage"></p><p>Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA080GQPFBA2ZHBX2AD5TW57/hi-north-korea-hack-ai.png" fileSize="1778058" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA080GQPFBA2ZHBX2AD5TW57/hi-north-korea-hack-ai.png" length="1778058" type="image/png"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Thu, 17 Dec 2026 13:20:38 +0000</pubDate>
@@ -34,7 +49,7 @@
     <item>
       <title>Crypto ETFs face uncertain 2027 recovery after billions in US outflows</title>
       <pubDate>Thu, 17 Dec 2026 13:13:17 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 13:28:55 +0000</atom:updated>
+      <atom:updated>Thu, 17 Dec 2026 14:13:48 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027</guid>
       <link><![CDATA[https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TB9GHZX23SVF3P7YQYGY1N/11111.jpeg" alt="Crypto ETFs face uncertain 2027 recovery after billions in US outflows" class="type:primaryImage"></p><p>Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.</p>]]></description>
@@ -96,7 +111,7 @@
     <item>
       <title>EU adopts 22nd Russia sanctions package targeting crypto firms</title>
       <pubDate>Thu, 17 Dec 2026 10:51:54 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 13:48:11 +0000</atom:updated>
+      <atom:updated>Thu, 17 Dec 2026 14:25:47 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms</guid>
       <link><![CDATA[https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1S61STASSJKJJNBSYS4A9P/hi-crypto-offers-russia-no-way-out-from-western-sanctions.jpg" alt="EU adopts 22nd Russia sanctions package targeting crypto firms" class="type:primaryImage"></p><p>The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.</p>]]></description>
@@ -453,23 +468,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg" length="406819" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bank of England lays out final terms for sterling stablecoins</title>
-      <pubDate>Tue, 15 Dec 2026 20:44:48 +0000</pubDate>
-      <atom:updated>Wed, 16 Dec 2026 01:16:35 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins</guid>
-      <link><![CDATA[https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XGRRP6GN64XH04RTCZYX8X/bank-of-england-backdrop.png" alt="Bank of England lays out final terms for sterling stablecoins" class="type:primaryImage"></p><p>Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves.</p>]]></description>
-      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XGRRP6GN64XH04RTCZYX8X/bank-of-england-backdrop.png" fileSize="3330066" type="image/png" medium="image" height="966" width="1450">
-        <caption>tokens doinf a selfie in front of the bank of england </caption>
-        <credit>Cointelegraph</credit>
-        <media:description type="plain">tokens doinf a selfie in front of the bank of england </media:description>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XGRRP6GN64XH04RTCZYX8X/bank-of-england-backdrop.png" length="3330066" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
