@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 00:01:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:01:22 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Block agrees to $964M penalty over Cash App anti-money laundering failures</title>
+      <pubDate>Fri, 18 Dec 2026 00:18:02 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 00:33:42 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures</guid>
+      <link><![CDATA[https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg" alt="Block agrees to $964M penalty over Cash App anti-money laundering failures" class="type:primaryImage"></p><p>Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform. </p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg" fileSize="805167" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg" length="805167" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express</title>
       <pubDate>Thu, 17 Dec 2026 22:02:28 +0000</pubDate>
@@ -456,21 +471,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YZ6KK2H7PJKSZ2YEY3JA0M/11111111-2.png" length="2769775" type="image/png"/>
       <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says</title>
-      <pubDate>Wed, 16 Dec 2026 08:43:09 +0000</pubDate>
-      <atom:updated>Wed, 16 Dec 2026 18:25:05 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo</guid>
-      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YTJGGNB3YX44HJRSSBEQG6/hi-what-bitcoins-funding-rate-really-tells-you-1.jpg" alt="Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says" class="type:primaryImage"></p><p>Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YTJGGNB3YX44HJRSSBEQG6/hi-what-bitcoins-funding-rate-really-tells-you-1.jpg" fileSize="577703" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YTJGGNB3YX44HJRSSBEQG6/hi-what-bitcoins-funding-rate-really-tells-you-1.jpg" length="577703" type="image/jpeg"/>
-      <category>Markets</category>
     </item>
   </channel>
 </rss>
