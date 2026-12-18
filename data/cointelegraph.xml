@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 06:52:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:58:05 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K</title>
+      <pubDate>Fri, 18 Dec 2026 07:24:15 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 07:35:30 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3X4WBRWQRN3CP6RYNVS6XJ/hi-ethereum-eth-vs-tether.jpg" alt="Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K" class="type:primaryImage"></p><p>Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3X4WBRWQRN3CP6RYNVS6XJ/hi-ethereum-eth-vs-tether.jpg" fileSize="260044" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3X4WBRWQRN3CP6RYNVS6XJ/hi-ethereum-eth-vs-tether.jpg" length="260044" type="image/jpeg"/>
+      <category>Markets</category>
+    </item>
     <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
@@ -455,21 +470,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZAD2ERRQ2BQ0TP4C934GC3/hi-how-to-stake-ethereum-eth-7-steps-to-start-earning-rewards.jpg" length="565845" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>AI paper claims cryptographic advance, poses no immediate Bitcoin threat</title>
-      <pubDate>Wed, 16 Dec 2026 13:05:34 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 02:52:59 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat</guid>
-      <link><![CDATA[https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZCFGTGJ66RY49229JVJSMN/hi-can-quantum-computers-mine-bitcoin-faster.jpg" alt="AI paper claims cryptographic advance, poses no immediate Bitcoin threat" class="type:primaryImage"></p><p>A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZCFGTGJ66RY49229JVJSMN/hi-can-quantum-computers-mine-bitcoin-faster.jpg" fileSize="783954" type="image/jpeg" medium="image" height="1364" width="2048">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZCFGTGJ66RY49229JVJSMN/hi-can-quantum-computers-mine-bitcoin-faster.jpg" length="783954" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
