@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 13:49:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:50:08 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,51 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Here’s what happened in crypto today</title>
+      <pubDate>Fri, 18 Dec 2026 14:43:56 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 14:44:07 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
+      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
+      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitget secures Dubai license for spot and margin crypto trading</title>
+      <pubDate>Fri, 18 Dec 2026 14:35:31 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 14:35:45 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg" alt="Bitget secures Dubai license for spot and margin crypto trading" class="type:primaryImage"></p><p>Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg" fileSize="224589" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg" length="224589" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs</title>
+      <pubDate>Fri, 18 Dec 2026 13:51:47 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 14:25:39 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees</guid>
+      <link><![CDATA[https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4GT3NHMK2P5RPDHR6ERBSG/justin-sun-wlfi.jpg" alt="World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs" class="type:primaryImage"></p><p>The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4GT3NHMK2P5RPDHR6ERBSG/justin-sun-wlfi.jpg" fileSize="441740" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4GT3NHMK2P5RPDHR6ERBSG/justin-sun-wlfi.jpg" length="441740" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum</title>
       <pubDate>Fri, 18 Dec 2026 12:00:07 +0000</pubDate>
@@ -77,24 +122,9 @@
       <category>Markets</category>
     </item>
     <item>
-      <title>Here’s what happened in crypto today</title>
-      <pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
-      <atom:updated>Fri, 18 Dec 2026 05:09:11 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
-      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
       <title>Crypto firms make case for flexibility in Ethereum’s quantum upgrade</title>
       <pubDate>Fri, 18 Dec 2026 04:43:46 +0000</pubDate>
-      <atom:updated>Fri, 18 Dec 2026 04:58:25 +0000</atom:updated>
+      <atom:updated>Fri, 18 Dec 2026 14:48:28 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade</guid>
       <link><![CDATA[https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg" alt="Crypto firms make case for flexibility in Ethereum’s quantum upgrade" class="type:primaryImage"></p><p>Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.</p>]]></description>
@@ -440,36 +470,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA03Y3V60METKG9JV3X87T8C/day-and-night-split.png" length="2996872" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Drift Foundation says recovery efforts will continue despite Velocity closure</title>
-      <pubDate>Wed, 16 Dec 2026 20:20:56 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 08:40:45 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity</guid>
-      <link><![CDATA[https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0396RYF4JV8SZZPG2VMSMC/crypto-winter-frozen-icy-freeze-cold2.png" alt="Drift Foundation says recovery efforts will continue despite Velocity closure" class="type:primaryImage"></p><p>Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0396RYF4JV8SZZPG2VMSMC/crypto-winter-frozen-icy-freeze-cold2.png" fileSize="2178133" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0396RYF4JV8SZZPG2VMSMC/crypto-winter-frozen-icy-freeze-cold2.png" length="2178133" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Gemini seeks $50M debt raise, flags potential Bitcoin sales</title>
-      <pubDate>Wed, 16 Dec 2026 18:54:11 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 03:41:12 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales</guid>
-      <link><![CDATA[https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZZ83GMFKPSY7DRB1WFJDQW/hi-gemini-review-2025-secure-regulated-and-feature-rich.png" alt="Gemini seeks $50M debt raise, flags potential Bitcoin sales" class="type:primaryImage"></p><p>The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZZ83GMFKPSY7DRB1WFJDQW/hi-gemini-review-2025-secure-regulated-and-feature-rich.png" fileSize="1624209" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZZ83GMFKPSY7DRB1WFJDQW/hi-gemini-review-2025-secure-regulated-and-feature-rich.png" length="1624209" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
