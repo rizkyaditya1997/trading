@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 14:50:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:40:30 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -19,7 +19,7 @@
     <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Fri, 18 Dec 2026 14:43:56 +0000</pubDate>
-      <atom:updated>Fri, 18 Dec 2026 14:44:07 +0000</atom:updated>
+      <atom:updated>Fri, 18 Dec 2026 15:31:16 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
       <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
@@ -34,7 +34,7 @@
     <item>
       <title>Bitget secures Dubai license for spot and margin crypto trading</title>
       <pubDate>Fri, 18 Dec 2026 14:35:31 +0000</pubDate>
-      <atom:updated>Fri, 18 Dec 2026 14:35:45 +0000</atom:updated>
+      <atom:updated>Fri, 18 Dec 2026 15:11:50 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara</guid>
       <link><![CDATA[https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg" alt="Bitget secures Dubai license for spot and margin crypto trading" class="type:primaryImage"></p><p>Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.</p>]]></description>
@@ -124,7 +124,7 @@
     <item>
       <title>Crypto firms make case for flexibility in Ethereum’s quantum upgrade</title>
       <pubDate>Fri, 18 Dec 2026 04:43:46 +0000</pubDate>
-      <atom:updated>Fri, 18 Dec 2026 14:48:28 +0000</atom:updated>
+      <atom:updated>Fri, 18 Dec 2026 14:54:09 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade</guid>
       <link><![CDATA[https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg" alt="Crypto firms make case for flexibility in Ethereum’s quantum upgrade" class="type:primaryImage"></p><p>Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.</p>]]></description>
