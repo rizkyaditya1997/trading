@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 21:37:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:32:31 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,39 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Binance restricts KuCoin transactions following EU sanctions</title>
+      <pubDate>Fri, 18 Dec 2026 22:05:48 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 22:14:51 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions</guid>
+      <link><![CDATA[https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png" alt="Binance restricts KuCoin transactions following EU sanctions" class="type:primaryImage"></p><p>The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png" fileSize="1382608" type="image/png" medium="image" height="832" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png" length="1382608" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Here’s what happened in crypto today</title>
+      <pubDate>Fri, 18 Dec 2026 21:58:56 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 22:08:02 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
+      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
+      <dc:creator>Cointelegraph by Ana Paula Pereira</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’</title>
       <pubDate>Fri, 18 Dec 2026 21:31:21 +0000</pubDate>
-      <atom:updated>Fri, 18 Dec 2026 21:36:34 +0000</atom:updated>
+      <atom:updated>Fri, 18 Dec 2026 21:42:31 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch</guid>
       <link><![CDATA[https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png" alt="Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’" class="type:primaryImage"></p><p>The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.</p>]]></description>
@@ -92,21 +122,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg" length="343481" type="image/jpeg"/>
       <category>Markets</category>
-    </item>
-    <item>
-      <title>Here’s what happened in crypto today</title>
-      <pubDate>Fri, 18 Dec 2026 14:43:56 +0000</pubDate>
-      <atom:updated>Fri, 18 Dec 2026 15:31:16 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
-      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
-      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
-      <category>Latest News</category>
     </item>
     <item>
       <title>Bitget secures Dubai license for spot and margin crypto trading</title>
@@ -456,21 +471,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QD479E84FW5KWH0FVCRS42/hi-how-zcash-went-from-low-profile-token-to-the-most-searched-asset-in-november-2.jpg" length="474431" type="image/jpeg"/>
       <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism</title>
-      <pubDate>Thu, 17 Dec 2026 08:17:35 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 15:06:48 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips</guid>
-      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1DJZ4SZ7N2QVWH79NE341M/hi-japan-ipo-stocks-explained2-1.jpg" alt="Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism" class="type:primaryImage"></p><p>Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1DJZ4SZ7N2QVWH79NE341M/hi-japan-ipo-stocks-explained2-1.jpg" fileSize="193559" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1DJZ4SZ7N2QVWH79NE341M/hi-japan-ipo-stocks-explained2-1.jpg" length="193559" type="image/jpeg"/>
-      <category>Markets</category>
     </item>
   </channel>
 </rss>
