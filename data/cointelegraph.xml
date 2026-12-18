@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 17:35:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:46:15 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Bitcoin reclaims $45K as Japan raises interest rates to 31-year high</title>
+      <pubDate>Fri, 18 Dec 2026 17:40:44 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 18:41:16 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg" alt="Bitcoin reclaims $45K as Japan raises interest rates to 31-year high" class="type:primaryImage"></p><p>Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg" fileSize="343481" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg" length="343481" type="image/jpeg"/>
+      <category>Markets</category>
+    </item>
     <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Fri, 18 Dec 2026 14:43:56 +0000</pubDate>
@@ -454,23 +469,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9A7GA5KVVYGX94B35R87SB6/hi-top-5-biggest-bitcoin-mining-farms.jpg" length="455053" type="image/jpeg"/>
       <category>Interview</category>
-    </item>
-    <item>
-      <title>Commodity markets split on 24/7 trading as crypto platforms gain ground</title>
-      <pubDate>Wed, 16 Dec 2026 21:19:53 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 02:37:13 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground</guid>
-      <link><![CDATA[https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA03Y3V60METKG9JV3X87T8C/day-and-night-split.png" alt="Commodity markets split on 24/7 trading as crypto platforms gain ground" class="type:primaryImage"></p><p>Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.</p>]]></description>
-      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA03Y3V60METKG9JV3X87T8C/day-and-night-split.png" fileSize="2996872" type="image/png" medium="image" height="966" width="1450">
-        <caption>oil wells in day and night</caption>
-        <credit>Cointelegraph</credit>
-        <media:description type="plain">oil wells in day and night</media:description>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA03Y3V60METKG9JV3X87T8C/day-and-night-split.png" length="2996872" type="image/png"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
