@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 10:43:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:38:54 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,24 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>OKX credits regulated derivatives for its European volume surge</title>
+      <pubDate>Fri, 18 Dec 2026 11:03:17 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 11:26:21 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026</guid>
+      <link><![CDATA[https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA44VTJNK152NDP15Y7MQENN/cross-border-transaction-crypto-eu.jpg" alt="OKX credits regulated derivatives for its European volume surge" class="type:primaryImage"></p><p>Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA44VTJNK152NDP15Y7MQENN/cross-border-transaction-crypto-eu.jpg" fileSize="468073" type="image/jpeg" medium="image" height="967" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA44VTJNK152NDP15Y7MQENN/cross-border-transaction-crypto-eu.jpg" length="468073" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft</title>
       <pubDate>Fri, 18 Dec 2026 09:54:19 +0000</pubDate>
-      <atom:updated>Fri, 18 Dec 2026 10:43:28 +0000</atom:updated>
+      <atom:updated>Fri, 18 Dec 2026 10:43:49 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone</guid>
       <link><![CDATA[https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA45KR86PNQAVG2ZKHRH5RBC/who-is-satoshi-again-quantum-computer.jpg" alt="Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft" class="type:primaryImage"></p><p>The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.</p>]]></description>
@@ -456,21 +471,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0C5QPNJ1E7M5F26ZGDGQT8/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin-2.png" length="1550524" type="image/png"/>
       <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bitcoin sinks below $43K as investors pull $780M from ETFs</title>
-      <pubDate>Wed, 16 Dec 2026 16:24:15 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 03:04:24 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs</guid>
-      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZPZVE7DED0HDMVZXDX5VA9/analysic-analytics-coat-of-arms-red-bear-bitcoin-1.jpg" alt="Bitcoin sinks below $43K as investors pull $780M from ETFs" class="type:primaryImage"></p><p>Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.</p>]]></description>
-      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZPZVE7DED0HDMVZXDX5VA9/analysic-analytics-coat-of-arms-red-bear-bitcoin-1.jpg" fileSize="846404" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZPZVE7DED0HDMVZXDX5VA9/analysic-analytics-coat-of-arms-red-bear-bitcoin-1.jpg" length="846404" type="image/jpeg"/>
-      <category>Markets</category>
     </item>
   </channel>
 </rss>
