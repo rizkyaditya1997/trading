@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 20:31:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:37:15 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,68 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’</title>
+      <pubDate>Fri, 18 Dec 2026 21:31:21 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 21:36:34 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png" alt="Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’" class="type:primaryImage"></p><p>The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png" fileSize="1858738" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png" length="1858738" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Texas adopts new power grid fees for Bitcoin miners, AI data centers</title>
+      <pubDate>Fri, 18 Dec 2026 21:09:22 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 21:27:39 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers</guid>
+      <link><![CDATA[https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai.jpg" alt="Texas adopts new power grid fees for Bitcoin miners, AI data centers" class="type:primaryImage"></p><p>The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai.jpg" fileSize="318057" type="image/jpeg" medium="image" height="966" width="1450">
+        <caption>mining and AI data centers</caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">mining and AI data centers</media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai.jpg" length="318057" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>French Parliament passes 2027 budget without stablecoin swap tax</title>
+      <pubDate>Fri, 18 Dec 2026 20:49:01 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 21:14:13 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations</guid>
+      <link><![CDATA[https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg" alt="French Parliament passes 2027 budget without stablecoin swap tax" class="type:primaryImage"></p><p>A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg" fileSize="377012" type="image/jpeg" medium="image" height="1080" width="1620">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg" length="377012" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>SEC staff grants relief for Bullish, Equiniti stock tokenization</title>
+      <pubDate>Fri, 18 Dec 2026 20:42:03 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 20:55:01 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization</guid>
+      <link><![CDATA[https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png" alt="SEC staff grants relief for Bullish, Equiniti stock tokenization" class="type:primaryImage"></p><p>The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png" fileSize="1468212" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png" length="1468212" type="image/png"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Bitcoin reclaims $45K as Japan raises interest rates to 31-year high</title>
       <pubDate>Fri, 18 Dec 2026 17:40:44 +0000</pubDate>
@@ -409,66 +471,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1DJZ4SZ7N2QVWH79NE341M/hi-japan-ipo-stocks-explained2-1.jpg" length="193559" type="image/jpeg"/>
       <category>Markets</category>
-    </item>
-    <item>
-      <title>Justin Drake urges Tornado Cash users to exit ‘over the coming days’</title>
-      <pubDate>Thu, 17 Dec 2026 05:14:29 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 15:11:23 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days</guid>
-      <link><![CDATA[https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA16PRKYHD2TBMF3H5HC4V91/hi-tornado-cash-shows-that-defi-cant-escape-regulation.jpg" alt="Justin Drake urges Tornado Cash users to exit ‘over the coming days’" class="type:primaryImage"></p><p>Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA16PRKYHD2TBMF3H5HC4V91/hi-tornado-cash-shows-that-defi-cant-escape-regulation.jpg" fileSize="288920" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA16PRKYHD2TBMF3H5HC4V91/hi-tornado-cash-shows-that-defi-cant-escape-regulation.jpg" length="288920" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>SEC staff says certain DeFi lending activities don’t require registration</title>
-      <pubDate>Thu, 17 Dec 2026 00:44:15 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 05:53:22 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration</guid>
-      <link><![CDATA[https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg" alt="SEC staff says certain DeFi lending activities don’t require registration" class="type:primaryImage"></p><p>Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg" fileSize="458240" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg" length="458240" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Robinhood joins crypto firms seeking US national bank charters</title>
-      <pubDate>Wed, 16 Dec 2026 23:54:23 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 02:34:26 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters</guid>
-      <link><![CDATA[https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg" alt="Robinhood joins crypto firms seeking US national bank charters" class="type:primaryImage"></p><p>Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg" fileSize="577868" type="image/jpeg" medium="image" height="967" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg" length="577868" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bitcoin mining could make a comeback as AI economics shift: Schwab strategist</title>
-      <pubDate>Wed, 16 Dec 2026 21:44:46 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 08:12:40 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist</guid>
-      <link><![CDATA[https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9A7GA5KVVYGX94B35R87SB6/hi-top-5-biggest-bitcoin-mining-farms.jpg" alt="Bitcoin mining could make a comeback as AI economics shift: Schwab strategist" class="type:primaryImage"></p><p>Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.</p>]]></description>
-      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9A7GA5KVVYGX94B35R87SB6/hi-top-5-biggest-bitcoin-mining-farms.jpg" fileSize="455053" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9A7GA5KVVYGX94B35R87SB6/hi-top-5-biggest-bitcoin-mining-farms.jpg" length="455053" type="image/jpeg"/>
-      <category>Interview</category>
     </item>
   </channel>
 </rss>
