@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 12:56:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:01:30 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,36 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Aptos community approves post-quantum signatures with 100% support</title>
+      <pubDate>Mon, 21 Dec 2026 13:51:00 +0000</pubDate>
+      <atom:updated>Mon, 21 Dec 2026 13:51:06 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support</guid>
+      <link><![CDATA[https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBZ8RQM8THQV2SDD7YEC0W/hi-cryptocurrency-vs-quantum-computing-a-deep-dive-into-the-future-of-cryptocurrencies.jpg" alt="Aptos community approves post-quantum signatures with 100% support" class="type:primaryImage"></p><p>AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBZ8RQM8THQV2SDD7YEC0W/hi-cryptocurrency-vs-quantum-computing-a-deep-dive-into-the-future-of-cryptocurrencies.jpg" fileSize="577952" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBZ8RQM8THQV2SDD7YEC0W/hi-cryptocurrency-vs-quantum-computing-a-deep-dive-into-the-future-of-cryptocurrencies.jpg" length="577952" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M</title>
+      <pubDate>Mon, 21 Dec 2026 13:28:07 +0000</pubDate>
+      <atom:updated>Mon, 21 Dec 2026 13:30:52 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million</guid>
+      <link><![CDATA[https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M65N18RTP4EB58E1CCHH5C3R/earnings-calls-strategy-saylor-phong-le.jpg" alt="Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M" class="type:primaryImage"></p><p>Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M65N18RTP4EB58E1CCHH5C3R/earnings-calls-strategy-saylor-phong-le.jpg" fileSize="284631" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M65N18RTP4EB58E1CCHH5C3R/earnings-calls-strategy-saylor-phong-le.jpg" length="284631" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards</title>
       <pubDate>Mon, 21 Dec 2026 12:53:55 +0000</pubDate>
@@ -34,7 +64,7 @@
     <item>
       <title>Coinbase, Kakao Pay partner on Korean won stablecoin business</title>
       <pubDate>Mon, 21 Dec 2026 12:14:52 +0000</pubDate>
-      <atom:updated>Mon, 21 Dec 2026 12:21:51 +0000</atom:updated>
+      <atom:updated>Mon, 21 Dec 2026 13:27:28 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin</guid>
       <link><![CDATA[https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC5H1BVAFS68NTXYTPAVKYM/3333.png" alt="Coinbase, Kakao Pay partner on Korean won stablecoin business" class="type:primaryImage"></p><p>Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.</p>]]></description>
@@ -79,7 +109,7 @@
     <item>
       <title>Bitcoin slips below $46k after $900M in weekly ETF outflows</title>
       <pubDate>Mon, 21 Dec 2026 10:08:20 +0000</pubDate>
-      <atom:updated>Mon, 21 Dec 2026 10:45:05 +0000</atom:updated>
+      <atom:updated>Mon, 21 Dec 2026 13:56:00 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4YSG3DXFXJ6NSHP3JM0EBPS/stocks.jpg" alt="Bitcoin slips below $46k after $900M in weekly ETF outflows" class="type:primaryImage"></p><p>Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.</p>]]></description>
@@ -154,7 +184,7 @@
     <item>
       <title>Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything</title>
       <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <atom:updated>Mon, 21 Dec 2026 12:49:45 +0000</atom:updated>
+      <atom:updated>Mon, 21 Dec 2026 13:47:33 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything</guid>
       <link><![CDATA[https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0M82T6GJT83ZQSGFCH1S1H/2026-year-in-review.png" alt="Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything" class="type:primaryImage"></p><p>It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.</p>]]></description>
@@ -437,36 +467,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg" length="287166" type="image/jpeg"/>
       <category>Latest News</category>
-    </item>
-    <item>
-      <title>Block agrees to $964M penalty over Cash App anti-money laundering failures</title>
-      <pubDate>Fri, 18 Dec 2026 00:18:02 +0000</pubDate>
-      <atom:updated>Fri, 18 Dec 2026 02:52:06 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures</guid>
-      <link><![CDATA[https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg" alt="Block agrees to $964M penalty over Cash App anti-money laundering failures" class="type:primaryImage"></p><p>Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform. </p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg" fileSize="805167" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg" length="805167" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express</title>
-      <pubDate>Thu, 17 Dec 2026 22:02:28 +0000</pubDate>
-      <atom:updated>Fri, 18 Dec 2026 01:24:35 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest</guid>
-      <link><![CDATA[https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png" alt="North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express" class="type:primaryImage"></p><p>North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.</p>]]></description>
-      <dc:creator>Cointelegraph by Andrew Fenton</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png" fileSize="7502547" type="image/png" medium="image" height="1530" width="2720">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png" length="7502547" type="image/png"/>
-      <category>Magazine</category>
     </item>
   </channel>
 </rss>
