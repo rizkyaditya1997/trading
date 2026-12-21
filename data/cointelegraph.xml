@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 01:25:13 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:32:51 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Microsoft CEO warns AI risks tipping the scales in favor of hackers</title>
+      <pubDate>Mon, 21 Dec 2026 01:32:03 +0000</pubDate>
+      <atom:updated>Mon, 21 Dec 2026 01:44:04 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers</guid>
+      <link><![CDATA[https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAB3JJCYZ9A2VKXVJCJEGCNQ/hi-what-is-ai-governance-microsoft.jpg" alt="Microsoft CEO warns AI risks tipping the scales in favor of hackers" class="type:primaryImage"></p><p>Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model. </p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAB3JJCYZ9A2VKXVJCJEGCNQ/hi-what-is-ai-governance-microsoft.jpg" fileSize="491654" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAB3JJCYZ9A2VKXVJCJEGCNQ/hi-what-is-ai-governance-microsoft.jpg" length="491654" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything</title>
       <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
@@ -453,21 +468,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA080GQPFBA2ZHBX2AD5TW57/hi-north-korea-hack-ai.png" length="1778058" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Crypto ETFs face uncertain 2027 recovery after billions in US outflows</title>
-      <pubDate>Thu, 17 Dec 2026 13:13:17 +0000</pubDate>
-      <atom:updated>Thu, 17 Dec 2026 20:57:08 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027</guid>
-      <link><![CDATA[https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TB9GHZX23SVF3P7YQYGY1N/11111.jpeg" alt="Crypto ETFs face uncertain 2027 recovery after billions in US outflows" class="type:primaryImage"></p><p>Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TB9GHZX23SVF3P7YQYGY1N/11111.jpeg" fileSize="388528" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TB9GHZX23SVF3P7YQYGY1N/11111.jpeg" length="388528" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
