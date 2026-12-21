@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 20:38:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:37:22 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,36 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>AI models cast doubt on agentic payments gaining traction in 2027</title>
+      <pubDate>Mon, 21 Dec 2026 21:00:29 +0000</pubDate>
+      <atom:updated>Mon, 21 Dec 2026 21:10:37 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027</guid>
+      <link><![CDATA[https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD2HP0RZHGNWBGX3AA4NN1R/hi-how-to-utilize-ai-agents-in-decentralized-finance-defi-platforms-1.jpg" alt="AI models cast doubt on agentic payments gaining traction in 2027" class="type:primaryImage"></p><p>Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD2HP0RZHGNWBGX3AA4NN1R/hi-how-to-utilize-ai-agents-in-decentralized-finance-defi-platforms-1.jpg" fileSize="600125" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD2HP0RZHGNWBGX3AA4NN1R/hi-how-to-utilize-ai-agents-in-decentralized-finance-defi-platforms-1.jpg" length="600125" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>JPMorgan extends blockchain deposit services to Japanese lenders</title>
+      <pubDate>Mon, 21 Dec 2026 20:38:35 +0000</pubDate>
+      <atom:updated>Mon, 21 Dec 2026 20:45:00 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders</guid>
+      <link><![CDATA[https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACZADGA32TZMZ0B1GED23KR/japanese-flag-edit.png" alt="JPMorgan extends blockchain deposit services to Japanese lenders" class="type:primaryImage"></p><p>The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.</p>]]></description>
+      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACZADGA32TZMZ0B1GED23KR/japanese-flag-edit.png" fileSize="3307835" type="image/png" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACZADGA32TZMZ0B1GED23KR/japanese-flag-edit.png" length="3307835" type="image/png"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>BlackRock, VanEck funds rank highest in Solana token risk assessment</title>
       <pubDate>Mon, 21 Dec 2026 19:25:26 +0000</pubDate>
@@ -438,36 +468,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4GT3NHMK2P5RPDHR6ERBSG/justin-sun-wlfi.jpg" length="441740" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum</title>
-      <pubDate>Fri, 18 Dec 2026 12:00:07 +0000</pubDate>
-      <atom:updated>Fri, 18 Dec 2026 16:01:43 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt</guid>
-      <link><![CDATA[https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg" alt="Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum" class="type:primaryImage"></p><p>Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.</p>]]></description>
-      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg" fileSize="406819" type="image/jpeg" medium="image" height="967" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg" length="406819" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>OKX credits regulated derivatives for its European volume surge</title>
-      <pubDate>Fri, 18 Dec 2026 11:03:17 +0000</pubDate>
-      <atom:updated>Fri, 18 Dec 2026 16:07:33 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026</guid>
-      <link><![CDATA[https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA44VTJNK152NDP15Y7MQENN/cross-border-transaction-crypto-eu.jpg" alt="OKX credits regulated derivatives for its European volume surge" class="type:primaryImage"></p><p>Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA44VTJNK152NDP15Y7MQENN/cross-border-transaction-crypto-eu.jpg" fileSize="468073" type="image/jpeg" medium="image" height="967" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA44VTJNK152NDP15Y7MQENN/cross-border-transaction-crypto-eu.jpg" length="468073" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
