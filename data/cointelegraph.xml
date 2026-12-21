@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 16:45:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:37:45 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>TAC bridge suffers 3rd security breach of 2026 as token plunges 88%</title>
+      <pubDate>Mon, 21 Dec 2026 16:48:15 +0000</pubDate>
+      <atom:updated>Mon, 21 Dec 2026 17:12:50 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges</guid>
+      <link><![CDATA[https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACMNQ2X1GV2SFSH6XYBPNVY/hi-what-is-ransomware-in-crypto-bitcoin.png" alt="TAC bridge suffers 3rd security breach of 2026 as token plunges 88%" class="type:primaryImage"></p><p>An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACMNQ2X1GV2SFSH6XYBPNVY/hi-what-is-ransomware-in-crypto-bitcoin.png" fileSize="1666329" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACMNQ2X1GV2SFSH6XYBPNVY/hi-what-is-ransomware-in-crypto-bitcoin.png" length="1666329" type="image/png"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Mon, 21 Dec 2026 14:08:40 +0000</pubDate>
@@ -451,21 +466,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg" length="291000" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Coinbase joins OKX in offering retail perpetual futures in Australia</title>
-      <pubDate>Fri, 18 Dec 2026 01:45:14 +0000</pubDate>
-      <atom:updated>Fri, 18 Dec 2026 16:07:48 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia</guid>
-      <link><![CDATA[https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg" alt="Coinbase joins OKX in offering retail perpetual futures in Australia" class="type:primaryImage"></p><p>The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally. </p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg" fileSize="287166" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg" length="287166" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
