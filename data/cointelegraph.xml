@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 23:33:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:58:30 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,36 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Bitcoin wallet provider Casa warns of phishing after customer data breach</title>
+      <pubDate>Tue, 22 Dec 2026 00:25:54 +0000</pubDate>
+      <atom:updated>Tue, 22 Dec 2026 00:30:48 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADJ24K29YG064ZFWMHPBFDJ/hi-irs-letter-on-crypto-reporting-is-wakeup-call-even-if-you-dont-receive-one.jpg" alt="Bitcoin wallet provider Casa warns of phishing after customer data breach" class="type:primaryImage"></p><p>Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses. </p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADJ24K29YG064ZFWMHPBFDJ/hi-irs-letter-on-crypto-reporting-is-wakeup-call-even-if-you-dont-receive-one.jpg" fileSize="260320" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADJ24K29YG064ZFWMHPBFDJ/hi-irs-letter-on-crypto-reporting-is-wakeup-call-even-if-you-dont-receive-one.jpg" length="260320" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bangladesh banks begin restoring online services after cyberattack fears</title>
+      <pubDate>Mon, 21 Dec 2026 23:56:36 +0000</pubDate>
+      <atom:updated>Tue, 22 Dec 2026 00:13:03 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADFFNJ9PER53VPX2VNXTV95/bank-1.jpg" alt="Bangladesh banks begin restoring online services after cyberattack fears" class="type:primaryImage"></p><p>Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADFFNJ9PER53VPX2VNXTV95/bank-1.jpg" fileSize="322139" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADFFNJ9PER53VPX2VNXTV95/bank-1.jpg" length="322139" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Bank cyber incidents double in Europe as ECB flags AI, crypto risks</title>
       <pubDate>Mon, 21 Dec 2026 23:08:15 +0000</pubDate>
@@ -441,36 +471,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg" length="377012" type="image/jpeg"/>
       <category>Latest News</category>
-    </item>
-    <item>
-      <title>SEC staff grants relief for Bullish, Equiniti stock tokenization</title>
-      <pubDate>Fri, 18 Dec 2026 20:42:03 +0000</pubDate>
-      <atom:updated>Sat, 19 Dec 2026 19:17:18 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization</guid>
-      <link><![CDATA[https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png" alt="SEC staff grants relief for Bullish, Equiniti stock tokenization" class="type:primaryImage"></p><p>The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png" fileSize="1468212" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png" length="1468212" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bitcoin reclaims $45K as Japan raises interest rates to 31-year high</title>
-      <pubDate>Fri, 18 Dec 2026 17:40:44 +0000</pubDate>
-      <atom:updated>Sat, 19 Dec 2026 19:16:56 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high</guid>
-      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg" alt="Bitcoin reclaims $45K as Japan raises interest rates to 31-year high" class="type:primaryImage"></p><p>Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.</p>]]></description>
-      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg" fileSize="343481" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg" length="343481" type="image/jpeg"/>
-      <category>Markets</category>
     </item>
   </channel>
 </rss>
