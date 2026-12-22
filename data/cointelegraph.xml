@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 13:37:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:49:49 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,24 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>USDC issuer Circle commits $300M to Arc derivatives deal with Variational</title>
+      <pubDate>Tue, 22 Dec 2026 14:04:58 +0000</pubDate>
+      <atom:updated>Tue, 22 Dec 2026 14:31:17 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal</guid>
+      <link><![CDATA[https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF06ENG74A87RQCVV1VVSTE/12313123123123123121.png" alt="USDC issuer Circle commits $300M to Arc derivatives deal with Variational" class="type:primaryImage"></p><p>Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF06ENG74A87RQCVV1VVSTE/12313123123123123121.png" fileSize="3043819" type="image/png" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF06ENG74A87RQCVV1VVSTE/12313123123123123121.png" length="3043819" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Tue, 22 Dec 2026 13:37:09 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 13:37:19 +0000</atom:updated>
+      <atom:updated>Tue, 22 Dec 2026 14:16:15 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
       <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
@@ -34,7 +49,7 @@
     <item>
       <title>Stacks moves up post-quantum upgrade target to Q1 2027</title>
       <pubDate>Tue, 22 Dec 2026 13:32:19 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 13:35:11 +0000</atom:updated>
+      <atom:updated>Tue, 22 Dec 2026 14:38:38 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027</guid>
       <link><![CDATA[https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEVHSH85QZ6JJB9QPYXS6WC/hi-markets-pro-delivers-up-quant-style-analysis-for-investors.jpg" alt="Stacks moves up post-quantum upgrade target to Q1 2027" class="type:primaryImage"></p><p>Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals.</p>]]></description>
@@ -64,7 +79,7 @@
     <item>
       <title>Russia passes bill with up to 5 years in prison for illegal crypto mining</title>
       <pubDate>Tue, 22 Dec 2026 12:21:50 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 13:11:29 +0000</atom:updated>
+      <atom:updated>Tue, 22 Dec 2026 14:45:03 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining</guid>
       <link><![CDATA[https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAERTQ0ZMD1FWRMQTAWJK8B7/hi-crypto-mining-offers-russia-no-way-out-from-western-sanctions.jpg" alt="Russia passes bill with up to 5 years in prison for illegal crypto mining" class="type:primaryImage"></p><p>Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense.</p>]]></description>
@@ -453,21 +468,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABSJ91A6GJW278BBYXTJVWE/bitget-logo-on-box.jpeg" length="365781" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate</title>
-      <pubDate>Mon, 21 Dec 2026 03:52:03 +0000</pubDate>
-      <atom:updated>Mon, 21 Dec 2026 15:22:24 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate</guid>
-      <link><![CDATA[https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABBKBF9H4R4XBVJ5CJ4KM9K/hi-bitcoin-supply-michael-saylor-4.jpg" alt="Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate" class="type:primaryImage"></p><p>Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily. </p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABBKBF9H4R4XBVJ5CJ4KM9K/hi-bitcoin-supply-michael-saylor-4.jpg" fileSize="803135" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABBKBF9H4R4XBVJ5CJ4KM9K/hi-bitcoin-supply-michael-saylor-4.jpg" length="803135" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
