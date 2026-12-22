@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 10:21:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:13:32 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Eclipse announces wind-down 2 years after mainnet launch</title>
+      <pubDate>Tue, 22 Dec 2026 10:53:12 +0000</pubDate>
+      <atom:updated>Tue, 22 Dec 2026 10:54:48 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch</guid>
+      <link><![CDATA[https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEMN68MRMSQEWQWKBTE0HFB/hi-who-will-launch-altcoins-futures.jpg" alt="Eclipse announces wind-down 2 years after mainnet launch" class="type:primaryImage"></p><p>Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network’s March 31 shutdown.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEMN68MRMSQEWQWKBTE0HFB/hi-who-will-launch-altcoins-futures.jpg" fileSize="225609" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEMN68MRMSQEWQWKBTE0HFB/hi-who-will-launch-altcoins-futures.jpg" length="225609" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Bitcoin rebounds above $45K as Asian stocks slide on US chip bill</title>
       <pubDate>Tue, 22 Dec 2026 10:14:15 +0000</pubDate>
@@ -34,7 +49,7 @@
     <item>
       <title>Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume</title>
       <pubDate>Tue, 22 Dec 2026 09:27:56 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 10:21:04 +0000</atom:updated>
+      <atom:updated>Tue, 22 Dec 2026 11:05:09 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows</guid>
       <link><![CDATA[https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEE08YZZ56H31EAGKZC363B/eth-etf-waiting-21.jpg" alt="Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume" class="type:primaryImage"></p><p>Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.</p>]]></description>
@@ -453,21 +468,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9AYBHNMCQM2DNRH5R69MCS/gym-up-eth-1.jpg" length="283094" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Korean crypto investors feeling quantum anxiety as they near retirement: Report</title>
-      <pubDate>Sun, 20 Dec 2026 07:43:00 +0000</pubDate>
-      <atom:updated>Mon, 21 Dec 2026 02:38:35 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report</guid>
-      <link><![CDATA[https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg" alt="Korean crypto investors feeling quantum anxiety as they near retirement: Report" class="type:primaryImage"></p><p>Investors 40 and above make up about 80 percent of crypto holdings in Korea.</p>]]></description>
-      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg" fileSize="640769" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg" length="640769" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
