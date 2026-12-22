@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 18:49:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:46:37 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,51 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Nomura’s crypto trading freeze sends staff to padel courts: Report</title>
+      <pubDate>Tue, 22 Dec 2026 19:45:13 +0000</pubDate>
+      <atom:updated>Tue, 22 Dec 2026 19:45:20 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report</guid>
+      <link><![CDATA[https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFBMWZVCCDM2Q76MAPH7M5C/hi-blockchain-in-sport-is-seeing-use-cases-now-not-just-talk-about-the-tech.png" alt="Nomura’s crypto trading freeze sends staff to padel courts: Report" class="type:primaryImage"></p><p>Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFBMWZVCCDM2Q76MAPH7M5C/hi-blockchain-in-sport-is-seeing-use-cases-now-not-just-talk-about-the-tech.png" fileSize="1790626" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFBMWZVCCDM2Q76MAPH7M5C/hi-blockchain-in-sport-is-seeing-use-cases-now-not-just-talk-about-the-tech.png" length="1790626" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>CoinDesk sale talk surfaces 3 years after Bullish takeover</title>
+      <pubDate>Tue, 22 Dec 2026 19:22:24 +0000</pubDate>
+      <atom:updated>Tue, 22 Dec 2026 19:44:55 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover</guid>
+      <link><![CDATA[https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFHSNYAZDH09QP8E2C3QH2H/bullish-cup-v2.png" alt="CoinDesk sale talk surfaces 3 years after Bullish takeover" class="type:primaryImage"></p><p>The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.</p>]]></description>
+      <dc:creator>Cointelegraph by Bryan O'Shea</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFHSNYAZDH09QP8E2C3QH2H/bullish-cup-v2.png" fileSize="2121360" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFHSNYAZDH09QP8E2C3QH2H/bullish-cup-v2.png" length="2121360" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout</title>
+      <pubDate>Tue, 22 Dec 2026 19:09:44 +0000</pubDate>
+      <atom:updated>Tue, 22 Dec 2026 19:24:20 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act</guid>
+      <link><![CDATA[https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF61XXSSB80Y3PCJ272MCNP/hi-public-key-encryption-vs-digital-signatures-genius-act.png" alt="VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout" class="type:primaryImage"></p><p>The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF61XXSSB80Y3PCJ272MCNP/hi-public-key-encryption-vs-digital-signatures-genius-act.png" fileSize="1435342" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF61XXSSB80Y3PCJ272MCNP/hi-public-key-encryption-vs-digital-signatures-genius-act.png" length="1435342" type="image/png"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Bitcoin holds near $45K as chip stocks fall, investors await US inflation data</title>
       <pubDate>Tue, 22 Dec 2026 17:15:35 +0000</pubDate>
@@ -424,51 +469,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC5H1BVAFS68NTXYTPAVKYM/3333.png" length="1599497" type="image/png"/>
       <category>Latest News</category>
-    </item>
-    <item>
-      <title>US Senate confirms four new SEC, CFTC commissioners</title>
-      <pubDate>Mon, 21 Dec 2026 10:32:11 +0000</pubDate>
-      <atom:updated>Mon, 21 Dec 2026 15:22:04 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations</guid>
-      <link><![CDATA[https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC1TDWV2NV6KZ3D60FSTWR9/hi-better-know-a-crypto-candidate2.jpg" alt="US Senate confirms four new SEC, CFTC commissioners" class="type:primaryImage"></p><p>The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting commissioner.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC1TDWV2NV6KZ3D60FSTWR9/hi-better-know-a-crypto-candidate2.jpg" fileSize="448711" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC1TDWV2NV6KZ3D60FSTWR9/hi-better-know-a-crypto-candidate2.jpg" length="448711" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Late Ondo founder’s mother wins key ruling in battle for control</title>
-      <pubDate>Mon, 21 Dec 2026 10:22:30 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 09:01:00 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/ondo-founder-mother-win-battle-control</guid>
-      <link><![CDATA[https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABZ4N1TJ1YDK484RK0PT7DV/judge-law-court3.jpg" alt="Late Ondo founder’s mother wins key ruling in battle for control" class="type:primaryImage"></p><p>A Delaware court upheld Kathleen Allman’s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABZ4N1TJ1YDK484RK0PT7DV/judge-law-court3.jpg" fileSize="305885" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABZ4N1TJ1YDK484RK0PT7DV/judge-law-court3.jpg" length="305885" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bitcoin slips below $46k after $900M in weekly ETF outflows</title>
-      <pubDate>Mon, 21 Dec 2026 10:08:20 +0000</pubDate>
-      <atom:updated>Mon, 21 Dec 2026 15:22:02 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows</guid>
-      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4YSG3DXFXJ6NSHP3JM0EBPS/stocks.jpg" alt="Bitcoin slips below $46k after $900M in weekly ETF outflows" class="type:primaryImage"></p><p>Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4YSG3DXFXJ6NSHP3JM0EBPS/stocks.jpg" fileSize="383622" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4YSG3DXFXJ6NSHP3JM0EBPS/stocks.jpg" length="383622" type="image/jpeg"/>
-      <category>Markets</category>
     </item>
   </channel>
 </rss>
