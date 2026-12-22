@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 09:22:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:21:36 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,36 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Bitcoin rebounds above $45K as Asian stocks slide on US chip bill</title>
+      <pubDate>Tue, 22 Dec 2026 10:14:15 +0000</pubDate>
+      <atom:updated>Tue, 22 Dec 2026 10:14:41 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M72H4DJ226BDHE1MFZ2MJ0XJ/analysis-psychoanalyst2-1.jpg" alt="Bitcoin rebounds above $45K as Asian stocks slide on US chip bill" class="type:primaryImage"></p><p>Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M72H4DJ226BDHE1MFZ2MJ0XJ/analysis-psychoanalyst2-1.jpg" fileSize="279835" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M72H4DJ226BDHE1MFZ2MJ0XJ/analysis-psychoanalyst2-1.jpg" length="279835" type="image/jpeg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume</title>
+      <pubDate>Tue, 22 Dec 2026 09:27:56 +0000</pubDate>
+      <atom:updated>Tue, 22 Dec 2026 10:21:04 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEE08YZZ56H31EAGKZC363B/eth-etf-waiting-21.jpg" alt="Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume" class="type:primaryImage"></p><p>Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEE08YZZ56H31EAGKZC363B/eth-etf-waiting-21.jpg" fileSize="610638" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEE08YZZ56H31EAGKZC363B/eth-etf-waiting-21.jpg" length="610638" type="image/jpeg"/>
+      <category>Markets</category>
+    </item>
     <item>
       <title>Ondo founder’s mother plans to hire new CEO after court victory</title>
       <pubDate>Tue, 22 Dec 2026 07:55:40 +0000</pubDate>
@@ -111,16 +141,16 @@
     <item>
       <title>US Congress passes bill to ban prediction market bets on war, death</title>
       <pubDate>Mon, 21 Dec 2026 21:40:33 +0000</pubDate>
-      <atom:updated>Mon, 21 Dec 2026 21:49:21 +0000</atom:updated>
+      <atom:updated>Tue, 22 Dec 2026 10:16:58 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death</guid>
       <link><![CDATA[https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD48WX0YKC8R7W4934YD8H5/top-10-congresspeople-involved-in-crypto1.png" alt="US Congress passes bill to ban prediction market bets on war, death" class="type:primaryImage"></p><p>The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting.</p>]]></description>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEM226AG40V3068KPJSZ5WS/us-prediction-war.png" alt="US Congress passes bill to ban prediction market bets on war, death" class="type:primaryImage"></p><p>The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting.</p>]]></description>
       <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD48WX0YKC8R7W4934YD8H5/top-10-congresspeople-involved-in-crypto1.png" fileSize="1702449" type="image/png" medium="image" height="848" width="1264">
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEM226AG40V3068KPJSZ5WS/us-prediction-war.png" fileSize="3697511" type="image/png" medium="image" height="966" width="1450">
         <credit>Cointelegraph</credit>
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD48WX0YKC8R7W4934YD8H5/top-10-congresspeople-involved-in-crypto1.png" length="1702449" type="image/png"/>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEM226AG40V3068KPJSZ5WS/us-prediction-war.png" length="3697511" type="image/png"/>
       <category>Latest News</category>
     </item>
     <item>
@@ -438,36 +468,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg" length="640769" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Binance restricts KuCoin transactions following EU sanctions</title>
-      <pubDate>Fri, 18 Dec 2026 22:05:48 +0000</pubDate>
-      <atom:updated>Sat, 19 Dec 2026 19:17:16 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions</guid>
-      <link><![CDATA[https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png" alt="Binance restricts KuCoin transactions following EU sanctions" class="type:primaryImage"></p><p>The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png" fileSize="1382608" type="image/png" medium="image" height="832" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png" length="1382608" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’</title>
-      <pubDate>Fri, 18 Dec 2026 21:31:21 +0000</pubDate>
-      <atom:updated>Sat, 19 Dec 2026 19:20:41 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch</guid>
-      <link><![CDATA[https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png" alt="Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’" class="type:primaryImage"></p><p>The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png" fileSize="1858738" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png" length="1858738" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
