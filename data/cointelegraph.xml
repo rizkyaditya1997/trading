@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 12:17:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:37:50 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,69 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Here’s what happened in crypto today</title>
+      <pubDate>Tue, 22 Dec 2026 13:37:09 +0000</pubDate>
+      <atom:updated>Tue, 22 Dec 2026 13:37:19 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
+      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
+      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Stacks moves up post-quantum upgrade target to Q1 2027</title>
+      <pubDate>Tue, 22 Dec 2026 13:32:19 +0000</pubDate>
+      <atom:updated>Tue, 22 Dec 2026 13:35:11 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027</guid>
+      <link><![CDATA[https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEVHSH85QZ6JJB9QPYXS6WC/hi-markets-pro-delivers-up-quant-style-analysis-for-investors.jpg" alt="Stacks moves up post-quantum upgrade target to Q1 2027" class="type:primaryImage"></p><p>Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEVHSH85QZ6JJB9QPYXS6WC/hi-markets-pro-delivers-up-quant-style-analysis-for-investors.jpg" fileSize="545873" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEVHSH85QZ6JJB9QPYXS6WC/hi-markets-pro-delivers-up-quant-style-analysis-for-investors.jpg" length="545873" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitcoin’s quantum dilemma could split the network in two, Shaulov says</title>
+      <pubDate>Tue, 22 Dec 2026 13:00:00 +0000</pubDate>
+      <atom:updated>Tue, 22 Dec 2026 02:58:40 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov</guid>
+      <link><![CDATA[https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBK3F7ZWPJDR2NN6MFN02A/fireblocks-shaulov-magazine.png" alt="Bitcoin’s quantum dilemma could split the network in two, Shaulov says" class="type:primaryImage"></p><p>Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.</p>]]></description>
+      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBK3F7ZWPJDR2NN6MFN02A/fireblocks-shaulov-magazine.png" fileSize="6104527" type="image/png" medium="image" height="1446" width="2570">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBK3F7ZWPJDR2NN6MFN02A/fireblocks-shaulov-magazine.png" length="6104527" type="image/png"/>
+      <category>Magazine</category>
+    </item>
+    <item>
+      <title>Russia passes bill with up to 5 years in prison for illegal crypto mining</title>
+      <pubDate>Tue, 22 Dec 2026 12:21:50 +0000</pubDate>
+      <atom:updated>Tue, 22 Dec 2026 13:11:29 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining</guid>
+      <link><![CDATA[https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAERTQ0ZMD1FWRMQTAWJK8B7/hi-crypto-mining-offers-russia-no-way-out-from-western-sanctions.jpg" alt="Russia passes bill with up to 5 years in prison for illegal crypto mining" class="type:primaryImage"></p><p>Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAERTQ0ZMD1FWRMQTAWJK8B7/hi-crypto-mining-offers-russia-no-way-out-from-western-sanctions.jpg" fileSize="847201" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAERTQ0ZMD1FWRMQTAWJK8B7/hi-crypto-mining-offers-russia-no-way-out-from-western-sanctions.jpg" length="847201" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Banks vs crypto: Who is more resilient to AI and quantum threats?</title>
       <pubDate>Tue, 22 Dec 2026 12:01:57 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 12:02:12 +0000</atom:updated>
+      <atom:updated>Tue, 22 Dec 2026 13:30:03 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats</guid>
       <link><![CDATA[https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4A5ARWYH7C24N91EZN6F03/hi-traditional-banks-are-headed-towards-failure.jpg" alt="Banks vs crypto: Who is more resilient to AI and quantum threats?" class="type:primaryImage"></p><p>Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.</p>]]></description>
@@ -34,7 +94,7 @@
     <item>
       <title>South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin</title>
       <pubDate>Tue, 22 Dec 2026 11:40:44 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 12:15:55 +0000</atom:updated>
+      <atom:updated>Tue, 22 Dec 2026 13:21:45 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc</guid>
       <link><![CDATA[https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SNB5B19MZXHBMWJSW6SVAN/hi-coinbase-seeks-ipo-1.png" alt="South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin" class="type:primaryImage"></p><p>South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.</p>]]></description>
@@ -49,7 +109,7 @@
     <item>
       <title>Eclipse announces wind-down 2 years after mainnet launch</title>
       <pubDate>Tue, 22 Dec 2026 10:53:12 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 11:50:31 +0000</atom:updated>
+      <atom:updated>Tue, 22 Dec 2026 13:15:41 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch</guid>
       <link><![CDATA[https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEMN68MRMSQEWQWKBTE0HFB/hi-who-will-launch-altcoins-futures.jpg" alt="Eclipse announces wind-down 2 years after mainnet launch" class="type:primaryImage"></p><p>Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network’s March 31 shutdown.</p>]]></description>
@@ -104,21 +164,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAE7FC3DFBN36R2ESMNT0DFY/giving-off-office-badge.jpg" length="343443" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Here’s what happened in crypto today</title>
-      <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 05:49:57 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
-      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
     <item>
@@ -424,51 +469,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABBKBF9H4R4XBVJ5CJ4KM9K/hi-bitcoin-supply-michael-saylor-4.jpg" length="803135" type="image/jpeg"/>
       <category>Latest News</category>
-    </item>
-    <item>
-      <title>Microsoft CEO warns AI risks tipping the scales in favor of hackers</title>
-      <pubDate>Mon, 21 Dec 2026 01:32:03 +0000</pubDate>
-      <atom:updated>Mon, 21 Dec 2026 15:22:03 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers</guid>
-      <link><![CDATA[https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAB3JJCYZ9A2VKXVJCJEGCNQ/hi-what-is-ai-governance-microsoft.jpg" alt="Microsoft CEO warns AI risks tipping the scales in favor of hackers" class="type:primaryImage"></p><p>Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model. </p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAB3JJCYZ9A2VKXVJCJEGCNQ/hi-what-is-ai-governance-microsoft.jpg" fileSize="491654" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAB3JJCYZ9A2VKXVJCJEGCNQ/hi-what-is-ai-governance-microsoft.jpg" length="491654" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything</title>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <atom:updated>Mon, 21 Dec 2026 15:59:27 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything</guid>
-      <link><![CDATA[https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0M82T6GJT83ZQSGFCH1S1H/2026-year-in-review.png" alt="Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything" class="type:primaryImage"></p><p>It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.</p>]]></description>
-      <dc:creator>Cointelegraph by Andrew Fenton</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0M82T6GJT83ZQSGFCH1S1H/2026-year-in-review.png" fileSize="7198684" type="image/png" medium="image" height="1446" width="2570">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0M82T6GJT83ZQSGFCH1S1H/2026-year-in-review.png" length="7198684" type="image/png"/>
-      <category>Magazine</category>
-    </item>
-    <item>
-      <title>How the fight against financial crime is helping criminals</title>
-      <pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 09:08:42 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals</guid>
-      <link><![CDATA[https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg" alt="How the fight against financial crime is helping criminals" class="type:primaryImage"></p><p>A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.</p>]]></description>
-      <dc:creator>Cointelegraph by Susie Violet Ward</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg" fileSize="448372" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg" length="448372" type="image/jpeg"/>
-      <category>Opinion</category>
     </item>
   </channel>
 </rss>
