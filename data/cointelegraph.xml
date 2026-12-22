@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 02:49:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:46:03 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,24 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>BitGo wins $100M ruling against Galaxy Digital over failed merger</title>
+      <pubDate>Tue, 22 Dec 2026 03:36:21 +0000</pubDate>
+      <atom:updated>Tue, 22 Dec 2026 03:45:25 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADX3JW7JSMRFR08X6XW9AJP/hi-crypto-bankruptcy-laws-remain-a-mystery-1.jpg" alt="BitGo wins $100M ruling against Galaxy Digital over failed merger" class="type:primaryImage"></p><p>A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADX3JW7JSMRFR08X6XW9AJP/hi-crypto-bankruptcy-laws-remain-a-mystery-1.jpg" fileSize="477254" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADX3JW7JSMRFR08X6XW9AJP/hi-crypto-bankruptcy-laws-remain-a-mystery-1.jpg" length="477254" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Bitcoin wallet provider Casa warns of phishing after customer data breach</title>
       <pubDate>Tue, 22 Dec 2026 00:25:54 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 00:30:48 +0000</atom:updated>
+      <atom:updated>Tue, 22 Dec 2026 03:04:09 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach</guid>
       <link><![CDATA[https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADJ24K29YG064ZFWMHPBFDJ/hi-irs-letter-on-crypto-reporting-is-wakeup-call-even-if-you-dont-receive-one.jpg" alt="Bitcoin wallet provider Casa warns of phishing after customer data breach" class="type:primaryImage"></p><p>Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses. </p>]]></description>
@@ -34,7 +49,7 @@
     <item>
       <title>Bangladesh banks begin restoring online services after cyberattack fears</title>
       <pubDate>Mon, 21 Dec 2026 23:56:36 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 00:13:03 +0000</atom:updated>
+      <atom:updated>Tue, 22 Dec 2026 03:07:04 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears</guid>
       <link><![CDATA[https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADFFNJ9PER53VPX2VNXTV95/bank-1.jpg" alt="Bangladesh banks begin restoring online services after cyberattack fears" class="type:primaryImage"></p><p>Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.</p>]]></description>
@@ -49,7 +64,7 @@
     <item>
       <title>Bank cyber incidents double in Europe as ECB flags AI, crypto risks</title>
       <pubDate>Mon, 21 Dec 2026 23:08:15 +0000</pubDate>
-      <atom:updated>Mon, 21 Dec 2026 23:18:18 +0000</atom:updated>
+      <atom:updated>Tue, 22 Dec 2026 03:13:26 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks</guid>
       <link><![CDATA[https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png" alt="Bank cyber incidents double in Europe as ECB flags AI, crypto risks" class="type:primaryImage"></p><p>An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.</p>]]></description>
@@ -218,7 +233,7 @@
     <item>
       <title>Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards</title>
       <pubDate>Mon, 21 Dec 2026 12:53:55 +0000</pubDate>
-      <atom:updated>Mon, 21 Dec 2026 15:37:22 +0000</atom:updated>
+      <atom:updated>Tue, 22 Dec 2026 03:01:58 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards</guid>
       <link><![CDATA[https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC72TXPR5FP43J8N3T016QN/hi-hong-kong-continues-taking-regulatory-action-hopes-to-become-international-blockchain-hub2.jpg" alt="Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards" class="type:primaryImage"></p><p>The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year.</p>]]></description>
@@ -233,7 +248,7 @@
     <item>
       <title>Coinbase, Kakao Pay partner on Korean won stablecoin business</title>
       <pubDate>Mon, 21 Dec 2026 12:14:52 +0000</pubDate>
-      <atom:updated>Mon, 21 Dec 2026 15:22:04 +0000</atom:updated>
+      <atom:updated>Tue, 22 Dec 2026 03:00:16 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin</guid>
       <link><![CDATA[https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC5H1BVAFS68NTXYTPAVKYM/3333.png" alt="Coinbase, Kakao Pay partner on Korean won stablecoin business" class="type:primaryImage"></p><p>Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.</p>]]></description>
@@ -455,21 +470,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai.jpg" length="318057" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>French Parliament passes 2027 budget without stablecoin swap tax</title>
-      <pubDate>Fri, 18 Dec 2026 20:49:01 +0000</pubDate>
-      <atom:updated>Sat, 19 Dec 2026 19:20:41 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations</guid>
-      <link><![CDATA[https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg" alt="French Parliament passes 2027 budget without stablecoin swap tax" class="type:primaryImage"></p><p>A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg" fileSize="377012" type="image/jpeg" medium="image" height="1080" width="1620">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg" length="377012" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
