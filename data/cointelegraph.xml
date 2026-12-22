@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 11:13:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:17:18 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,39 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Banks vs crypto: Who is more resilient to AI and quantum threats?</title>
+      <pubDate>Tue, 22 Dec 2026 12:01:57 +0000</pubDate>
+      <atom:updated>Tue, 22 Dec 2026 12:02:12 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats</guid>
+      <link><![CDATA[https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4A5ARWYH7C24N91EZN6F03/hi-traditional-banks-are-headed-towards-failure.jpg" alt="Banks vs crypto: Who is more resilient to AI and quantum threats?" class="type:primaryImage"></p><p>Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4A5ARWYH7C24N91EZN6F03/hi-traditional-banks-are-headed-towards-failure.jpg" fileSize="722943" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4A5ARWYH7C24N91EZN6F03/hi-traditional-banks-are-headed-towards-failure.jpg" length="722943" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin</title>
+      <pubDate>Tue, 22 Dec 2026 11:40:44 +0000</pubDate>
+      <atom:updated>Tue, 22 Dec 2026 12:15:55 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc</guid>
+      <link><![CDATA[https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SNB5B19MZXHBMWJSW6SVAN/hi-coinbase-seeks-ipo-1.png" alt="South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin" class="type:primaryImage"></p><p>South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SNB5B19MZXHBMWJSW6SVAN/hi-coinbase-seeks-ipo-1.png" fileSize="1668860" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SNB5B19MZXHBMWJSW6SVAN/hi-coinbase-seeks-ipo-1.png" length="1668860" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Eclipse announces wind-down 2 years after mainnet launch</title>
       <pubDate>Tue, 22 Dec 2026 10:53:12 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 10:54:48 +0000</atom:updated>
+      <atom:updated>Tue, 22 Dec 2026 11:50:31 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch</guid>
       <link><![CDATA[https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEMN68MRMSQEWQWKBTE0HFB/hi-who-will-launch-altcoins-futures.jpg" alt="Eclipse announces wind-down 2 years after mainnet launch" class="type:primaryImage"></p><p>Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network’s March 31 shutdown.</p>]]></description>
@@ -34,7 +64,7 @@
     <item>
       <title>Bitcoin rebounds above $45K as Asian stocks slide on US chip bill</title>
       <pubDate>Tue, 22 Dec 2026 10:14:15 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 10:14:41 +0000</atom:updated>
+      <atom:updated>Tue, 22 Dec 2026 11:32:58 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M72H4DJ226BDHE1MFZ2MJ0XJ/analysis-psychoanalyst2-1.jpg" alt="Bitcoin rebounds above $45K as Asian stocks slide on US chip bill" class="type:primaryImage"></p><p>Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.</p>]]></description>
@@ -49,7 +79,7 @@
     <item>
       <title>Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume</title>
       <pubDate>Tue, 22 Dec 2026 09:27:56 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 11:05:09 +0000</atom:updated>
+      <atom:updated>Tue, 22 Dec 2026 11:34:36 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows</guid>
       <link><![CDATA[https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEE08YZZ56H31EAGKZC363B/eth-etf-waiting-21.jpg" alt="Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume" class="type:primaryImage"></p><p>Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.</p>]]></description>
@@ -439,36 +469,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg" length="448372" type="image/jpeg"/>
       <category>Opinion</category>
-    </item>
-    <item>
-      <title>Microsoft accelerates post-quantum encryption development: Reuters</title>
-      <pubDate>Sun, 20 Dec 2026 11:53:00 +0000</pubDate>
-      <atom:updated>Sun, 20 Dec 2026 15:18:21 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters</guid>
-      <link><![CDATA[https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9MGVTKWD4GF9XVJX6W1ZSY/where-can-you-acquire-master-degree-in-crypto2.jpg" alt="Microsoft accelerates post-quantum encryption development: Reuters" class="type:primaryImage"></p><p>Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.</p>]]></description>
-      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9MGVTKWD4GF9XVJX6W1ZSY/where-can-you-acquire-master-degree-in-crypto2.jpg" fileSize="243071" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9MGVTKWD4GF9XVJX6W1ZSY/where-can-you-acquire-master-degree-in-crypto2.jpg" length="243071" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Ethereum wallets should be quantum-safe without moving funds in 2027</title>
-      <pubDate>Sun, 20 Dec 2026 09:05:00 +0000</pubDate>
-      <atom:updated>Mon, 21 Dec 2026 07:14:57 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027</guid>
-      <link><![CDATA[https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9AYBHNMCQM2DNRH5R69MCS/gym-up-eth-1.jpg" alt="Ethereum wallets should be quantum-safe without moving funds in 2027" class="type:primaryImage"></p><p>Developers have scheduled two upgrades for the Hegótá fork next year</p>]]></description>
-      <dc:creator>Cointelegraph by Michael Millard</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9AYBHNMCQM2DNRH5R69MCS/gym-up-eth-1.jpg" fileSize="283094" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9AYBHNMCQM2DNRH5R69MCS/gym-up-eth-1.jpg" length="283094" type="image/jpeg"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
