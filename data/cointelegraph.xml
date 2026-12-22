@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 22:37:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:36:18 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,36 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Crypto exchange Paribu halts withdrawals after hot wallet incident</title>
+      <pubDate>Tue, 22 Dec 2026 23:02:28 +0000</pubDate>
+      <atom:updated>Tue, 22 Dec 2026 23:14:52 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident</guid>
+      <link><![CDATA[https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg" alt="Crypto exchange Paribu halts withdrawals after hot wallet incident" class="type:primaryImage"></p><p>Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets. </p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg" fileSize="487588" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg" length="487588" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Here’s what happened in crypto today</title>
+      <pubDate>Tue, 22 Dec 2026 22:41:22 +0000</pubDate>
+      <atom:updated>Tue, 22 Dec 2026 22:52:45 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
+      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
+      <dc:creator>Cointelegraph by Ana Paula Pereira</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Gemini expands prediction market business as crypto trading slows</title>
       <pubDate>Tue, 22 Dec 2026 20:29:20 +0000</pubDate>
@@ -106,21 +136,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF06ENG74A87RQCVV1VVSTE/12313123123123123121.png" length="3043819" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Here’s what happened in crypto today</title>
-      <pubDate>Tue, 22 Dec 2026 13:37:09 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 14:16:15 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
-      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
-      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
     <item>
@@ -455,21 +470,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M65N18RTP4EB58E1CCHH5C3R/earnings-calls-strategy-saylor-phong-le.jpg" length="284631" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards</title>
-      <pubDate>Mon, 21 Dec 2026 12:53:55 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 03:01:58 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards</guid>
-      <link><![CDATA[https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC72TXPR5FP43J8N3T016QN/hi-hong-kong-continues-taking-regulatory-action-hopes-to-become-international-blockchain-hub2.jpg" alt="Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards" class="type:primaryImage"></p><p>The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC72TXPR5FP43J8N3T016QN/hi-hong-kong-continues-taking-regulatory-action-hopes-to-become-international-blockchain-hub2.jpg" fileSize="390754" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC72TXPR5FP43J8N3T016QN/hi-hong-kong-continues-taking-regulatory-action-hopes-to-become-international-blockchain-hub2.jpg" length="390754" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
