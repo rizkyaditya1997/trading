@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 06:55:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:06:01 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -64,10 +64,10 @@
     <item>
       <title>Crypto exchange Paribu to cover losses after hot wallet theft</title>
       <pubDate>Tue, 22 Dec 2026 23:02:28 +0000</pubDate>
-      <atom:updated>Wed, 23 Dec 2026 06:21:17 +0000</atom:updated>
+      <atom:updated>Wed, 23 Dec 2026 07:02:33 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident</guid>
       <link><![CDATA[https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg" alt="Crypto exchange Paribu to cover losses after hot wallet theft" class="type:primaryImage"></p><p>Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets. </p>]]></description>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg" alt="Crypto exchange Paribu to cover losses after hot wallet theft" class="type:primaryImage"></p><p>Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses.</p>]]></description>
       <dc:creator>Cointelegraph by Felix Ng</dc:creator>
       <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg" fileSize="487588" type="image/jpeg" medium="image" height="966" width="1450">
         <credit>Cointelegraph</credit>
