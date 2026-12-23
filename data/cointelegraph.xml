@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 23:36:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:03:31 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,24 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’</title>
+      <pubDate>Wed, 23 Dec 2026 00:55:18 +0000</pubDate>
+      <atom:updated>Wed, 23 Dec 2026 01:02:44 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission</guid>
+      <link><![CDATA[https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAG685ETZ89BY9NRK3X4JZG0/hi-banks-and-blockchain-1.jpg" alt="US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’" class="type:primaryImage"></p><p>The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAG685ETZ89BY9NRK3X4JZG0/hi-banks-and-blockchain-1.jpg" fileSize="392890" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAG685ETZ89BY9NRK3X4JZG0/hi-banks-and-blockchain-1.jpg" length="392890" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Crypto exchange Paribu halts withdrawals after hot wallet incident</title>
       <pubDate>Tue, 22 Dec 2026 23:02:28 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 23:14:52 +0000</atom:updated>
+      <atom:updated>Tue, 22 Dec 2026 23:46:46 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident</guid>
       <link><![CDATA[https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg" alt="Crypto exchange Paribu halts withdrawals after hot wallet incident" class="type:primaryImage"></p><p>Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets. </p>]]></description>
@@ -276,7 +291,7 @@
     <item>
       <title>BitGo wins $100M ruling against Galaxy Digital over failed merger</title>
       <pubDate>Tue, 22 Dec 2026 03:36:21 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 16:45:42 +0000</atom:updated>
+      <atom:updated>Tue, 22 Dec 2026 23:56:35 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger</guid>
       <link><![CDATA[https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADX3JW7JSMRFR08X6XW9AJP/hi-crypto-bankruptcy-laws-remain-a-mystery-1.jpg" alt="BitGo wins $100M ruling against Galaxy Digital over failed merger" class="type:primaryImage"></p><p>A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.</p>]]></description>
@@ -455,21 +470,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBZ8RQM8THQV2SDD7YEC0W/hi-cryptocurrency-vs-quantum-computing-a-deep-dive-into-the-future-of-cryptocurrencies.jpg" length="577952" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M</title>
-      <pubDate>Mon, 21 Dec 2026 13:28:07 +0000</pubDate>
-      <atom:updated>Mon, 21 Dec 2026 16:23:20 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million</guid>
-      <link><![CDATA[https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M65N18RTP4EB58E1CCHH5C3R/earnings-calls-strategy-saylor-phong-le.jpg" alt="Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M" class="type:primaryImage"></p><p>Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M65N18RTP4EB58E1CCHH5C3R/earnings-calls-strategy-saylor-phong-le.jpg" fileSize="284631" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M65N18RTP4EB58E1CCHH5C3R/earnings-calls-strategy-saylor-phong-le.jpg" length="284631" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
