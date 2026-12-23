@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 16:47:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:42:34 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,36 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Bitcoin trades near $47K as US inflation fuels rate hike expectations</title>
+      <pubDate>Wed, 23 Dec 2026 17:40:18 +0000</pubDate>
+      <atom:updated>Wed, 23 Dec 2026 17:41:46 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KK0Y54WJHFMWNR7WW9P8FT/hi-crypto-trading-basics-a-beginners-guide-to-cryptocurrency-order-types1-4.jpg" alt="Bitcoin trades near $47K as US inflation fuels rate hike expectations" class="type:primaryImage"></p><p>Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KK0Y54WJHFMWNR7WW9P8FT/hi-crypto-trading-basics-a-beginners-guide-to-cryptocurrency-order-types1-4.jpg" fileSize="1057996" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KK0Y54WJHFMWNR7WW9P8FT/hi-crypto-trading-basics-a-beginners-guide-to-cryptocurrency-order-types1-4.jpg" length="1057996" type="image/jpeg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>OCC weighs easing stablecoin rules ahead of GENIUS Act rollout</title>
+      <pubDate>Wed, 23 Dec 2026 17:14:51 +0000</pubDate>
+      <atom:updated>Wed, 23 Dec 2026 17:15:25 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout</guid>
+      <link><![CDATA[https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHV2T125GH00PNWW1KQM417/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-2.png" alt="OCC weighs easing stablecoin rules ahead of GENIUS Act rollout" class="type:primaryImage"></p><p>The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHV2T125GH00PNWW1KQM417/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-2.png" fileSize="1928278" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHV2T125GH00PNWW1KQM417/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-2.png" length="1928278" type="image/png"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>UAE investor exits 49% WLFI stake ahead of US probes: Report</title>
       <pubDate>Wed, 23 Dec 2026 12:54:54 +0000</pubDate>
@@ -436,38 +466,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADJ24K29YG064ZFWMHPBFDJ/hi-irs-letter-on-crypto-reporting-is-wakeup-call-even-if-you-dont-receive-one.jpg" length="260320" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bangladesh banks begin restoring online services after cyberattack fears</title>
-      <pubDate>Mon, 21 Dec 2026 23:56:36 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 16:03:57 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears</guid>
-      <link><![CDATA[https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADFFNJ9PER53VPX2VNXTV95/bank-1.jpg" alt="Bangladesh banks begin restoring online services after cyberattack fears" class="type:primaryImage"></p><p>Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADFFNJ9PER53VPX2VNXTV95/bank-1.jpg" fileSize="322139" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADFFNJ9PER53VPX2VNXTV95/bank-1.jpg" length="322139" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bank cyber incidents double in Europe as ECB flags AI, crypto risks</title>
-      <pubDate>Mon, 21 Dec 2026 23:08:15 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 16:46:12 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks</guid>
-      <link><![CDATA[https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png" alt="Bank cyber incidents double in Europe as ECB flags AI, crypto risks" class="type:primaryImage"></p><p>An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.</p>]]></description>
-      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png" fileSize="3130929" type="image/png" medium="image" height="966" width="1450">
-        <caption>binary code on bank outlines and dark shadow stealing from them </caption>
-        <credit>Cointelegraph</credit>
-        <media:description type="plain">binary code on bank outlines and dark shadow stealing from them </media:description>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png" length="3130929" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
