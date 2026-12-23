@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 12:15:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:36:25 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,36 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>UAE investor exits 49% WLFI stake ahead of US probes: Report</title>
+      <pubDate>Wed, 23 Dec 2026 12:54:54 +0000</pubDate>
+      <atom:updated>Wed, 23 Dec 2026 13:11:53 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes</guid>
+      <link><![CDATA[https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHD51G8B4CQQQYXSMMBRF6N/united-arab-emirates-map-wlfi-1.jpg" alt="UAE investor exits 49% WLFI stake ahead of US probes: Report" class="type:primaryImage"></p><p>A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHD51G8B4CQQQYXSMMBRF6N/united-arab-emirates-map-wlfi-1.jpg" fileSize="785635" type="image/jpeg" medium="image" height="967" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHD51G8B4CQQQYXSMMBRF6N/united-arab-emirates-map-wlfi-1.jpg" length="785635" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Ethereum devs back PQ Orbit for post-quantum consensus upgrade</title>
+      <pubDate>Wed, 23 Dec 2026 12:30:44 +0000</pubDate>
+      <atom:updated>Wed, 23 Dec 2026 12:56:31 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade</guid>
+      <link><![CDATA[https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHA991RHARM1NMFXDAV615Q/hi-what-is-ethereum-encryption-1.jpg" alt="Ethereum devs back PQ Orbit for post-quantum consensus upgrade" class="type:primaryImage"></p><p>PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHA991RHARM1NMFXDAV615Q/hi-what-is-ethereum-encryption-1.jpg" fileSize="317987" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHA991RHARM1NMFXDAV615Q/hi-what-is-ethereum-encryption-1.jpg" length="317987" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Paribu puts hot wallet theft at $13.6M as withdrawals resume</title>
       <pubDate>Wed, 23 Dec 2026 11:46:08 +0000</pubDate>
@@ -34,10 +64,10 @@
     <item>
       <title>How to survive a merry little crypto interrogation this Christmas</title>
       <pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
-      <atom:updated>Fri, 18 Dec 2026 12:34:10 +0000</atom:updated>
+      <atom:updated>Wed, 23 Dec 2026 12:38:17 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas</guid>
       <link><![CDATA[https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZCJXJZ4SC8WRHWW4S0X9SH/christmas-dinner-questions-family.png" alt="How to survive a merry little crypto interrogation this Christmas" class="type:primaryImage"></p><p>Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, to Wall Street and gambling.</p>]]></description>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZCJXJZ4SC8WRHWW4S0X9SH/christmas-dinner-questions-family.png" alt="How to survive a merry little crypto interrogation this Christmas" class="type:primaryImage"></p><p>Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.</p>]]></description>
       <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
       <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZCJXJZ4SC8WRHWW4S0X9SH/christmas-dinner-questions-family.png" fileSize="6185772" type="image/png" medium="image" height="1664" width="2496">
         <credit>Cointelegraph</credit>
@@ -64,7 +94,7 @@
     <item>
       <title>Bitcoin pares gains after rallying to $49K on Anthropic quantum review</title>
       <pubDate>Wed, 23 Dec 2026 09:38:14 +0000</pubDate>
-      <atom:updated>Wed, 23 Dec 2026 10:25:39 +0000</atom:updated>
+      <atom:updated>Wed, 23 Dec 2026 12:16:53 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M45MNAH6T9X0V6SRTWP10EC6/bitcoin-lazer-eyes-and-bull-run-graph-6.jpg" alt="Bitcoin pares gains after rallying to $49K on Anthropic quantum review" class="type:primaryImage"></p><p>Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.</p>]]></description>
@@ -94,11 +124,11 @@
     <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Wed, 23 Dec 2026 05:57:22 +0000</pubDate>
-      <atom:updated>Wed, 23 Dec 2026 06:07:21 +0000</atom:updated>
+      <atom:updated>Wed, 23 Dec 2026 13:35:03 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
       <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
       <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
         <credit>Cointelegraph</credit>
         <media:credit role="publishing company">Cointelegraph</media:credit>
@@ -438,36 +468,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png" length="3130929" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>US Congress passes bill to ban prediction market bets on war, death</title>
-      <pubDate>Mon, 21 Dec 2026 21:40:33 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 16:45:42 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death</guid>
-      <link><![CDATA[https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEM226AG40V3068KPJSZ5WS/us-prediction-war.png" alt="US Congress passes bill to ban prediction market bets on war, death" class="type:primaryImage"></p><p>The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEM226AG40V3068KPJSZ5WS/us-prediction-war.png" fileSize="3697511" type="image/png" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEM226AG40V3068KPJSZ5WS/us-prediction-war.png" length="3697511" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>AI models cast doubt on agentic payments gaining traction in 2027</title>
-      <pubDate>Mon, 21 Dec 2026 21:00:29 +0000</pubDate>
-      <atom:updated>Tue, 22 Dec 2026 16:04:02 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027</guid>
-      <link><![CDATA[https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD2HP0RZHGNWBGX3AA4NN1R/hi-how-to-utilize-ai-agents-in-decentralized-finance-defi-platforms-1.jpg" alt="AI models cast doubt on agentic payments gaining traction in 2027" class="type:primaryImage"></p><p>Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.</p>]]></description>
-      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD2HP0RZHGNWBGX3AA4NN1R/hi-how-to-utilize-ai-agents-in-decentralized-finance-defi-platforms-1.jpg" fileSize="600125" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD2HP0RZHGNWBGX3AA4NN1R/hi-how-to-utilize-ai-agents-in-decentralized-finance-defi-platforms-1.jpg" length="600125" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
