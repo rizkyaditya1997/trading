@@ -1,9 +1,9 @@
 {
  "cryptocraft_html": {
-  "panjang": 146263,
+  "panjang": 146255,
   "judul": "Calendar | Crypto Craft",
   "ada_state": true,
-  "cuplikan_state": "calendarComponentStates === 'undefined') { window.calendarComponentStates = {} }\nwindow.calendarComponentStates[1] = {\ndays: [{\"date\":\"Sun <span>Dec 20<\\/span>\",\"dateline\":1797753600,\"add\":\"\",\"events\":[{\"id\":150136,\"ebaseId\":777,\"name\":\"CH 1-y Loan Prime Rate\",\"prefixedName\":\"CH 1-y Loan Prime Rate\",\"trimmedPrefixedName\":\"CH 1-y Loan Prime Rate\",\"soloTitle\":\"CH 1-y Loan Prime Rate\",\"soloTitleFull\":\"CH 1-y Loan Prime Rate\",\"soloTitleShort\":\"CH 1-y Loan Prime Rate\",\"notice\":\"\",\"dateline\":1797814800,\"country\":\"CH\",\"currency\":\"CNY\",\"hasLinkedThreads\":false,\"hasNotice\":false,\"hasDataValues\":true,\"h"
+  "cuplikan_state": "calendarComponentStates === 'undefined') { window.calendarComponentStates = {} }\nwindow.calendarComponentStates[1] = {\ndays: [{\"date\":\"Sun <span>Dec 20<\\/span>\",\"dateline\":1797746400,\"add\":\"\",\"events\":[{\"id\":150136,\"ebaseId\":777,\"name\":\"CH 1-y Loan Prime Rate\",\"prefixedName\":\"CH 1-y Loan Prime Rate\",\"trimmedPrefixedName\":\"CH 1-y Loan Prime Rate\",\"soloTitle\":\"CH 1-y Loan Prime Rate\",\"soloTitleFull\":\"CH 1-y Loan Prime Rate\",\"soloTitleShort\":\"CH 1-y Loan Prime Rate\",\"notice\":\"\",\"dateline\":1797814800,\"country\":\"CH\",\"currency\":\"CNY\",\"hasLinkedThreads\":false,\"hasNotice\":false,\"hasDataValues\":true,\"h"
  },
  "contoh_event_cc": {
   "id": 150136,
@@ -33,7 +33,7 @@
   "impactName": "low",
   "impactClass": "icon--cc-impact-yel",
   "impactTitle": "Low Impact Expected",
-  "timeLabel": "5:00pm",
+  "timeLabel": "7:00pm",
   "timeMasked": false,
   "hideHistory": 0,
   "hideSoloPage": 0,
@@ -47,5 +47,5 @@
   "isSubscribable": true,
   "isSubscribed": false
  },
- "waktu": "2026-12-23T03:53:05.882198+00:00"
+ "waktu": "2026-12-23T04:55:42.454466+00:00"
 }
