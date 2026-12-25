@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 09:16:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:21:54 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Bitcoin taps $50K for first time in 2 weeks as Santa rally holds</title>
+      <pubDate>Fri, 25 Dec 2026 09:42:25 +0000</pubDate>
+      <atom:updated>Fri, 25 Dec 2026 10:05:46 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPAA979FFFW9B58N706H5HV/christmas-themed-bitcoin-50k.png" alt="Bitcoin taps $50K for first time in 2 weeks as Santa rally holds" class="type:primaryImage"></p><p>Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.</p>]]></description>
+      <dc:creator>Cointelegraph by William Suberg</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPAA979FFFW9B58N706H5HV/christmas-themed-bitcoin-50k.png" fileSize="1574926" type="image/png" medium="image" height="640" width="960">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPAA979FFFW9B58N706H5HV/christmas-themed-bitcoin-50k.png" length="1574926" type="image/png"/>
+      <category>Markets</category>
+    </item>
     <item>
       <title>Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows</title>
       <pubDate>Fri, 25 Dec 2026 08:44:07 +0000</pubDate>
@@ -280,7 +295,7 @@
     <item>
       <title>UAE investor exits 49% WLFI stake ahead of US probes: Report</title>
       <pubDate>Wed, 23 Dec 2026 12:54:54 +0000</pubDate>
-      <atom:updated>Thu, 24 Dec 2026 03:07:07 +0000</atom:updated>
+      <atom:updated>Fri, 25 Dec 2026 10:14:52 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes</guid>
       <link><![CDATA[https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHD51G8B4CQQQYXSMMBRF6N/united-arab-emirates-map-wlfi-1.jpg" alt="UAE investor exits 49% WLFI stake ahead of US probes: Report" class="type:primaryImage"></p><p>A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.</p>]]></description>
@@ -457,21 +472,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFBMWZVCCDM2Q76MAPH7M5C/hi-blockchain-in-sport-is-seeing-use-cases-now-not-just-talk-about-the-tech.png" length="1790626" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>CoinDesk sale talk surfaces 3 years after Bullish takeover</title>
-      <pubDate>Tue, 22 Dec 2026 19:22:24 +0000</pubDate>
-      <atom:updated>Wed, 23 Dec 2026 15:35:50 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover</guid>
-      <link><![CDATA[https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFHSNYAZDH09QP8E2C3QH2H/bullish-cup-v2.png" alt="CoinDesk sale talk surfaces 3 years after Bullish takeover" class="type:primaryImage"></p><p>The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.</p>]]></description>
-      <dc:creator>Cointelegraph by Bryan O'Shea</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFHSNYAZDH09QP8E2C3QH2H/bullish-cup-v2.png" fileSize="2121360" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFHSNYAZDH09QP8E2C3QH2H/bullish-cup-v2.png" length="2121360" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
