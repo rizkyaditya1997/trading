@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 21:09:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:10:01 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Lido operator Launchnodes to exit Ethereum validators following security breach</title>
+      <pubDate>Fri, 25 Dec 2026 21:50:46 +0000</pubDate>
+      <atom:updated>Fri, 25 Dec 2026 21:59:55 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach</guid>
+      <link><![CDATA[https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg" alt="Lido operator Launchnodes to exit Ethereum validators following security breach" class="type:primaryImage"></p><p>An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.</p>]]></description>
+      <dc:creator>Cointelegraph by Ana Paula Pereira</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg" fileSize="829239" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg" length="829239" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Bitcoin went mainstream, but can it stay revolutionary?</title>
       <pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
@@ -455,21 +470,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1H2YME5WK16MEE643RQSSVQ/layoffs-fired-human-resource-hr-leaving-quit-closing-breaking-news-3.jpg" length="367025" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’</title>
-      <pubDate>Wed, 23 Dec 2026 00:55:18 +0000</pubDate>
-      <atom:updated>Wed, 23 Dec 2026 15:35:23 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission</guid>
-      <link><![CDATA[https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAG685ETZ89BY9NRK3X4JZG0/hi-banks-and-blockchain-1.jpg" alt="US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’" class="type:primaryImage"></p><p>The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAG685ETZ89BY9NRK3X4JZG0/hi-banks-and-blockchain-1.jpg" fileSize="392890" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAG685ETZ89BY9NRK3X4JZG0/hi-banks-and-blockchain-1.jpg" length="392890" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
