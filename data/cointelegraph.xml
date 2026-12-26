@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 15:05:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 16:06:37 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -19,7 +19,7 @@
     <item>
       <title>EU’s MiCA crypto register shows cracks 2 years after rollout</title>
       <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
-      <atom:updated>Wed, 23 Dec 2026 14:04:11 +0000</atom:updated>
+      <atom:updated>Sat, 26 Dec 2026 15:31:02 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout</guid>
       <link><![CDATA[https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png" alt="EU’s MiCA crypto register shows cracks 2 years after rollout" class="type:primaryImage"></p><p>ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.</p>]]></description>
@@ -34,7 +34,7 @@
     <item>
       <title>Lido operator Launchnodes to exit Ethereum validators following security breach</title>
       <pubDate>Fri, 25 Dec 2026 21:50:46 +0000</pubDate>
-      <atom:updated>Fri, 25 Dec 2026 21:59:55 +0000</atom:updated>
+      <atom:updated>Sat, 26 Dec 2026 15:31:00 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach</guid>
       <link><![CDATA[https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg" alt="Lido operator Launchnodes to exit Ethereum validators following security breach" class="type:primaryImage"></p><p>An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.</p>]]></description>
