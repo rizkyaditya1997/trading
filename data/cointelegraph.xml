@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 17:06:57 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 18:02:15 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>US crypto regulation: The year in review and what’s at stake in 2027</title>
+      <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
+      <atom:updated>Wed, 23 Dec 2026 17:29:44 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027</guid>
+      <link><![CDATA[https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg" alt="US crypto regulation: The year in review and what’s at stake in 2027" class="type:primaryImage"></p><p>US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg" fileSize="387753" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg" length="387753" type="image/jpeg"/>
+      <category>Magazine</category>
+    </item>
     <item>
       <title>EU’s MiCA crypto register shows cracks 2 years after rollout</title>
       <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
@@ -456,21 +471,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M45MNAH6T9X0V6SRTWP10EC6/bitcoin-lazer-eyes-and-bull-run-graph-6.jpg" length="748491" type="image/jpeg"/>
       <category>Markets</category>
-    </item>
-    <item>
-      <title>China takes another swing at Bitcoin mining, this time targets rig production</title>
-      <pubDate>Wed, 23 Dec 2026 09:00:17 +0000</pubDate>
-      <atom:updated>Thu, 24 Dec 2026 03:04:16 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban</guid>
-      <link><![CDATA[https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAGZK0BCC3GCVVZ2WZE50ZB1/hi-china-mining-ban-1.jpg" alt="China takes another swing at Bitcoin mining, this time targets rig production" class="type:primaryImage"></p><p>China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAGZK0BCC3GCVVZ2WZE50ZB1/hi-china-mining-ban-1.jpg" fileSize="363228" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAGZK0BCC3GCVVZ2WZE50ZB1/hi-china-mining-ban-1.jpg" length="363228" type="image/jpeg"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
