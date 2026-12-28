@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 07:53:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:58:48 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>China warns of crypto mining malware targeting AI developers</title>
+      <pubDate>Mon, 28 Dec 2026 08:33:45 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 08:57:24 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies</guid>
+      <link><![CDATA[https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXSA20Z7EBYVCZHVSQMKE0D/hi-mining-malware.jpg" alt="China warns of crypto mining malware targeting AI developers" class="type:primaryImage"></p><p>The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXSA20Z7EBYVCZHVSQMKE0D/hi-mining-malware.jpg" fileSize="406426" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXSA20Z7EBYVCZHVSQMKE0D/hi-mining-malware.jpg" length="406426" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
@@ -460,21 +475,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KK0Y54WJHFMWNR7WW9P8FT/hi-crypto-trading-basics-a-beginners-guide-to-cryptocurrency-order-types1-4.jpg" length="1057996" type="image/jpeg"/>
       <category>Markets</category>
-    </item>
-    <item>
-      <title>OCC weighs easing stablecoin rules ahead of GENIUS Act rollout</title>
-      <pubDate>Wed, 23 Dec 2026 17:14:51 +0000</pubDate>
-      <atom:updated>Thu, 24 Dec 2026 18:05:50 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout</guid>
-      <link><![CDATA[https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHV2T125GH00PNWW1KQM417/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-2.png" alt="OCC weighs easing stablecoin rules ahead of GENIUS Act rollout" class="type:primaryImage"></p><p>The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHV2T125GH00PNWW1KQM417/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-2.png" fileSize="1928278" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHV2T125GH00PNWW1KQM417/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-2.png" length="1928278" type="image/png"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
