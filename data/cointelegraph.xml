@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 10:50:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:46:10 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,24 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Nomura agrees to sell crypto subsidiary Laser Digital to Marex</title>
+      <pubDate>Mon, 28 Dec 2026 11:39:47 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 11:39:54 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027</guid>
+      <link><![CDATA[https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY3H29SXQV3PW4KZ1QZ4EGP/japan-stablecoin-sakura-spring-business.jpg" alt="Nomura agrees to sell crypto subsidiary Laser Digital to Marex" class="type:primaryImage"></p><p>Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY3H29SXQV3PW4KZ1QZ4EGP/japan-stablecoin-sakura-spring-business.jpg" fileSize="659282" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY3H29SXQV3PW4KZ1QZ4EGP/japan-stablecoin-sakura-spring-business.jpg" length="659282" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week</title>
       <pubDate>Mon, 28 Dec 2026 10:36:35 +0000</pubDate>
-      <atom:updated>Mon, 28 Dec 2026 10:49:38 +0000</atom:updated>
+      <atom:updated>Mon, 28 Dec 2026 11:40:21 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week</guid>
       <link><![CDATA[https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY1GBTG57Q5PJ0PV79Q7XZ8/coin-bitcoin-scream-price-960x640.webp" alt="Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week" class="type:primaryImage"></p><p>Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.</p>]]></description>
@@ -458,23 +473,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJP3NFGEW67T1NZV0AHBABV/hi-chinese-anonym-bitcoin-mask.jpg" length="303171" type="image/jpeg"/>
       <category>Magazine</category>
-    </item>
-    <item>
-      <title>Crypto wallet tracker Cielo to shut down five months after trading bot acquisition</title>
-      <pubDate>Wed, 23 Dec 2026 19:00:13 +0000</pubDate>
-      <atom:updated>Thu, 24 Dec 2026 18:05:47 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition</guid>
-      <link><![CDATA[https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJ1EAV9XZDRVHSKFM1785MA/frustrated-expression.png" alt="Crypto wallet tracker Cielo to shut down five months after trading bot acquisition" class="type:primaryImage"></p><p>The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.</p>]]></description>
-      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJ1EAV9XZDRVHSKFM1785MA/frustrated-expression.png" fileSize="3322709" type="image/png" medium="image" height="967" width="1450">
-        <caption>broken binoculars and Cielo logo</caption>
-        <credit>Cointelegraph</credit>
-        <media:description type="plain">broken binoculars and Cielo logo</media:description>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJ1EAV9XZDRVHSKFM1785MA/frustrated-expression.png" length="3322709" type="image/png"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
