@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 14:05:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:20:51 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,24 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Strategy pauses Bitcoin purchases, buys back $243M in STRC shares</title>
+      <pubDate>Mon, 28 Dec 2026 14:17:03 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 14:52:32 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase</guid>
+      <link><![CDATA[https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M20FPT8H132TZGKAJWQX1YBC/hi-michael-saylors-bitcoin-obsession-how-it-all-started-1.jpg" alt="Strategy pauses Bitcoin purchases, buys back $243M in STRC shares" class="type:primaryImage"></p><p>Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M20FPT8H132TZGKAJWQX1YBC/hi-michael-saylors-bitcoin-obsession-how-it-all-started-1.jpg" fileSize="553433" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M20FPT8H132TZGKAJWQX1YBC/hi-michael-saylors-bitcoin-obsession-how-it-all-started-1.jpg" length="553433" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Vietnam grants first crypto exchange license to SCEX</title>
       <pubDate>Mon, 28 Dec 2026 13:48:41 +0000</pubDate>
-      <atom:updated>Mon, 28 Dec 2026 13:49:10 +0000</atom:updated>
+      <atom:updated>Mon, 28 Dec 2026 14:31:05 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex</guid>
       <link><![CDATA[https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYAYQFSH80C5XR59W3SZC4Y/hi-why-vietnam-is-one-of-the-most-crypto-friendly-countries-in-the-world.jpg" alt="Vietnam grants first crypto exchange license to SCEX" class="type:primaryImage"></p><p>Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license.</p>]]></description>
@@ -216,7 +231,7 @@
     <item>
       <title>The $10B question: Where is crypto safe after 2026?</title>
       <pubDate>Sun, 27 Dec 2026 18:00:00 +0000</pubDate>
-      <atom:updated>Mon, 28 Dec 2026 02:44:35 +0000</atom:updated>
+      <atom:updated>Mon, 28 Dec 2026 15:19:01 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026</guid>
       <link><![CDATA[https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png" alt="The $10B question: Where is crypto safe after 2026?" class="type:primaryImage"></p><p>A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.</p>]]></description>
@@ -263,7 +278,7 @@
     <item>
       <title>US crypto regulation: The year in review and what’s at stake in 2027</title>
       <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
-      <atom:updated>Sun, 27 Dec 2026 15:38:17 +0000</atom:updated>
+      <atom:updated>Mon, 28 Dec 2026 15:18:16 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027</guid>
       <link><![CDATA[https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg" alt="US crypto regulation: The year in review and what’s at stake in 2027" class="type:primaryImage"></p><p>US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.</p>]]></description>
@@ -453,21 +468,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4AKW3XPT7HT038RPJCR9B5F/digital-bank-russia.jpg" length="322470" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>US Treasury finalizes rules for state oversight of stablecoins</title>
-      <pubDate>Thu, 24 Dec 2026 10:56:22 +0000</pubDate>
-      <atom:updated>Fri, 25 Dec 2026 03:03:13 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight</guid>
-      <link><![CDATA[https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAKQXQGRZ857JDM6TK6AQRMJ/hi-us-stablecoin-bills-compared-genius-act.jpg" alt="US Treasury finalizes rules for state oversight of stablecoins" class="type:primaryImage"></p><p>Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAKQXQGRZ857JDM6TK6AQRMJ/hi-us-stablecoin-bills-compared-genius-act.jpg" fileSize="772714" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAKQXQGRZ857JDM6TK6AQRMJ/hi-us-stablecoin-bills-compared-genius-act.jpg" length="772714" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
