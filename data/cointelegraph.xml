@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 16:22:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:21:53 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks</title>
+      <pubDate>Mon, 28 Dec 2026 16:43:29 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 17:19:01 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYP02YYJ879HB1XBBEJZSK5/article-covers-101739-bitcoin-price-pares-weekend-gains-as-another-cme-gap-lurks-below-20k-960x640.webp" alt="Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks" class="type:primaryImage"></p><p>The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.</p>]]></description>
+      <dc:creator>Cointelegraph by William Suberg</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYP02YYJ879HB1XBBEJZSK5/article-covers-101739-bitcoin-price-pares-weekend-gains-as-another-cme-gap-lurks-below-20k-960x640.webp" fileSize="65222" type="image/webp" medium="image" height="640" width="960">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYP02YYJ879HB1XBBEJZSK5/article-covers-101739-bitcoin-price-pares-weekend-gains-as-another-cme-gap-lurks-below-20k-960x640.webp" length="65222" type="image/webp"/>
+      <category>Markets</category>
+    </item>
     <item>
       <title>Strategy pauses Bitcoin purchases, buys back $243M in STRC shares</title>
       <pubDate>Mon, 28 Dec 2026 14:17:03 +0000</pubDate>
@@ -278,7 +293,7 @@
     <item>
       <title>US crypto regulation: The year in review and what’s at stake in 2027</title>
       <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
-      <atom:updated>Mon, 28 Dec 2026 16:22:00 +0000</atom:updated>
+      <atom:updated>Mon, 28 Dec 2026 16:40:24 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027</guid>
       <link><![CDATA[https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg" alt="US crypto regulation: The year in review and what’s at stake in 2027" class="type:primaryImage"></p><p>US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.</p>]]></description>
@@ -413,7 +428,7 @@
     <item>
       <title>AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan</title>
       <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
-      <atom:updated>Mon, 28 Dec 2026 16:21:19 +0000</atom:updated>
+      <atom:updated>Mon, 28 Dec 2026 16:25:26 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan</guid>
       <link><![CDATA[https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg" alt="AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan" class="type:primaryImage"></p><p>AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.</p>]]></description>
@@ -454,21 +469,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAMDNQYCWT459JS6SWVFKV2A/hi-can-bitcoins-hard-cap-of-21-million-be-changed-1.jpg" length="447343" type="image/jpeg"/>
       <category>Markets</category>
-    </item>
-    <item>
-      <title>Russia’s largest bank Sberbank rolls out crypto trading</title>
-      <pubDate>Thu, 24 Dec 2026 12:24:16 +0000</pubDate>
-      <atom:updated>Fri, 25 Dec 2026 03:00:21 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live</guid>
-      <link><![CDATA[https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4AKW3XPT7HT038RPJCR9B5F/digital-bank-russia.jpg" alt="Russia’s largest bank Sberbank rolls out crypto trading" class="type:primaryImage"></p><p>Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4AKW3XPT7HT038RPJCR9B5F/digital-bank-russia.jpg" fileSize="322470" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4AKW3XPT7HT038RPJCR9B5F/digital-bank-russia.jpg" length="322470" type="image/jpeg"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
