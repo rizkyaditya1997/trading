@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 03:52:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:02:39 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>No ‘Merry Christmas’ for crypto as holiday hacks hit record high</title>
+      <pubDate>Mon, 28 Dec 2026 04:50:19 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 04:57:55 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high</guid>
+      <link><![CDATA[https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXFP256FZ5CM1672YEZQGRQ/hi-new-year-x-mas-santa-krampus.jpg" alt="No ‘Merry Christmas’ for crypto as holiday hacks hit record high" class="type:primaryImage"></p><p>At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXFP256FZ5CM1672YEZQGRQ/hi-new-year-x-mas-santa-krampus.jpg" fileSize="368373" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXFP256FZ5CM1672YEZQGRQ/hi-new-year-x-mas-santa-krampus.jpg" length="368373" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Bitcoin slips to $48.5K as Christmas rally loses steam again</title>
       <pubDate>Mon, 28 Dec 2026 03:28:24 +0000</pubDate>
@@ -459,21 +474,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHV2T125GH00PNWW1KQM417/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-2.png" length="1928278" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>UAE investor exits 49% WLFI stake ahead of US probes: Report</title>
-      <pubDate>Wed, 23 Dec 2026 12:54:54 +0000</pubDate>
-      <atom:updated>Fri, 25 Dec 2026 10:48:22 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes</guid>
-      <link><![CDATA[https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHD51G8B4CQQQYXSMMBRF6N/united-arab-emirates-map-wlfi-1.jpg" alt="UAE investor exits 49% WLFI stake ahead of US probes: Report" class="type:primaryImage"></p><p>A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHD51G8B4CQQQYXSMMBRF6N/united-arab-emirates-map-wlfi-1.jpg" fileSize="785635" type="image/jpeg" medium="image" height="967" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHD51G8B4CQQQYXSMMBRF6N/united-arab-emirates-map-wlfi-1.jpg" length="785635" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
