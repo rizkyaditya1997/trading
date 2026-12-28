@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 20:12:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:08:07 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,23 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Aave approves up to $63M to settle Kelp exploit debt on Ethereum</title>
+      <pubDate>Mon, 28 Dec 2026 20:56:12 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 21:06:49 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum</guid>
+      <link><![CDATA[https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png" alt="Aave approves up to $63M to settle Kelp exploit debt on Ethereum" class="type:primaryImage"></p><p>The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.</p>]]></description>
+      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png" fileSize="3330478" type="image/png" medium="image" height="966" width="1450">
+        <caption>ghost covering a hole in the wall</caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">ghost covering a hole in the wall</media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png" length="3330478" type="image/png"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Ethereum L2 HPP to shut down mainnet, migrate to Base</title>
       <pubDate>Mon, 28 Dec 2026 19:40:06 +0000</pubDate>
@@ -453,21 +470,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W0QDTN1QHQPDM9HFNBKK8T/hi-quadrigacx-ceo-died-what-next.jpg" length="341263" type="image/jpeg"/>
-      <category>Magazine</category>
-    </item>
-    <item>
-      <title>AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan</title>
-      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
-      <atom:updated>Mon, 28 Dec 2026 16:25:26 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan</guid>
-      <link><![CDATA[https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg" alt="AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan" class="type:primaryImage"></p><p>AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.</p>]]></description>
-      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg" fileSize="576693" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg" length="576693" type="image/jpeg"/>
       <category>Magazine</category>
     </item>
   </channel>
