@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 19:22:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:12:47 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,24 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Ethereum L2 HPP to shut down mainnet, migrate to Base</title>
+      <pubDate>Mon, 28 Dec 2026 19:40:06 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 20:00:18 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base</guid>
+      <link><![CDATA[https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYT8C4ASC5KQ3KTSCXH0D6K/hi-grayscale-has-shut-down-reaction.png" alt="Ethereum L2 HPP to shut down mainnet, migrate to Base" class="type:primaryImage"></p><p>The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYT8C4ASC5KQ3KTSCXH0D6K/hi-grayscale-has-shut-down-reaction.png" fileSize="1394287" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYT8C4ASC5KQ3KTSCXH0D6K/hi-grayscale-has-shut-down-reaction.png" length="1394287" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses</title>
       <pubDate>Mon, 28 Dec 2026 19:17:10 +0000</pubDate>
-      <atom:updated>Mon, 28 Dec 2026 19:21:40 +0000</atom:updated>
+      <atom:updated>Mon, 28 Dec 2026 19:38:34 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses</guid>
       <link><![CDATA[https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6JYK2EH5NQHTWBFQ5A01VV5/hi-biggest-disappointments-in-crypto-in-2021.jpg" alt="Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses" class="type:primaryImage"></p><p>Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.</p>]]></description>
@@ -454,21 +469,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg" length="576693" type="image/jpeg"/>
       <category>Magazine</category>
-    </item>
-    <item>
-      <title>Butter Network urges users to revoke token approvals as exploit losses top $3 million</title>
-      <pubDate>Thu, 24 Dec 2026 17:31:54 +0000</pubDate>
-      <atom:updated>Fri, 25 Dec 2026 03:04:51 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million</guid>
-      <link><![CDATA[https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RTGB6W8ZNJPV69XHVA5WD7/hi-crypto-mixers-and-crosschain-bridges-how-hackers-hide-stolen-assets.jpg" alt="Butter Network urges users to revoke token approvals as exploit losses top $3 million" class="type:primaryImage"></p><p>A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.</p>]]></description>
-      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RTGB6W8ZNJPV69XHVA5WD7/hi-crypto-mixers-and-crosschain-bridges-how-hackers-hide-stolen-assets.jpg" fileSize="466821" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RTGB6W8ZNJPV69XHVA5WD7/hi-crypto-mixers-and-crosschain-bridges-how-hackers-hide-stolen-assets.jpg" length="466821" type="image/jpeg"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
