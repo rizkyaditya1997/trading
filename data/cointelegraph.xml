@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 11:46:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:56:35 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,54 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>eCash warns Cashtab breach may have exposed users’ seed phrases</title>
+      <pubDate>Mon, 28 Dec 2026 12:16:09 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 12:55:16 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases</guid>
+      <link><![CDATA[https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M523JDGKG0QK3TC6NKTCP3GA/crimes-code-tweezers-theft-hack-hacker-red-wallet-2.jpg" alt="eCash warns Cashtab breach may have exposed users’ seed phrases" class="type:primaryImage"></p><p>eCash urged users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday to move their funds to newly created wallets.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M523JDGKG0QK3TC6NKTCP3GA/crimes-code-tweezers-theft-hack-hacker-red-wallet-2.jpg" fileSize="785419" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M523JDGKG0QK3TC6NKTCP3GA/crimes-code-tweezers-theft-hack-hacker-red-wallet-2.jpg" length="785419" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Can crypto self-custody survive the next decade?</title>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+      <atom:updated>Tue, 22 Dec 2026 09:50:51 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade</guid>
+      <link><![CDATA[https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JAWJ0BDTNGY0NZXAEJWN1Y/1-46.png" alt="Can crypto self-custody survive the next decade?" class="type:primaryImage"></p><p>After a turbulent year for crypto self-custody, experts see a need for stronger hardware wallet security and less reliance on traditional recovery phrases.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JAWJ0BDTNGY0NZXAEJWN1Y/1-46.png" fileSize="3247219" type="image/png" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JAWJ0BDTNGY0NZXAEJWN1Y/1-46.png" length="3247219" type="image/png"/>
+      <category>Magazine</category>
+    </item>
+    <item>
+      <title>UK clarifies when 0.5% transfer tax applies to tokenized funds</title>
+      <pubDate>Mon, 28 Dec 2026 11:56:31 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 11:56:36 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax</guid>
+      <link><![CDATA[https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY2GCERNXRVFSCSED3Q245G/hi-how-you-could-save-money-when-reporting-crypto-taxes.jpg" alt="UK clarifies when 0.5% transfer tax applies to tokenized funds" class="type:primaryImage"></p><p>HMRC expects standard tokenized fund transfers to qualify for existing tax relief, provided ownership changes are reflected in official registers.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY2GCERNXRVFSCSED3Q245G/hi-how-you-could-save-money-when-reporting-crypto-taxes.jpg" fileSize="546418" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY2GCERNXRVFSCSED3Q245G/hi-how-you-could-save-money-when-reporting-crypto-taxes.jpg" length="546418" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Nomura agrees to sell crypto subsidiary Laser Digital to Marex</title>
       <pubDate>Mon, 28 Dec 2026 11:39:47 +0000</pubDate>
-      <atom:updated>Mon, 28 Dec 2026 11:39:54 +0000</atom:updated>
+      <atom:updated>Mon, 28 Dec 2026 12:50:19 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027</guid>
       <link><![CDATA[https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY3H29SXQV3PW4KZ1QZ4EGP/japan-stablecoin-sakura-spring-business.jpg" alt="Nomura agrees to sell crypto subsidiary Laser Digital to Marex" class="type:primaryImage"></p><p>Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025.</p>]]></description>
@@ -34,7 +79,7 @@
     <item>
       <title>Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week</title>
       <pubDate>Mon, 28 Dec 2026 10:36:35 +0000</pubDate>
-      <atom:updated>Mon, 28 Dec 2026 11:40:21 +0000</atom:updated>
+      <atom:updated>Mon, 28 Dec 2026 12:29:01 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week</guid>
       <link><![CDATA[https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY1GBTG57Q5PJ0PV79Q7XZ8/coin-bitcoin-scream-price-960x640.webp" alt="Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week" class="type:primaryImage"></p><p>Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.</p>]]></description>
@@ -424,55 +469,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ES4410V5T0TB2Z1ESB86ZY/hi-south-korea-lifts-9-year-corporate-crypto-ban-what-the-policy-change-means-2.jpg" length="351141" type="image/jpeg"/>
       <category>Latest News</category>
-    </item>
-    <item>
-      <title>Singapore police, Tether recover $3.8M in stolen crypto in 6 hours</title>
-      <pubDate>Thu, 24 Dec 2026 02:53:07 +0000</pubDate>
-      <atom:updated>Fri, 25 Dec 2026 02:51:07 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours</guid>
-      <link><![CDATA[https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7WNFYH0FRWPZX615E3RNKNQ/sponsored-marina-bay-sand-singapore-light-water11-1.jpg" alt="Singapore police, Tether recover $3.8M in stolen crypto in 6 hours" class="type:primaryImage"></p><p>Tether froze more than $3.7 billion in illicit assets this year.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7WNFYH0FRWPZX615E3RNKNQ/sponsored-marina-bay-sand-singapore-light-water11-1.jpg" fileSize="619850" type="image/jpeg" medium="image" height="967" width="1450">
-        <caption>Singapore</caption>
-        <credit>Cointelegraph</credit>
-        <media:description type="plain">Singapore</media:description>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7WNFYH0FRWPZX615E3RNKNQ/sponsored-marina-bay-sand-singapore-light-water11-1.jpg" length="619850" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Evernode to shut down and relaunch after hack, warns against buying EVR</title>
-      <pubDate>Thu, 24 Dec 2026 01:28:26 +0000</pubDate>
-      <atom:updated>Thu, 24 Dec 2026 17:57:58 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr</guid>
-      <link><![CDATA[https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJTDWS015EBRKM2T5WZGG3N/not-like-before-digital-currencies-debut-amid-covid-19.jpg" alt="Evernode to shut down and relaunch after hack, warns against buying EVR" class="type:primaryImage"></p><p>Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down. </p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJTDWS015EBRKM2T5WZGG3N/not-like-before-digital-currencies-debut-amid-covid-19.jpg" fileSize="350687" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJTDWS015EBRKM2T5WZGG3N/not-like-before-digital-currencies-debut-amid-covid-19.jpg" length="350687" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>5 unsettling ways AI could change privacy forever</title>
-      <pubDate>Thu, 24 Dec 2026 00:20:48 +0000</pubDate>
-      <atom:updated>Thu, 24 Dec 2026 18:05:50 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same</guid>
-      <link><![CDATA[https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJP3NFGEW67T1NZV0AHBABV/hi-chinese-anonym-bitcoin-mask.jpg" alt="5 unsettling ways AI could change privacy forever" class="type:primaryImage"></p><p>Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJP3NFGEW67T1NZV0AHBABV/hi-chinese-anonym-bitcoin-mask.jpg" fileSize="303171" type="image/jpeg" medium="image" height="966" width="1450">
-        <caption>Illustration of a woman wearing a gold Bitcoin-patterned mask, holding a finger to her lips.</caption>
-        <credit>Cointelegraph</credit>
-        <media:description type="plain">Illustration of a woman wearing a gold Bitcoin-patterned mask, holding a finger to her lips.</media:description>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJP3NFGEW67T1NZV0AHBABV/hi-chinese-anonym-bitcoin-mask.jpg" length="303171" type="image/jpeg"/>
-      <category>Magazine</category>
     </item>
   </channel>
 </rss>
