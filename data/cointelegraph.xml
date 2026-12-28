@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 02:46:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:52:17 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Bitcoin slips to $48.5K as Christmas rally loses steam again</title>
+      <pubDate>Mon, 28 Dec 2026 03:28:24 +0000</pubDate>
+      <atom:updated>Mon, 28 Dec 2026 03:47:22 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX951NJTWFQSMXVEZHCRM9A/bitcoin-santa-clause-rally-drop.jpg" alt="Bitcoin slips to $48.5K as Christmas rally loses steam again" class="type:primaryImage"></p><p>Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX951NJTWFQSMXVEZHCRM9A/bitcoin-santa-clause-rally-drop.jpg" fileSize="343061" type="image/jpeg" medium="image" height="966" width="1449">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX951NJTWFQSMXVEZHCRM9A/bitcoin-santa-clause-rally-drop.jpg" length="343061" type="image/jpeg"/>
+      <category>Markets</category>
+    </item>
     <item>
       <title>Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest</title>
       <pubDate>Mon, 28 Dec 2026 01:41:23 +0000</pubDate>
@@ -98,7 +113,7 @@
     <item>
       <title>EU’s MiCA crypto register shows cracks 2 years after rollout</title>
       <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
-      <atom:updated>Sat, 26 Dec 2026 15:31:02 +0000</atom:updated>
+      <atom:updated>Mon, 28 Dec 2026 03:05:13 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout</guid>
       <link><![CDATA[https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png" alt="EU’s MiCA crypto register shows cracks 2 years after rollout" class="type:primaryImage"></p><p>ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.</p>]]></description>
@@ -113,7 +128,7 @@
     <item>
       <title>Lido operator Launchnodes to exit Ethereum validators following security breach</title>
       <pubDate>Fri, 25 Dec 2026 21:50:46 +0000</pubDate>
-      <atom:updated>Sat, 26 Dec 2026 15:31:00 +0000</atom:updated>
+      <atom:updated>Mon, 28 Dec 2026 03:07:48 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach</guid>
       <link><![CDATA[https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg" alt="Lido operator Launchnodes to exit Ethereum validators following security breach" class="type:primaryImage"></p><p>An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.</p>]]></description>
@@ -459,21 +474,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHD51G8B4CQQQYXSMMBRF6N/united-arab-emirates-map-wlfi-1.jpg" length="785635" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Ethereum devs back PQ Orbit for post-quantum consensus upgrade</title>
-      <pubDate>Wed, 23 Dec 2026 12:30:44 +0000</pubDate>
-      <atom:updated>Wed, 23 Dec 2026 15:35:23 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade</guid>
-      <link><![CDATA[https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHA991RHARM1NMFXDAV615Q/hi-what-is-ethereum-encryption-1.jpg" alt="Ethereum devs back PQ Orbit for post-quantum consensus upgrade" class="type:primaryImage"></p><p>PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHA991RHARM1NMFXDAV615Q/hi-what-is-ethereum-encryption-1.jpg" fileSize="317987" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHA991RHARM1NMFXDAV615Q/hi-what-is-ethereum-encryption-1.jpg" length="317987" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
