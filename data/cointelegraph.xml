@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 20:41:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:41:35 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,26 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>BitMart liquidators, founder clash over unauthorized crypto transfers</title>
+      <pubDate>Tue, 29 Dec 2026 21:25:13 +0000</pubDate>
+      <atom:updated>Tue, 29 Dec 2026 21:40:38 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZCBBSA9RQA9D0AX91W5WN9/transactions-stopped.jpg" alt="BitMart liquidators, founder clash over unauthorized crypto transfers" class="type:primaryImage"></p><p>With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing.</p>]]></description>
+      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZCBBSA9RQA9D0AX91W5WN9/transactions-stopped.jpg" fileSize="476414" type="image/jpeg" medium="image" height="966" width="1450">
+        <caption>map of transaztions</caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">map of transaztions</media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZCBBSA9RQA9D0AX91W5WN9/transactions-stopped.jpg" length="476414" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Ethereum to pause attester slashing amid AI security concerns</title>
       <pubDate>Tue, 29 Dec 2026 20:35:54 +0000</pubDate>
-      <atom:updated>Tue, 29 Dec 2026 20:39:35 +0000</atom:updated>
+      <atom:updated>Tue, 29 Dec 2026 20:57:50 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns</guid>
       <link><![CDATA[https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1JD3S67F699BG74Y3M3A63/hi-key-ethereum-eips-to-watch.png" alt="Ethereum to pause attester slashing amid AI security concerns" class="type:primaryImage"></p><p>The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.</p>]]></description>
@@ -455,21 +472,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY1GBTG57Q5PJ0PV79Q7XZ8/coin-bitcoin-scream-price-960x640.webp" length="87584" type="image/webp"/>
       <category>Markets</category>
-    </item>
-    <item>
-      <title>GOPAX partially resumes crypto deposits and withdrawals after 52-day halt</title>
-      <pubDate>Mon, 28 Dec 2026 10:02:14 +0000</pubDate>
-      <atom:updated>Mon, 28 Dec 2026 21:52:27 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day</guid>
-      <link><![CDATA[https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg" alt="GOPAX partially resumes crypto deposits and withdrawals after 52-day halt" class="type:primaryImage"></p><p>The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg" fileSize="640769" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg" length="640769" type="image/jpeg"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
