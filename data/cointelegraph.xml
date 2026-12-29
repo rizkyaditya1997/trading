@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 18:50:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 19:45:59 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,23 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Argentina rules out crypto payments for citizenship amid economic recession</title>
+      <pubDate>Tue, 29 Dec 2026 19:07:10 +0000</pubDate>
+      <atom:updated>Tue, 29 Dec 2026 19:28:17 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession</guid>
+      <link><![CDATA[https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB19NMKVV8CQKZEB8N2YAJBV/bitcoin-face-plant.png" alt="Argentina rules out crypto payments for citizenship amid economic recession" class="type:primaryImage"></p><p>The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations.</p>]]></description>
+      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB19NMKVV8CQKZEB8N2YAJBV/bitcoin-face-plant.png" fileSize="3146987" type="image/png" medium="image" height="967" width="1450">
+        <caption>bitcoin on its face with a argentina </caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">bitcoin on its face with a argentina </media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB19NMKVV8CQKZEB8N2YAJBV/bitcoin-face-plant.png" length="3146987" type="image/png"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack</title>
       <pubDate>Tue, 29 Dec 2026 17:41:49 +0000</pubDate>
@@ -452,21 +469,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXSA20Z7EBYVCZHVSQMKE0D/hi-mining-malware.jpg" length="406426" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>No ‘Merry Christmas’ for crypto as holiday hacks hit record high</title>
-      <pubDate>Mon, 28 Dec 2026 04:50:19 +0000</pubDate>
-      <atom:updated>Mon, 28 Dec 2026 22:01:15 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high</guid>
-      <link><![CDATA[https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXFP256FZ5CM1672YEZQGRQ/hi-new-year-x-mas-santa-krampus.jpg" alt="No ‘Merry Christmas’ for crypto as holiday hacks hit record high" class="type:primaryImage"></p><p>At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXFP256FZ5CM1672YEZQGRQ/hi-new-year-x-mas-santa-krampus.jpg" fileSize="368373" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXFP256FZ5CM1672YEZQGRQ/hi-new-year-x-mas-santa-krampus.jpg" length="368373" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
