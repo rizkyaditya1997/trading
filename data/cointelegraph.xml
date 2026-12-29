@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 11:43:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:53:51 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,24 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Kazakhstan adds mined Bitcoin to crypto reserve, minister says</title>
+      <pubDate>Tue, 29 Dec 2026 12:11:54 +0000</pubDate>
+      <atom:updated>Tue, 29 Dec 2026 12:29:32 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve</guid>
+      <link><![CDATA[https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0QD8Y76ZGEHG2B3JMF8A4M/coins-damba-waterfall-kazakhstan-1.jpg" alt="Kazakhstan adds mined Bitcoin to crypto reserve, minister says" class="type:primaryImage"></p><p>Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0QD8Y76ZGEHG2B3JMF8A4M/coins-damba-waterfall-kazakhstan-1.jpg" fileSize="348758" type="image/jpeg" medium="image" height="967" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0QD8Y76ZGEHG2B3JMF8A4M/coins-damba-waterfall-kazakhstan-1.jpg" length="348758" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%</title>
       <pubDate>Tue, 29 Dec 2026 11:00:20 +0000</pubDate>
-      <atom:updated>Tue, 29 Dec 2026 11:40:17 +0000</atom:updated>
+      <atom:updated>Tue, 29 Dec 2026 11:47:50 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0NHRRS8H1C1MQMN372S87A/article-covers-245599-bitcoin-bear-market-almost-over-btc-price-metric-outpaces-2022-bottom-960x640.webp" alt="Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%" class="type:primaryImage"></p><p>Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.</p>]]></description>
@@ -456,21 +471,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z9RBKX779M9EB4DXS5R6Y6/christmas-winter-capitol.png" length="3729643" type="image/png"/>
-      <category>Magazine</category>
-    </item>
-    <item>
-      <title>US crypto regulation: The year in review and what’s at stake in 2027</title>
-      <pubDate>Sat, 26 Dec 2026 18:00:00 +0000</pubDate>
-      <atom:updated>Mon, 28 Dec 2026 16:40:24 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027</guid>
-      <link><![CDATA[https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg" alt="US crypto regulation: The year in review and what’s at stake in 2027" class="type:primaryImage"></p><p>US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.</p>]]></description>
-      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg" fileSize="387753" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg" length="387753" type="image/jpeg"/>
       <category>Magazine</category>
     </item>
   </channel>
