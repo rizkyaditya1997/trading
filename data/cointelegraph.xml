@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 16:45:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:41:46 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Bitcoin faces $45K downside risk as US Treasury yields climb</title>
+      <pubDate>Tue, 29 Dec 2026 16:52:31 +0000</pubDate>
+      <atom:updated>Tue, 29 Dec 2026 17:37:41 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB17CER5E9MQT8AA7WP5M3B6/hi-what-are-bonds-and-how-do-they-work-for-crypto-red-960x640.webp" alt="Bitcoin faces $45K downside risk as US Treasury yields climb" class="type:primaryImage"></p><p>Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.</p>]]></description>
+      <dc:creator>Cointelegraph by William Suberg</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB17CER5E9MQT8AA7WP5M3B6/hi-what-are-bonds-and-how-do-they-work-for-crypto-red-960x640.webp" fileSize="83520" type="image/webp" medium="image" height="640" width="960">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB17CER5E9MQT8AA7WP5M3B6/hi-what-are-bonds-and-how-do-they-work-for-crypto-red-960x640.webp" length="83520" type="image/webp"/>
+      <category>Markets</category>
+    </item>
     <item>
       <title>Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO</title>
       <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
@@ -453,23 +468,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX951NJTWFQSMXVEZHCRM9A/bitcoin-santa-clause-rally-drop.jpg" length="343061" type="image/jpeg"/>
       <category>Markets</category>
-    </item>
-    <item>
-      <title>Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest</title>
-      <pubDate>Mon, 28 Dec 2026 01:41:23 +0000</pubDate>
-      <atom:updated>Mon, 28 Dec 2026 22:00:46 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest</guid>
-      <link><![CDATA[https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png" alt="Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest" class="type:primaryImage"></p><p>Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png" fileSize="3103150" type="image/png" medium="image" height="941" width="1672">
-        <caption>A Santa-clad Grinch carries a sack of cryptocurrency from a breached vault beside a Christmas tree.</caption>
-        <credit>Cointelegraph</credit>
-        <media:description type="plain">A Santa-clad Grinch carries a sack of cryptocurrency from a breached vault beside a Christmas tree.</media:description>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png" length="3103150" type="image/png"/>
-      <category>Magazine</category>
     </item>
   </channel>
 </rss>
