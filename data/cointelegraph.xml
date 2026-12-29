@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 10:48:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:43:29 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,40 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%</title>
+      <pubDate>Tue, 29 Dec 2026 11:00:20 +0000</pubDate>
+      <atom:updated>Tue, 29 Dec 2026 11:40:17 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0NHRRS8H1C1MQMN372S87A/article-covers-245599-bitcoin-bear-market-almost-over-btc-price-metric-outpaces-2022-bottom-960x640.webp" alt="Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%" class="type:primaryImage"></p><p>Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.</p>]]></description>
+      <dc:creator>Cointelegraph by William Suberg</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0NHRRS8H1C1MQMN372S87A/article-covers-245599-bitcoin-bear-market-almost-over-btc-price-metric-outpaces-2022-bottom-960x640.webp" fileSize="55700" type="image/webp" medium="image" height="640" width="960">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0NHRRS8H1C1MQMN372S87A/article-covers-245599-bitcoin-bear-market-almost-over-btc-price-metric-outpaces-2022-bottom-960x640.webp" length="55700" type="image/webp"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Crypto’s biggest market winners and losers of 2026</title>
+      <pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
+      <atom:updated>Wed, 23 Dec 2026 17:00:32 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026</guid>
+      <link><![CDATA[https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JF8CDKRW7NHR08C7HVYBBC/hi-5-market-patterns-that-repeat-every-december.jpg" alt="Crypto’s biggest market winners and losers of 2026" class="type:primaryImage"></p><p>Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.
+</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JF8CDKRW7NHR08C7HVYBBC/hi-5-market-patterns-that-repeat-every-december.jpg" fileSize="587242" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JF8CDKRW7NHR08C7HVYBBC/hi-5-market-patterns-that-repeat-every-december.jpg" length="587242" type="image/jpeg"/>
+      <category>Magazine</category>
+    </item>
+    <item>
       <title>Putin signs law requiring crypto exchanges to withhold investor taxes</title>
       <pubDate>Tue, 29 Dec 2026 10:35:56 +0000</pubDate>
-      <atom:updated>Tue, 29 Dec 2026 10:46:06 +0000</atom:updated>
+      <atom:updated>Tue, 29 Dec 2026 10:55:31 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes</guid>
       <link><![CDATA[https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0GWVB92B03YMAK699BZYW6/putin2-1.jpg" alt="Putin signs law requiring crypto exchanges to withhold investor taxes" class="type:primaryImage"></p><p>Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%.</p>]]></description>
@@ -441,36 +472,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg" length="387753" type="image/jpeg"/>
       <category>Magazine</category>
-    </item>
-    <item>
-      <title>EU’s MiCA crypto register shows cracks 2 years after rollout</title>
-      <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
-      <atom:updated>Mon, 28 Dec 2026 03:05:13 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout</guid>
-      <link><![CDATA[https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png" alt="EU’s MiCA crypto register shows cracks 2 years after rollout" class="type:primaryImage"></p><p>ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png" fileSize="3283807" type="image/png" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png" length="3283807" type="image/png"/>
-      <category>Magazine</category>
-    </item>
-    <item>
-      <title>Lido operator Launchnodes to exit Ethereum validators following security breach</title>
-      <pubDate>Fri, 25 Dec 2026 21:50:46 +0000</pubDate>
-      <atom:updated>Mon, 28 Dec 2026 03:07:48 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach</guid>
-      <link><![CDATA[https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg" alt="Lido operator Launchnodes to exit Ethereum validators following security breach" class="type:primaryImage"></p><p>An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.</p>]]></description>
-      <dc:creator>Cointelegraph by Ana Paula Pereira</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg" fileSize="829239" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg" length="829239" type="image/jpeg"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
