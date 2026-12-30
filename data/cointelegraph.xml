@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 00:54:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:58:14 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents</title>
+      <pubDate>Wed, 30 Dec 2026 01:54:18 +0000</pubDate>
+      <atom:updated>Wed, 30 Dec 2026 01:57:48 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents</guid>
+      <link><![CDATA[https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M368H3Z8D0XWGWSGQZKMAXQJ/ai-crypto.jpg" alt="Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents" class="type:primaryImage"></p><p>Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M368H3Z8D0XWGWSGQZKMAXQJ/ai-crypto.jpg" fileSize="421863" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M368H3Z8D0XWGWSGQZKMAXQJ/ai-crypto.jpg" length="421863" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>21Shares to shutter 9 US crypto ETFs in January</title>
       <pubDate>Tue, 29 Dec 2026 23:02:40 +0000</pubDate>
@@ -456,21 +471,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY9ZCQBN5Y4T029XFD7B30A/south-korea-crypto-2.jpg" length="765950" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>eCash warns Cashtab breach may have exposed users’ seed phrases</title>
-      <pubDate>Mon, 28 Dec 2026 12:16:09 +0000</pubDate>
-      <atom:updated>Tue, 29 Dec 2026 03:00:21 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases</guid>
-      <link><![CDATA[https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M523JDGKG0QK3TC6NKTCP3GA/crimes-code-tweezers-theft-hack-hacker-red-wallet-2.jpg" alt="eCash warns Cashtab breach may have exposed users’ seed phrases" class="type:primaryImage"></p><p>eCash urged users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday to move their funds to newly created wallets.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M523JDGKG0QK3TC6NKTCP3GA/crimes-code-tweezers-theft-hack-hacker-red-wallet-2.jpg" fileSize="785419" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M523JDGKG0QK3TC6NKTCP3GA/crimes-code-tweezers-theft-hack-hacker-red-wallet-2.jpg" length="785419" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
