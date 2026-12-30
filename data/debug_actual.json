@@ -1,9 +1,9 @@
 {
  "cryptocraft_html": {
-  "panjang": 104133,
+  "panjang": 104131,
   "judul": "Calendar | Crypto Craft",
   "ada_state": true,
-  "cuplikan_state": "calendarComponentStates === 'undefined') { window.calendarComponentStates = {} }\nwindow.calendarComponentStates[1] = {\ndays: [{\"date\":\"Sun <span>Dec 27<\\/span>\",\"dateline\":1798351200,\"add\":\"\",\"events\":[]},{\"date\":\"Mon <span>Dec 28<\\/span>\",\"dateline\":1798437600,\"add\":\"\",\"events\":[{\"id\":158776,\"ebaseId\":645,\"name\":\"US President Trump Speaks\",\"prefixedName\":\"US President Trump Speaks\",\"trimmedPrefixedName\":\"US President Trump Speaks\",\"soloTitle\":\"US President Trump Speaks\",\"soloTitleFull\":\"US President Trump Speaks\",\"soloTitleShort\":\"US President Trump Speaks\",\"notice\":\"Event added to calendar 6"
+  "cuplikan_state": "calendarComponentStates === 'undefined') { window.calendarComponentStates = {} }\nwindow.calendarComponentStates[1] = {\ndays: [{\"date\":\"Sun <span>Dec 27<\\/span>\",\"dateline\":1798354800,\"add\":\"\",\"events\":[]},{\"date\":\"Mon <span>Dec 28<\\/span>\",\"dateline\":1798441200,\"add\":\"\",\"events\":[{\"id\":158776,\"ebaseId\":645,\"name\":\"US President Trump Speaks\",\"prefixedName\":\"US President Trump Speaks\",\"trimmedPrefixedName\":\"US President Trump Speaks\",\"soloTitle\":\"US President Trump Speaks\",\"soloTitleFull\":\"US President Trump Speaks\",\"soloTitleShort\":\"US President Trump Speaks\",\"notice\":\"Event added to calendar 6"
  },
  "contoh_event_cc": {
   "id": 158776,
@@ -33,7 +33,7 @@
   "impactName": "low",
   "impactClass": "icon--cc-impact-yel",
   "impactTitle": "Low Impact Expected",
-  "timeLabel": "8:30am",
+  "timeLabel": "7:30am",
   "timeMasked": false,
   "hideHistory": 0,
   "hideSoloPage": 0,
@@ -47,5 +47,5 @@
   "isSubscribable": true,
   "isSubscribed": false
  },
- "waktu": "2026-12-30T02:54:00.922579+00:00"
+ "waktu": "2026-12-30T03:55:17.370109+00:00"
 }
