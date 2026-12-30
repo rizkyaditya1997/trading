@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 22:41:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:36:30 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,26 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>US agencies name cryptographic algorithms at risk from AI advances</title>
+      <pubDate>Wed, 30 Dec 2026 23:26:58 +0000</pubDate>
+      <atom:updated>Wed, 30 Dec 2026 23:35:51 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances</guid>
+      <link><![CDATA[https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4KQYK11EB64M604136VTA7/hackercodekeyremaster.jpg" alt="US agencies name cryptographic algorithms at risk from AI advances" class="type:primaryImage"></p><p>Five agencies urged faster migration away from vulnerable cryptography after mathematical discoveries by AI labs.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4KQYK11EB64M604136VTA7/hackercodekeyremaster.jpg" fileSize="426369" type="image/jpeg" medium="image" height="966" width="1450">
+        <caption>Illustration of a magnifying glass over keys and hexadecimal code</caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">Illustration of a magnifying glass over keys and hexadecimal code</media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4KQYK11EB64M604136VTA7/hackercodekeyremaster.jpg" length="426369" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Wed, 30 Dec 2026 22:19:54 +0000</pubDate>
-      <atom:updated>Wed, 30 Dec 2026 22:40:06 +0000</atom:updated>
+      <atom:updated>Wed, 30 Dec 2026 22:45:08 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
       <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
@@ -458,21 +475,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB17CER5E9MQT8AA7WP5M3B6/hi-what-are-bonds-and-how-do-they-work-for-crypto-red-960x640.webp" length="83520" type="image/webp"/>
       <category>Markets</category>
-    </item>
-    <item>
-      <title>Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO</title>
-      <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
-      <atom:updated>Tue, 29 Dec 2026 15:44:37 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo</guid>
-      <link><![CDATA[https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYHEZWZC7PRSES9MKZJN404/cointelegraph-trade-secrets-dave-ripley-kraken.png" alt="Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO" class="type:primaryImage"></p><p>A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features.</p>]]></description>
-      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYHEZWZC7PRSES9MKZJN404/cointelegraph-trade-secrets-dave-ripley-kraken.png" fileSize="6034950" type="image/png" medium="image" height="1446" width="2570">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYHEZWZC7PRSES9MKZJN404/cointelegraph-trade-secrets-dave-ripley-kraken.png" length="6034950" type="image/png"/>
-      <category>Magazine</category>
     </item>
   </channel>
 </rss>
