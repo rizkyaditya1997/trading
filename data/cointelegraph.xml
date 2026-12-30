@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 11:17:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:12:40 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto</title>
+      <pubDate>Wed, 30 Dec 2026 11:44:23 +0000</pubDate>
+      <atom:updated>Wed, 30 Dec 2026 12:11:50 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin</guid>
+      <link><![CDATA[https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3461CMEVSTBMGN1E972Z4G/who-is-satoshi-again-1.jpg" alt="Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto" class="type:primaryImage"></p><p>Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3461CMEVSTBMGN1E972Z4G/who-is-satoshi-again-1.jpg" fileSize="394669" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3461CMEVSTBMGN1E972Z4G/who-is-satoshi-again-1.jpg" length="394669" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Three ways crypto could deepen its ties with Wall Street in 2027</title>
       <pubDate>Wed, 30 Dec 2026 11:00:00 +0000</pubDate>
@@ -454,23 +469,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZ5JS0HKNFAFYF7ZADZPX2N/hi-can-ai-bots-verify-you.png" length="1432591" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Aave approves up to $63M to settle Kelp exploit debt on Ethereum</title>
-      <pubDate>Mon, 28 Dec 2026 20:56:12 +0000</pubDate>
-      <atom:updated>Mon, 28 Dec 2026 21:51:15 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum</guid>
-      <link><![CDATA[https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png" alt="Aave approves up to $63M to settle Kelp exploit debt on Ethereum" class="type:primaryImage"></p><p>The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.</p>]]></description>
-      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png" fileSize="3330478" type="image/png" medium="image" height="966" width="1450">
-        <caption>ghost covering a hole in the wall</caption>
-        <credit>Cointelegraph</credit>
-        <media:description type="plain">ghost covering a hole in the wall</media:description>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png" length="3330478" type="image/png"/>
       <category>Latest News</category>
     </item>
   </channel>
