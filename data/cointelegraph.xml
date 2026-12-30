@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 09:20:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:17:18 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Bittensor stops producing blocks amid suspected crypto exploit</title>
+      <pubDate>Wed, 30 Dec 2026 10:01:06 +0000</pubDate>
+      <atom:updated>Wed, 30 Dec 2026 10:13:05 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3CQDGGFK82WPW7Q372S69XX/hi-why-spot-the-typo-is-no-longer-enough-for-crypto-security.jpg" alt="Bittensor stops producing blocks amid suspected crypto exploit" class="type:primaryImage"></p><p>About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3CQDGGFK82WPW7Q372S69XX/hi-why-spot-the-typo-is-no-longer-enough-for-crypto-security.jpg" fileSize="368550" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3CQDGGFK82WPW7Q372S69XX/hi-why-spot-the-typo-is-no-longer-enough-for-crypto-security.jpg" length="368550" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>What EU crypto users need to know about the Jan. 1 tax deadline</title>
       <pubDate>Wed, 30 Dec 2026 08:09:35 +0000</pubDate>
@@ -457,21 +472,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6JYK2EH5NQHTWBFQ5A01VV5/hi-biggest-disappointments-in-crypto-in-2021.jpg" length="594349" type="image/jpeg"/>
       <category>Latest News</category>
-    </item>
-    <item>
-      <title>Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks</title>
-      <pubDate>Mon, 28 Dec 2026 16:43:29 +0000</pubDate>
-      <atom:updated>Tue, 29 Dec 2026 03:04:07 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks</guid>
-      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYP02YYJ879HB1XBBEJZSK5/article-covers-101739-bitcoin-price-pares-weekend-gains-as-another-cme-gap-lurks-below-20k-960x640.webp" alt="Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks" class="type:primaryImage"></p><p>The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.</p>]]></description>
-      <dc:creator>Cointelegraph by William Suberg</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYP02YYJ879HB1XBBEJZSK5/article-covers-101739-bitcoin-price-pares-weekend-gains-as-another-cme-gap-lurks-below-20k-960x640.webp" fileSize="65222" type="image/webp" medium="image" height="640" width="960">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYP02YYJ879HB1XBBEJZSK5/article-covers-101739-bitcoin-price-pares-weekend-gains-as-another-cme-gap-lurks-below-20k-960x640.webp" length="65222" type="image/webp"/>
-      <category>Markets</category>
     </item>
   </channel>
 </rss>
