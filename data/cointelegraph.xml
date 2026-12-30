@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 10:17:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:17:29 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,39 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Three ways crypto could deepen its ties with Wall Street in 2027</title>
+      <pubDate>Wed, 30 Dec 2026 11:00:00 +0000</pubDate>
+      <atom:updated>Wed, 23 Dec 2026 19:03:25 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027</guid>
+      <link><![CDATA[https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4H0XP6WNKC7QCQ47ZA6YT3/hi-3-trends-that-will-make-crypto-mainstream.jpg" alt="Three ways crypto could deepen its ties with Wall Street in 2027" class="type:primaryImage"></p><p>Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4H0XP6WNKC7QCQ47ZA6YT3/hi-3-trends-that-will-make-crypto-mainstream.jpg" fileSize="491140" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4H0XP6WNKC7QCQ47ZA6YT3/hi-3-trends-that-will-make-crypto-mainstream.jpg" length="491140" type="image/jpeg"/>
+      <category>Magazine</category>
+    </item>
+    <item>
+      <title>Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play</title>
+      <pubDate>Wed, 30 Dec 2026 10:25:56 +0000</pubDate>
+      <atom:updated>Wed, 30 Dec 2026 11:03:42 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3611FX57EQS4HC6XHD69ZK/hi-bitcoin-could-be-the-next-big-inflation-hedge-960x640.webp" alt="Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play" class="type:primaryImage"></p><p>Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.</p>]]></description>
+      <dc:creator>Cointelegraph by William Suberg</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3611FX57EQS4HC6XHD69ZK/hi-bitcoin-could-be-the-next-big-inflation-hedge-960x640.webp" fileSize="52312" type="image/webp" medium="image" height="640" width="960">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3611FX57EQS4HC6XHD69ZK/hi-bitcoin-could-be-the-next-big-inflation-hedge-960x640.webp" length="52312" type="image/webp"/>
+      <category>Markets</category>
+    </item>
+    <item>
       <title>Bittensor stops producing blocks amid suspected crypto exploit</title>
       <pubDate>Wed, 30 Dec 2026 10:01:06 +0000</pubDate>
-      <atom:updated>Wed, 30 Dec 2026 10:13:05 +0000</atom:updated>
+      <atom:updated>Wed, 30 Dec 2026 10:19:48 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit</guid>
       <link><![CDATA[https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3CQDGGFK82WPW7Q372S69XX/hi-why-spot-the-typo-is-no-longer-enough-for-crypto-security.jpg" alt="Bittensor stops producing blocks amid suspected crypto exploit" class="type:primaryImage"></p><p>About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.</p>]]></description>
@@ -441,36 +471,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png" length="3330478" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Ethereum L2 HPP to shut down mainnet, migrate to Base</title>
-      <pubDate>Mon, 28 Dec 2026 19:40:06 +0000</pubDate>
-      <atom:updated>Mon, 28 Dec 2026 21:52:31 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base</guid>
-      <link><![CDATA[https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYT8C4ASC5KQ3KTSCXH0D6K/hi-grayscale-has-shut-down-reaction.png" alt="Ethereum L2 HPP to shut down mainnet, migrate to Base" class="type:primaryImage"></p><p>The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.</p>]]></description>
-      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYT8C4ASC5KQ3KTSCXH0D6K/hi-grayscale-has-shut-down-reaction.png" fileSize="1394287" type="image/png" medium="image" height="848" width="1264">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYT8C4ASC5KQ3KTSCXH0D6K/hi-grayscale-has-shut-down-reaction.png" length="1394287" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses</title>
-      <pubDate>Mon, 28 Dec 2026 19:17:10 +0000</pubDate>
-      <atom:updated>Mon, 28 Dec 2026 21:51:22 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses</guid>
-      <link><![CDATA[https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6JYK2EH5NQHTWBFQ5A01VV5/hi-biggest-disappointments-in-crypto-in-2021.jpg" alt="Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses" class="type:primaryImage"></p><p>Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.</p>]]></description>
-      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6JYK2EH5NQHTWBFQ5A01VV5/hi-biggest-disappointments-in-crypto-in-2021.jpg" fileSize="594349" type="image/jpeg" medium="image" height="1365" width="2048">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6JYK2EH5NQHTWBFQ5A01VV5/hi-biggest-disappointments-in-crypto-in-2021.jpg" length="594349" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
