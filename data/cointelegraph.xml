@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 05:50:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:05:04 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,21 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Here’s what happened in crypto today</title>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
+      <atom:updated>Wed, 30 Dec 2026 05:18:13 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
+      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Coinbase confirms $87.5M loss from Christmas Day exploit</title>
       <pubDate>Wed, 30 Dec 2026 03:58:16 +0000</pubDate>
@@ -456,21 +471,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYAYQFSH80C5XR59W3SZC4Y/hi-why-vietnam-is-one-of-the-most-crypto-friendly-countries-in-the-world.jpg" length="520769" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>South Korea plans quantum-risk checks for crypto listings in H2 2027</title>
-      <pubDate>Mon, 28 Dec 2026 13:02:24 +0000</pubDate>
-      <atom:updated>Mon, 28 Dec 2026 21:52:28 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027</guid>
-      <link><![CDATA[https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY9ZCQBN5Y4T029XFD7B30A/south-korea-crypto-2.jpg" alt="South Korea plans quantum-risk checks for crypto listings in H2 2027" class="type:primaryImage"></p><p>Crypto exchanges could assess how projects protect private keys and whether they are implementing plans to adopt post-quantum cryptography.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY9ZCQBN5Y4T029XFD7B30A/south-korea-crypto-2.jpg" fileSize="765950" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY9ZCQBN5Y4T029XFD7B30A/south-korea-crypto-2.jpg" length="765950" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
