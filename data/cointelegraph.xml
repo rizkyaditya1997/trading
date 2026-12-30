@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 13:33:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:47:54 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,24 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Zcash co-founder aims to make privacy proofs quantum-resistant within weeks</title>
+      <pubDate>Wed, 30 Dec 2026 13:48:57 +0000</pubDate>
+      <atom:updated>Wed, 30 Dec 2026 14:25:47 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks</guid>
+      <link><![CDATA[https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6ZCTV693BR2130FJ37YTBT0/hi-bounties-and-do-they-work-zcash-2.jpg" alt="Zcash co-founder aims to make privacy proofs quantum-resistant within weeks" class="type:primaryImage"></p><p>The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shielded pool with quantum-resistant alternatives.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6ZCTV693BR2130FJ37YTBT0/hi-bounties-and-do-they-work-zcash-2.jpg" fileSize="270428" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6ZCTV693BR2130FJ37YTBT0/hi-bounties-and-do-they-work-zcash-2.jpg" length="270428" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
       <title>Here’s what happened in crypto today</title>
       <pubDate>Wed, 30 Dec 2026 13:20:30 +0000</pubDate>
-      <atom:updated>Wed, 30 Dec 2026 13:31:30 +0000</atom:updated>
+      <atom:updated>Wed, 30 Dec 2026 14:04:31 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
       <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
@@ -455,21 +470,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0AQE1Q3M3CHEP2VRQQW2RC/canada-skating-hokey-ice-winter-playing-bitcoin.jpg" length="460590" type="image/jpeg"/>
       <category>Markets</category>
-    </item>
-    <item>
-      <title>Coinbase hacker began prepping 19 months before attack: BitOK</title>
-      <pubDate>Tue, 29 Dec 2026 04:57:30 +0000</pubDate>
-      <atom:updated>Tue, 29 Dec 2026 15:37:41 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack</guid>
-      <link><![CDATA[https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZW7N810KRJGYK09T6W6J2Y/hi-coinbase-hack.jpg" alt="Coinbase hacker began prepping 19 months before attack: BitOK" class="type:primaryImage"></p><p>Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZW7N810KRJGYK09T6W6J2Y/hi-coinbase-hack.jpg" fileSize="461557" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZW7N810KRJGYK09T6W6J2Y/hi-coinbase-hack.jpg" length="461557" type="image/jpeg"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
