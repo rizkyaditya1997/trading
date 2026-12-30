@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 17:39:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:49:08 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,23 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Bittensor co-founder pledges to repay users after $39M hack</title>
+      <pubDate>Wed, 30 Dec 2026 18:25:50 +0000</pubDate>
+      <atom:updated>Wed, 30 Dec 2026 18:47:36 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3W0MM2ZD86BSRWAWC45320/red-version.jpeg" alt="Bittensor co-founder pledges to repay users after $39M hack" class="type:primaryImage"></p><p>Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations.</p>]]></description>
+      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3W0MM2ZD86BSRWAWC45320/red-version.jpeg" fileSize="592182" type="image/jpeg" medium="image" height="966" width="1450">
+        <caption>lines of code making out two figures</caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">lines of code making out two figures</media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3W0MM2ZD86BSRWAWC45320/red-version.jpeg" length="592182" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Why Coinbase may need a new clearinghouse for Bitcoin perpetuals</title>
       <pubDate>Wed, 30 Dec 2026 16:21:32 +0000</pubDate>
@@ -455,21 +472,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JF8CDKRW7NHR08C7HVYBBC/hi-5-market-patterns-that-repeat-every-december.jpg" length="587242" type="image/jpeg"/>
       <category>Magazine</category>
-    </item>
-    <item>
-      <title>Putin signs law requiring crypto exchanges to withhold investor taxes</title>
-      <pubDate>Tue, 29 Dec 2026 10:35:56 +0000</pubDate>
-      <atom:updated>Tue, 29 Dec 2026 15:44:34 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes</guid>
-      <link><![CDATA[https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0GWVB92B03YMAK699BZYW6/putin2-1.jpg" alt="Putin signs law requiring crypto exchanges to withhold investor taxes" class="type:primaryImage"></p><p>Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0GWVB92B03YMAK699BZYW6/putin2-1.jpg" fileSize="268958" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0GWVB92B03YMAK699BZYW6/putin2-1.jpg" length="268958" type="image/jpeg"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
