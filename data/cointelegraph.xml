@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 21:40:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:41:12 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,53 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Here’s what happened in crypto today</title>
+      <pubDate>Wed, 30 Dec 2026 22:19:54 +0000</pubDate>
+      <atom:updated>Wed, 30 Dec 2026 22:40:06 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
+      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
+      <dc:creator>Cointelegraph by Ana Paula Pereira</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Trump signs law banning war, death bets on US prediction markets: Report</title>
+      <pubDate>Wed, 30 Dec 2026 22:11:27 +0000</pubDate>
+      <atom:updated>Wed, 30 Dec 2026 22:29:44 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report</guid>
+      <link><![CDATA[https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4DPAJVYCVY0BVKETX92X9X/trump-signing-papers-1.jpg" alt="Trump signs law banning war, death bets on US prediction markets: Report" class="type:primaryImage"></p><p>Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.</p>]]></description>
+      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4DPAJVYCVY0BVKETX92X9X/trump-signing-papers-1.jpg" fileSize="619792" type="image/jpeg" medium="image" height="966" width="1450">
+        <caption>trump signing papers </caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">trump signing papers </media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4DPAJVYCVY0BVKETX92X9X/trump-signing-papers-1.jpg" length="619792" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Fed officials float larger rate hikes as inflation progress stalls</title>
+      <pubDate>Wed, 30 Dec 2026 21:46:13 +0000</pubDate>
+      <atom:updated>Wed, 30 Dec 2026 22:06:42 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls</guid>
+      <link><![CDATA[https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB46S4B20W46GAH1G5VG2TCR/us-federal-reserve-rate-1.jpg" alt="Fed officials float larger rate hikes as inflation progress stalls" class="type:primaryImage"></p><p>Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB46S4B20W46GAH1G5VG2TCR/us-federal-reserve-rate-1.jpg" fileSize="431674" type="image/jpeg" medium="image" height="967" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB46S4B20W46GAH1G5VG2TCR/us-federal-reserve-rate-1.jpg" length="431674" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn</title>
       <pubDate>Wed, 30 Dec 2026 20:04:25 +0000</pubDate>
@@ -121,21 +168,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6ZCTV693BR2130FJ37YTBT0/hi-bounties-and-do-they-work-zcash-2.jpg" length="270428" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Here’s what happened in crypto today</title>
-      <pubDate>Wed, 30 Dec 2026 13:20:30 +0000</pubDate>
-      <atom:updated>Wed, 30 Dec 2026 14:04:31 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
-      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
-      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
     <item>
@@ -441,36 +473,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYHEZWZC7PRSES9MKZJN404/cointelegraph-trade-secrets-dave-ripley-kraken.png" length="6034950" type="image/png"/>
       <category>Magazine</category>
-    </item>
-    <item>
-      <title>Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card</title>
-      <pubDate>Tue, 29 Dec 2026 13:46:45 +0000</pubDate>
-      <atom:updated>Wed, 30 Dec 2026 03:21:46 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card</guid>
-      <link><![CDATA[https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22VM784R14VGQAGK2E33BPY/hi-metaplanet-vs-strategy-key-differences-in-their-approach-to-bitcoin-holdings-2.jpg" alt="Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card" class="type:primaryImage"></p><p>The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22VM784R14VGQAGK2E33BPY/hi-metaplanet-vs-strategy-key-differences-in-their-approach-to-bitcoin-holdings-2.jpg" fileSize="547668" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22VM784R14VGQAGK2E33BPY/hi-metaplanet-vs-strategy-key-differences-in-their-approach-to-bitcoin-holdings-2.jpg" length="547668" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>South Korea’s FTC backs plan to let crypto exchanges hire market makers</title>
-      <pubDate>Tue, 29 Dec 2026 12:51:46 +0000</pubDate>
-      <atom:updated>Tue, 29 Dec 2026 15:37:42 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers</guid>
-      <link><![CDATA[https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M597BM0AMWQ1YPAXSBBRRVZN/south-korea-1.jpg" alt="South Korea’s FTC backs plan to let crypto exchanges hire market makers" class="type:primaryImage"></p><p>The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M597BM0AMWQ1YPAXSBBRRVZN/south-korea-1.jpg" fileSize="317415" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M597BM0AMWQ1YPAXSBBRRVZN/south-korea-1.jpg" length="317415" type="image/jpeg"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
