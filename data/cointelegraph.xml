@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 00:56:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:52:13 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -19,7 +19,7 @@
     <item>
       <title>US agencies name cryptographic algorithms at risk from AI advances</title>
       <pubDate>Wed, 30 Dec 2026 23:26:58 +0000</pubDate>
-      <atom:updated>Thu, 31 Dec 2026 00:55:45 +0000</atom:updated>
+      <atom:updated>Thu, 31 Dec 2026 01:06:01 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances</guid>
       <link><![CDATA[https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1K0R10249Q6B17ZZ511GTM6/hi-ethereum-etfs-navigating-tracking-difference-vs-tracking-error.jpg" alt="US agencies name cryptographic algorithms at risk from AI advances" class="type:primaryImage"></p><p>Five agencies urged faster migration away from vulnerable cryptography after mathematical discoveries by AI labs.</p>]]></description>
