@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 20:38:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:35:50 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -50,7 +50,7 @@
     <item>
       <title>Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk</title>
       <pubDate>Thu, 31 Dec 2026 16:59:29 +0000</pubDate>
-      <atom:updated>Thu, 31 Dec 2026 20:34:26 +0000</atom:updated>
+      <atom:updated>Thu, 31 Dec 2026 20:53:44 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk</guid>
       <link><![CDATA[https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6EVW28YKCT0KQMDP8QHKB3/16codemonitor.png" alt="Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk" class="type:primaryImage"></p><p>Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.</p>]]></description>
