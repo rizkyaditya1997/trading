@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 02:52:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:47:05 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -36,7 +36,7 @@
     <item>
       <title>US agencies name cryptographic algorithms at risk from AI advances</title>
       <pubDate>Wed, 30 Dec 2026 23:26:58 +0000</pubDate>
-      <atom:updated>Thu, 31 Dec 2026 02:15:13 +0000</atom:updated>
+      <atom:updated>Thu, 31 Dec 2026 02:58:45 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances</guid>
       <link><![CDATA[https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1K0R10249Q6B17ZZ511GTM6/hi-ethereum-etfs-navigating-tracking-difference-vs-tracking-error.jpg" alt="US agencies name cryptographic algorithms at risk from AI advances" class="type:primaryImage"></p><p>Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.</p>]]></description>
@@ -175,7 +175,7 @@
     <item>
       <title>Bitcoin price tests $49K as markets brace for Fed minutes</title>
       <pubDate>Wed, 30 Dec 2026 15:59:01 +0000</pubDate>
-      <atom:updated>Wed, 30 Dec 2026 17:21:53 +0000</atom:updated>
+      <atom:updated>Thu, 31 Dec 2026 03:05:11 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B54N3WDZ20AXTJQS6PMMK1/crypto-bitcoin-btc-price-960x640-960x640-960x640.webp" alt="Bitcoin price tests $49K as markets brace for Fed minutes" class="type:primaryImage"></p><p>Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.</p>]]></description>
@@ -235,7 +235,7 @@
     <item>
       <title>Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto</title>
       <pubDate>Wed, 30 Dec 2026 11:44:23 +0000</pubDate>
-      <atom:updated>Wed, 30 Dec 2026 17:23:13 +0000</atom:updated>
+      <atom:updated>Thu, 31 Dec 2026 02:56:54 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin</guid>
       <link><![CDATA[https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3461CMEVSTBMGN1E972Z4G/who-is-satoshi-again-1.jpg" alt="Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto" class="type:primaryImage"></p><p>Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.</p>]]></description>
@@ -280,7 +280,7 @@
     <item>
       <title>Bittensor stops producing blocks amid suspected crypto exploit</title>
       <pubDate>Wed, 30 Dec 2026 10:01:06 +0000</pubDate>
-      <atom:updated>Wed, 30 Dec 2026 17:17:50 +0000</atom:updated>
+      <atom:updated>Thu, 31 Dec 2026 02:54:45 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit</guid>
       <link><![CDATA[https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3CQDGGFK82WPW7Q372S69XX/hi-why-spot-the-typo-is-no-longer-enough-for-crypto-security.jpg" alt="Bittensor stops producing blocks amid suspected crypto exploit" class="type:primaryImage"></p><p>About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.</p>]]></description>
@@ -325,7 +325,7 @@
     <item>
       <title>Coinbase confirms $87.5M loss from Christmas Day exploit</title>
       <pubDate>Wed, 30 Dec 2026 03:58:16 +0000</pubDate>
-      <atom:updated>Wed, 30 Dec 2026 17:16:52 +0000</atom:updated>
+      <atom:updated>Thu, 31 Dec 2026 03:00:36 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit</guid>
       <link><![CDATA[https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg" alt="Coinbase confirms $87.5M loss from Christmas Day exploit" class="type:primaryImage"></p><p>Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.</p>]]></description>
