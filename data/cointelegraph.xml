@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 16:30:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:22:06 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -17,9 +17,26 @@
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
     <item>
+      <title>Where crypto’s biggest predictions went wrong in 2026</title>
+      <pubDate>Fri, 01 Jan 2027 17:13:39 +0000</pubDate>
+      <atom:updated>Fri, 01 Jan 2027 17:53:39 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026</guid>
+      <link><![CDATA[https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1SEGZH7TVJ5FQK6NTHDG0S/bitcoin-plain-background.png" alt="Where crypto’s biggest predictions went wrong in 2026" class="type:primaryImage"></p><p>Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.</p>]]></description>
+      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1SEGZH7TVJ5FQK6NTHDG0S/bitcoin-plain-background.png" fileSize="1602045" type="image/png" medium="image" height="966" width="1450">
+        <caption>bitcoin character with a bandaid holding a crystal ball</caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">bitcoin character with a bandaid holding a crystal ball</media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1SEGZH7TVJ5FQK6NTHDG0S/bitcoin-plain-background.png" length="1602045" type="image/png"/>
+      <category>Magazine</category>
+    </item>
+    <item>
       <title>Bitcoin mining difficulty posts first annual decline as AI reshapes the industry</title>
       <pubDate>Fri, 01 Jan 2027 16:14:13 +0000</pubDate>
-      <atom:updated>Fri, 01 Jan 2027 16:28:25 +0000</atom:updated>
+      <atom:updated>Fri, 01 Jan 2027 16:42:30 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry</guid>
       <link><![CDATA[https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB19FKD0H29MGP4HDYDPGT90/hi-reimagining-bitcoin-mining-for-a-decentralized-future.jpg" alt="Bitcoin mining difficulty posts first annual decline as AI reshapes the industry" class="type:primaryImage"></p><p>Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.</p>]]></description>
@@ -34,7 +51,7 @@
     <item>
       <title>US Bitcoin ETFs post first annual net outflows as investors pull $7.3B</title>
       <pubDate>Fri, 01 Jan 2027 13:33:03 +0000</pubDate>
-      <atom:updated>Fri, 01 Jan 2027 14:29:40 +0000</atom:updated>
+      <atom:updated>Fri, 01 Jan 2027 16:32:22 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales</guid>
       <link><![CDATA[https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8P56QEY5ZTNYVXX27FR5R2/coin-fall-bitcoin-etf.jpg" alt="US Bitcoin ETFs post first annual net outflows as investors pull $7.3B" class="type:primaryImage"></p><p>US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.</p>]]></description>
@@ -64,7 +81,7 @@
     <item>
       <title>Bitcoin starts 2027 below $50K as economist warns of familiar risks</title>
       <pubDate>Fri, 01 Jan 2027 12:20:41 +0000</pubDate>
-      <atom:updated>Fri, 01 Jan 2027 12:53:25 +0000</atom:updated>
+      <atom:updated>Fri, 01 Jan 2027 16:32:22 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks</guid>
       <link><![CDATA[https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8J3XA51AT8HFV906FP5ER9/bear-crypto-market1-2-960x640.webp" alt="Bitcoin starts 2027 below $50K as economist warns of familiar risks" class="type:primaryImage"></p><p>Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.</p>]]></description>
@@ -79,7 +96,7 @@
     <item>
       <title>Relay halts services as 2027 kicks off with suspected $11M exploit</title>
       <pubDate>Fri, 01 Jan 2027 11:43:13 +0000</pubDate>
-      <atom:updated>Fri, 01 Jan 2027 11:57:34 +0000</atom:updated>
+      <atom:updated>Fri, 01 Jan 2027 16:32:22 +0000</atom:updated>
       <guid isPermaLink="true">https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit</guid>
       <link><![CDATA[https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
       <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8F4E6JSY0RAKQDZFMTGARY/hi-hackers-keeping-stolen-crypto-what-is-the-long-term-solution-1.jpg" alt="Relay halts services as 2027 kicks off with suspected $11M exploit" class="type:primaryImage"></p><p>Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident.</p>]]></description>
@@ -459,21 +476,6 @@
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3611FX57EQS4HC6XHD69ZK/hi-bitcoin-could-be-the-next-big-inflation-hedge-960x640.webp" length="52312" type="image/webp"/>
       <category>Markets</category>
-    </item>
-    <item>
-      <title>Bittensor stops producing blocks amid suspected crypto exploit</title>
-      <pubDate>Wed, 30 Dec 2026 10:01:06 +0000</pubDate>
-      <atom:updated>Thu, 31 Dec 2026 02:54:45 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit</guid>
-      <link><![CDATA[https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3CQDGGFK82WPW7Q372S69XX/hi-why-spot-the-typo-is-no-longer-enough-for-crypto-security.jpg" alt="Bittensor stops producing blocks amid suspected crypto exploit" class="type:primaryImage"></p><p>About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3CQDGGFK82WPW7Q372S69XX/hi-why-spot-the-typo-is-no-longer-enough-for-crypto-security.jpg" fileSize="368550" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3CQDGGFK82WPW7Q372S69XX/hi-why-spot-the-typo-is-no-longer-enough-for-crypto-security.jpg" length="368550" type="image/jpeg"/>
-      <category>Latest News</category>
     </item>
   </channel>
 </rss>
