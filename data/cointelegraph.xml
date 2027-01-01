@@ -6,7 +6,7 @@
     <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
     <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     <generator>cointelegraph.com</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 07:47:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:30:15 +0000</lastBuildDate>
     <language>en</language>
     <sy:updatePeriod>hourly</sy:updatePeriod>
     <sy:updateFrequency>1</sy:updateFrequency>
@@ -16,6 +16,81 @@
       <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
       <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
     </image>
+    <item>
+      <title>Bitcoin mining difficulty posts first annual decline as AI reshapes the industry</title>
+      <pubDate>Fri, 01 Jan 2027 16:14:13 +0000</pubDate>
+      <atom:updated>Fri, 01 Jan 2027 16:28:25 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry</guid>
+      <link><![CDATA[https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB19FKD0H29MGP4HDYDPGT90/hi-reimagining-bitcoin-mining-for-a-decentralized-future.jpg" alt="Bitcoin mining difficulty posts first annual decline as AI reshapes the industry" class="type:primaryImage"></p><p>Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB19FKD0H29MGP4HDYDPGT90/hi-reimagining-bitcoin-mining-for-a-decentralized-future.jpg" fileSize="857914" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB19FKD0H29MGP4HDYDPGT90/hi-reimagining-bitcoin-mining-for-a-decentralized-future.jpg" length="857914" type="image/jpeg"/>
+      <category>Magazine</category>
+    </item>
+    <item>
+      <title>US Bitcoin ETFs post first annual net outflows as investors pull $7.3B</title>
+      <pubDate>Fri, 01 Jan 2027 13:33:03 +0000</pubDate>
+      <atom:updated>Fri, 01 Jan 2027 14:29:40 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8P56QEY5ZTNYVXX27FR5R2/coin-fall-bitcoin-etf.jpg" alt="US Bitcoin ETFs post first annual net outflows as investors pull $7.3B" class="type:primaryImage"></p><p>US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8P56QEY5ZTNYVXX27FR5R2/coin-fall-bitcoin-etf.jpg" fileSize="311767" type="image/jpeg" medium="image" height="966" width="1449">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8P56QEY5ZTNYVXX27FR5R2/coin-fall-bitcoin-etf.jpg" length="311767" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Here’s what happened in crypto today</title>
+      <pubDate>Fri, 01 Jan 2027 13:31:03 +0000</pubDate>
+      <atom:updated>Fri, 01 Jan 2027 13:54:57 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
+      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
+      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitcoin starts 2027 below $50K as economist warns of familiar risks</title>
+      <pubDate>Fri, 01 Jan 2027 12:20:41 +0000</pubDate>
+      <atom:updated>Fri, 01 Jan 2027 12:53:25 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8J3XA51AT8HFV906FP5ER9/bear-crypto-market1-2-960x640.webp" alt="Bitcoin starts 2027 below $50K as economist warns of familiar risks" class="type:primaryImage"></p><p>Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.</p>]]></description>
+      <dc:creator>Cointelegraph by William Suberg</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8J3XA51AT8HFV906FP5ER9/bear-crypto-market1-2-960x640.webp" fileSize="80380" type="image/webp" medium="image" height="640" width="960">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8J3XA51AT8HFV906FP5ER9/bear-crypto-market1-2-960x640.webp" length="80380" type="image/webp"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Relay halts services as 2027 kicks off with suspected $11M exploit</title>
+      <pubDate>Fri, 01 Jan 2027 11:43:13 +0000</pubDate>
+      <atom:updated>Fri, 01 Jan 2027 11:57:34 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit</guid>
+      <link><![CDATA[https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8F4E6JSY0RAKQDZFMTGARY/hi-hackers-keeping-stolen-crypto-what-is-the-long-term-solution-1.jpg" alt="Relay halts services as 2027 kicks off with suspected $11M exploit" class="type:primaryImage"></p><p>Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8F4E6JSY0RAKQDZFMTGARY/hi-hackers-keeping-stolen-crypto-what-is-the-long-term-solution-1.jpg" fileSize="823692" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8F4E6JSY0RAKQDZFMTGARY/hi-hackers-keeping-stolen-crypto-what-is-the-long-term-solution-1.jpg" length="823692" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
     <item>
       <title>Crypto’s New Year’s resolutions: What industry leaders want to see in 2027</title>
       <pubDate>Thu, 31 Dec 2026 18:00:00 +0000</pubDate>
@@ -60,21 +135,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6EVW28YKCT0KQMDP8QHKB3/16codemonitor.png" length="1739125" type="image/png"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Here’s what happened in crypto today</title>
-      <pubDate>Thu, 31 Dec 2026 14:10:18 +0000</pubDate>
-      <atom:updated>Thu, 31 Dec 2026 19:36:46 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
-      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
-      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
     <item>
@@ -413,66 +473,6 @@
         <media:credit role="publishing company">Cointelegraph</media:credit>
       </media:content>
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3CQDGGFK82WPW7Q372S69XX/hi-why-spot-the-typo-is-no-longer-enough-for-crypto-security.jpg" length="368550" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>What EU crypto users need to know about the Jan. 1 tax deadline</title>
-      <pubDate>Wed, 30 Dec 2026 08:09:35 +0000</pubDate>
-      <atom:updated>Wed, 30 Dec 2026 17:22:49 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline</guid>
-      <link><![CDATA[https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0XRG3KEWKM0VR10ZGAHT4H/hi-how-the-eus-crypto-tax-rules-are-expected-to-work-for-users-and-platforms.jpeg" alt="What EU crypto users need to know about the Jan. 1 tax deadline" class="type:primaryImage"></p><p>EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals.</p>]]></description>
-      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0XRG3KEWKM0VR10ZGAHT4H/hi-how-the-eus-crypto-tax-rules-are-expected-to-work-for-users-and-platforms.jpeg" fileSize="586686" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0XRG3KEWKM0VR10ZGAHT4H/hi-how-the-eus-crypto-tax-rules-are-expected-to-work-for-users-and-platforms.jpeg" length="586686" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>South Korea blocks Naver Financial’s bid for Upbit operator Dunamu</title>
-      <pubDate>Wed, 30 Dec 2026 07:44:17 +0000</pubDate>
-      <atom:updated>Wed, 30 Dec 2026 17:21:09 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu</guid>
-      <link><![CDATA[https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB2XCPCS0JR0WSYTRG1AGMF8/hi-what-crypto-industry-should-expect-from-regulators-in-2022-experts-answer-part-3.jpg" alt="South Korea blocks Naver Financial’s bid for Upbit operator Dunamu" class="type:primaryImage"></p><p>The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance.</p>]]></description>
-      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB2XCPCS0JR0WSYTRG1AGMF8/hi-what-crypto-industry-should-expect-from-regulators-in-2022-experts-answer-part-3.jpg" fileSize="904286" type="image/jpeg" medium="image" height="1365" width="2048">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB2XCPCS0JR0WSYTRG1AGMF8/hi-what-crypto-industry-should-expect-from-regulators-in-2022-experts-answer-part-3.jpg" length="904286" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Coinbase confirms $87.5M loss from Christmas Day exploit</title>
-      <pubDate>Wed, 30 Dec 2026 03:58:16 +0000</pubDate>
-      <atom:updated>Thu, 31 Dec 2026 03:00:36 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit</guid>
-      <link><![CDATA[https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg" alt="Coinbase confirms $87.5M loss from Christmas Day exploit" class="type:primaryImage"></p><p>Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg" fileSize="727854" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg" length="727854" type="image/jpeg"/>
-      <category>Latest News</category>
-    </item>
-    <item>
-      <title>Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents</title>
-      <pubDate>Wed, 30 Dec 2026 01:54:18 +0000</pubDate>
-      <atom:updated>Wed, 30 Dec 2026 17:16:52 +0000</atom:updated>
-      <guid isPermaLink="true">https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents</guid>
-      <link><![CDATA[https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
-      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M368H3Z8D0XWGWSGQZKMAXQJ/ai-crypto.jpg" alt="Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents" class="type:primaryImage"></p><p>Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.</p>]]></description>
-      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
-      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M368H3Z8D0XWGWSGQZKMAXQJ/ai-crypto.jpg" fileSize="421863" type="image/jpeg" medium="image" height="966" width="1450">
-        <credit>Cointelegraph</credit>
-        <media:credit role="publishing company">Cointelegraph</media:credit>
-      </media:content>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M368H3Z8D0XWGWSGQZKMAXQJ/ai-crypto.jpg" length="421863" type="image/jpeg"/>
       <category>Latest News</category>
     </item>
   </channel>
